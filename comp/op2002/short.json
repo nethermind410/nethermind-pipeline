@@ -23,9 +23,8 @@
     0.27,
     0.36
    ],
-   "zoom": [
-    1.0,
-    1.08
+   "key": [
+    "2002"
    ]
   },
   {
@@ -41,13 +40,11 @@
     0.5,
     0.5
    ],
-   "zoom": [
-    1.0,
-    1.14
+   "key": [
+    "LIFE"
    ]
   },
   {
-   "img": "img/03.jpg",
    "start": 4.5,
    "end": 7.7,
    "speech": [
@@ -55,13 +52,25 @@
     7.47
    ],
    "say": "Oda had the ending drawn up before most of us could swim.",
-   "x": [
-    0.58,
-    0.38
+   "imgs": [
+    {
+     "img": "img/03.jpg",
+     "x": [
+      0.58,
+      0.38
+     ]
+    },
+    {
+     "img": "img/18.jpg",
+     "x": [
+      0.42,
+      0.42
+     ]
+    }
    ],
-   "zoom": [
-    1.02,
-    1.02
+   "key": [
+    "ENDING",
+    "SWIM"
    ]
   },
   {
@@ -77,11 +86,10 @@
     0.5,
     0.5
    ],
-   "zoom": [
-    1.0,
-    1.1
-   ],
-   "stamp": "5 YEARS"
+   "stamp": "5 YEARS",
+   "key": [
+    "FIVE"
+   ]
   },
   {
    "img": "img/05.jpg",
@@ -96,11 +104,11 @@
     0.3,
     0.62
    ],
-   "zoom": [
-    1.02,
-    1.02
-   ],
-   "stamp": "1997"
+   "stamp": "1997",
+   "key": [
+    "1997",
+    "JETTY"
+   ]
   },
   {
    "img": "img/06.jpg",
@@ -115,11 +123,11 @@
     0.34,
     0.62
    ],
-   "zoom": [
-    1.02,
-    1.02
-   ],
-   "stamp": "2018: 80% DONE"
+   "stamp": "2018: 80% DONE",
+   "key": [
+    "2018",
+    "EIGHTY"
+   ]
   },
   {
    "img": "img/07.jpg",
@@ -134,9 +142,9 @@
     0.34,
     0.6
    ],
-   "zoom": [
-    1.02,
-    1.02
+   "key": [
+    "EIGHT",
+    "FINGERS"
    ]
   },
   {
@@ -152,13 +160,11 @@
     0.4,
     0.7
    ],
-   "zoom": [
-    1.02,
-    1.02
+   "key": [
+    "SHORT"
    ]
   },
   {
-   "img": "img/09.jpg",
    "start": 25.5,
    "end": 29.1,
    "speech": [
@@ -166,17 +172,28 @@
     28.79
    ],
    "say": "Three hours later you're eating servo pies in another state.",
-   "x": [
-    0.5,
-    0.5
+   "imgs": [
+    {
+     "img": "img/09.jpg",
+     "x": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "img": "img/19.jpg",
+     "x": [
+      0.3,
+      0.3
+     ]
+    }
    ],
-   "zoom": [
-    1.12,
-    1.0
+   "key": [
+    "THREE",
+    "PIES"
    ]
   },
   {
-   "img": "img/10.jpg",
    "start": 29.1,
    "end": 31.5,
    "speech": [
@@ -184,17 +201,28 @@
     31.23
    ],
    "say": "Oda is my old man with a pen.",
-   "x": [
-    0.34,
-    0.66
+   "imgs": [
+    {
+     "img": "img/10.jpg",
+     "x": [
+      0.34,
+      0.66
+     ]
+    },
+    {
+     "img": "img/20.jpg",
+     "x": [
+      0.5,
+      0.5
+     ]
+    }
    ],
-   "zoom": [
-    1.02,
-    1.02
+   "key": [
+    "ODA",
+    "PEN"
    ]
   },
   {
-   "img": "img/11.jpg",
    "start": 31.5,
    "end": 34.1,
    "speech": [
@@ -202,18 +230,28 @@
     33.91
    ],
    "say": "Luffy's been at sea twenty-nine years.",
-   "x": [
-    0.3,
-    0.6
+   "stamp": "29 YEARS AT SEA",
+   "imgs": [
+    {
+     "img": "img/11.jpg",
+     "x": [
+      0.3,
+      0.6
+     ]
+    },
+    {
+     "img": "img/23.jpg",
+     "x": [
+      0.5,
+      0.5
+     ]
+    }
    ],
-   "zoom": [
-    1.02,
-    1.02
-   ],
-   "stamp": "29 YEARS AT SEA"
+   "key": [
+    "TWENTY-NINE"
+   ]
   },
   {
-   "img": "img/12.jpg",
    "start": 34.1,
    "end": 38.5,
    "speech": [
@@ -221,17 +259,28 @@
     38.19
    ],
    "say": "Kid can stretch his arm across an island and still can't reach the fucking last chapter.",
-   "x": [
-    0.74,
-    0.3
+   "imgs": [
+    {
+     "img": "img/12.jpg",
+     "x": [
+      0.74,
+      0.3
+     ]
+    },
+    {
+     "img": "img/21.jpg",
+     "x": [
+      0.6,
+      0.35
+     ]
+    }
    ],
-   "zoom": [
-    1.02,
-    1.02
+   "key": [
+    "STRETCH",
+    "FUCKING"
    ]
   },
   {
-   "img": "img/13.jpg",
    "start": 38.5,
    "end": 42.3,
    "speech": [
@@ -239,15 +288,27 @@
     42.13
    ],
    "say": "Then 2019 rolls round and Oda says five more years.",
-   "x": [
-    0.42,
-    0.42
+   "stamp": "2019: 5 MORE YEARS",
+   "imgs": [
+    {
+     "img": "img/13.jpg",
+     "x": [
+      0.42,
+      0.42
+     ]
+    },
+    {
+     "img": "img/22.jpg",
+     "x": [
+      0.72,
+      0.72
+     ]
+    }
    ],
-   "zoom": [
-    1.0,
-    1.18
-   ],
-   "stamp": "2019: 5 MORE YEARS"
+   "key": [
+    "2019",
+    "FIVE"
+   ]
   },
   {
    "img": "img/14.jpg",
@@ -262,9 +323,8 @@
     0.25,
     0.72
    ],
-   "zoom": [
-    1.02,
-    1.02
+   "key": [
+    "SAME"
    ]
   },
   {
@@ -280,9 +340,9 @@
     0.5,
     0.72
    ],
-   "zoom": [
-    1.02,
-    1.02
+   "key": [
+    "HOURGLASS",
+    "ROWING"
    ]
   },
   {
@@ -298,13 +358,13 @@
     0.4,
     0.7
    ],
-   "zoom": [
-    1.02,
-    1.02
+   "key": [
+    "PIRATE",
+    "JUMPER",
+    "MUM"
    ]
   },
   {
-   "img": "img/17.jpg",
    "start": 50.4,
    "end": 53.6,
    "speech": [
@@ -312,15 +372,28 @@
     52.9
    ],
    "say": "Land ho. Any decade now.",
-   "x": [
-    0.42,
-    0.58
+   "stamp": "115 VOLUMES. STILL GOING.",
+   "imgs": [
+    {
+     "img": "img/17.jpg",
+     "x": [
+      0.42,
+      0.58
+     ]
+    },
+    {
+     "img": "img/24.jpg",
+     "x": [
+      0.5,
+      0.62
+     ]
+    }
    ],
-   "zoom": [
-    1.0,
-    1.1
-   ],
-   "stamp": "115 VOLUMES. STILL GOING."
+   "key": [
+    "LAND",
+    "DECADE"
+   ]
   }
- ]
+ ],
+ "mark": "NNETHERMIND"
 }
