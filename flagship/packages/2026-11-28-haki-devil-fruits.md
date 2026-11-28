@@ -30,12 +30,16 @@ wiki's summary is the source, not the manga page itself; Muse confirms each pane
 | 5 | Enel cannot hurt Luffy because he is rubber | Chapter 279; Episode 182 | confirmed |
 | 6 | The word "Haki" is first said by Blackbeard at Jaya (ch 234, p.17 to 19, ep 151) and early translations missed it | Haki page | confirmed |
 | 7 | Shanks knocks out Whitebeard's men (ch 434, ep 316); Rayleigh knocks out the auction house (ch 503, ep 397); Luffy unleashes it without knowing on Amazon Lily (ch 519) | Haki page; Chapter 519 | confirmed |
+| 7b | The Gorgon sisters use Haki to get past Luffy's rubber body and hurt him, 78 chapters before the chapter 597 lesson | Chapter 519 | confirmed |
 | 8 | Rayleigh explains the three types in chapter 597 (ep 516); Armament lets you physically touch a Logia | Chapter 597; Episode 516 | confirmed |
 | 9 | Haki is dormant in all the world's creatures | Haki page | confirmed |
 | 10 | Luffy punches Caesar and leaves a fist print; Vergo beats Smoker with a Haki-coated bamboo stick and says he can handle fruit users | Chapter 690; Episode 616 | confirmed |
 | 11 | Law cuts a Haki-armoured Vergo in half, with the lab and the mountain | Chapter 690 | confirmed |
+| 11b | Law notes Gear 4 is overusing Luffy's Haki (ch 785, ep 727); after Boundman Luffy loses his Haki for ten minutes (ch 786, ep 728) | Haki page | confirmed |
+| 11c | Luffy fails at a ranged Armament attack in the Prisoner Mine; Hyogoro performs it and offers to teach him | Chapter 939 | confirmed |
 | 12 | Law tells Kid he cannot move Kaido or Big Mom with his fruit because their Haki is too strong | Chapter 1009 (ep 1025 per Haki page) | confirmed |
 | 13 | Luffy works out Kaido coats his attacks in Supreme King Haki, does the same and hits him without contact | Chapter 1010; Episode 1028 | confirmed |
+| 13b | Zoro scars Kaido's chest; Kaido asks if he has Supreme King Haki; Zoro does not know what he means | Chapter 1010 | confirmed |
 | 14 | Zoro beats King with a Supreme King Haki-infused attack | Chapter 1035; Episode 1062 | confirmed |
 | 15 | Kaido says a strong fruit is not enough, that Roger and Oden had no fruit, and that Haki is what matters | Chapter 1047; Episode 1074 | confirmed. The script paraphrases; it does not quote the official translation. |
 | 16 | Luffy's island-sized fist is coated in Haki; during the last clash he recalls Hyogoro's Haki training; he lands the final blow | Chapters 1047, 1048, 1049; Episode 1076 | confirmed |
@@ -43,14 +47,19 @@ wiki's summary is the source, not the manga page itself; Muse confirms each pane
 | 18 | Gear 5 debuts in chapter 1044 | Chapter 1044 | confirmed. Episode 1071 page opened but its summary was blank: **Muse to confirm the episode number.** |
 | 19 | Blackbeard defeated Law at Winner Island | Chapter 1081 | confirmed |
 | 20 | Kid has a 3,000,000,000 bounty; Shanks foresees his attack and takes out Kid and Killer in one blow; the Kid Pirates are destroyed | Chapter 1079; Episode 1112 | confirmed |
+| 20b | The Kid Pirates offer their Road Poneglyph rubbings and Shanks ignores them | Chapter 1079 | confirmed |
 | 21 | Shanks is the only Emperor, in any line-up, who has not eaten a Devil Fruit | Shanks page (trivia) | confirmed as the wiki states it |
 | 22 | Garp flattens part of Hachinosu with Galaxy Impact; he has never shown any sign of a fruit | Chapter 1080; Episode 1114; Garp page | confirmed |
+| 22b | Garp's Haki protects him from Kuzan's freezing and he breaks out | Garp page, citing chapter 1081 | confirmed |
 | 23 | Law says enough Haki can reverse a Devil Fruit's effects, and uses it on himself | Chapter 1063 (ep 1093 per Haki page) | confirmed |
 | 24 | Joy Boy's Haki, released by Emet, dispels the Five Elders' transformations and sends them back | Chapter 1122; Episode 1153 | confirmed. What the Elders' forms are is not settled, so the script does not call them Devil Fruits. |
 | 25 | 2nd Gear after the timeskip is used together with Armament Haki | Gear 2 Techniques page | confirmed. The script only points to his 2nd Gear video; it makes no claim about what that video argues. |
 
+Length: 1,600 spoken words, a little over 10 minutes at 155 words a minute, before his own lines go in.
+
 Cut before writing: Katakuri's future sight (not opened in enough detail) and any line about who does or does not
-have Conqueror's Haki among Law and Kid (not opened).
+have Conqueror's Haki among Law and Kid (not opened). Whether Hyogoro has a fruit was not opened, so the script
+does not say.
 
 ## 2. Packaging
 
@@ -72,13 +81,13 @@ title says fruits are worthless; the thumbnail says who proves it.
 
 ```
 00:00 Two powers in chapter 1
-00:35 When the fruit was the whole fight
-02:10 The patch notes
-04:00 The ceiling moved
-05:50 Kaido says it out loud
-07:20 The case for Devil Fruits
-08:40 Then Shanks turns up
-10:00 So what is a fruit for?
+00:42 When the fruit was the whole fight
+02:02 The patch notes
+03:41 The ceiling moved
+05:36 Kaido says it out loud
+06:32 The case for Devil Fruits
+07:30 Then Shanks turns up
+08:57 So what is a fruit for?
 ```
 
 **Description:**
@@ -131,7 +140,7 @@ So here's my side, and you can fight me in the comments. The stare won. The frui
 
 [Visual: title card over a close-up of Shanks' eye, ch 1.]
 
-### 00:35 When the fruit was the whole fight
+### 00:42 When the fruit was the whole fight
 
 Go back to the start, because early One Piece is a matchup game, and it's bloody good at it.
 
@@ -166,7 +175,7 @@ to solve it on purpose, so he solves it by accident. The fruit is the lock. The 
 
 That's the game the series taught you. Remember it, because it's about to get binned.
 
-### 02:10 The patch notes
+### 02:02 The patch notes
 
 The word turns up quietly. Blackbeard says "Haki" at Jaya in chapter 234, and the early translations missed it
 completely.
@@ -179,8 +188,8 @@ Luffy does it by accident on an island full of women and has no clue what he jus
 [Visual: ch 434 / ep 316. ch 503 / ep 397. ch 519. One beat each, quick.]
 
 And look closer at that island. Two snake sisters are beating the piss out of Luffy, and their hits are hurting
-him. Rubber boy. The one whose whole deal is that punches don't work. They're getting past the rubber with Haki, two
-hundred chapters before anyone explains what it is.
+him. Rubber boy. The one whose whole deal is that punches don't work. They're getting past the rubber with Haki, almost
+eighty chapters before anyone explains what it is.
 
 [Visual: ch 519, the Gorgon sisters landing hits on Luffy, his shocked reaction.]
 
@@ -214,7 +223,7 @@ someone like him.
 
 The matchup game is dead by Punk Hazard. And it's not coming back.
 
-### 04:00 The ceiling moved
+### 03:41 The ceiling moved
 
 Here's the bit people miss. Haki didn't only cancel fruits. It became the thing fights are measured in.
 
@@ -226,8 +235,8 @@ a tired rubber man on the floor.
 
 So the gears stopped being fruit moves a long time ago. They're Haki moves wearing a rubber suit.
 
-Then Wano. Luffy's in a prison yard trying to hit something without touching it, and he can't. A tiny old man with
-no fruit does it first go, and offers to teach him.
+Then Wano. Luffy's in a prison yard trying to hit something without touching it, and he can't. A tiny old man does
+it first go, and offers to teach him.
 
 [Visual: ch 939, Hyogoro throwing the guard back without contact, Luffy's face.]
 
@@ -262,7 +271,7 @@ Later, downstairs, Zoro beats King with it. Zoro has never eaten a fruit in his 
 
 [Visual: ch 1035 / ep 1062, Zoro's final cut on King.]
 
-### 05:50 Kaido says it out loud
+### 05:36 Kaido says it out loud
 
 And then the story just tells you. Chapter 1047. Kaido, mid-swing, clubbing Luffy in the head.
 
@@ -288,7 +297,7 @@ coated in Haki. While he throws it, he's thinking about the old man who taught h
 
 The fruit made the fist big. Haki made it count.
 
-### 07:20 The case for Devil Fruits
+### 06:32 The case for Devil Fruits
 
 Right. I can hear you typing. So let's do your side properly, because it's a good side.
 
@@ -320,7 +329,7 @@ All true. Every one of those is a fruit winning, and the last one's the best poi
 
 Now watch what the story does next.
 
-### 08:40 Then Shanks turns up
+### 07:30 Then Shanks turns up
 
 Kid. Awakened. Three billion on his head. Fresh off beating an Emperor. He sails to Elbaph and points his biggest
 gun at Shanks' fleet.
@@ -345,7 +354,7 @@ Next chapter, Garp. Old man. Never shown a fruit once. Jumps off a ship and punc
 
 [Visual: ch 1080 / ep 1114, Galaxy Impact.]
 
-Then an admiral-level ice man freezes him solid. One of the strongest Logia in the story. Garp's Haki keeps the
+Then a former admiral, an ice Logia, freezes him solid. Garp's Haki keeps the
 cold out and he just breaks out of it.
 
 [Visual: ch 1081, Garp frozen by Kuzan, then shattering free.]
@@ -363,7 +372,7 @@ been dead for eight hundred years. It knocks them out of the forms and sends the
 Dead for centuries, and his Haki still outranks whatever they're running on. That's not a matchup. That's a
 ranking.
 
-### 10:00 So what is a fruit for?
+### 08:57 So what is a fruit for?
 
 So are Devil Fruits worthless? In a fight at the top, yeah. I'll say it. Past a certain level, the fruit is what the
 fight looks like. Haki is who wins it.
@@ -408,7 +417,7 @@ The Pirate King never ate a Devil Fruit. Not one. Kaido says it mid-fight, while
 Roger had no fruit. Oden had no fruit. And Shanks, the only Emperor without one, deletes a three billion berry
 captain in a single swing. So what was the fruit for? Early on it was everything. Rubber beats lightning. Sand hates
 water. Then one lesson from an old man made every untouchable villain punchable. I reckon Haki made Devil Fruits
-worthless, and I've got eleven minutes of receipts. Full video's linked right here. Come tell me I'm wrong.
+worthless, and I've got ten minutes of receipts. Full video's linked right here. Come tell me I'm wrong.
 
 ### Build sheet, the Short
 
@@ -436,8 +445,8 @@ clip. Four graphics are needed: the row of fruits, the three labels, NO FRUIT on
 
 | Risk | Where | What the edit and the voice do about it |
 |---|---|---|
-| 1. The history lesson sags. Four quick Haki cameos in a row can feel like a recap before the payoff line lands. | 02:10 to 02:50 | One beat per cameo, under three seconds each, voice quick and throwaway. Then stop everything for "Armament Haki lets you touch a Logia": music dead, slow read, the three labels crossed out. The pause is the re-hook. |
-| 2. The counter-case reads like the video giving up, and it sits right where people decide to leave. | 07:20 to 08:40 | Count the four points fast and out loud ("One. Two.") so the viewer can see the end coming. Do not soften the voice. The line "Now watch what the story does next" must land before 08:40, with a full second of silence in front of it, and the Kid and Shanks clip starts on the very next frame. |
+| 1. The history lesson sags. Four quick Haki cameos in a row can feel like a recap before the payoff line lands. | 02:02 to 02:40 | One beat per cameo, under three seconds each, voice quick and throwaway. Then stop everything for "Armament Haki lets you touch a Logia": music dead, slow read, the three labels crossed out. The pause is the re-hook. |
+| 2. The counter-case reads like the video giving up, and it sits right where people decide to leave. | 06:32 to 07:30 | Count the four points fast and out loud ("One. Two.") so the viewer can see the end coming. Do not soften the voice. The line "Now watch what the story does next" must land before 07:30, with a full second of silence in front of it, and the Kid and Shanks clip starts on the very next frame. |
 
 Target: 50 percent or more average percentage viewed. Muse logs the real drop-off at both timestamps at 48 hours and
 7 days.
