@@ -55,7 +55,7 @@ wiki's summary is the source, not the manga page itself; Muse confirms each pane
 | 24 | Joy Boy's Haki, released by Emet, dispels the Five Elders' transformations and sends them back | Chapter 1122; Episode 1153 | confirmed. What the Elders' forms are is not settled, so the script does not call them Devil Fruits. |
 | 25 | 2nd Gear after the timeskip is used together with Armament Haki | Gear 2 Techniques page | confirmed. The script only points to his 2nd Gear video; it makes no claim about what that video argues. |
 
-Length: 1,600 spoken words, a little over 10 minutes at 155 words a minute, before his own lines go in.
+Length: about 1,600 spoken words, a little over 10 minutes at 155 words a minute, before his own lines go in.
 
 Cut before writing: Katakuri's future sight (not opened in enough detail) and any line about who does or does not
 have Conqueror's Haki among Law and Kid (not opened). Whether Hyogoro has a fruit was not opened, so the script
@@ -446,7 +446,7 @@ clip. Four graphics are needed: the row of fruits, the three labels, NO FRUIT on
 | Risk | Where | What the edit and the voice do about it |
 |---|---|---|
 | 1. The history lesson sags. Four quick Haki cameos in a row can feel like a recap before the payoff line lands. | 02:02 to 02:40 | One beat per cameo, under three seconds each, voice quick and throwaway. Then stop everything for "Armament Haki lets you touch a Logia": music dead, slow read, the three labels crossed out. The pause is the re-hook. |
-| 2. The counter-case reads like the video giving up, and it sits right where people decide to leave. | 06:32 to 07:30 | Count the four points fast and out loud ("One. Two.") so the viewer can see the end coming. Do not soften the voice. The line "Now watch what the story does next" must land before 07:30, with a full second of silence in front of it, and the Kid and Shanks clip starts on the very next frame. |
+| 2. The counter-case reads like the video giving up, and it sits right where people decide to leave. | 06:32 to 07:30 | Count the five points fast and out loud ("One. Two.") so the viewer can see the end coming. Do not soften the voice. The line "Now watch what the story does next" must land before 07:30, with a full second of silence in front of it, and the Kid and Shanks clip starts on the very next frame. |
 
 Target: 50 percent or more average percentage viewed. Muse logs the real drop-off at both timestamps at 48 hours and
 7 days.
