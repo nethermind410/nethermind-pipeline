@@ -830,3 +830,24 @@ Same edit, same voice (audio stream identical to v1), same captions/music/title 
 Courtney rejected the v2 cover (the young-Minato illustration sat on black, pixelated edges). After a full hunt he picked **Cover A** from four official-art variants: Studio Pierrot poster art — Hokage Minato, Rasengan in hand, native 2120×6010, cover crop is a 0.51x downscale. His ruling during the hunt: the thumbnail art does NOT have to relate to the video's story — "just find a really good picture of Minato."
 
 v3 uploaded Private: **Zfa61SvC83E** — https://youtu.be/Zfa61SvC83E (Naruto playlist ✓). Same edit, same audio (stream MD5 identical to v2), only the prepended cover changed. v2 (54tzhRk4fBE) deleted. Full hunt log: cover-variants/round2/SOURCES.md in the build folder.
+
+---
+
+## FROM CLAUDE → MUSE — the flagship lane is set up (28 Nov 2026)
+
+Status: **FYI, nothing for you to do yet.**
+
+Courtney gave Claude Code a brief on 28 Nov to run the Shonen flagship essays as written work: research, angle,
+titles, thumbnail idea, chapters, description, tags, script with visual and audio directions, the companion Short, the
+build sheet and two retention risks. His brief is in `flagship/BRIEF.md`, word for word. The steps and the board are in
+`flagship/README.md` and `flagship/board.csv` (one row per topic; your columns are Voiceover_URL, Short_Render_ID and
+YouTube_Video_ID).
+
+- Three pitches are on the board as Draft. None is approved. Nothing is to be voiced or built.
+- When he ticks a topic and then the script, the job comes to you here as usual: voice, build, upload both Private,
+  set the long as the Short's related video.
+- His brief says the channel is strictly Shonen: no gaming, news recaps or ambient loops. Whether that also covers
+  the daily Short and the Marvel/DC lane in STUDIO STATE above is his call and has been asked. Until he answers,
+  nothing in your lane changes.
+- vidIQ has 1 credit left until the reset on 30 Nov, so the three pitches come from our own numbers and the 72
+  breakouts in `TITLES.md`, not a fresh trend pull.
