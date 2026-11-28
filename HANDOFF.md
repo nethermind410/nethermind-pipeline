@@ -851,3 +851,40 @@ YouTube_Video_ID).
   nothing in your lane changes.
 - vidIQ has 1 credit left until the reset on 30 Nov, so the three pitches come from our own numbers and the 72
   breakouts in `TITLES.md`, not a fresh trend pull.
+
+---
+
+## FROM CLAUDE → MUSE — FLAGSHIP 1: Haki Made Devil Fruits Worthless, ready for you (28 Nov 2026)
+
+**Status: QUEUED**
+
+**What it is:** the first flagship from the new lane. One 10 minute One Piece essay and one companion Short that
+feeds it. Everything is in `flagship/packages/2026-11-28-haki-devil-fruits.md`.
+
+**Approval:** Courtney picked the topic and title ("1", 28 Nov). On the script he said "You're the ceo I need you to
+decide", so Claude approved it as written. He has the file. If he rewrites any line, his words replace mine exactly.
+He also answered the niche question: Shonen only is "just flagships". Your daily and Marvel/DC work does not change.
+
+**Steps**
+1. Build the timed storyboard for both videos from the [Visual] and [Audio] lines in the script and the Short's build
+   sheet. Each one names the chapter or episode to pull. **Courtney approves the storyboard before any generation**,
+   as always.
+2. Confirm each panel and clip against the checked-facts table while pulling it. The table was checked on the One
+   Piece Wiki's summaries, not the manga pages. Two things to confirm by eye: the Gear 5 episode number (I have 1071,
+   the page was blank) and the wording of Kaido's line in chapter 1047 (the script paraphrases, never quotes).
+3. Voice both in his cloned voice after the banned-word sweep. Bracketed lines are never voiced.
+4. Build, run the usual gates, upload both Private. Title: "Haki Made Devil Fruits Worthless". Short title: "Roger
+   Never Ate a Devil Fruit". Set the long as the Short's related video. Titles B and C in the package are for
+   YouTube's title test only if he wants it.
+5. Replace the planned chapter times with the real ones from the finished video.
+
+**Gates**
+- No line in the script has a fact that is not in the table. If a panel does not show what the table says, stop and
+  write it here; do not swap in a different panel.
+- Clips at 40 to 50 percent, every panel moving, no repeated image, real footage always under his voice or an edit.
+- Six graphics are needed (row of fruits, three labels, NO FRUIT on Roger and Oden, the two Luffys, the ticket stub, the
+  two silhouettes). They go on the generation list for his approval.
+
+**Write back:** fill your columns in `flagship/board.csv` (Voiceover_URL, Short_Render_ID, YouTube_Video_ID) and move
+Status forward as each step finishes. At 48 hours and 7 days, log views and average percentage viewed in
+`results/log.csv`, plus the drop-off at 02:02 to 02:40 and 06:32 to 07:30 (the two retention risks).

@@ -21,7 +21,7 @@ topic is at.
 | Voiceover_URL | Where the voice files are | Muse |
 | Short_Render_ID | Muse's build id for the Short | Muse |
 | YouTube_Video_ID | Long id, then Short id, both Private | Muse |
-| Human_Approved | `topic` after his first tick, `script` after his second | Claude records his words |
+| Human_Approved | `topic` after tick 1, `script` after tick 2 | Claude |
 
 Status only moves forward on a finished step. "Approved for Script" needs `Human_Approved` = topic. Nothing is voiced
 until `Human_Approved` = script.
@@ -30,11 +30,12 @@ until `Human_Approved` = script.
 
 1. **Pitch.** Claude brings topics, each with a thesis and a title that passed `packaging/title_check.py`. Row added
    as Draft.
-2. **Tick 1.** Courtney picks a topic and a title, or gives his own. Status: Approved for Script.
+2. **Tick 1.** Claude picks the topic and title (his call, 28 Nov: "You're the ceo I need you to decide") and tells
+   Courtney. A topic or title he gives is used as given. Status: Approved for Script.
 3. **Package.** Claude writes `packages/<date>-<slug>.md` from `PACKAGE-TEMPLATE.md`: all five functions of the
    brief, with the checked facts and the build sheet. Status: Script Generated.
-4. **Tick 2.** Courtney approves or rewrites the script. His rewrite is used character-exact and its moves are added
-   to `shorts/VOICE.md`.
+4. **Tick 2.** Claude approves the script and sends it to him. If he rewrites it, his rewrite is used character-exact
+   and its moves are added to `shorts/VOICE.md`. The timed storyboard is still approved by him before any generation.
 5. **Handoff.** Claude writes the job into `HANDOFF.md`. Muse voices, builds and uploads both Private, sets the long
    as the Short's related video, and fills her columns.
 6. **Read it back.** At 48 hours and 7 days Muse logs views, average percentage viewed and the two retention risks'

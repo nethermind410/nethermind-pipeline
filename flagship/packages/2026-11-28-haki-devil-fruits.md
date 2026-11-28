@@ -1,9 +1,9 @@
 # Haki Made Devil Fruits Worthless
 
 Board row: One Piece, Haki vs Devil Fruits · Status: Script Generated · Tick 1: "1" (Courtney, 28 Nov 2026, picked
-pitch 1 and its title) · Tick 2: waiting on him
+pitch 1 and its title) · Tick 2: "You're the ceo I need you to decide" (Courtney, 28 Nov 2026). Claude approved the script as written.
 
-Spoilers to manga chapter 1122 and anime episode 1153. Nothing has been voiced, generated or built.
+Spoilers to manga chapter 1122 and anime episode 1153. Handed to Muse 28 Nov. The timed storyboard still goes to Courtney before anything is generated.
 
 ## 1. Research and angle
 
@@ -55,7 +55,7 @@ wiki's summary is the source, not the manga page itself; Muse confirms each pane
 | 24 | Joy Boy's Haki, released by Emet, dispels the Five Elders' transformations and sends them back | Chapter 1122; Episode 1153 | confirmed. What the Elders' forms are is not settled, so the script does not call them Devil Fruits. |
 | 25 | 2nd Gear after the timeskip is used together with Armament Haki | Gear 2 Techniques page | confirmed. The script only points to his 2nd Gear video; it makes no claim about what that video argues. |
 
-Length: about 1,600 spoken words, a little over 10 minutes at 155 words a minute, before his own lines go in.
+Length: about 1,600 spoken words, a little over 10 minutes at 155 words a minute.
 
 Cut before writing: Katakuri's future sight (not opened in enough detail) and any line about who does or does not
 have Conqueror's Haki among Law and Kid (not opened). Whether Hyogoro has a fruit was not opened, so the script
@@ -110,8 +110,8 @@ shanks, gol d roger, kaido, luffy gear 5, one piece analysis, one piece theory, 
 
 ## 3. Flagship script
 
-Spoken words only are counted. Lines in [brackets] are directions and are never voiced. **[YOURS]** marks a spot for a
-line from his own life; it is his to write or cut.
+Spoken words only are counted. Lines in [brackets] are directions and are never voiced. Two spots first left for a line from his own
+life were cut when he handed the decision over; he can add one at any time and it goes in word for word.
 
 ### 00:00 Two powers in chapter 1
 
@@ -155,8 +155,6 @@ camp, and when the water runs out he punches him with his own blood.
 [Visual: Manga ch 201, Water Luffy. Manga ch 204, the blood punch landing.]
 
 [Audio: SFX, one wet thud on the punch.]
-
-**[YOURS: one line from your own life.]**
 
 Skypiea. Enel is lightning. A god. Fries everyone on the island. Then he zaps the rubber idiot and nothing happens.
 The face he pulls is the best panel in the arc.
@@ -398,8 +396,6 @@ If you want that same story told through one move, I did why Luffy stopped using
 
 [Visual: end screen, the 2nd Gear video.]
 
-**[YOURS: do you think the old way was better? Say it your way, or cut this.]**
-
 So pick one. Luffy with no fruit and all his Haki. Or Luffy with Gear 5 and no Haki at all. Which one beats Kaido?
 One of those answers is wrong, and I want to see who says it.
 
@@ -439,7 +435,7 @@ Clips on shots 1, 3, 4 and 7 (4 of 8). Panels on the rest, every panel moving.
 The bracketed [Visual] lines in the script are the shot list: each names the chapter or episode to pull. Muse turns
 them into the timed storyboard for Courtney's approval before anything is generated. Clips carry the fights (ep 182,
 616, 1025, 1028, 1062, 1074, 1076, 1112, 1114, 1153); panels carry everything before the timeskip that has no clean
-clip. Four graphics are needed: the row of fruits, the three labels, NO FRUIT on Roger and Oden, and the two Luffys.
+clip. Six graphics are needed: the row of fruits, the three labels, NO FRUIT on Roger and Oden, the two Luffys, the ticket stub and the two silhouettes.
 
 ## 5. Retention risks
 

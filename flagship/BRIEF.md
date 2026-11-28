@@ -61,9 +61,17 @@ My Specific Hot Take / Angle (Optional): [INSERT YOUR UNIQUE THESIS IF YOU HAVE 
 | The brief says | The standing rule | How the lane runs it |
 |---|---|---|
 | Handle 100% end to end | Claude never renders, voices or uploads; Muse does. Storyboard approved before any generation. Uploads Private. | Claude owns functions 1 to 5 as written work. Muse voices, builds and uploads Private from the package. His two ticks stay: topic and title before the script, script before the voice. |
-| Strictly Shonen, single niche | `HANDOFF.md` studio state lists Marvel/DC lore on @nnethermind | The brief is his newest word, so the flagship lane is Shonen only. Marvel/DC, gaming, roundups and ambience are out of this lane. Whether the daily Short also goes Shonen only is his call; asked 28 Nov. |
+| Strictly Shonen, single niche | `HANDOFF.md` studio state lists Marvel/DC lore on @nnethermind | The brief is his newest word, so the flagship lane is Shonen only. Marvel/DC, gaming, roundups and ambience are out of this lane. Asked whether the daily Short goes Shonen only too, he said "just flagships" (28 Nov), so the daily Short keeps its wider range. |
 | Titles framed as unresolved questions or hot takes, never a statement that answers itself | `TITLES.md`: 2 of 72 breakouts end in a question mark; statements win | A hot take said as a statement that leaves the argument open ("Naruto Betrayed Rock Lee"). No question mark unless he writes one. Every option goes through `packaging/title_check.py`. Three options, as the brief says. |
 | Punchy, analytical, conversational | `shorts/VOICE.md`: funny, rude, chaotic, never explains the joke | The thesis and the proof are the spine; his voice is how it is said. He swears at the character or the absurdity, never on a fact. |
 | Banned AI slop list | His four banned words; no em dashes; Australian spelling; 2nd Gear naming | Both lists apply to every script, title and description. |
 | [Visual: exact chapter / episode scene] every 2 to 3 sentences | Every image earns its place; the build sheet; clips at 40 to 50 percent | Each direction names a real chapter or episode that was opened and checked, and feeds the build sheet. Real footage is used as commentary and never left running without his voice or an edit over it, which is also the defence against "reused content". |
 | Every fact | Every fact from a source that was actually opened | A checked-facts table in every package. A claim that cannot be opened is cut or said as opinion. |
+
+## Who decides (28 Nov 2026)
+
+Asked to tick the first script, he said: "You're the ceo I need you to decide". So in this lane Claude decides the
+topic, the angle, the title and the script, and tells him what was decided. Three things stay his, because they are
+locked rules and he did not lift them: the storyboard is approved by him before any generation, nothing is spent
+past the month's pace without him, and only he makes a video public. Anything he writes or rewrites still goes in
+word for word.
