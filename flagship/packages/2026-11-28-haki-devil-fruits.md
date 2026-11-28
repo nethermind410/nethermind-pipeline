@@ -53,6 +53,7 @@ wiki's summary is the source, not the manga page itself; Muse confirms each pane
 | 22b | Garp's Haki protects him from Kuzan's freezing and he breaks out | Garp page, citing chapter 1081 | confirmed |
 | 23 | Law says enough Haki can reverse a Devil Fruit's effects, and uses it on himself | Chapter 1063 (ep 1093 per Haki page) | confirmed |
 | 24 | Joy Boy's Haki, released by Emet, dispels the Five Elders' transformations and sends them back | Chapter 1122; Episode 1153 | confirmed. What the Elders' forms are is not settled, so the script does not call them Devil Fruits. |
+| 24b | Luffy and Kaidou clash with Supreme King Haki without touching and split the sky (ch 1026). The Straw Hats leave Fish-Man Island for the New World (ch 653). Roger and Oden sail together (ch 966 to 967, ep 956). Used as pictures only. | Chapters 1026, 653, 966, 967 | confirmed |
 | 25 | 2nd Gear after the timeskip is used together with Armament Haki | Gear 2 Techniques page | confirmed. The script only points to his 2nd Gear video; it makes no claim about what that video argues. |
 
 Length: about 1,600 spoken words, a little over 10 minutes at 155 words a minute.
@@ -277,7 +278,7 @@ And then the story just tells you. Chapter 1047. Kaido, mid-swing, clubbing Luff
 
 A strong fruit won't win you the sea. Roger had no fruit. Oden had no fruit. The one thing that matters is Haki.
 
-[Visual: real panels of Roger and of Oden, one each as he is named. No stamp. Chapters to be found at the source desk.]
+[Visual: real panels of Roger and of Oden, one each as he is named, from their voyage together, ch 966 to 967 / ep 956. No stamp.]
 
 The Pirate King. The man the whole plot is chasing. Fruitless.
 
@@ -319,7 +320,7 @@ Four. Gear 5 exists. The series stopped everything to tell you one fruit is the 
 And five, the one nobody says out loud. You still need a fruit to be interesting. Take the fruits out and every
 fight in this series is two men glowing black at each other.
 
-[Visual: a real panel of two Haki-black fists or blades meeting, nothing else in frame. To be found at the source desk.]
+[Visual: ch 1026, Luffy and Kaidou's clash that splits the sky. Neither touches the other.]
 
 All true. Every one of those is a fruit winning, and the last one's the best point anyone's got.
 
@@ -382,7 +383,7 @@ anyone who hasn't trained. But once both people in the fight have real Haki, the
 decides the shape of the punch. Haki decides whether it lands, whether it hurts, and whether your power even switches
 on.
 
-[Visual: a real panel of the Straw Hats arriving in the New World. To be found at the source desk.]
+[Visual: ch 653, the Straw Hats leaving Fish-Man Island for the New World.]
 
 And that answers point five. Yeah, fights without fruits would look boring. That's exactly my point. Looking good is
 the only job the fruit has left.
@@ -436,7 +437,7 @@ The bracketed [Visual] lines in the script are the shot list: each names the cha
 them into the timed storyboard for Courtney's approval before anything is generated. Clips carry the fights (ep 182,
 616, 1025, 1028, 1062, 1074, 1076, 1112, 1114, 1153); panels carry everything before the timeskip that has no clean
 clip. No made graphics: the six first written were replaced with real panels on 28 Nov (`flagship/SOURCING.md`,
-section 4). Three of those panels have no chapter yet and are marked "to be found at the source desk".
+section 4). All now name a chapter.
 
 ## 5. Retention risks
 

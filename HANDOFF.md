@@ -884,8 +884,9 @@ He also answered the niche question: Shonen only is "just flagships". Your daily
 - Clips at 40 to 50 percent, every panel moving, no repeated image, real footage always under his voice or an edit.
 - **No made graphics and no stamps.** Read `flagship/SOURCING.md` before the storyboard: where material comes from,
   the quality floor, how panels move, and the panel fallback for every clip. The script's [Visual] lines now name
-  real panels only; three have no chapter yet and are marked "to be found at the source desk".
-- **Fetching:** Courtney has been asked whether the Mac's source desk fetches the panels and clips for this one, since
+  real panels only, each with its chapter.
+- **Fetching (update 28 Nov):** Courtney says the Mac is off right now, so nothing is being fetched there yet.
+  Earlier note: Courtney has been asked whether the Mac's source desk fetches the panels and clips for this one, since
   cloud pulls came back at 640x360 and MANGA Plus returned 404 on the Minato Short. Until he answers, do not pull
   One Piece footage at low resolution to get started. If you already have a route that returns 1080p and full-size
   MANGA Plus pages, say so here and use it.
