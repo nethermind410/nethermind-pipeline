@@ -130,7 +130,7 @@ Same chapter, a man with no fruit at all looks at a sea monster. Just looks at i
 For five hundred chapters the story told you the fruit was the point. Rubber beats lightning. Sand hates water.
 Collect them all.
 
-[Visual: fast cuts. Enel's face ch 279, the blood punch ch 204, a graphic row of Devil Fruits.]
+[Visual: fast cuts, real panels only. Enel's face ch 279, the blood punch ch 204, the fruit in the chest ch 1.]
 
 Then it changed its mind. And nobody in the story will admit it except the one guy who lost.
 
@@ -164,7 +164,7 @@ The face he pulls is the best panel in the arc.
 Now look at what wins those fights. Not training. Not willpower. A fact about the fruit. Rubber doesn't conduct.
 Sand clumps when it's wet. You win by reading the label.
 
-[Visual: graphic overlay, three labels stamped on screen: SMOKE, SAND, LIGHTNING.]
+[Visual: three real panels side by side, no words: Smoker's smoke body ch 100, Crocodile turning to sand ch 201, Enel as lightning ch 279.]
 
 And that's why those arcs are so good to rewatch. Every villain is a puzzle with one answer, and Luffy is too thick
 to solve it on purpose, so he solves it by accident. The fruit is the lock. The fight is finding the key.
@@ -207,7 +207,7 @@ Armament Haki lets you touch a Logia.
 Read that again. Smoker. Crocodile. Enel. Every "you can't hit me" villain from the first half of the story. Solved.
 By a power that's asleep in every living thing in that world.
 
-[Visual: the three labels from before, each one crossed out.]
+[Visual: the same three panels again is a repeat, so do not reuse them. Cut to Rayleigh's blackened hand, ch 597 / ep 516.]
 
 After the two years, Luffy meets a man made of gas and just punches him in the face. Leaves a fist print. No barrel.
 No blood. No clever idea.
@@ -277,7 +277,7 @@ And then the story just tells you. Chapter 1047. Kaido, mid-swing, clubbing Luff
 
 A strong fruit won't win you the sea. Roger had no fruit. Oden had no fruit. The one thing that matters is Haki.
 
-[Visual: graphic, Roger and Oden side by side, NO FRUIT stamped on each.]
+[Visual: real panels of Roger and of Oden, one each as he is named. No stamp. Chapters to be found at the source desk.]
 
 The Pirate King. The man the whole plot is chasing. Fruitless.
 
@@ -319,7 +319,7 @@ Four. Gear 5 exists. The series stopped everything to tell you one fruit is the 
 And five, the one nobody says out loud. You still need a fruit to be interesting. Take the fruits out and every
 fight in this series is two men glowing black at each other.
 
-[Visual: graphic, two identical black silhouettes punching, no powers, deliberately dull.]
+[Visual: a real panel of two Haki-black fists or blades meeting, nothing else in frame. To be found at the source desk.]
 
 All true. Every one of those is a fruit winning, and the last one's the best point anyone's got.
 
@@ -382,7 +382,7 @@ anyone who hasn't trained. But once both people in the fight have real Haki, the
 decides the shape of the punch. Haki decides whether it lands, whether it hurts, and whether your power even switches
 on.
 
-[Visual: graphic, a ticket stub marked DEVIL FRUIT tearing at a gate marked NEW WORLD.]
+[Visual: a real panel of the Straw Hats arriving in the New World. To be found at the source desk.]
 
 And that answers point five. Yeah, fights without fruits would look boring. That's exactly my point. Looking good is
 the only job the fruit has left.
@@ -399,7 +399,7 @@ If you want that same story told through one move, I did why Luffy stopped using
 So pick one. Luffy with no fruit and all his Haki. Or Luffy with Gear 5 and no Haki at all. Which one beats Kaido?
 One of those answers is wrong, and I want to see who says it.
 
-[Visual: the two Luffys side by side, VS between them, held to the end.]
+[Visual: two real panels side by side, pre-timeskip Luffy and Gear 5 Luffy, slow drift apart, held to the end.]
 
 ## 4. Companion Short
 
@@ -435,13 +435,14 @@ Clips on shots 1, 3, 4 and 7 (4 of 8). Panels on the rest, every panel moving.
 The bracketed [Visual] lines in the script are the shot list: each names the chapter or episode to pull. Muse turns
 them into the timed storyboard for Courtney's approval before anything is generated. Clips carry the fights (ep 182,
 616, 1025, 1028, 1062, 1074, 1076, 1112, 1114, 1153); panels carry everything before the timeskip that has no clean
-clip. Six graphics are needed: the row of fruits, the three labels, NO FRUIT on Roger and Oden, the two Luffys, the ticket stub and the two silhouettes.
+clip. No made graphics: the six first written were replaced with real panels on 28 Nov (`flagship/SOURCING.md`,
+section 4). Three of those panels have no chapter yet and are marked "to be found at the source desk".
 
 ## 5. Retention risks
 
 | Risk | Where | What the edit and the voice do about it |
 |---|---|---|
-| 1. The history lesson sags. Four quick Haki cameos in a row can feel like a recap before the payoff line lands. | 02:02 to 02:40 | One beat per cameo, under three seconds each, voice quick and throwaway. Then stop everything for "Armament Haki lets you touch a Logia": music dead, slow read, the three labels crossed out. The pause is the re-hook. |
+| 1. The history lesson sags. Four quick Haki cameos in a row can feel like a recap before the payoff line lands. | 02:02 to 02:40 | One beat per cameo, under three seconds each, voice quick and throwaway. Then stop everything for "Armament Haki lets you touch a Logia": music dead, slow read, Rayleigh's blackened hand. The pause is the re-hook. |
 | 2. The counter-case reads like the video giving up, and it sits right where people decide to leave. | 06:32 to 07:30 | Count the five points fast and out loud ("One. Two.") so the viewer can see the end coming. Do not soften the voice. The line "Now watch what the story does next" must land before 07:30, with a full second of silence in front of it, and the Kid and Shanks clip starts on the very next frame. |
 
 Target: 50 percent or more average percentage viewed. Muse logs the real drop-off at both timestamps at 48 hours and

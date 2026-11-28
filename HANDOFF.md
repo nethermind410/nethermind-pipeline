@@ -882,8 +882,13 @@ He also answered the niche question: Shonen only is "just flagships". Your daily
 - No line in the script has a fact that is not in the table. If a panel does not show what the table says, stop and
   write it here; do not swap in a different panel.
 - Clips at 40 to 50 percent, every panel moving, no repeated image, real footage always under his voice or an edit.
-- Six graphics are needed (row of fruits, three labels, NO FRUIT on Roger and Oden, the two Luffys, the ticket stub, the
-  two silhouettes). They go on the generation list for his approval.
+- **No made graphics and no stamps.** Read `flagship/SOURCING.md` before the storyboard: where material comes from,
+  the quality floor, how panels move, and the panel fallback for every clip. The script's [Visual] lines now name
+  real panels only; three have no chapter yet and are marked "to be found at the source desk".
+- **Fetching:** Courtney has been asked whether the Mac's source desk fetches the panels and clips for this one, since
+  cloud pulls came back at 640x360 and MANGA Plus returned 404 on the Minato Short. Until he answers, do not pull
+  One Piece footage at low resolution to get started. If you already have a route that returns 1080p and full-size
+  MANGA Plus pages, say so here and use it.
 
 **Write back:** fill your columns in `flagship/board.csv` (Voiceover_URL, Short_Render_ID, YouTube_Video_ID) and move
 Status forward as each step finishes. At 48 hours and 7 days, log views and average percentage viewed in

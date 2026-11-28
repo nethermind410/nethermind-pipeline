@@ -1,7 +1,8 @@
 # Flagship lane (28 Nov 2026)
 
 One topic becomes one flagship essay (10 to 12 minutes) and one companion Short that feeds it. One row per topic in
-`board.csv`. The brief is `BRIEF.md`; read it first.
+`board.csv`. The brief is `BRIEF.md`; read it first. The pictures are `SOURCING.md`: where clips and panels come from,
+the quality floor and how they move.
 
 ## The board
 
