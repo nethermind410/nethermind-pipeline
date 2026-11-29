@@ -76,4 +76,4 @@ Built with `shorts-template/build.py` (Muse's `parts/prep.py` and `parts/RUN.md`
 
 ## After posting (Muse fills in)
 
-Video ID: · Notices Studio shows: · Thumbnail served image checked:
+Video ID: 6ZsraMlyQiY · Notices Studio shows: Copyright claim — Audio, "MONTAGEM GLORIA (Slowed)" (Rushex, Avenxir, Montagem), 0:01–0:13, claimant Label Engine on behalf of void, no impact on reach, not a strike · Thumbnail served image checked: centre-safe 1920×1080 set in Studio and confirmed on the details page; the video is Private, so the public served-image check lands when Courtney publishes · Pinned comment: PENDING — YouTube does not allow comments on Private videos; post + pin on publish, exact text: "Zoro is the sword, Sanji is the shield. Who's stronger right now: Zoro or Sanji? Tomorrow: Imu can die."
