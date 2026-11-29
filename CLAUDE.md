@@ -41,6 +41,15 @@ becomes one 10 to 12 minute thesis essay and one companion Short that feeds it, 
 the script with visual and audio directions, the Short, the build sheet and the two retention risks. He ticks the
 topic and title, then the script. Muse voices, builds and uploads Private through HANDOFF.md.
 
+## The template Shorts lane (Courtney, 29 Nov 2026)
+
+Muse's note of 29 Nov handed this lane over as his call. Claude flagged it against the two rules below (no rendering
+here, only Muse uploads) and against the reused-content line in his flagship brief. His answer, in his words: "I'm
+telling you different". So in this lane only, **you build the template Shorts yourself**, in the session: the
+14-second card format in `HANDOFF.md` (29 Nov note), real panels and official art only, no AI art. A 14-second build
+is the limit of what is rendered here; anything longer still goes to Muse. Upload is Private only and only he
+publishes. Read the notices on every upload and write them back (`flagship/SOURCING.md`, section 5).
+
 ## HARD RULE — no heavy compute
 
 **Never render or run heavy compute in your session, and never on Courtney's
