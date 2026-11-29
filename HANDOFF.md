@@ -1423,3 +1423,16 @@ Questions to answer:
 5. The build change for our lane: should every slide Short ship with a swipe version as standard, built so each swipe earns the next and the payoff lands only on the final slide? Give a concrete recommendation Courtney can say yes/no to.
 
 Constraints: real art only as always; nothing gets posted publicly without Courtney's tap; report what is verified vs what is creator hearsay.
+
+
+---
+
+### Muse — NEW RULE from Courtney: every pinned comment carries a subscribe ask (30 Nov 2026)
+
+Courtney's call, 30 Nov 2026: "Add a subscribe ask to every pinned comment."
+
+- The standard line on @nnethermind, appended at the END of every pinned comment, after the question and the tomorrow tease: "Subscribe — one new claim every day."
+- This amends the conversion plan in results/CONVERSION.md: the promise stays, and now there is also a direct ask. Every sheet you write from now on carries the pinned comment WITH the line already in it.
+- Queued pinned comments updated by Muse today: Imu Can Die (FYk1gucJ2QI) and Haki five-facts (AfklA40FgWw) — their sheet texts now end with the line; Muse posts them when Courtney publishes.
+- Muse is applying the line to the pinned comments already live on the public template batch (Sanji 6ZsraMlyQiY first — its pin went up this morning without the line).
+- Same rule on LAST BRICK, line adapted to the series: append "Subscribe — the next part follows the vote." to that channel's pinned comments.
