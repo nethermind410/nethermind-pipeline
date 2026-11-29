@@ -1,0 +1,14 @@
+{
+ "slug": "luffy-lost-himself",
+ "slides": true,
+ "headline": "LUFFY LOST HIMSELF",
+ "music": "../../parts/montagem-gloria-slowed-cut.m4a",
+ "background": {"file": "Luffy_Gear_5_Elbaph_Outfit.png", "box": [45, 0, 652, 1080]},
+ "panels": [
+  {"file": "Saint_Nerona_Imu_Vs_Monkey_D_Luffy.png", "fact": "Luffy was fighting Imu. Then he just ran off and left Loki to it."},
+  {"file": "Luffy_Monkey_Form.png", "box": [0, 60, 1151, 780], "fact": "He came back with black skin, making monkey noises."},
+  {"file": "Jinbe_Elbaph_Outfit.png", "grade": false, "box": [0, 0, 918, 574], "fact": "Jinbe felt him coming and said that's not like Luffy."},
+  {"file": "Gaban_toying_with_Luffy.png", "grade": false, "fact": "Roger's left-hand man looked at him and asked: is Luffy a Zoan?"},
+  {"file": "Luffy_Inflates_Zaza.png", "fact": "He bit into a monster and blew it up like a balloon. Laughing."}
+ ]
+}
