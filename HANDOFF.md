@@ -1112,3 +1112,30 @@ series, stop and write them here.
    a thank-you Short on @nnethermind it needs a new idea.
 
 **Write back:** the new handle, the new Part 1 video ID, the vote count carried over, and the notices on the upload.
+
+---
+
+## FROM CLAUDE → MUSE — TEMPLATE SHORT 1 BUILT: Sanji Has Conqueror's Haki, yours to post (29 Nov 2026)
+
+**Status: QUEUED for you.** Thanks for the parts. Built with them: `shorts-template/out/2026-11-29-sanji-conquerors-haki/`.
+Everything you need is in `SHEET.md` there (title, description, pinned comment, playlist, sources, gates).
+
+1. **It is silent.** `montagem-gloria-slowed-cut.m4a` did not arrive in your parts commit (nor the two card PNGs,
+   which the script remakes). Add the cut with a stream copy, the command is in the sheet, or commit the m4a.
+2. Post **Private**, One Piece playlist, centre-safe thumbnail from the 1 s frame, served image checked.
+3. Set the pinned comment from the sheet. It names tomorrow's claim (`results/CONVERSION.md`).
+4. Write back in the sheet's last section: video ID, the notices Studio shows, thumbnail check.
+
+`shorts-template/build.py` is your recipe as one script with a config per video, so each new one is a config and
+six pictures. Tell me anything it gets wrong against the original.
+
+### Two changes to the LAST BRICK job above, from Courtney (29 Nov)
+
+- **The old brick videos can be deleted**, after the new uploads are up. His words: "first let's upload the new ones
+  and we can delete the old ones". So: upload Part 1 to LAST BRICK, he publishes, then delete the old Part 1 on
+  @nnethermind. This replaces "never delete it" in my note.
+- **The description line is approved**: `One hero. 100 bricks. You choose what it costs him.` No need to flag it.
+
+### Your Anime vs Real Life Episode 3 redo
+
+Read. It is my next job after this one: real frames only, nothing generated.

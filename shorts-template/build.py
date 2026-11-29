@@ -1,0 +1,148 @@
+#!/usr/bin/env python3
+"""Build one template Short from a config file. Muse's Nika recipe (parts/prep.py + parts/RUN.md) made reusable.
+
+    python3 shorts-template/build.py <config.json> [--prep-only]
+
+The config names the headline, the background, five panels and where the source pictures are. Everything the build
+makes goes in the config's own folder: panels/, work/, and <slug>.mp4. See parts/RUN.md for the recipe and gates.
+"""
+import json, os, subprocess, sys
+from PIL import Image, ImageDraw, ImageFont, ImageOps, ImageEnhance, ImageFilter
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ANTON = os.path.join(HERE, "fonts", "Anton-Regular.ttf")
+DEJAVU = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
+PW, PH = 1740, 1088            # panels are prepared at 2x the 870x544 window
+FPS, SEG = 30, 84              # 84 frames a panel = 2.8 s; five panels = 14.000 s
+MOVES = ["in", "out", "right", "in", "left"]
+
+
+def fit_panel(img, box=None):
+    if box:
+        img = img.crop(tuple(box))
+    tw, th = img.size
+    if tw / th > 1.6:
+        nw = int(th * 1.6); x = (tw - nw) // 2; img = img.crop((x, 0, x + nw, th))
+    else:
+        nh = int(tw / 1.6); y = (th - nh) // 2; img = img.crop((0, y, tw, y + nh))
+    return img, img.resize((PW, PH), Image.LANCZOS)
+
+
+def grade(img):
+    g = ImageOps.autocontrast(ImageOps.grayscale(img), cutoff=1)
+    return ImageOps.colorize(g, black="#150722", mid="#8a2432", white="#f4e8d8")
+
+
+def wrap(draw, text, font, maxw):
+    lines, cur = [], ""
+    for w in text.split():
+        t = (cur + " " + w).strip()
+        if draw.textlength(t, font=font) <= maxw:
+            cur = t
+        else:
+            lines.append(cur); cur = w
+    return lines + ([cur] if cur else [])
+
+
+def prep(cfg, root):
+    src = os.path.join(root, cfg.get("sources", "sources"))
+    work, panels = os.path.join(root, "work"), os.path.join(root, "panels")
+    os.makedirs(work, exist_ok=True); os.makedirs(panels, exist_ok=True)
+    report = []
+    for i, p in enumerate(cfg["panels"], 1):
+        raw = Image.open(os.path.join(src, p["file"])).convert("RGB")
+        crop, out = fit_panel(raw, p.get("box"))
+        up = 870 / crop.size[0]                      # enlargement at the size it is shown
+        if p.get("grade", True):
+            out = grade(out)
+        out.save(os.path.join(panels, f"panel{i}.png"))
+        report.append({"panel": i, "file": p["file"], "crop": list(crop.size), "shown_at": round(up, 2)})
+        if up > 1.5:
+            raise SystemExit(f"panel {i} would be enlarged {up:.2f}x (limit 1.5x): pick a bigger crop or source")
+    b = cfg["background"]
+    bg = Image.open(os.path.join(src, b["file"])).convert("RGB").crop(tuple(b["box"]))
+    bgup = 1080 / bg.size[0]
+    bg = bg.resize((1080, 1920), Image.LANCZOS)
+    bg = ImageEnhance.Contrast(ImageEnhance.Color(bg).enhance(1.18)).enhance(1.05)
+    bg = bg.filter(ImageFilter.UnsharpMask(radius=2, percent=60, threshold=2))
+
+    CW = 918; CX = (1080 - CW) // 2; PAD = 24; PNW, PNH = CW - 2 * PAD, 544
+    a56, a66 = ImageFont.truetype(ANTON, 56), ImageFont.truetype(ANTON, 66)
+    d30 = ImageFont.truetype(DEJAVU, 30)
+    lines = wrap(ImageDraw.Draw(Image.new("RGB", (10, 10))), cfg["headline"], a66, CW - 68)
+    LH, HEADER = 80, 108
+    card_h = PAD + HEADER + 14 + LH * len(lines) + 22 + PNH + PAD
+    CY = (1920 - card_h) // 2
+    px, py = CX + PAD, CY + PAD + HEADER + 14 + LH * len(lines) + 22
+
+    back = bg.copy(); d = ImageDraw.Draw(back)
+    d.rounded_rectangle([CX, CY, CX + CW, CY + card_h], radius=28, fill="#0c1424")
+    d.rounded_rectangle([px, py, px + PNW, py + PNH], radius=10, fill="black")
+    back.save(os.path.join(work, "card-back.png"))
+
+    front = Image.new("RGBA", (1080, 1920), (0, 0, 0, 0)); d = ImageDraw.Draw(front)
+    # card-coloured corners over the panel window, so the moving panel keeps the window's rounded corners
+    corner = Image.new("L", (PNW, PNH), 255); ImageDraw.Draw(corner).rounded_rectangle([0, 0, PNW - 1, PNH - 1], radius=10, fill=0)
+    front.paste(Image.new("RGBA", (PNW, PNH), (12, 20, 36, 255)), (px, py), corner)
+    d.rounded_rectangle([CX, CY, CX + CW, CY + card_h], radius=28, outline="#8a2be2", width=6)
+    ax, ay = CX + PAD + 4, CY + PAD + 6
+    d.rounded_rectangle([ax, ay, ax + 64, ay + 64], radius=32, fill="#8a2be2")
+    d.text((ax + 32, ay + 32), "N", font=a56, fill="white", anchor="mm")
+    d.text((ax + 82, ay - 4), "nnethermind", font=a56, fill="white")
+    d.text((ax + 84, ay + 62), "@nnethermind", font=d30, fill="#9fb4d8")
+    hy = CY + PAD + HEADER + 14
+    for ln in lines:
+        d.text((CX + 34, hy), ln, font=a66, fill="white"); hy += LH
+    front.save(os.path.join(work, "card-front.png"))
+    geom = {"card": [CX, CY, CX + CW, CY + card_h], "panel": [px, py, PNW, PNH], "headline_lines": lines,
+            "panels": report, "background_enlarged": round(bgup, 2)}
+    json.dump(geom, open(os.path.join(work, "geometry.json"), "w"), indent=1)
+    return geom
+
+
+def move(kind):
+    last = SEG - 1
+    if kind == "in":
+        z = f"1+0.15*on/{last}"; x = "iw/2-(iw/zoom/2)"; y = "ih/2-(ih/zoom/2)"
+    elif kind == "out":
+        z = f"1.15-0.15*on/{last}"; x = "iw/2-(iw/zoom/2)"; y = "ih/2-(ih/zoom/2)"
+    else:
+        z = "1.12"; y = "ih/2-(ih/zoom/2)"
+        t = f"on/{last}" if kind == "right" else f"(1-on/{last})"
+        x = f"(iw-iw/zoom)*{t}"
+    return f"zoompan=z='{z}':x='{x}':y='{y}':d={SEG}:s=870x544:fps={FPS}"
+
+
+def render(cfg, root, geom):
+    work, panels = os.path.join(root, "work"), os.path.join(root, "panels")
+    out = os.path.join(root, cfg["slug"] + ".mp4")
+    px, py = geom["panel"][0], geom["panel"][1]
+    cmd = ["ffmpeg", "-y", "-loglevel", "error"]
+    for i in range(1, 6):
+        cmd += ["-i", os.path.join(panels, f"panel{i}.png")]           # single frames, never looped
+    cmd += ["-loop", "1", "-framerate", str(FPS), "-i", os.path.join(work, "card-back.png"),
+            "-loop", "1", "-framerate", str(FPS), "-i", os.path.join(work, "card-front.png")]
+    music = cfg.get("music")
+    if music:
+        cmd += ["-i", os.path.join(root, music)]
+    fc = []
+    for i in range(5):
+        glitch = ",rgbashift=rh=10:bh=-10:enable='lt(n,3)'" if i else ""  # 0.1 s after each of the 4 cuts
+        fc.append(f"[{i}:v]{move(MOVES[i])},setsar=1{glitch}[s{i}]")
+    fc.append("".join(f"[s{i}]" for i in range(5)) + "concat=n=5:v=1:a=0[pan]")
+    fc.append(f"[5:v][pan]overlay={px}:{py}:shortest=1[b]")
+    fc.append("[b][6:v]overlay=0:0:shortest=1,format=yuv420p[v]")
+    cmd += ["-filter_complex", ";".join(fc), "-map", "[v]"]
+    if music:
+        cmd += ["-map", "7:a", "-c:a", "copy"]                           # stream copy, never re-encode
+    cmd += ["-frames:v", str(5 * SEG), "-r", str(FPS), "-c:v", "libx264", "-crf", "15", "-preset", "medium",
+            "-movflags", "+faststart", out]
+    subprocess.run(cmd, check=True)
+    return out
+
+
+if __name__ == "__main__":
+    cfgp = os.path.abspath(sys.argv[1]); root = os.path.dirname(cfgp); cfg = json.load(open(cfgp))
+    g = prep(cfg, root); print(json.dumps(g, indent=1))
+    if "--prep-only" not in sys.argv:
+        print(render(cfg, root, g))
