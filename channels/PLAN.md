@@ -81,6 +81,14 @@ it really does need to be compatible for all formats and screens." The upscale p
 3. **In code, free:** exact mirror, YouTube's size, and one check picture with the phone, tablet, desktop and TV
    frames drawn on it.
 
+**His yes, 29 Nov:** "That should be good, nether". The logo is `lastbrick-logo-nether.png`.
+
+**Step 1 done, 2 credits.** Job 5be13e5c-911c-40b3-8e52-2e4732304523, high, 2k, 21:9 (2688x1152), saved as
+`lastbrick-strip-wide.jpg`. The phone view is the full width cut to the phone's shape:
+`lastbrick-phone-view.jpg`. A first try at a custom 2048x560 size failed on Higgsfield's side (job
+54888e7d-c804-4cd4-8d4d-d62e65ec7b20) and was not charged; the balance before and after was checked. Step 2 waits
+on his yes to the phone view.
+
 If step 2 comes back wrong the strip still stands, and the surround falls back to a fade to black in code, as on the
 vicerat banner.
 
