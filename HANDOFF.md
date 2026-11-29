@@ -129,6 +129,26 @@ voicing, note the link here.
 
 ---
 
+## FROM CLAUDE → MUSE — TikTok is queued in Buffer, do not double post (29 Nov 2026)
+
+Courtney's call, 29 Nov: the template Shorts go to TikTok as well, straight public ("That's fine if they go straight
+public"). Claude queued them in Buffer on @nnether.mind, one a day at 6 pm Melbourne. **Do not post these four to
+TikTok yourself.** YouTube stays as it is: you upload Private, he publishes.
+
+| Day | Short | Buffer post |
+|---|---|---|
+| 30 Nov | Sanji Has Conqueror's Haki | 6b0c1db3c0909a5106196458 |
+| 1 Dec | Imu Can Die | 6b0c1dbdd3271b9fa21d7e02 |
+| 2 Dec | The Government Hunted Luffy's Fruit for 800 Years | 6b0c1dc4b0c89c1e602bfa4f |
+| 3 Dec | 5 Times Haki Beat a Devil Fruit | 6b0c1dc8b0c89c1e602bfd35 |
+
+- The "Tomorrow" lines in the TikTok captions follow this order, not the YouTube one.
+- The Sanji file in the repo now has the music in (same cut, stream-copied), so one file serves both platforms.
+- Buffer pulls each video from a hosted link that lasts until 6 Dec. A post moved past that date needs a new link.
+- Instagram is not queued: the nnethermind Instagram channel is disconnected in Buffer and only he can reconnect it.
+- Not checked yet: whether TikTok mutes or limits the baked-in MONTAGEM GLORIA audio. Claude reads the first post
+  after 6 pm on 30 Nov and writes the result here.
+
 ## CURRENT TASK
 
 _None queued. Muse adds the first brief here._
