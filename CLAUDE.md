@@ -35,7 +35,8 @@ manga then"): no Marvel, DC, gaming or ambience on @nnethermind in any lane.
 
 ## The flagship lane (Courtney, 28 Nov 2026)
 
-He gave you a brief on 28 Nov: you run the Shonen flagship essays end to end as written work. **Read
+He gave you a brief on 28 Nov: you run the flagship essays end to end as written work. Subjects are open to
+any anime or manga since 29 Nov ("The flagship is whatever fucking works"); results decide what is kept. **Read
 `flagship/BRIEF.md` first** (his words, verbatim) and `flagship/README.md` (the board and the steps). One topic
 becomes one 10 to 12 minute thesis essay and one companion Short that feeds it, one row per topic in
 `flagship/board.csv`. You do the research, the angle, three titles, the thumbnail idea, chapters, description, tags,

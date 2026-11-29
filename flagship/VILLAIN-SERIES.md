@@ -50,9 +50,14 @@ Flagship 1 (Haki) is with Muse and is not part of this series. The series starts
 
 All four are Shonen, so they sit inside the brief as written. The working titles are options, not his picks.
 
-**Waiting on him:** the doc's calendar is mostly seinen (Johan Liebert in Monster, Griffith in Berserk, the Sibyl
-System in Psycho-Pass). His brief says the flagships are Shonen. Our title research has Berserk among the biggest
-breakouts on small channels, so there is a case for letting them in. Asked 29 Nov.
+**His answer, 29 Nov:** "The flagship is whatever fucking works ... let's just see if anything works and we can go
+from there." So there is no Shonen-only rule on flagships any more. Any anime or manga subject goes on the board,
+seinen included, and what stays is decided by the numbers. Johan Liebert, Griffith and the Sibyl System are added as
+rows. No more questions to him about which subjects are allowed.
+
+**How "works" is read:** each flagship gets its views, average percentage viewed and subscribers gained at 48 hours
+and 7 days (`results/log.csv`). After the first four are out, the best one decides the next four: same shape, same
+kind of subject. A shape that does nothing twice is dropped.
 
 ## The new step: a poll
 

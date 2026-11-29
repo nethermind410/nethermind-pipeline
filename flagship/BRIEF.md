@@ -75,3 +75,9 @@ topic, the angle, the title and the script, and tells him what was decided. Thre
 locked rules and he did not lift them: the storyboard is approved by him before any generation, nothing is spent
 past the month's pace without him, and only he makes a video public. Anything he writes or rewrites still goes in
 word for word.
+
+## Flagship subjects are open (29 Nov 2026)
+
+Asked whether flagships could include seinen, he said: "The flagship is whatever fucking works ... let's just see if
+anything works and we can go from there." This replaces the brief's "strictly single-niche" Shonen line for subjects:
+any anime or manga goes, and results decide what is kept. The rest of the brief stands.
