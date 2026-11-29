@@ -65,6 +65,25 @@ The brick stays on the floor as a detail for TVs and wide screens. On a phone th
 profile picture beside the banner is the brick. An upscale cannot change a letter or move anything, so there is no
 version to argue about.
 
+**Rejected by him, 29 Nov:** "It needs to look good on the phone as well, though. It can't just say last brick ...
+it really does need to be compatible for all formats and screens." The upscale plan is dropped.
+
+**Banner plan 3: phone first. Waiting on one yes. 4 credits, two pictures, each made once.**
+
+1. **Make the phone strip as its own picture** (2 credits, high quality, the exact shape phones show). In it, left
+   to right: a stone statue from the chest up with a burning torch, the word LAST, the glowing brick, the word BRICK,
+   a matching statue and torch. Corridor arches behind, dark. Same gold pixel lettering as the draft; the brick
+   matches the logo. References: the draft banner for the style, the logo for the brick. He sees it and says yes
+   before step 2.
+2. **Grow the corridor around it** (2 credits). The strip is placed dead centre on a full banner canvas and the
+   model fills in above, below and to the sides: arches overhead, the floor, more statues. Then the approved strip
+   is pasted back over the middle in code, so the phone view is exactly the picture he approved.
+3. **In code, free:** exact mirror, YouTube's size, and one check picture with the phone, tablet, desktop and TV
+   frames drawn on it.
+
+If step 2 comes back wrong the strip still stands, and the surround falls back to a fade to black in code, as on the
+vicerat banner.
+
 - **Lane:** series that are built by hand in a retro look: pixel and brick.
 - **Series:** 100 BRICKS moves here (his call, 29 Nov: "moves 100 bricks to a channel we repurpose"). Part 1 is
   re-uploaded here and Part 2 follows.
