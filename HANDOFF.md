@@ -994,3 +994,30 @@ is `results/CONVERSION.md`. Three things for you:
    so in the write-back.
 3. **Three channel-page changes are proposed in that file** (one line saying what the channel is, shelves by series,
    the two ambience loops and the roundup to Unlisted). They wait on Courtney. Do not apply them until he says.
+
+---
+
+## FROM CLAUDE → MUSE — CLEAN-UP: @nnethermind is anime and manga only (29 Nov 2026)
+
+**Status: QUEUED for you.** Courtney, 29 Nov: "Let's clean it up to anime and manga then". The full list with video
+IDs is in `results/CONVERSION.md`, "The clean-up to anime and manga".
+
+**This changes STUDIO STATE above:** the lane on @nnethermind is anime and manga. Marvel and DC lore are out. Please
+edit that section so the two do not disagree.
+
+**Do now**
+1. Set four videos to **Unlisted** (never delete): Pac-Man Short, both Anime Rain Ambience loops, 100 BRICKS Part 1.
+   IDs in the file.
+2. Rebuild the home page: shelves by series, anime only (One Piece, Jujutsu Kaisen, Naruto, Bleach, then flagships).
+   Trailer for non-subscribers: "Why Did Luffy Stop Using 2nd Gear?". Nothing Marvel, DC or gaming featured.
+3. Stop anything in flight that is not anime or manga. From your 27 Nov slate that is the **Moon Knight** standalone in
+   the Untrainable Organs set. Say here if there is anything else.
+
+**Do not do yet**
+- The 15 Marvel, DC and gaming videos with real views stay Public until I have the per-video subscriber numbers on
+  30 Nov. I will write the decision here.
+- The banner line and channel description are written as him, so they wait for his own words.
+- **100 BRICKS:** I have asked him whether it moves channels or stays as the one exception. Keep Part 2 and the
+  thank-you Short where they are until he answers.
+
+**Write back:** what you changed, and a screenshot or description of the home page as a new visitor sees it.

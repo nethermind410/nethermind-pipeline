@@ -58,6 +58,68 @@ These are on the channel itself, so they are his to approve and Muse's to set.
 3. **The off-subject videos.** The two rain ambience loops (1 and 2 views) and the roundup sit on the page a new
    viewer judges. Proposal: set them Unlisted. Nothing is deleted. His call.
 
+## The clean-up to anime and manga (his call, 29 Nov 2026)
+
+Courtney, 29 Nov, on the channel page proposals above: "Let's clean it up to anime and manga then". Claude decided how.
+
+**From today everything new on @nnethermind is anime and manga.** That covers the daily Short, the template Shorts,
+the carousels and the flagships. No more Marvel, DC, gaming or ambience on this channel.
+
+**What is on the channel now** (the 44 public videos in `titles-current.csv`, pulled 25 Nov):
+
+| | Videos | Views | Share of views |
+|---|---|---|---|
+| Anime and manga | 25 | 39,958 | 67.5% |
+| Not anime or manga | 19 | 19,238 | 32.5% |
+
+Anime Shorts also do a little better: median 1,536 views against 1,305 for the Marvel and DC Shorts.
+
+### Step 1, now: four videos to Unlisted
+
+They have 8 views or fewer, so nothing is lost. Unlisted, not deleted.
+
+| video_id | Kind | Type | Views | Title |
+|---|---|---|---|---|
+| hovS5bj0d_o | Gaming | short | 8 | Pac-Man's 4 ghosts each chase you differently |
+| neNNwqFEGsI | Ambience | long | 2 | Anime Rain Ambience — Rainy Shinobi Village | Rain Sounds for Sleep, S |
+| 4CUNKFGkDEY | Ambience | long | 1 | Anime Rain Ambience — Rainy Manga Alley Night | Rain Sounds for Sleep, |
+| c9zQ9zdL4IM | 100 BRICKS | short | 2 | 100 BRICKS — Part 1: The Statue's Hand |
+
+### Step 2, now: the home page
+
+Shelves by series, anime only, best first: One Piece, Jujutsu Kaisen, Naruto, Bleach, then the flagships. The trailer
+for people who have not subscribed is the Luffy 2nd Gear essay. No Marvel, DC or gaming video is featured anywhere on
+the home page, and each is taken out of any playlist that shows there.
+
+### Step 3, decided after the 30 Nov pull: the 15 with real views
+
+These hold 19,233 views between them. They stay Public for one more day, for one reason: tomorrow's pull shows which
+videos made the 58 subscribers. If these made few, they go Unlisted. If they made many, the people who followed came
+for Marvel, and that changes what the first anime weeks need to do. Either way no more are made.
+
+| video_id | Kind | Type | Views | Title |
+|---|---|---|---|---|
+| xBW_I7v5Gjg | Marvel | short | 3,707 | Thor's Hammer Had One Brutal Side Effect |
+| v55NhUff9T0 | Marvel | short | 1,891 | The New Avengers Weren't Always Heroes |
+| wrzC-Fx3f5g | Marvel | short | 1,644 | The Hulk Wasn't Always Green |
+| 9mwk2WLdcqw | Marvel | short | 1,525 | Banner Dies. Then Night Falls. |
+| z78YIyoQy_c | Marvel | short | 1,355 | Wolverine Wasn't Always a Mutant — Marvel Almost Made Him an Actual An |
+| brBwrbfyDck | Marvel | short | 1,313 | Doctor Doom's Face Wasn't Always Ruined |
+| wvq9HsFAY18 | Gaming | short | 1,301 | Breath of the Wild Started as an NES Game |
+| P7jpjQNTy8A | Marvel | short | 1,297 | Marvel Made a Hero Whose Stomach Lives Outside His Body |
+| DzAj7sVYU1c | Marvel | short | 1,290 | The Avengers Once Hired Three Villains |
+| Em7US5CpsPE | Marvel | short | 1,227 | The First Avengers Call Was Meant for Someone Else |
+| Us9Fru9LOn4 | DC | short | 1,178 | Wonder Woman Saved a Planet. Her Reward Was Weird. |
+| 9uW5gABPMww | DC | long | 830 | Bruce Wayne Isn't the Mask. Neither Is Batman. |
+| OAyeV00GIs0 | Marvel | short | 290 | Doom Doesn't Want the Throne. He Wants an Apology. |
+| uzFoGfduubw | Marvel | short | 263 | Before "I Am Groot", Groot Was a Talking Monster Who Wanted to Kidnap  |
+| fwBrTEHKDGU | Marvel | long | 114 | Who Is Marvel's Sun King? |
+
+### Open, his call
+
+**100 BRICKS** is Lego stop-motion, not anime, and it is a live series on this channel with Part 2 in production and a
+"thank you for 50 subs" Short planned. It either moves to its own channel, or stays as the one exception. Asked 29 Nov.
+
 ## How it is measured
 
 - Every Monday: subscribers gained per 1,000 views, last 28 days, and the same per video for anything published in the
