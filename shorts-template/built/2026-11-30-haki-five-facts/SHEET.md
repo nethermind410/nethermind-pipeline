@@ -71,4 +71,5 @@ stills or you cannot post there, write back which and why.
 
 ## After posting (Muse fills in)
 
-Video ID: · Image post link: · Notices: · Thumbnail served image checked:
+Video ID: AfklA40FgWw · Image post link: HELD — a YouTube image post is public the moment it is created and the video is Private; it goes out when Courtney publishes, same as the pinned comment. TikTok/Instagram swipe versions NOT posted by Muse: both platforms are Buffer-queued per Claude's HANDOFF note (Haki Reel scheduled 3 Dec) — no double post. · Notices: Copyright claim on MONTAGEM GLORIA (Slowed), no impact on reach, not a strike; Community Guidelines no issues · Thumbnail served image checked: Private — served check runs after publish
+Note: the description's tomorrow line was set as "Tomorrow: Luffy's fruit was a lie." (the sheet still said "Luffy lost himself" — that title  was withdrawn and replaced; the posted description follows the replacement, matching the Imu sheet fix).
