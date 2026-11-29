@@ -33,6 +33,29 @@ def grade(img):
     return ImageOps.colorize(g, black="#150722", mid="#8a2432", white="#f4e8d8")
 
 
+def cel(img):
+    """Make a real photo sit beside anime frames: smoothed flat colour and soft inked edges, like a painted anime
+    background. It is a filter on the real photo; nothing is generated. Needs opencv-python-headless."""
+    import cv2, numpy as np
+    bgr = cv2.cvtColor(np.asarray(img.convert("RGB")), cv2.COLOR_RGB2BGR)
+    h, w = bgr.shape[:2]
+    small = cv2.resize(bgr, (w // 2, h // 2), interpolation=cv2.INTER_AREA)
+    for _ in range(7):
+        small = cv2.bilateralFilter(small, 9, 60, 9)
+    col = cv2.resize(small, (w, h), interpolation=cv2.INTER_CUBIC)
+    lab = cv2.cvtColor(col, cv2.COLOR_BGR2LAB).astype(np.float32)
+    lab[..., 0] = np.round(lab[..., 0] / 22) * 22
+    col = cv2.cvtColor(np.clip(lab, 0, 255).astype(np.uint8), cv2.COLOR_LAB2BGR)
+    hsv = cv2.cvtColor(col, cv2.COLOR_BGR2HSV).astype(np.float32)
+    hsv[..., 1] = np.clip(hsv[..., 1] * 1.35, 0, 255)
+    col = cv2.cvtColor(hsv.astype(np.uint8), cv2.COLOR_HSV2BGR)
+    grey = cv2.medianBlur(cv2.cvtColor(bgr, cv2.COLOR_BGR2GRAY), 7)
+    edge = cv2.adaptiveThreshold(grey, 255, cv2.ADAPTIVE_THRESH_MEAN_C, cv2.THRESH_BINARY, 11, 7)
+    edge = cv2.GaussianBlur(cv2.morphologyEx(edge, cv2.MORPH_OPEN, np.ones((2, 2), np.uint8)), (3, 3), 0)
+    out = (col.astype(np.float32) * (0.25 + 0.75 * edge[..., None] / 255)).astype(np.uint8)
+    return Image.fromarray(cv2.cvtColor(out, cv2.COLOR_BGR2RGB))
+
+
 def wrap(draw, text, font, maxw):
     lines, cur = [], ""
     for w in text.split():
@@ -53,7 +76,9 @@ def prep(cfg, root):
         raw = Image.open(os.path.join(src, p["file"])).convert("RGB")
         crop, out = fit_panel(raw, p.get("box"))
         up = 870 / crop.size[0]                      # enlargement at the size it is shown
-        if p.get("grade", True):
+        if p.get("style") == "cel":
+            out = cel(out)
+        elif p.get("grade", True):
             out = grade(out)
         out.save(os.path.join(panels, f"panel{i}.png"))
         report.append({"panel": i, "file": p["file"], "crop": list(crop.size), "shown_at": round(up, 2)})

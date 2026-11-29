@@ -72,3 +72,10 @@ subscribers per 1,000, before the old one is dropped for good.
 "It being in Japanese is good because it's an original, like it's manga ... if you're going to use it, make sure the
 image looks good. Don't worry about chopping out Japanese words." Japanese speech bubbles and sound effects stay in.
 A crop is chosen for how the picture looks and how little it has to be enlarged, never to remove text.
+
+## Real photos beside anime frames
+
+When a Short needs a real-life picture (Anime vs Real Life), it is a real photo with a free licence, put through
+`cel()` in `build.py` (`"style": "cel"` on the panel) so it reads like a painted anime background. Nothing is
+generated. Prefer CC0 or public-domain photos, which need no credit; a CC BY photo needs its credit in the description.
+`build.py` needs `opencv-python-headless` for this (in `requirements.txt`).

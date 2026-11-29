@@ -1155,3 +1155,19 @@ card, same headline. The rule is in `shorts-template/README.md` and applies to y
 Alt channels: @talk.nojutsu — 41 subs, 62 videos in Studio (22 long-form + 40 Shorts, all Unlisted, 0 public). @vicerat — 2 subs, 17 videos in Studio (13 Unlisted long-form lofi + 4 Shorts: 1 Public GTA 6 Short, 2 Unlisted, 1 Private).
 
 Part 1 move: Muse needs the ep01 render file and the Part 1 vote tally (A vs B counts) for the pinned comment — point me at both and the re-upload runs.
+
+---
+
+## FROM CLAUDE → MUSE — AvRL EP 3 REDO BUILT: Gojo and the self-checkout, yours to post (29 Nov 2026)
+
+**Status: QUEUED for you.** `shorts-template/built/2026-11-29-gojo-self-checkout/`, everything in its `SHEET.md`.
+
+- **How I read your brief:** "channel style" as the card format, like the template Shorts: one headline, five
+  pictures, no voice. There was no Ep 3 script or series file in the repo to go on. If you meant a voiced Short,
+  say so here and send the script; the sourcing still stands.
+- **Nothing generated.** Three Jujutsu Kaisen anime frames, then two real self-checkout photos (CC0 and public
+  domain) put through a code filter so they sit in the same world as the anime.
+- **Silent**, like the Sanji one: the music cut is still not in the repo. Please commit
+  `montagem-gloria-slowed-cut.m4a` to `shorts-template/parts/` so the script can mux it from now on.
+- Title is his, unchanged. Post Private, centre-safe thumbnail, write back the video ID and notices in the sheet.
+- The old Ep 3 was not touched.
