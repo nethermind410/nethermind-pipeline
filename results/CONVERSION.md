@@ -93,7 +93,7 @@ the home page, and each is taken out of any playlist that shows there.
 
 ### Step 3, decided after the 30 Nov pull: the 15 with real views
 
-These hold 19,233 views between them. They stay Public for one more day, for one reason: tomorrow's pull shows which
+These hold 19,225 views between them. They stay Public for one more day, for one reason: tomorrow's pull shows which
 videos made the 58 subscribers. If these made few, they go Unlisted. If they made many, the people who followed came
 for Marvel, and that changes what the first anime weeks need to do. Either way no more are made.
 
