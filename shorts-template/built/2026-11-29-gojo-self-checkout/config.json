@@ -1,0 +1,41 @@
+{
+ "slug": "gojo-self-checkout",
+ "headline": "What can't Gojo stop?! Infinity blocks every attack in Jujutsu Kaisen \u2014 then the self-checkout says \"unexpected item\"!",
+ "background": {
+  "file": "jjk_Showing_Jogo_the_Infinity_Anime.png",
+  "box": [
+   146,
+   0,
+   753,
+   1080
+  ]
+ },
+ "panels": [
+  {
+   "file": "jjk_Gojo_brushing_off_Jogos_volcanic_attack_Anime.png",
+   "grade": false
+  },
+  {
+   "file": "jjk_Clones_stopped_by_the_Infinity_Anime.png",
+   "grade": false
+  },
+  {
+   "file": "jjk_Infinity_barrier_keeping_Fly_Heads_away_Anime.png",
+   "grade": false
+  },
+  {
+   "file": "co_ica.jpg",
+   "style": "cel",
+   "box": [
+    0,
+    240,
+    1920,
+    1440
+   ]
+  },
+  {
+   "file": "co_tesco1.jpg",
+   "style": "cel"
+  }
+ ]
+}

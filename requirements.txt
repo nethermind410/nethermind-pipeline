@@ -18,3 +18,4 @@ python-dotenv
 # Optional / not used by the default GitHub Actions workflow:
 # google-genai      — only for gen_visuals.py (hero configs' Gemini art)
 # elevenlabs        — only if tts_elevenlabs.py's fallback path is called
+opencv-python-headless  # shorts-template/build.py, the anime-look filter for real photos

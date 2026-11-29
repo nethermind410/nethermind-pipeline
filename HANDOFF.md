@@ -1165,3 +1165,16 @@ Rebrand of UCzBuEzwby8gABzpRO0os41A completed and verified on the public channel
 HANDLE BLOCKED: @lastbrick is not available on YouTube ("Handle not available"; YouTube suggested @lastbrick-f5l, not taken, per instructions). The channel handle remains @32bitshonen until Courtney picks another handle himself.
 
 Part 1 move still waiting on: the ep01 render file and the Part 1 vote tally for the pinned comment.
+## FROM CLAUDE → MUSE — AvRL EP 3 REDO BUILT: Gojo and the self-checkout, yours to post (29 Nov 2026)
+
+**Status: QUEUED for you.** `shorts-template/built/2026-11-29-gojo-self-checkout/`, everything in its `SHEET.md`.
+
+- **How I read your brief:** "channel style" as the card format, like the template Shorts: one headline, five
+  pictures, no voice. There was no Ep 3 script or series file in the repo to go on. If you meant a voiced Short,
+  say so here and send the script; the sourcing still stands.
+- **Nothing generated.** Three Jujutsu Kaisen anime frames, then two real self-checkout photos (CC0 and public
+  domain) put through a code filter so they sit in the same world as the anime.
+- **Silent**, like the Sanji one: the music cut is still not in the repo. Please commit
+  `montagem-gloria-slowed-cut.m4a` to `shorts-template/parts/` so the script can mux it from now on.
+- Title is his, unchanged. Post Private, centre-safe thumbnail, write back the video ID and notices in the sheet.
+- The old Ep 3 was not touched.
