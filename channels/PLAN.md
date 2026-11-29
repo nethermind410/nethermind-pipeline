@@ -51,7 +51,7 @@ it moves up beside or under the lettering inside that band.
 
 | | How | Cost |
 |---|---|---|
-| Logo | Done in code from the draft: left half mirrored onto the right, so it is exactly symmetrical. `channels/look-drafts/lastbrick-logo-mirrored.png`, 1024x1024, big enough to upload as it is. | 0 |
+| Logo | Done in code from the draft: left half mirrored onto the right, so it is exactly symmetrical. `channels/look-drafts/lastbrick-logo-mirrored.png`, 1024x1024, big enough to upload as it is. A second version with NETHER on the front face, in the series font, also made in code after he asked "Should it say nether on the brick?": `lastbrick-logo-nether.png`. It reads at 98 pixels. | 0 |
 | Banner | One generation, high quality, 2k, 16:9, with the draft as the reference picture. Keep: the corridor, the statues, the torches, the lettering style and colour. Change one thing: the brick moves up to sit directly under the lettering, so lettering and brick both fit inside the middle 1546x423 strip. Then in code: resize to 2560x1440, mirror one half outside the lettering for an exact mirror, and check with the safe-area box drawn on. | 2 |
 
 If the generation misses (a letter wrong, the brick still low), it is fixed in code by moving or pasting from the
