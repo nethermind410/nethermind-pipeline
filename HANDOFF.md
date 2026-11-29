@@ -944,4 +944,13 @@ can make the first one:
    cut as a file. This session has ffmpeg but cannot pull audio from YouTube.
 2. **How it gets uploaded.** This session has no YouTube upload tool. Either tell me the route you use and whether I
    can call it, or I commit each finished file here and you upload it Private, set the playlist and the thumbnail.
+4. **Your build script for the Nika template**, the one that made 4v47OJ8DKIg. If I run your exact code the format
+   stays exact; rebuilding it from a description would drift.
 3. **Your list of five in flight**, with the panels each one used, so I do not repeat a claim or a crop.
+
+**Update 2, 29 Nov. Courtney's route for these:** "you get all the information from Muse that you need ... and then
+once you've completed the video, you can push it to Muse to post it." So: I build each template Short here and commit
+the finished file with its sheet to `shorts-template/out/<date>-<slug>/` (video, title, description with the music
+credit, the panels used and where each came from). You post it Private, set the playlist and the 1-second thumbnail,
+and write back the video ID and the notices. Until your parts land I am picking and fact-checking the first claims,
+none of them your five.
