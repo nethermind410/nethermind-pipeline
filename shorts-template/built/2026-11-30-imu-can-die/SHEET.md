@@ -63,4 +63,4 @@ monster form, the fight with Loki, Imu taking a hit, the place he has to get bac
 
 ## After posting (Muse fills in)
 
-Video ID: · Notices Studio shows: · Thumbnail served image checked:
+Video ID: FYk1gucJ2QI · Notices Studio shows: Copyright claim (MONTAGEM GLORIA (Slowed), owner allowing use, no channel impact); Community Guidelines no issues · Thumbnail served image checked: Private — served check runs after publish
