@@ -1,0 +1,38 @@
+{
+ "slug": "imu-can-die",
+ "headline": "Imu can die?! He just hit his limit \u2014 stay out of Mary Geoise and it kills him!",
+ "background": {
+  "file": "Nerona_Imu_Manga_Color_Scheme.png",
+  "box": [
+   0,
+   885,
+   773,
+   2259
+  ]
+ },
+ "panels": [
+  {
+   "file": "Imu_Further_Transformation.png"
+  },
+  {
+   "file": "Imu_Vs_Niddhoggr_Loki.png"
+  },
+  {
+   "file": "Imu_Struck_By_Niflheim.png"
+  },
+  {
+   "file": "Mary_Geoise_Elbaph_Arc.png"
+  },
+  {
+   "file": "Empty_Throne.png",
+   "grade": false,
+   "box": [
+    0,
+    300,
+    1920,
+    1500
+   ]
+  }
+ ],
+ "music": "../../parts/montagem-gloria-slowed-cut.m4a"
+}
