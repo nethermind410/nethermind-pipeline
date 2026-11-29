@@ -53,6 +53,7 @@ These are on the channel itself, so they are his to approve and Muse's to set.
 
 1. **One line that says what the channel is**, for the banner and the top of the description. Draft, for him to
    rewrite in his own words: "Anime lore, argued badly on purpose. One new claim every day."
+   **Approved 29 Nov** ("Channel Description is good to change"). Muse applies it.
 2. **Home page shelves by series**, best first: One Piece, Jujutsu Kaisen, Naruto, then the flagships. The channel
    trailer for people who have not subscribed is the best flagship (today: the Luffy 2nd Gear essay).
 3. **The off-subject videos.** The two rain ambience loops (1 and 2 views) and the roundup sit on the page a new
@@ -119,7 +120,7 @@ for Marvel, and that changes what the first anime weeks need to do. Either way n
 
 **100 BRICKS** is Lego stop-motion, not anime, and it is a live series on this channel with Part 2 in production and a
 "thank you for 50 subs" Short planned. Asked 29 Nov. His answer: "Yes we can moves 100 bricks to a channel we repurpose". So 100 BRICKS leaves
-@nnethermind. Which channel is decided once Muse lists what each of the others holds today.
+@nnethermind. Claude decided 29 Nov: it goes to @32bitshonen (`channels/PLAN.md`), unless Muse finds a clash there.
 
 ## How it is measured
 

@@ -1,0 +1,71 @@
+# The other three channels: put to work, one lane each (29 Nov 2026)
+
+Courtney, 29 Nov: "I do want the other channels making content as well. They are there and we can put them to use.
+But smartly not just slop".
+
+## The rule that keeps it from being slop
+
+A channel posts only when all three are true:
+
+1. **One named series.** A viewer can say what the channel is in a sentence, and what comes next.
+2. **Real material in hand** before a script is approved: the panels, clips or captured footage the video is about.
+3. **A slot in the week.** It has its own day, and nothing is made to fill a gap.
+
+No channel gets the same video as another. No channel gets a daily just because the main one has one.
+
+## Where each channel is today (from this repo)
+
+| Channel | What it is | Ready | Blocked on |
+|---|---|---|---|
+| @nnethermind | Anime and manga, the main channel | Running | nothing |
+| @talk.nojutsu | Naruto only | Two researched packages (`channels/talknojutsu/`), look live | a script and a build |
+| @vicerat | GTA 6 | One researched package, one public Short | his own captured gameplay |
+| @32bitshonen | Retro anime games, pixel look | One researched package, look live | captured footage from discs |
+
+Subscribers and uploads on the three are asked of Muse; this table is from the files, not from Studio.
+
+## The plan
+
+### @talk.nojutsu: start now
+
+- **Lane:** Naruto, and only Naruto. @nnethermind covers every series with one claim a day; this one goes deep on one.
+- **Series:** *Talk No Jutsu*. One speech an episode: did the words work, and was he right. Episode 1 is Naruto and
+  Pain (`001`).
+- **First job, with a date on it:** `002`, Naruto: Shadow Rising. The Naruto stage at Jump Festa is Saturday 19
+  December 2026. The video has to be live by about 12 December to be found before it, and a follow-up goes up within
+  a day of the stage. The package was checked on 24 Nov; every fact is opened again before the script is final.
+- **Rhythm:** one long video a fortnight, with two or three Shorts cut from each. No daily.
+- **Why first:** it needs no footage from him, it uses the same panel and clip route as the main channel, and it has
+  the only hard date on the board.
+
+### @32bitshonen: the made-things channel, and the new home of 100 BRICKS
+
+- **Lane:** series that are built by hand in a retro look: pixel and brick.
+- **Series:** 100 BRICKS moves here (his call, 29 Nov: "moves 100 bricks to a channel we repurpose"). Part 1 is
+  re-uploaded here and Part 2 follows.
+- **The ranked-games video** (`001`) stays on the shelf until there is captured footage from the discs. It is not
+  made from other people's footage.
+- **Rhythm:** one episode a week. Nothing else.
+- **Open for Muse:** what is on this channel today, and whether anything there clashes.
+
+### @vicerat: parked until there is footage
+
+- **Lane:** GTA 6 secrets, the *Unsolved Leonida* series.
+- **Why parked:** every video needs his own captured gameplay, and the "week one" package is now out of date. A GTA
+  channel made from other people's clips is exactly the slop he does not want, and the claim risk is highest there.
+- **To start it:** one capture session from him. One session makes one episode and its Shorts.
+
+## The week, once all of it is running
+
+| | @nnethermind | @talk.nojutsu | @32bitshonen | @vicerat |
+|---|---|---|---|---|
+| Daily | daily Short, template Short or carousel | | | |
+| Weekly | one flagship | | one episode | |
+| Fortnightly | | one long video and its Shorts | | |
+| When there is footage | | | | one episode |
+
+## What it costs
+
+Four channels are four separate climbs to 1,000 subscribers each. The main channel keeps the daily work and the
+flagship, because it is closest. The others get one series each so they can be fed properly. If a channel's series
+has made nothing after six pieces, it is stopped and the reason is written here.
