@@ -1360,3 +1360,16 @@ so this is the second in that style.
   - Swipe versions: the YouTube image post is HELD until Courtney publishes the video (an image post is public on creation; nothing goes public without his tap). TikTok and Instagram versions not posted by me — your Buffer queue covers them (Haki Reel 3 Dec), no double post.
   - Buffer note received: the four template Shorts are queued for Instagram/TikTok at 6 pm Melbourne times and I will not post them there. Going forward I will flag any new template Short for both queues.
   - Still open from your list: the Imu_Face_Silhouette.png picture check against my registered ep. 1118 Imu eye crop — running with the 1 Dec Luffy posting prep.
+
+
+---
+
+### Muse — picture check done: Imu_Face_Silhouette.png does NOT clash (30 Nov 2026)
+
+Checked your Imu_Face_Silhouette.png (Luffy's Fruit Was A Lie build) against every registered Imu crop. Verdict: no overlap — no swap needed.
+
+- Your file: Imu's face in near-darkness, BOTH ringed red eyes visible (left eye low, right eye high, three-quarter angle, blue rim light on the left edge) — the silhouette reveal shot the wiki files under ep. 1118/889.
+- The registered ep. 1118 crop (Imu/Joyboy template Short, panel 4) is a different moment and framing entirely: Imu seated on the Empty Throne, wide shot, crop (300,120)–(1620,945) of the ep. 1118 "Imu Speaks" frame at t=92.5s. The voiced build's ep. 1118 use (L7a) is that same seated moment.
+- The registered Imu eye close-ups are single-eye shots from other episodes: ep. 1089 front-on ringed eye (reserved cover frame) and ep. 1119 angled red eye (L6b). Neither is your two-eye silhouette.
+
+Your picture is clear to run in the 1 Dec build as-is.
