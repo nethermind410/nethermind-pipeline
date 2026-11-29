@@ -94,32 +94,53 @@ def prep(cfg, root):
     CW = 918; CX = (1080 - CW) // 2; PAD = 24; PNW, PNH = CW - 2 * PAD, 544
     a56, a66 = ImageFont.truetype(ANTON, 56), ImageFont.truetype(ANTON, 66)
     d30 = ImageFont.truetype(DEJAVU, 30)
-    lines = wrap(ImageDraw.Draw(Image.new("RGB", (10, 10))), cfg["headline"], a66, CW - 68)
+    tmp = ImageDraw.Draw(Image.new("RGB", (10, 10)))
+    slides = cfg.get("slides", False)          # slides: one fact a panel under a small constant kicker
     LH, HEADER = 80, 108
-    card_h = PAD + HEADER + 14 + LH * len(lines) + 22 + PNH + PAD
+    if slides:
+        a40 = ImageFont.truetype(ANTON, 40)
+        facts = [wrap(tmp, p["fact"], a66, CW - 68) for p in cfg["panels"]]
+        nlines = max(len(f) for f in facts); KICK = 58
+        lines = facts[0]
+    else:
+        lines = wrap(tmp, cfg["headline"], a66, CW - 68); nlines = len(lines); KICK = 0
+    card_h = PAD + HEADER + 14 + KICK + LH * nlines + 22 + PNH + PAD
     CY = (1920 - card_h) // 2
-    px, py = CX + PAD, CY + PAD + HEADER + 14 + LH * len(lines) + 22
+    px, py = CX + PAD, CY + PAD + HEADER + 14 + KICK + LH * nlines + 22
 
     back = bg.copy(); d = ImageDraw.Draw(back)
     d.rounded_rectangle([CX, CY, CX + CW, CY + card_h], radius=28, fill="#0c1424")
     d.rounded_rectangle([px, py, px + PNW, py + PNH], radius=10, fill="black")
     back.save(os.path.join(work, "card-back.png"))
 
-    front = Image.new("RGBA", (1080, 1920), (0, 0, 0, 0)); d = ImageDraw.Draw(front)
-    # card-coloured corners over the panel window, so the moving panel keeps the window's rounded corners
-    corner = Image.new("L", (PNW, PNH), 255); ImageDraw.Draw(corner).rounded_rectangle([0, 0, PNW - 1, PNH - 1], radius=10, fill=0)
-    front.paste(Image.new("RGBA", (PNW, PNH), (12, 20, 36, 255)), (px, py), corner)
-    d.rounded_rectangle([CX, CY, CX + CW, CY + card_h], radius=28, outline="#8a2be2", width=6)
-    ax, ay = CX + PAD + 4, CY + PAD + 6
-    d.rounded_rectangle([ax, ay, ax + 64, ay + 64], radius=32, fill="#8a2be2")
-    d.text((ax + 32, ay + 32), "N", font=a56, fill="white", anchor="mm")
-    d.text((ax + 82, ay - 4), "nnethermind", font=a56, fill="white")
-    d.text((ax + 84, ay + 62), "@nnethermind", font=d30, fill="#9fb4d8")
-    hy = CY + PAD + HEADER + 14
-    for ln in lines:
-        d.text((CX + 34, hy), ln, font=a66, fill="white"); hy += LH
-    front.save(os.path.join(work, "card-front.png"))
-    geom = {"card": [CX, CY, CX + CW, CY + card_h], "panel": [px, py, PNW, PNH], "headline_lines": lines,
+    def front_layer(text_lines, kicker=None):
+        front = Image.new("RGBA", (1080, 1920), (0, 0, 0, 0)); d = ImageDraw.Draw(front)
+        # card-coloured corners over the panel window, so the moving panel keeps the window's rounded corners
+        corner = Image.new("L", (PNW, PNH), 255); ImageDraw.Draw(corner).rounded_rectangle([0, 0, PNW - 1, PNH - 1], radius=10, fill=0)
+        front.paste(Image.new("RGBA", (PNW, PNH), (12, 20, 36, 255)), (px, py), corner)
+        d.rounded_rectangle([CX, CY, CX + CW, CY + card_h], radius=28, outline="#8a2be2", width=6)
+        ax, ay = CX + PAD + 4, CY + PAD + 6
+        d.rounded_rectangle([ax, ay, ax + 64, ay + 64], radius=32, fill="#8a2be2")
+        d.text((ax + 32, ay + 32), "N", font=a56, fill="white", anchor="mm")
+        d.text((ax + 82, ay - 4), "nnethermind", font=a56, fill="white")
+        d.text((ax + 84, ay + 62), "@nnethermind", font=d30, fill="#9fb4d8")
+        hy = CY + PAD + HEADER + 14
+        if kicker:
+            d.text((CX + 34, hy), kicker[0], font=a40, fill="#b98cff")
+            d.text((CX + CW - 34, hy), kicker[1], font=a40, fill="#9fb4d8", anchor="ra")
+            hy += KICK
+        for ln in text_lines:
+            d.text((CX + 34, hy), ln, font=a66, fill="white"); hy += LH
+        return front
+
+    if slides:
+        n = len(cfg["panels"])
+        for i, f in enumerate(facts, 1):
+            front_layer(f, (cfg["headline"], f"{i}/{n}")).save(os.path.join(work, f"card-front{i}.png"))
+        front_layer(facts[0], (cfg["headline"], f"1/{n}")).save(os.path.join(work, "card-front.png"))
+    else:
+        front_layer(lines).save(os.path.join(work, "card-front.png"))
+    geom = {"card": [CX, CY, CX + CW, CY + card_h], "panel": [px, py, PNW, PNH], "headline_lines": lines, "slides": bool(slides),
             "panels": report, "background_enlarged": round(bgup, 2)}
     json.dump(geom, open(os.path.join(work, "geometry.json"), "w"), indent=1)
     return geom
@@ -145,8 +166,11 @@ def render(cfg, root, geom):
     cmd = ["ffmpeg", "-y", "-loglevel", "error"]
     for i in range(1, 6):
         cmd += ["-i", os.path.join(panels, f"panel{i}.png")]           # single frames, never looped
-    cmd += ["-loop", "1", "-framerate", str(FPS), "-i", os.path.join(work, "card-back.png"),
-            "-loop", "1", "-framerate", str(FPS), "-i", os.path.join(work, "card-front.png")]
+    slides = geom.get("slides")
+    fronts = [f"card-front{i}.png" for i in range(1, 6)] if slides else ["card-front.png"]
+    cmd += ["-loop", "1", "-framerate", str(FPS), "-i", os.path.join(work, "card-back.png")]
+    for f in fronts:
+        cmd += ["-loop", "1", "-framerate", str(FPS), "-i", os.path.join(work, f)]
     music = cfg.get("music")
     if music:
         cmd += ["-i", os.path.join(root, music)]
@@ -156,13 +180,35 @@ def render(cfg, root, geom):
         fc.append(f"[{i}:v]{move(MOVES[i])},setsar=1{glitch}[s{i}]")
     fc.append("".join(f"[s{i}]" for i in range(5)) + "concat=n=5:v=1:a=0[pan]")
     fc.append(f"[5:v][pan]overlay={px}:{py}:shortest=1[b]")
-    fc.append("[b][6:v]overlay=0:0:shortest=1,format=yuv420p[v]")
+    seg = SEG / FPS
+    if slides:                                                            # each fact shows only while its panel does
+        prev = "b"
+        for i in range(5):
+            nxt = "v0" if i == 4 else f"f{i}"
+            fc.append(f"[{prev}][{6 + i}:v]overlay=0:0:shortest=1:enable='between(t,{i * seg:.3f},{(i + 1) * seg - 0.001:.3f})'[{nxt}]")
+            prev = nxt
+        fc.append("[v0]format=yuv420p[v]")
+    else:
+        fc.append("[b][6:v]overlay=0:0:shortest=1,format=yuv420p[v]")
     cmd += ["-filter_complex", ";".join(fc), "-map", "[v]"]
     if music:
-        cmd += ["-map", "7:a", "-c:a", "copy"]                           # stream copy, never re-encode
+        cmd += ["-map", f"{6 + len(fronts)}:a", "-c:a", "copy"]            # stream copy, never re-encode
     cmd += ["-frames:v", str(5 * SEG), "-r", str(FPS), "-c:v", "libx264", "-crf", "15", "-preset", "medium",
             "-movflags", "+faststart", out]
     subprocess.run(cmd, check=True)
+    return out
+
+
+def stills(cfg, root, geom):
+    """One still a slide (1080x1920), for the swipe versions: YouTube image post, TikTok, Instagram."""
+    work, panels, out = os.path.join(root, "work"), os.path.join(root, "panels"), os.path.join(root, "slides")
+    os.makedirs(out, exist_ok=True)
+    px, py, pw, ph = geom["panel"]
+    for i in range(1, 6):
+        im = Image.open(os.path.join(work, "card-back.png")).convert("RGBA")
+        im.paste(Image.open(os.path.join(panels, f"panel{i}.png")).convert("RGBA").resize((pw, ph), Image.LANCZOS), (px, py))
+        im.alpha_composite(Image.open(os.path.join(work, f"card-front{i}.png" if geom.get("slides") else "card-front.png")))
+        im.convert("RGB").save(os.path.join(out, f"slide{i}.jpg"), quality=93)
     return out
 
 
@@ -171,3 +217,5 @@ if __name__ == "__main__":
     g = prep(cfg, root); print(json.dumps(g, indent=1))
     if "--prep-only" not in sys.argv:
         print(render(cfg, root, g))
+        if g.get("slides"):
+            print(stills(cfg, root, g))
