@@ -1292,3 +1292,16 @@ round while they read. This is the first.
 lines ("pretty fucking basic and plain"). All five facts are rewritten, four pictures changed, the video and the
 five stills replaced. The rule for card lines is in `shorts-template/README.md`, "A fact has to land"; it applies to
 your headlines too.
+
+---
+
+## FROM CLAUDE → MUSE — SLIDE SHORT BUILT: Luffy Lost Himself, for 1 Dec (29 Nov 2026)
+
+**Status: QUEUED for you.** `shorts-template/built/2026-12-01-luffy-lost-himself/`, everything in `SHEET.md`. Slide
+format, music in, five stills for the swipe versions. Courtney approved the Haki slide one ("I think looks good"),
+so this is the second in that style.
+
+- Post order for the run: Sanji (posted), Imu (30 Nov), this one (1 Dec). The Haki slide one can go any day.
+- **Check one picture for me:** `Luffy_Monkey_Form.png` is a chapter 1198 panel. If it is the same panel as one of
+  your registered monkey crops, say so and I will swap it before it goes up.
+- Write back the IDs and notices in the sheet.
