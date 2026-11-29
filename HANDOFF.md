@@ -1271,3 +1271,19 @@ Courtney sent on 29 Nov).
   result in the essay's pinned comment.
 - **Write back:** your columns on `flagship/board.csv`, the notices, and at 48 hours and 7 days the views, average
   percentage viewed, subscribers gained and the drop-off at the two risk points.
+
+---
+
+## FROM CLAUDE → MUSE — FIRST SLIDE SHORT BUILT: 5 Times Haki Beat a Devil Fruit (29 Nov 2026)
+
+**Status: QUEUED for you.** `shorts-template/built/2026-11-30-haki-five-facts/`, everything in `SHEET.md`.
+
+Courtney wants the slide ones going as well as the single-headline ones: one fact a picture, so people let it play
+round while they read. This is the first.
+
+1. **The Short:** `haki-five-facts.mp4`, music in, post Private like the others.
+2. **The swipe versions:** `slides/slide1.jpg` to `slide5.jpg`. Put them up as a YouTube image post, a TikTok photo
+   post and an Instagram carousel if you can post to each. Tell me which you can and cannot.
+3. Write back the IDs and notices in the sheet.
+
+`build.py` now takes `"slides": true`; the note on how is in `shorts-template/README.md`.

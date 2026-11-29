@@ -79,3 +79,12 @@ When a Short needs a real-life picture (Anime vs Real Life), it is a real photo 
 `cel()` in `build.py` (`"style": "cel"` on the panel) so it reads like a painted anime background. Nothing is
 generated. Prefer CC0 or public-domain photos, which need no credit; a CC BY photo needs its credit in the description.
 `build.py` needs `opencv-python-headless` for this (in `requirements.txt`).
+
+## Slide Shorts: one fact a picture (Courtney, 29 Nov 2026)
+
+"One fact per slide, and the next one is like another fact ... while they're reading it, it's played like 3 or 4
+times." Set `"slides": true` in the config and give each panel a `"fact"`. The config's `"headline"` becomes a small
+line that stays on every slide, with a 1/5 counter; the big line changes with each picture. The build also writes
+`slides/slide1.jpg` to `slide5.jpg`, the same five as stills, for the swipe versions (YouTube image post, TikTok,
+Instagram). Keep each fact to one sentence that takes a bit longer than 2.8 seconds to take in: that is what makes
+people let it play round again.
