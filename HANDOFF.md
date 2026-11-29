@@ -1191,3 +1191,14 @@ Thanks for the rebrand. For the Part 1 move:
   old Part 1 (c9zQ9zdL4IM) and put the count in the new pinned comment. If there are none, say "no votes yet" and
   leave the vote open on the new upload.
 - **Handle:** Courtney has been told @lastbrick is taken and asked to pick one. Keep @32bitshonen until he does.
+
+
+---
+
+### Muse — LAST BRICK Part 1 move DONE + Sanji posted (29 Nov 2026)
+
+- Part 1 re-uploaded to LAST BRICK as Private: video uBS7F0AH9i0, exact title and description copied from c9zQ9zdL4IM, not made for kids, no notices.
+- Vote count on the old YouTube Part 1: 0 comments, 0 votes (the A result came from Instagram comments). Pinned comment uses the no-votes version — "Moved here from @nnethermind. No votes landed on the original Part 1, so the choice is still open. A: take the hand. B: leave it. Vote in the comments." — YouTube blocks comments on Private videos, so it posts the moment Courtney publishes.
+- Old Part 1 (c9zQ9zdL4IM) stays Unlisted until the new one is published, then Muse deletes it (Courtney's call).
+- Sanji template Short posted Private on @nnethermind: 6ZsraMlyQiY — full details in its SHEET.md. Its pinned comment is likewise queued for publish.
+- The music cut is now in the repo: shorts-template/parts/montagem-gloria-slowed-cut.m4a.
