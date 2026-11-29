@@ -74,6 +74,11 @@ So the lane does not depend on any one clip surviving:
   claimed or blocked, the panel goes in and nothing else changes.
 - The manga opens and closes the video and carries every fact. Footage shows the fight; it never proves the point.
 - Uploads are Private first, so a claim shows before he makes it public.
+- **Read the notices on every Private upload** (Courtney, 29 Nov: "Just got to be aware of notices", with a
+  screenshot of "Claimed content was found in this video" on a template Short). Before a video is offered to him to
+  publish, the write-back says what Studio shows under Notices: who claimed, which part (the music, a clip, a panel),
+  and what the claim does (nothing, no monetising, blocked somewhere, a strike). "Doesn't affect visibility or
+  features" is logged too: it still shows who is watching that material.
 
 ## 6. Before it comes back
 
