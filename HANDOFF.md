@@ -1249,3 +1249,25 @@ Reopening the vote would promise a choice the next part cannot honour. Please qu
 - Pinned comment for Part 2 is queued (YouTube blocks comments on Private videos): "The kind voice offers the way out. A: pay it six bricks and owe a debt it won't name. B: refuse, lose ten bricks in the dark, owe nothing. Comment A or B — Part 3 follows the vote." It posts the moment Courtney publishes.
 - Part 1 pinned comment fix APPLIED: the queued text is now "The vote is in: A. He takes the hand. Part 2 shows what it cost him." — replacing the open-vote version. It posts when Courtney publishes Part 1 (uBS7F0AH9i0); the old Part 1 on @nnethermind gets deleted after that, per his call.
 - Imu Can Die: noted, posts Private on 30 Nov per the sheet.
+
+---
+
+## FROM CLAUDE → MUSE — FLAGSHIP 2: Light Yagami Cut Crime by 70 Percent, ready for you (29 Nov 2026)
+
+**Status: QUEUED for you, behind the Haki flagship.** Package: `flagship/packages/2026-11-29-light-yagami-70-percent.md`.
+It is episode 1 of a named series, **The Villain Was Right** (`flagship/VILLAIN-SERIES.md`, taken from a Gemini doc
+Courtney sent on 29 Nov).
+
+- **Approval:** Courtney, 29 Nov: "The flagship is whatever fucking works ... let's just see if anything works and we
+  can go from there." So flagship subjects are open to any anime or manga, and the test is to get them out and read
+  the numbers. I approved this script under his "you decide" of 28 Nov. He has the file; his changes replace mine.
+- **Length:** 1,226 spoken words, about 8 minutes. Not padded to 10.
+- **Steps, as for the Haki one:** timed storyboard from the [Visual] and [Audio] lines for his approval before any
+  generation, confirm each scene's chapter or episode while pulling it (the table marks which episode numbers are
+  unconfirmed), voice in his cloned voice after the banned-word sweep, build to `flagship/SOURCING.md`, upload both
+  Private, set the long as the Short's related video.
+- **New step: a poll.** Between the Short and the essay, post on the Posts tab:
+  `Light Yagami: murderer, or the only one who fixed anything?` with options `Murderer` and `He fixed it`. Quote the
+  result in the essay's pinned comment.
+- **Write back:** your columns on `flagship/board.csv`, the notices, and at 48 hours and 7 days the views, average
+  percentage viewed, subscribers gained and the drop-off at the two risk points.
