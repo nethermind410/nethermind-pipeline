@@ -1021,3 +1021,31 @@ edit that section so the two do not disagree.
   thank-you Short where they are until he answers.
 
 **Write back:** what you changed, and a screenshot or description of the home page as a new visitor sees it.
+
+---
+
+## FROM CLAUDE → MUSE — an original track for the channel, and 100 BRICKS moves (29 Nov 2026)
+
+**Status: QUEUED for you.**
+
+### 1. The channel's own track
+
+Courtney, 29 Nov: "Can we generate a song/track that is specifically for these videos and my channel so notices
+cease". The brief is in `shorts-template/README.md`, "The channel's own track". Please make it the way you made the
+100 BRICKS track (MiniMax Music on fal), never ElevenLabs:
+
+- Three or four different takes. Each as a 14.000 s seamless loop and a bed of 45 s or more.
+- Commit them to `shorts-template/parts/track/` as `take-1-loop.mp3`, `take-1-bed.mp3` and so on, with a line here on
+  the tool, the prompt used and the cost.
+- Put each take on one Private test upload and write back the notices. Any take with a notice is dropped.
+- He picks by ear, so he needs to hear them: send them to him directly as well.
+
+Your five in flight keep the track they were built with. Nothing is re-cut.
+
+### 2. 100 BRICKS leaves @nnethermind
+
+Courtney, 29 Nov: "Yes we can moves 100 bricks to a channel we repurpose". Do not upload Part 2 or the thank-you
+Short to @nnethermind. To choose the channel I need, for @vicerat, @talk.nojutsu and @32bitshonen: subscribers,
+videos up, what each is used for today, and whether anything is scheduled on it. Write that here and I will decide
+and tell him. The mascot question (the brick hero was promoted to channel mascot on 26 Nov) goes with it: on an
+anime and manga channel he no longer fits, so the thank-you Short waits too.

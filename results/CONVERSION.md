@@ -115,10 +115,11 @@ for Marvel, and that changes what the first anime weeks need to do. Either way n
 | uzFoGfduubw | Marvel | short | 263 | Before "I Am Groot", Groot Was a Talking Monster Who Wanted to Kidnap  |
 | fwBrTEHKDGU | Marvel | long | 114 | Who Is Marvel's Sun King? |
 
-### Open, his call
+### 100 BRICKS: decided
 
 **100 BRICKS** is Lego stop-motion, not anime, and it is a live series on this channel with Part 2 in production and a
-"thank you for 50 subs" Short planned. It either moves to its own channel, or stays as the one exception. Asked 29 Nov.
+"thank you for 50 subs" Short planned. Asked 29 Nov. His answer: "Yes we can moves 100 bricks to a channel we repurpose". So 100 BRICKS leaves
+@nnethermind. Which channel is decided once Muse lists what each of the others holds today.
 
 ## How it is measured
 
