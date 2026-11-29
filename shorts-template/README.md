@@ -4,7 +4,7 @@ The 14-second card Short. The format and its rules are Muse's note of 29 Nov in 
 `CLAUDE.md`. Claude picks the claim, checks it, builds the video here and commits it. Muse posts it Private.
 
 - `queue/` one sheet per Short that is picked and fact-checked but not built.
-- `out/<date>-<slug>/` the finished video and its sheet, ready for Muse to post.
+- `built/<date>-<slug>/` the finished video and its sheet, ready for Muse to post.
 
 **Every claim comes from a chapter page that was opened**, and the sheet says which. A chapter with no official
 English release is not used: its panels are leaks, not official art, and its facts cannot be opened.
