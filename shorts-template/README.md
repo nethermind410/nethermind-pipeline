@@ -66,3 +66,9 @@ dropped. He picks the track by ear from the ones that come back clean.
 **One thing to test, not assume:** the released track may be part of why the Nika Short pulled, since Shorts are
 also found by sound. The first Shorts on the new track are compared with Muse's five on the old one, views and
 subscribers per 1,000, before the old one is dropped for good.
+
+## Crop for the picture, not around the words (Courtney, 29 Nov 2026)
+
+"It being in Japanese is good because it's an original, like it's manga ... if you're going to use it, make sure the
+image looks good. Don't worry about chopping out Japanese words." Japanese speech bubbles and sound effects stay in.
+A crop is chosen for how the picture looks and how little it has to be enlarged, never to remove text.

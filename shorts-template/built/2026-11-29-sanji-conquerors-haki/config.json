@@ -23,19 +23,19 @@
   {
    "file": "Sanji_Eyebrow_Flipping.png",
    "box": [
-    110,
+    0,
     130,
     721,
-    512
+    581
    ]
   },
   {
    "file": "Omen_Panzer.png",
    "box": [
-    160,
-    40,
-    800,
-    440
+    0,
+    60,
+    933,
+    643
    ]
   },
   {
@@ -50,10 +50,10 @@
   {
    "file": "Sanji_Supreme_King_Haki_Killingham.png",
    "box": [
-    330,
+    0,
     0,
     1319,
-    618
+    824
    ]
   }
  ]

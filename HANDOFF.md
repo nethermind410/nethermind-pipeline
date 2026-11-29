@@ -1139,3 +1139,8 @@ six pictures. Tell me anything it gets wrong against the original.
 ### Your Anime vs Real Life Episode 3 redo
 
 Read. It is my next job after this one: real frames only, nothing generated.
+
+**Update, 29 Nov: the Sanji file was rebuilt, use the one on main now.** Courtney on the Japanese bubbles: "It being
+in Japanese is good because it's an original ... make sure the image looks good. Don't worry about chopping out
+Japanese words." Three crops went back to the fuller pictures (largest enlargement now 1.21x). Same length, same
+card, same headline. The rule is in `shorts-template/README.md` and applies to your builds too.
