@@ -3,12 +3,43 @@
  "slides": true,
  "headline": "HAKI BEATS DEVIL FRUITS",
  "music": "../../parts/montagem-gloria-slowed-cut.m4a",
- "background": {"file": "Gol_D._Roger_Manga_Color_Scheme.png", "box": [0, 222, 592, 1274]},
+ "background": {
+  "file": "Gol_D._Roger_Manga_Color_Scheme.png",
+  "box": [
+   0,
+   222,
+   592,
+   1274
+  ]
+ },
  "panels": [
-  {"file": "Rogers_Haki.png", "grade": false, "fact": "The Pirate King had ZERO Devil Fruits. Zero."},
-  {"file": "Law_Attacks_Kaidou.png", "fact": "Law cut a mountain in half. He couldn't move Kaido one inch."},
-  {"file": "Shanks_Defeats_Kid.png", "fact": "Kid: 3 billion bounty. Shanks: one swing. No fruit."},
-  {"file": "Galaxy_Impact.png", "box": [0, 880, 1769, 1985], "fact": "Garp has no Devil Fruit. He fell out of the sky and flattened a town."},
-  {"file": "Joy_Boy_Haki.png", "grade": false, "fact": "Joy Boy's been dead 800 years. His Haki still sent the Five Elders home."}
+  {
+   "file": "Rogers_Haki.png",
+   "grade": false,
+   "fact": "The Pirate King had ZERO Devil Fruits. Zero."
+  },
+  {
+   "file": "Law_Attacks_Kaidou.png",
+   "fact": "Law cut a mountain in half. He couldn't move Kaido one inch."
+  },
+  {
+   "file": "Shanks_Defeats_Kid.png",
+   "fact": "Shanks has no Devil Fruit. He beat a pirate worth 3 billion in one swing."
+  },
+  {
+   "file": "Galaxy_Impact.png",
+   "box": [
+    0,
+    880,
+    1769,
+    1985
+   ],
+   "fact": "Garp has no Devil Fruit. He fell out of the sky and flattened a town."
+  },
+  {
+   "file": "Joy_Boy_Haki.png",
+   "grade": false,
+   "fact": "Joy Boy's been dead 800 years. His Haki still sent the Five Elders home."
+  }
  ]
 }
