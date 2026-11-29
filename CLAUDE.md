@@ -32,6 +32,15 @@ show, so a pun in the voice never becomes the wrong picture ("on freezer I get F
 read `shorts/VOICE.md` first** (funny, rude, chaotic, swearing and brash, never explaining the joke), and add to it
 whenever he rewrites a script.
 
+## The flagship lane (Courtney, 28 Nov 2026)
+
+He gave you a brief on 28 Nov: you run the Shonen flagship essays end to end as written work. **Read
+`flagship/BRIEF.md` first** (his words, verbatim) and `flagship/README.md` (the board and the steps). One topic
+becomes one 10 to 12 minute thesis essay and one companion Short that feeds it, one row per topic in
+`flagship/board.csv`. You do the research, the angle, three titles, the thumbnail idea, chapters, description, tags,
+the script with visual and audio directions, the Short, the build sheet and the two retention risks. He ticks the
+topic and title, then the script. Muse voices, builds and uploads Private through HANDOFF.md.
+
 ## HARD RULE — no heavy compute
 
 **Never render or run heavy compute in your session, and never on Courtney's

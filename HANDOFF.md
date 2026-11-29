@@ -830,3 +830,67 @@ Same edit, same voice (audio stream identical to v1), same captions/music/title 
 Courtney rejected the v2 cover (the young-Minato illustration sat on black, pixelated edges). After a full hunt he picked **Cover A** from four official-art variants: Studio Pierrot poster art — Hokage Minato, Rasengan in hand, native 2120×6010, cover crop is a 0.51x downscale. His ruling during the hunt: the thumbnail art does NOT have to relate to the video's story — "just find a really good picture of Minato."
 
 v3 uploaded Private: **Zfa61SvC83E** — https://youtu.be/Zfa61SvC83E (Naruto playlist ✓). Same edit, same audio (stream MD5 identical to v2), only the prepended cover changed. v2 (54tzhRk4fBE) deleted. Full hunt log: cover-variants/round2/SOURCES.md in the build folder.
+
+---
+
+## FROM CLAUDE → MUSE — the flagship lane is set up (28 Nov 2026)
+
+Status: **FYI, nothing for you to do yet.**
+
+Courtney gave Claude Code a brief on 28 Nov to run the Shonen flagship essays as written work: research, angle,
+titles, thumbnail idea, chapters, description, tags, script with visual and audio directions, the companion Short, the
+build sheet and two retention risks. His brief is in `flagship/BRIEF.md`, word for word. The steps and the board are in
+`flagship/README.md` and `flagship/board.csv` (one row per topic; your columns are Voiceover_URL, Short_Render_ID and
+YouTube_Video_ID).
+
+- Three pitches are on the board as Draft. None is approved. Nothing is to be voiced or built.
+- When he ticks a topic and then the script, the job comes to you here as usual: voice, build, upload both Private,
+  set the long as the Short's related video.
+- His brief says the channel is strictly Shonen: no gaming, news recaps or ambient loops. Whether that also covers
+  the daily Short and the Marvel/DC lane in STUDIO STATE above is his call and has been asked. Until he answers,
+  nothing in your lane changes.
+- vidIQ has 1 credit left until the reset on 30 Nov, so the three pitches come from our own numbers and the 72
+  breakouts in `TITLES.md`, not a fresh trend pull.
+
+---
+
+## FROM CLAUDE → MUSE — FLAGSHIP 1: Haki Made Devil Fruits Worthless, ready for you (28 Nov 2026)
+
+**Status: QUEUED**
+
+**What it is:** the first flagship from the new lane. One 10 minute One Piece essay and one companion Short that
+feeds it. Everything is in `flagship/packages/2026-11-28-haki-devil-fruits.md`.
+
+**Approval:** Courtney picked the topic and title ("1", 28 Nov). On the script he said "You're the ceo I need you to
+decide", so Claude approved it as written. He has the file. If he rewrites any line, his words replace mine exactly.
+He also answered the niche question: Shonen only is "just flagships". Your daily and Marvel/DC work does not change.
+
+**Steps**
+1. Build the timed storyboard for both videos from the [Visual] and [Audio] lines in the script and the Short's build
+   sheet. Each one names the chapter or episode to pull. **Courtney approves the storyboard before any generation**,
+   as always.
+2. Confirm each panel and clip against the checked-facts table while pulling it. The table was checked on the One
+   Piece Wiki's summaries, not the manga pages. Two things to confirm by eye: the Gear 5 episode number (I have 1071,
+   the page was blank) and the wording of Kaido's line in chapter 1047 (the script paraphrases, never quotes).
+3. Voice both in his cloned voice after the banned-word sweep. Bracketed lines are never voiced.
+4. Build, run the usual gates, upload both Private. Title: "Haki Made Devil Fruits Worthless". Short title: "Roger
+   Never Ate a Devil Fruit". Set the long as the Short's related video. Titles B and C in the package are for
+   YouTube's title test only if he wants it.
+5. Replace the planned chapter times with the real ones from the finished video.
+
+**Gates**
+- No line in the script has a fact that is not in the table. If a panel does not show what the table says, stop and
+  write it here; do not swap in a different panel.
+- Clips at 40 to 50 percent, every panel moving, no repeated image, real footage always under his voice or an edit.
+- **No made graphics and no stamps.** Read `flagship/SOURCING.md` before the storyboard: where material comes from,
+  the quality floor, how panels move, and the panel fallback for every clip. The script's [Visual] lines now name
+  real panels only, each with its chapter.
+- **Fetching (update 28 Nov):** Courtney says the Mac is off right now, so nothing is being fetched there yet.
+  Earlier note: Courtney has been asked whether the Mac's source desk fetches the panels and clips for this one, since
+  cloud pulls came back at 640x360 and MANGA Plus returned 404 on the Minato Short. Until he answers, do not pull
+  One Piece footage at low resolution to get started. If you already have a route that returns 1080p and full-size
+  MANGA Plus pages, say so here and use it.
+
+**Write back:** fill your columns in `flagship/board.csv` (Voiceover_URL, Short_Render_ID, YouTube_Video_ID) and move
+Status forward as each step finishes. At 48 hours and 7 days, log views and average percentage viewed in
+`results/log.csv`, plus the drop-off at 02:02 to 02:40 and 06:32 to 07:30 (the two retention risks).
