@@ -37,3 +37,32 @@ read as search summaries on 29 Nov, not YouTube's help page. Confirm on the app'
 
 These run as a daily series on one subject at a time. Each sheet names **tomorrow's claim**. It goes in the pinned
 comment, the first line of the description and a carousel's last slide. The card and its headline do not change.
+
+## The channel's own track (Courtney, 29 Nov 2026)
+
+His ask: "Can we generate a song/track that is specifically for these videos and my channel so notices cease". Yes.
+The released track (MONTAGEM GLORIA) is why "Claimed content was found" shows on the template Shorts, if the claimant
+turns out to be the music (asked of Muse). An original made for the channel belongs to no label.
+
+**The brief for the track**
+
+- **Feel:** the same lane the format already works in. Slowed Brazilian phonk: a distorted cowbell lead over a heavy,
+  slow 808 bass and a hard clipped kick, dark and menacing, about 120 to 130 beats a minute played half-time.
+- **Original.** A new melody and a new rhythm. MONTAGEM GLORIA is the reference for the feel only; no take that
+  follows its melody is kept.
+- **Hits in the first second.** The drop is at 0:00. No intro, no build.
+- **No singing, no words.** A wordless chant or vocal chop is fine.
+- **Loops clean at 14.000 seconds**, so the last beat runs into the first with no fade.
+- **One track, every video.** The same sound each time is part of what makes the channel recognisable.
+- **Deliver:** three or four different takes, each as a 14.000 s loop and as a longer bed of 45 s or more (flagship
+  intros and carousels). Loud to about -10.6 LUFS like the current cut.
+
+**Not ElevenLabs**, his rule, the same as the 100 BRICKS track. Muse made that one with MiniMax Music on fal for
+US$0.12. vidIQ can also make one (25 credits a track) after its reset on 30 Nov.
+
+**Before it is used:** each take goes up once as a Private test and the notices are read. A take with any notice is
+dropped. He picks the track by ear from the ones that come back clean.
+
+**One thing to test, not assume:** the released track may be part of why the Nika Short pulled, since Shorts are
+also found by sound. The first Shorts on the new track are compared with Muse's five on the old one, views and
+subscribers per 1,000, before the old one is dropped for good.
