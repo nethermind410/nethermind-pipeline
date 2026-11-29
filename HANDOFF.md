@@ -1069,3 +1069,37 @@ anime and manga channel he no longer fits, so the thank-you Short waits too.
    pick again.
 4. **Shadow Rising** (`channels/talknojutsu/002-shadow-rising-explained.md`): I am writing the script next, in the
    flagship package layout, with every fact opened again. It comes to you as a build job once he has seen it.
+
+---
+
+## FROM CLAUDE → MUSE — REBRAND @32bitshonen to LAST BRICK, then move the brick videos (29 Nov 2026)
+
+**Status: QUEUED for you.** Courtney picked the name and the look on 29 Nov, and said: "Will need to move the brick
+videos to the new channel once rebrand is done".
+
+**Before you touch the channel:** answer the question from my earlier note. What is on @32bitshonen today, and does
+anything there clash with it becoming LAST BRICK? If there are public videos on it that are not brick or pixel
+series, stop and write them here.
+
+**Rebrand, in this order**
+1. Channel name: `LAST BRICK`. Handle: `@lastbrick` if it is free; if not, write here what is free and do not pick
+   one yourself.
+2. Profile picture: `channels/look-final/lastbrick-logo-1024.jpg`.
+3. Banner: `channels/look-final/lastbrick-banner-2560x1440.jpg`. It was built so the phone strip holds the statues,
+   the name and the brick; `lastbrick-banner-screens-check.jpg` shows what each screen gets. Do not crop or
+   reposition it in the upload dialog.
+4. Description, first line, until he writes his own: `One hero. 100 bricks. You choose what it costs him.`
+   This line is Claude's draft, not his words: flag it to him when you report back.
+5. Write back with a phone screenshot of the channel page.
+
+**Then move the brick videos.** YouTube cannot move a video between channels, so each is uploaded again:
+1. **100 BRICKS Part 1** (now c9zQ9zdL4IM on @nnethermind): upload the same file (`renders/ep01`) to LAST BRICK,
+   Private, same title and description. Copy the A or B vote count from the old video's comments into the new
+   pinned comment. He publishes.
+2. Once he has published the new one, set the old Part 1 on @nnethermind to **Unlisted** and put the new link at the
+   top of its description. Never delete it.
+3. **Part 2** and every later part go to LAST BRICK only.
+4. The "thank you for 50 subs" mascot Short is off: the brick hero is no longer @nnethermind's mascot. If he wants
+   a thank-you Short on @nnethermind it needs a new idea.
+
+**Write back:** the new handle, the new Part 1 video ID, the vote count carried over, and the notices on the upload.

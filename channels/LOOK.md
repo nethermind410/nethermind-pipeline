@@ -41,6 +41,16 @@ Each channel has `<name>-logo-1024.jpg` (1024x1024) and `<name>-banner-2560x1440
 - vicerat banner: the approved draft, upscaled (c1add0fa-aa68-471d-bc04-5baf0b205636) then widened with outpaint (2b7c8b92-db52-4872-8868-8d5246fc77ec), top and bottom padded to black in code.
 - Spend on finals: 8 credits (he was quoted 12).
 
+## LAST BRICK (29 Nov 2026): finals in `look-final/`
+The channel that was @32bitshonen, renamed for 100 BRICKS. His picks: the name ("Last brick"), NETHER on the logo
+brick ("That should be good, nether"), the phone view ("Looks good").
+- `lastbrick-logo-1024.jpg`: one glowing amber brick, mirrored in code, NETHER added in code in Pixelify Sans 700.
+- `lastbrick-banner-2560x1440.jpg`: built phone first. The middle strip was made as its own picture (job
+  5be13e5c-911c-40b3-8e52-2e4732304523), the corridor grown around it (job fd28b035-2ef5-45f5-b72e-0c175191e346), the
+  surround mirrored and the approved strip pasted back in code.
+- `lastbrick-banner-screens-check.jpg`: the banner with the phone, tablet, desktop and TV frames drawn on. Not for upload.
+- Spend: 5.5 credits. How it was planned and what was rejected on the way: `channels/PLAN.md`.
+
 ## Plan first (his rule, 29 Nov 2026)
 "Before you spend on Higgs field plan first. I don't want back and forth or 13 versions". Before any Higgsfield
 spend: write the whole plan (what is made, what stays, what changes, the size, the price, and what gets fixed in code

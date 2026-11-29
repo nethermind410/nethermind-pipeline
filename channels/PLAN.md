@@ -95,9 +95,17 @@ on his yes to the phone view.
 picture placed dead centre. The model redrew the middle a little smaller than it was given, so the plan's last step
 mattered: in code the surround was resized to 2560x1440, its left half mirrored onto the right, and the approved
 picture pasted back over the middle with a soft edge. The phone strip is the approved picture; only its outer 22
-pixels each side are blended into the surround. Result: `look-drafts/lastbrick-banner-2560x1440.jpg`, and
-`look-drafts/lastbrick-banner-screens-check.jpg` with the phone, tablet, desktop and TV frames drawn on it.
+pixels each side are blended into the surround. Result: `look-final/lastbrick-banner-2560x1440.jpg`, and
+`look-final/lastbrick-banner-screens-check.jpg` with the phone, tablet, desktop and TV frames drawn on it.
 Waiting on his yes to the finished banner. Logo final: `look-final/lastbrick-logo-1024.jpg`.
+
+**Go-ahead, 29 Nov:** "Will need to move the brick videos to the new channel once rebrand is done". Finals are in
+`channels/look-final/`; the drafts folder is gone (the earlier drafts are in git history).
+
+**Moving the brick videos.** YouTube cannot move a video from one channel to another. Each one is uploaded again on
+LAST BRICK from its original file, and the copy on @nnethermind is set Unlisted with a line pointing to the new
+channel. Views and comments do not carry over, so the Part 1 vote count is copied into the new upload's pinned
+comment. Order: rebrand first, then Part 1, then Part 2.
 
 **Spend on the LAST BRICK look: 5.5 credits** (two drafts at 0.75, the strip at 2, the surround at 2).
 
