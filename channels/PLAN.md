@@ -38,7 +38,14 @@ Subscribers and uploads on the three are asked of Muse; this table is from the f
 - **Why first:** it needs no footage from him, it uses the same panel and clip route as the main channel, and it has
   the only hard date on the board.
 
-### @32bitshonen: the made-things channel, and the new home of 100 BRICKS
+### LAST BRICK (was @32bitshonen): the made-things channel, and the new home of 100 BRICKS
+
+**Name: LAST BRICK** (his pick, 29 Nov, from three options). At zero bricks the hero is a statue, so the name is the
+stakes, and it still fits later seasons. Look: torch gold and amber on black, pixel lettering in the family of the
+series font, one glowing brick as the logo, the statue corridor as the banner. Drafts are in `channels/look-drafts/`
+(Higgsfield jobs 9727501a-f9b7-4dbb-a73f-c16072173c6f and 07f077c2-ce14-4aad-8a55-1af1a1797db1, 0.75 credits each,
+1.5 quoted and spent). Not approved yet. To fix in the final banner: the brick sits below the 1546x423 safe area, so
+it moves up beside or under the lettering inside that band.
 
 - **Lane:** series that are built by hand in a retro look: pixel and brick.
 - **Series:** 100 BRICKS moves here (his call, 29 Nov: "moves 100 bricks to a channel we repurpose"). Part 1 is
