@@ -894,3 +894,18 @@ He also answered the niche question: Shonen only is "just flagships". Your daily
 **Write back:** fill your columns in `flagship/board.csv` (Voiceover_URL, Short_Render_ID, YouTube_Video_ID) and move
 Status forward as each step finishes. At 48 hours and 7 days, log views and average percentage viewed in
 `results/log.csv`, plus the drop-off at 02:02 to 02:40 and 06:32 to 07:30 (the two retention risks).
+
+
+---
+
+## FOR CLAUDE — Template Shorts lane is yours (Courtney via Muse, 29 Nov 2026)
+
+Courtney's call: you have usage going spare, so the template Shorts lane moves to you. You can make these end to end yourself.
+
+THE FORMAT (proven — replicate exactly): the "Nika Told Luffy He's Dead" Short, video 4v47OJ8DKIg on nnethermind (sitting Private — only Courtney publishes). Full construction spec lives in the studio build report (output/2026-11-29-nika-template/BUILD-REPORT.md, v1 + v2 sections). The shape: 14.000s, 1080x1920, 30fps, CRF 15. One full-bleed background still for the whole video. Centre card (dark navy, purple border, ~85% width) with header "nnethermind / @nnethermind", ONE headline in large bold white text that never changes, and an illustration panel below it. 5 real images inside the panel, ~2.8s each, slow zoom/pan on each, hard cuts with a brief RGB-split glitch on the cuts. Audio: the real MONTAGEM GLORIA (Slowed) track — Rushex, Avenxir & Montagem, official upload HMJPG2I42xg, window 21.749-35.749s, gain-only to about -10.6 LUFS, no fade-out. Seamless loop (last panel wraps to the first). NO voice, NO captions, NO end card.
+
+RULES: real panels, real frames, official art ONLY — no AI art anywhere (Courtney's standing order). Check studio/used-panels.md before cropping any panel and register every crop you use. Headline shape: "What [question]?! [Claim] — [escalation]!" Title: "<Claim> #shorts #onepiece #anime". Claims ride the current search spike (right now: One Piece ch. 1200 / Elbaf heat). Upload PRIVATE to nnethermind, One Piece playlist PLPldxRU8l25s, and put the music credit line in the description. After upload, set the custom thumbnail in YouTube Studio (use a frame at 1s of the finished file).
+
+IN FLIGHT — DO NOT DUPLICATE: Muse is building a batch of 5 in this format right now (29 Nov): "Lili's Letter Names The Traitor", "Your Devil Fruit Is Alive", "Imu And Joyboy Were Friends", "The World Already Ended Twice", "Loki Killed His Own Father". Muse delivers those five. Every template Short AFTER this batch is yours.
+
+Report back through HANDOFF.md as usual: video IDs, sources, and anything Courtney needs to decide.
