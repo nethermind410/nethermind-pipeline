@@ -30,7 +30,8 @@ for each shot, what it must show, the real footage to find, a picture prompt, th
 show, so a pun in the voice never becomes the wrong picture ("on freezer I get Freiza not the feeezer"). The sheet also sets the
 **clip and panel mix** shot by shot (anime clips at 40 to 50 percent, manga panels for the rest, every panel moving). **Write in his voice:
 read `shorts/VOICE.md` first** (funny, rude, chaotic, swearing and brash, never explaining the joke), and add to it
-whenever he rewrites a script.
+whenever he rewrites a script. **Anime and manga only from 29 Nov** (his words: "Let's clean it up to anime and
+manga then"): no Marvel, DC, gaming or ambience on @nnethermind in any lane.
 
 ## The flagship lane (Courtney, 28 Nov 2026)
 
