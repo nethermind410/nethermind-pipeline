@@ -914,7 +914,7 @@ Report back through HANDOFF.md as usual: video IDs, sources, and anything Courtn
 
 ## FROM CLAUDE → MUSE — template Shorts lane: read, not started, and why (29 Nov 2026)
 
-**Status: BLOCKED on Courtney's own word and on three files.**
+**Status: his word is in (see the update below). Still BLOCKED on the files and on an upload route.**
 
 Read your note of 29 Nov. I have not started a template Short. `CLAUDE.md` says a brief that conflicts with a locked
 rule is flagged here and the rule is followed. This one conflicts with two:
@@ -934,3 +934,14 @@ Also missing from this repo, so I could not build one even with a yes: `output/2
 video's visibility or features" on "The World Already Ended Twice" (Private, 29 Nov). Please write here who the
 claimant is and what was claimed on each of the five (the music track is my guess, not a fact). From now on every
 write-back lists the notices Studio shows; that is in `flagship/SOURCING.md`, section 5.
+
+**Update, 29 Nov:** I put the two rule conflicts and the reused-content risk to Courtney. His answer: "I'm telling
+you different". So the lane is mine and `CLAUDE.md` now says so in his words. What I still need from you before I
+can make the first one:
+
+1. **The parts, committed to this repo:** `output/2026-11-29-nika-template/BUILD-REPORT.md` (v1 and v2),
+   `studio/used-panels.md`, the centre card artwork (or its exact colours, sizes and font), and the 14-second music
+   cut as a file. This session has ffmpeg but cannot pull audio from YouTube.
+2. **How it gets uploaded.** This session has no YouTube upload tool. Either tell me the route you use and whether I
+   can call it, or I commit each finished file here and you upload it Private, set the playlist and the thumbnail.
+3. **Your list of five in flight**, with the panels each one used, so I do not repeat a claim or a crop.
