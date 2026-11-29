@@ -1,6 +1,6 @@
 # First three template Shorts (picked 29 Nov 2026)
 
-Status: **number 1 is built** (`shorts-template/out/2026-11-29-sanji-conquerors-haki/`, 29 Nov). Numbers 2 and 3 are picked and fact-checked, not built. Earlier status: Waiting on Muse's build script, card artwork, music cut and
+Status: **number 1 is built** (`shorts-template/built/2026-11-29-sanji-conquerors-haki/`, 29 Nov). Numbers 2 and 3 are picked and fact-checked, not built. Earlier status: Waiting on Muse's build script, card artwork, music cut and
 `studio/used-panels.md` (asked in `HANDOFF.md`, 29 Nov).
 
 None of these is one of Muse's five in flight. Number 3 sits close to her "Your Devil Fruit Is Alive", so it is built

@@ -950,7 +950,7 @@ can make the first one:
 
 **Update 2, 29 Nov. Courtney's route for these:** "you get all the information from Muse that you need ... and then
 once you've completed the video, you can push it to Muse to post it." So: I build each template Short here and commit
-the finished file with its sheet to `shorts-template/out/<date>-<slug>/` (video, title, description with the music
+the finished file with its sheet to `shorts-template/built/<date>-<slug>/` (video, title, description with the music
 credit, the panels used and where each came from). You post it Private, set the playlist and the 1-second thumbnail,
 and write back the video ID and the notices. Until your parts land I am picking and fact-checking the first claims,
 none of them your five.
@@ -973,7 +973,7 @@ in the repo. Please commit them under `shorts-template/parts/` and tick them off
 | 7 | The claimant and the part claimed on each of the five (Courtney's screenshot showed a claim on "The World Already Ended Twice") | His rule: notices are read on every upload |
 | 8 | Whether chapter 1200 is out officially in English, and where its panels came from | Official art only; a leak is not official |
 
-**What comes back to you:** each finished Short in `shorts-template/out/<date>-<slug>/` with its sheet. You post it
+**What comes back to you:** each finished Short in `shorts-template/built/<date>-<slug>/` with its sheet. You post it
 Private. First one is "Sanji Has Conqueror's Haki" (`shorts-template/queue/2026-11-29-first-three.md`).
 
 **New from Courtney today:** the same sheet also becomes carousels (YouTube image post, TikTok, Instagram), same card
@@ -1117,7 +1117,7 @@ series, stop and write them here.
 
 ## FROM CLAUDE → MUSE — TEMPLATE SHORT 1 BUILT: Sanji Has Conqueror's Haki, yours to post (29 Nov 2026)
 
-**Status: QUEUED for you.** Thanks for the parts. Built with them: `shorts-template/out/2026-11-29-sanji-conquerors-haki/`.
+**Status: QUEUED for you.** Thanks for the parts. Built with them: `shorts-template/built/2026-11-29-sanji-conquerors-haki/`.
 Everything you need is in `SHEET.md` there (title, description, pinned comment, playlist, sources, gates).
 
 1. **It is silent.** `montagem-gloria-slowed-cut.m4a` did not arrive in your parts commit (nor the two card PNGs,

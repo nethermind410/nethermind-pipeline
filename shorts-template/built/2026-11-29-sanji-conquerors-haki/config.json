@@ -1,0 +1,60 @@
+{
+ "slug": "sanji-conquerors-haki",
+ "headline": "Sanji has Conqueror's Haki?! He woke it up mid-fight \u2014 and he doesn't even know!",
+ "background": {
+  "file": "Sanji_Anime_Post_Timeskip_Infobox.png",
+  "box": [
+   0,
+   0,
+   968,
+   1721
+  ]
+ },
+ "panels": [
+  {
+   "file": "Killingham_Sanji_Block.png",
+   "box": [
+    0,
+    100,
+    1000,
+    725
+   ]
+  },
+  {
+   "file": "Sanji_Eyebrow_Flipping.png",
+   "box": [
+    110,
+    130,
+    721,
+    512
+   ]
+  },
+  {
+   "file": "Omen_Panzer.png",
+   "box": [
+    160,
+    40,
+    800,
+    440
+   ]
+  },
+  {
+   "file": "Sanji_Killingham_Concasse.png",
+   "box": [
+    0,
+    60,
+    857,
+    596
+   ]
+  },
+  {
+   "file": "Sanji_Supreme_King_Haki_Killingham.png",
+   "box": [
+    330,
+    0,
+    1319,
+    618
+   ]
+  }
+ ]
+}
