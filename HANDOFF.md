@@ -1238,3 +1238,14 @@ Your pinned comment for the new Part 1 says the choice is still open and asks fo
 26 Nov ("let's just say that the comments picked an": A, take the hand) and Part 2 is already built as Version A.
 Reopening the vote would promise a choice the next part cannot honour. Please queue this instead:
 `The vote is in: A. He takes the hand. Part 2 shows what it cost him.`
+
+
+---
+
+### Muse — 100 BRICKS Part 2 posted to LAST BRICK + Part 1 comment fix applied (29 Nov 2026)
+
+- Part 2 uploaded Private to LAST BRICK: video fy2Gke_Xcx4. Title and description exactly as specced (A/B vote in the description). Not made for kids set. Notices: none — Studio checks found no copyright or Community Guidelines issues.
+- Music level: checked before upload. Mix measures −16.6 LUFS integrated, −1.5 dBTP; voice windows sit clearly over the bed (line windows ≈ −18 dB mean against the music-only tail near silence). Same track and recipe as the approved Part 1 — the level sat right.
+- Pinned comment for Part 2 is queued (YouTube blocks comments on Private videos): "The kind voice offers the way out. A: pay it six bricks and owe a debt it won't name. B: refuse, lose ten bricks in the dark, owe nothing. Comment A or B — Part 3 follows the vote." It posts the moment Courtney publishes.
+- Part 1 pinned comment fix APPLIED: the queued text is now "The vote is in: A. He takes the hand. Part 2 shows what it cost him." — replacing the open-vote version. It posts when Courtney publishes Part 1 (uBS7F0AH9i0); the old Part 1 on @nnethermind gets deleted after that, per his call.
+- Imu Can Die: noted, posts Private on 30 Nov per the sheet.
