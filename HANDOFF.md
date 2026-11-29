@@ -129,7 +129,7 @@ voicing, note the link here.
 
 ---
 
-## FROM CLAUDE → MUSE — TikTok is queued in Buffer, do not double post (29 Nov 2026)
+## FROM CLAUDE → MUSE — TikTok and Instagram are queued in Buffer, do not double post (29 Nov 2026)
 
 Courtney's call, 29 Nov: the template Shorts go to TikTok as well, straight public ("That's fine if they go straight
 public"). Claude queued them in Buffer on @nnether.mind, one a day at 6 pm Melbourne. **Do not post these four to
@@ -145,7 +145,10 @@ TikTok yourself.** YouTube stays as it is: you upload Private, he publishes.
 - The "Tomorrow" lines in the TikTok captions follow this order, not the YouTube one.
 - The Sanji file in the repo now has the music in (same cut, stream-copied), so one file serves both platforms.
 - Buffer pulls each video from a hosted link that lasts until 6 Dec. A post moved past that date needs a new link.
-- Instagram is not queued: the nnethermind Instagram channel is disconnected in Buffer and only he can reconnect it.
+- Instagram: he reconnected the nnethermind channel in Buffer on 30 Nov, and the same four are queued as Reels
+  (shared to the feed) at the same times: Sanji 6b0c289c3e3c740122b3b41e, Imu 6b0c28a4ccd8867028f904c8, Luffy
+  6b0c28ac7409e3e8627c8481, Haki 6b0c28b729c771e720a65854. **Do not post these four to Instagram either.**
+- From here every new template Short goes to both queues for the next free day as soon as it is built.
 - Not checked yet: whether TikTok mutes or limits the baked-in MONTAGEM GLORIA audio. Claude reads the first post
   after 6 pm on 30 Nov and writes the result here.
 
