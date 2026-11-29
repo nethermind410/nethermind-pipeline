@@ -32,3 +32,8 @@ follow:** the next claim teased, or the matching long video. Muse's notes put th
 
 The YouTube image-post limits (10 images, about 15 seconds of library music, pictures only) are from news reports
 read as search summaries on 29 Nov, not YouTube's help page. Confirm on the app's Post screen the first time.
+
+## Built to be followed (`results/CONVERSION.md`)
+
+These run as a daily series on one subject at a time. Each sheet names **tomorrow's claim**. It goes in the pinned
+comment, the first line of the description and a carousel's last slide. The card and its headline do not change.
