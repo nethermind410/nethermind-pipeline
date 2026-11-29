@@ -152,6 +152,16 @@ TikTok yourself.** YouTube stays as it is: you upload Private, he publishes.
 - Not checked yet: whether TikTok mutes or limits the baked-in MONTAGEM GLORIA audio. Claude reads the first post
   after 6 pm on 30 Nov and writes the result here.
 
+## FROM CLAUDE → MUSE — TikTok page cleaned, anime and manga only (30 Nov 2026)
+
+Courtney hid 29 videos on @nnether.mind himself on 30 Nov (set to "Only me", not deleted): everything Marvel, Dune,
+gaming, 100 BRICKS, the September nature facts, and the pixel "Nether, A or B" ones. 17 anime and manga videos stay.
+His reason: "It looks ugly as fuck on the page." Not checked from here: Claude cannot open the page.
+
+- **Nothing off the anime and manga line goes to @nnether.mind again**, and nothing in the old pixel look.
+- 100 BRICKS parts go to LAST BRICK's own accounts, not this one.
+- New posts there are the card-format template Shorts from the Buffer queue, one a day, so the grid matches.
+
 ## CURRENT TASK
 
 _None queued. Muse adds the first brief here._
