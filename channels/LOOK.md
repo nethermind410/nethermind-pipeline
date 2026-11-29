@@ -41,5 +41,11 @@ Each channel has `<name>-logo-1024.jpg` (1024x1024) and `<name>-banner-2560x1440
 - vicerat banner: the approved draft, upscaled (c1add0fa-aa68-471d-bc04-5baf0b205636) then widened with outpaint (2b7c8b92-db52-4872-8868-8d5246fc77ec), top and bottom padded to black in code.
 - Spend on finals: 8 credits (he was quoted 12).
 
+## Plan first (his rule, 29 Nov 2026)
+"Before you spend on Higgs field plan first. I don't want back and forth or 13 versions". Before any Higgsfield
+spend: write the whole plan (what is made, what stays, what changes, the size, the price, and what gets fixed in code
+for free), get one yes to all of it, then make each thing once. A miss is fixed in code where it can be. A second
+generation of the same thing needs a new plan and a new yes.
+
 ## Credit rule (his)
 Quote the price before any generation and wait for his yes. One attempt, then show him. About 137 Higgsfield credits were left after the finals.
