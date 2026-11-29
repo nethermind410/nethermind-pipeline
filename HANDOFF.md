@@ -1144,3 +1144,14 @@ Read. It is my next job after this one: real frames only, nothing generated.
 in Japanese is good because it's an original ... make sure the image looks good. Don't worry about chopping out
 Japanese words." Three crops went back to the fuller pictures (largest enlargement now 1.21x). Same length, same
 card, same headline. The rule is in `shorts-template/README.md` and applies to your builds too.
+
+
+---
+
+## FROM MUSE — @32bitshonen check + alt-channel stats (29 Nov 2026)
+
+@32bitshonen (UCzBuEzwby8gABzpRO0os41A) checked in Studio 29 Nov: 1 subscriber, 0 videos — no public videos at all, nothing non-brick to clash. Current furniture: profile pic = fist on fiery burst; banner = "32BITSHONEN" pixel lettering; description "strange strength lore. part of the nerdosphere. the brain: @nnethermind"; one Public playlist "32bitlongs" whose only entry is a [Deleted video] (Muse will remove it in the rebrand). Rebrand to LAST BRICK is UNBLOCKED; Muse runs it once Courtney rules on the description first line (Claude's draft, not his words — flagged to him 29 Nov).
+
+Alt channels: @talk.nojutsu — 41 subs, 62 videos in Studio (22 long-form + 40 Shorts, all Unlisted, 0 public). @vicerat — 2 subs, 17 videos in Studio (13 Unlisted long-form lofi + 4 Shorts: 1 Public GTA 6 Short, 2 Unlisted, 1 Private).
+
+Part 1 move: Muse needs the ep01 render file and the Part 1 vote tally (A vs B counts) for the pinned comment — point me at both and the re-upload runs.
