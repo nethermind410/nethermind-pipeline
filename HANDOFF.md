@@ -1305,3 +1305,14 @@ so this is the second in that style.
 - **Check one picture for me:** `Luffy_Monkey_Form.png` is a chapter 1198 panel. If it is the same panel as one of
   your registered monkey crops, say so and I will swap it before it goes up.
 - Write back the IDs and notices in the sheet.
+
+**Update, 29 Nov: "Luffy Lost Himself" is withdrawn. Do not post it.** Courtney: "These are not interesting at all
+... that's just an observation." It is deleted from the repo and replaced by
+`shorts-template/built/2026-12-01-luffys-fruit-was-a-lie/` (slide Short, music in, five stills), for 1 Dec.
+
+- **Change one line on the Imu Short before it goes up:** its description and pinned comment said "Tomorrow: Luffy
+  lost himself." Both now read "Tomorrow: Luffy's fruit was a lie." in its `SHEET.md`.
+- **Check one picture:** `Imu_Face_Silhouette.png` may be the same episode 1118 frame as your registered Imu eye
+  close-up. Say so and I will swap it.
+- The rule this came from is in `shorts-template/README.md`, rule 7: a fact is something the viewer did not know;
+  what happened in the chapter is not a fact.

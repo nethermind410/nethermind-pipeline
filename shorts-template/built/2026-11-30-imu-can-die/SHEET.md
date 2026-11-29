@@ -13,7 +13,7 @@
 **Description**
 
 ```
-Tomorrow: Luffy lost himself.
+Tomorrow: Luffy's fruit was a lie.
 
 In chapter 1198 Imu cuts down Loki, then admits he has hit his limit: if he does not get back to Mary Geoise soon,
 his life is in danger. Spoilers for One Piece chapter 1198.
@@ -21,7 +21,7 @@ his life is in danger. Spoilers for One Piece chapter 1198.
 Music: MONTAGEM GLORIA (Slowed) — Rushex, Avenxir & Montagem
 ```
 
-**Pinned comment:** `So who lands the hit that ends Imu: Luffy, Loki or Dragon? Tomorrow: Luffy lost himself.`
+**Pinned comment:** `So who lands the hit that ends Imu: Luffy, Loki or Dragon? Tomorrow: Luffy's fruit was a lie.`
 
 **Related video:** the Sanji Short (6ZsraMlyQiY) until the Haki flagship is up.
 

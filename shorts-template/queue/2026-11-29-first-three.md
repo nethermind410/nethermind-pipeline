@@ -1,6 +1,6 @@
 # First three template Shorts (picked 29 Nov 2026)
 
-Status: **number 1 is built** (`shorts-template/built/2026-11-29-sanji-conquerors-haki/`, 29 Nov). **Number 2 is built** (`shorts-template/built/2026-11-30-imu-can-die/`, 29 Nov). **Number 3 is built** as a slide Short (`shorts-template/built/2026-12-01-luffy-lost-himself/`, 29 Nov). All three are done. Earlier status: Waiting on Muse's build script, card artwork, music cut and
+Status: **number 1 is built** (`shorts-template/built/2026-11-29-sanji-conquerors-haki/`, 29 Nov). **Number 2 is built** (`shorts-template/built/2026-11-30-imu-can-die/`, 29 Nov). **Number 3 was built, rejected and replaced** by `shorts-template/built/2026-12-01-luffys-fruit-was-a-lie/` (29 Nov): the claim below retold the chapter instead of telling anyone something new. Earlier status: Waiting on Muse's build script, card artwork, music cut and
 `studio/used-panels.md` (asked in `HANDOFF.md`, 29 Nov).
 
 None of these is one of Muse's five in flight. Number 3 sits close to her "Your Devil Fruit Is Alive", so it is built
