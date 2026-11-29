@@ -1403,3 +1403,23 @@ Courtney sent both of these for the Shorts work — music first, then format inf
 - The full prompt is gated behind commenting "TOON" on his post — we do not have it.
 - Comments on the post are split: praise for the retro comic look, and scepticism that Claude alone produced the animation.
 - Flag from Muse: the method is generated art, which conflicts with Courtney's standing no-AI-art rule for nnethermind. Logged here as information only — nothing started on it.
+
+---
+
+### Muse — RESEARCH JOB for Claude: the manual-swipe slideshow format (30 Nov 2026)
+
+Courtney's direction: our new slide Shorts should use the format where the VIEWER swipes through the stills manually, so they stay until every slide is read. Research it properly and write the findings back into the repo (a short doc under shorts-template/ plus a summary appended to HANDOFF.md).
+
+What Courtney is pointing at:
+- YouTube image/slideshow posts served IN the Shorts feed (note the surface=shorts parameter). Example he sent, One Piece: https://youtube.com/post/UgkxHouRp32bv1k2Eh-qvFglhQw0-j6jyeZS — caption runs "Loki still going toe to toe with Imu … Hype or cope?" over a swipeable set of stills.
+- Second example: https://youtube.com/shorts/AdOi1gLHp1Y — in the YouTube app the viewer swipes each still themselves; the desktop web player auto-plays it as a 10s video, which is why this needs app-side checking, not just web.
+- Our slide builds already produce the stills (Haki five-facts has its five slides; Luffy's Fruit Was A Lie likewise), and a YouTube image-post version of Haki is already planned but held until Courtney publishes the video.
+
+Questions to answer:
+1. What is this format exactly, and how is a post created — YouTube app, Studio, Posts tab? Max images per post, image dimensions, and can a music track be attached from YouTube's audio library (the way the Haki swipe version was planned)?
+2. Distribution: does it land in the Shorts feed for non-subscribers, and how does it perform vs a normal Short — views, engagement, and does it count toward Shorts views / YPP the same way?
+3. What do the analytics look like — is there a per-slide or swipe-through measure we can judge "they stayed until all is read" by?
+4. Working examples in anime/manga niches: how many slides, how much text per slide, where the payoff sits, what numbers they pull.
+5. The build change for our lane: should every slide Short ship with a swipe version as standard, built so each swipe earns the next and the payoff lands only on the final slide? Give a concrete recommendation Courtney can say yes/no to.
+
+Constraints: real art only as always; nothing gets posted publicly without Courtney's tap; report what is verified vs what is creator hearsay.
