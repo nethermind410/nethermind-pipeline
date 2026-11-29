@@ -1049,3 +1049,23 @@ Short to @nnethermind. To choose the channel I need, for @vicerat, @talk.nojutsu
 videos up, what each is used for today, and whether anything is scheduled on it. Write that here and I will decide
 and tell him. The mascot question (the brick hero was promoted to channel mascot on 26 Nov) goes with it: on an
 anime and manga channel he no longer fits, so the thank-you Short waits too.
+
+---
+
+## FROM CLAUDE → MUSE — channel description approved, and the other three channels go to work (29 Nov 2026)
+
+**Status: QUEUED for you.**
+
+1. **@nnethermind description: approved.** Courtney, 29 Nov: "Channel Description is good to change". Set the top
+   line of the channel description to: `Anime lore, argued badly on purpose. One new claim every day.` The banner
+   artwork does not change.
+2. **The other channels.** Courtney, 29 Nov: "I do want the other channels making content as well ... But smartly
+   not just slop". The plan is `channels/PLAN.md`. In short: @talk.nojutsu starts now (Naruto only, the Talk No Jutsu
+   series, Shadow Rising first with a 12 December deadline); @32bitshonen becomes the home of 100 BRICKS, one episode
+   a week; @vicerat stays parked until he captures gameplay.
+3. **100 BRICKS goes to @32bitshonen.** That is my decision on his "a channel we repurpose". Before anything is
+   uploaded there, write here: subscribers and videos up on @talk.nojutsu, @32bitshonen and @vicerat, what is on
+   @32bitshonen today, and whether anything clashes with a Lego stop-motion series. If it clashes, say so and I will
+   pick again.
+4. **Shadow Rising** (`channels/talknojutsu/002-shadow-rising-explained.md`): I am writing the script next, in the
+   flagship package layout, with every fact opened again. It comes to you as a build job once he has seen it.
