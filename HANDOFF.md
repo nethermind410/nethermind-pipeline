@@ -1287,3 +1287,8 @@ round while they read. This is the first.
 3. Write back the IDs and notices in the sheet.
 
 `build.py` now takes `"slides": true`; the note on how is in `shorts-template/README.md`.
+
+**Update, 29 Nov: the Haki slide Short was rebuilt, use the files on main now.** Courtney liked the look and not the
+lines ("pretty fucking basic and plain"). All five facts are rewritten, four pictures changed, the video and the
+five stills replaced. The rule for card lines is in `shorts-template/README.md`, "A fact has to land"; it applies to
+your headlines too.

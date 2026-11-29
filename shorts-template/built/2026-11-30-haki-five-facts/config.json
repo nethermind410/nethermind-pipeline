@@ -3,38 +3,12 @@
  "slides": true,
  "headline": "HAKI BEATS DEVIL FRUITS",
  "music": "../../parts/montagem-gloria-slowed-cut.m4a",
- "background": {
-  "file": "Gol_D._Roger_Manga_Color_Scheme.png",
-  "box": [
-   0,
-   222,
-   592,
-   1274
-  ]
- },
+ "background": {"file": "Gol_D._Roger_Manga_Color_Scheme.png", "box": [0, 222, 592, 1274]},
  "panels": [
-  {
-   "file": "Rogers_Haki.png",
-   "grade": false,
-   "fact": "The Pirate King never ate a Devil Fruit."
-  },
-  {
-   "file": "Rayleigh_Stopping_Kizaru.png",
-   "grade": false,
-   "fact": "Haki lets you hit a man made of light."
-  },
-  {
-   "file": "Luffy_Breaks_Caesars_Face_in_the_Anime.png",
-   "grade": false,
-   "fact": "Luffy punched a man made of gas. It left a fist print."
-  },
-  {
-   "file": "Luffy_Punches_Kaidou.png",
-   "fact": "Luffy hit Kaido without touching him. Haki, not rubber."
-  },
-  {
-   "file": "Haki_Forcing_Detransformation.png",
-   "fact": "A dead man's Haki knocked the Five Elders out of their monster forms."
-  }
+  {"file": "Rogers_Haki.png", "grade": false, "fact": "The Pirate King had ZERO Devil Fruits. Zero."},
+  {"file": "Law_Attacks_Kaidou.png", "fact": "Law cut a mountain in half. He couldn't move Kaido one inch."},
+  {"file": "Shanks_Defeats_Kid.png", "fact": "Kid: 3 billion bounty. Shanks: one swing. No fruit."},
+  {"file": "Galaxy_Impact.png", "box": [0, 880, 1769, 1985], "fact": "Garp has no Devil Fruit. He fell out of the sky and flattened a town."},
+  {"file": "Joy_Boy_Haki.png", "grade": false, "fact": "Joy Boy's been dead 800 years. His Haki still sent the Five Elders home."}
  ]
 }

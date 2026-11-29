@@ -18,11 +18,15 @@ picture. A viewer who wants all five watches it round again.
 
 | # | Fact on the slide | Checked against | Picture (`sources/`) | From |
 |---|---|---|---|---|
-| 1 | The Pirate King never ate a Devil Fruit. | One Piece Wiki, Chapter 1047 | `Rogers_Haki.png` | anime ep. 965 |
-| 2 | Haki lets you hit a man made of light. | Chapter 597: Armament Haki lets you touch a Logia | `Rayleigh_Stopping_Kizaru.png` | anime ep. 404 |
-| 3 | Luffy punched a man made of gas. It left a fist print. | Chapter 690 | `Luffy_Breaks_Caesars_Face_in_the_Anime.png` | anime ep. 615 |
-| 4 | Luffy hit Kaido without touching him. Haki, not rubber. | Chapter 1010 | `Luffy_Punches_Kaidou.png` | ch. 1010, duotone |
-| 5 | A dead man's Haki knocked the Five Elders out of their monster forms. | Chapter 1122 | `Haki_Forcing_Detransformation.png` | ch. 1122, duotone |
+| 1 | The Pirate King had ZERO Devil Fruits. Zero. | One Piece Wiki, Chapter 1047 | `Rogers_Haki.png` | anime ep. 965 |
+| 2 | Law cut a mountain in half. He couldn't move Kaido one inch. | Chapter 690 (the mountain); Chapter 1009 (their Haki is too strong for his fruit to move them) | `Law_Attacks_Kaidou.png` | ch. 1010, duotone |
+| 3 | Kid: 3 billion bounty. Shanks: one swing. No fruit. | Chapter 1079; Shanks page (the only Emperor without a fruit) | `Shanks_Defeats_Kid.png` | ch. 1079, duotone |
+| 4 | Garp has no Devil Fruit. He fell out of the sky and flattened a town. | Chapter 1080; Garp page (never shown a fruit) | `Galaxy_Impact.png`, crop 0,880 to 1769,1985 | ch. 1080, duotone |
+| 5 | Joy Boy's been dead 800 years. His Haki still sent the Five Elders home. | Chapter 1122 | `Joy_Boy_Haki.png` | anime ep. 1153 |
+
+**Rewritten 29 Nov.** He liked the look but not the lines: "the facts that we're writing are pretty fucking basic
+and plain ... They need to sound cool and people need to be like, whoa". The first build's five were true and flat
+("Haki lets you hit a man made of light."). These are the same checked ground, picked and said for the reaction.
 
 Background: `Gol_D._Roger_Manga_Color_Scheme.png`, colour cover art of Roger, crop 0,222 to 592,1274 (1.82x, the
 background exception). All five facts were checked for the Haki flagship on 28 Nov
@@ -62,7 +66,7 @@ stills or you cannot post there, write back which and why.
 | ffprobe | 1080x1920, 420 frames, 14.000 s; AAC 14.000 s, stream-copied |
 | Frame strip, 6 timestamps, viewed | PASS: the fact and the counter change with each picture, glitch seen at 2.85 s |
 | Stills viewed | PASS: five, each with its own fact and counter |
-| Enlargement | PASS: largest panel 1.22x |
+| Enlargement | PASS: every panel is shrunk or at size (largest 0.97x) |
 | Crops registered | PASS |
 
 ## After posting (Muse fills in)

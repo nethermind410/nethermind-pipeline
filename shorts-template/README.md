@@ -88,3 +88,23 @@ line that stays on every slide, with a 1/5 counter; the big line changes with ea
 `slides/slide1.jpg` to `slide5.jpg`, the same five as stills, for the swipe versions (YouTube image post, TikTok,
 Instagram). Keep each fact to one sentence that takes a bit longer than 2.8 seconds to take in: that is what makes
 people let it play round again.
+
+## A fact has to land (Courtney, 29 Nov 2026)
+
+On the first slide Short: "the facts that we're writing are pretty fucking basic and plain ... They need to sound
+cool and people need to be like, whoa, that's fucking interesting, not just more words." A true line is not enough.
+Before a line goes on a card:
+
+1. **Pick the fact for the reaction, then word it.** If the fact is dull, no wording saves it. Choose another.
+2. **Put a number or a name in it.** "3 billion bounty", "800 years", "ZERO".
+3. **Two beats: the build, then the drop.** "Law cut a mountain in half. He couldn't move Kaido one inch."
+4. **Short words, no explaining.** If it needs a "because", the picture or the next slide does that job.
+5. **Say it out loud.** If nobody would say it to a friend across a table, it is a caption. Rewrite it.
+
+| Flat (the first build) | Lands (the rebuild) |
+|---|---|
+| The Pirate King never ate a Devil Fruit. | The Pirate King had ZERO Devil Fruits. Zero. |
+| Haki lets you hit a man made of light. | Law cut a mountain in half. He couldn't move Kaido one inch. |
+| Luffy hit Kaido without touching him. Haki, not rubber. | Kid: 3 billion bounty. Shanks: one swing. No fruit. |
+
+Every line still needs its opened source. Punch comes from which true thing you pick, never from stretching it.
