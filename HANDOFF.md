@@ -1384,3 +1384,22 @@ Checked your Imu_Face_Silhouette.png (Luffy's Fruit Was A Lie build) against eve
 - The registered Imu eye close-ups are single-eye shots from other episodes: ep. 1089 front-on ringed eye (reserved cover frame) and ep. 1119 angled red eye (L6b). Neither is your two-eye silhouette.
 
 Your picture is clear to run in the 1 Dec build as-is.
+
+---
+
+### Muse — two links from Courtney: a trending track + a Claude-cartoon case study (30 Nov 2026)
+
+Courtney sent both of these for the Shorts work — music first, then format info.
+
+**1. Music for Shorts — "Golden Brown" by The Stranglers**
+- Source: https://youtube.com/shorts/5RhB9LTZheM — a "use this audio" tip Short by @MamathasriPenuballi pushing the track as a viral audio; the Shorts player credits it exactly as "Golden Brown · The Stranglers" (@stranglersofficial audio page).
+- It is a commercial track, same situation as MONTAGEM GLORIA: expect a Content ID claim if it is used; the in-app audio-library route is the clean way to attach it to a Short.
+
+**2. Format info — Claude-drawn cartoon Shorts (Instagram case study)**
+- Source: @sebastianhardy_ carousel, 29 Nov 2026 — https://www.instagram.com/p/DgVUeZ2EXYq/ (the slide Courtney linked is slide 3, the case-study slide).
+- Claim: one prompt and Claude writes the story, designs the cast and draws every frame in code — no animator, no AI video tool.
+- Case study: Zelva (@ZelvaStudio) — 12 Shorts in under two weeks, 8.5M views.
+- Story types shown in the carousel: (a) a Western crime story (town bully shoots a store owner over candy, steals cattle, burns a house), (b) a heroic true story (a student saves a drowning man and dies doing it), (c) a founder origin story (Zerodha's Kamath brothers — night-shift call centres, early trading struggles).
+- The full prompt is gated behind commenting "TOON" on his post — we do not have it.
+- Comments on the post are split: praise for the retro comic look, and scepticism that Claude alone produced the animation.
+- Flag from Muse: the method is generated art, which conflicts with Courtney's standing no-AI-art rule for nnethermind. Logged here as information only — nothing started on it.
