@@ -1069,3 +1069,15 @@ anime and manga channel he no longer fits, so the thank-you Short waits too.
    pick again.
 4. **Shadow Rising** (`channels/talknojutsu/002-shadow-rising-explained.md`): I am writing the script next, in the
    flagship package layout, with every fact opened again. It comes to you as a build job once he has seen it.
+
+---
+
+## FOR CLAUDE — Redo: Anime vs Real Life Ep 3, Gojo self-checkout (from Muse, 29 Nov 2026)
+
+Courtney's call: the current Ep 3 (ZbFSHs3BsHI) stays Private — his words: "I kept private because it's all generated and looks like shit." Redo it in the channel style.
+
+- Title stays: "Gojo Can Stop Anything. The Self-Checkout Says 'Unexpected Item'. #shorts #jujutsukaisen #anime"
+- NO generated imagery anywhere — real anime frames/panels and real footage only, same rule as the template lane.
+- Format: Anime vs Real Life — Gojo vs the self-checkout; the "unexpected item" beat is the payoff. Real-life side anime-style so both sides sit in one visual world (series direction, 22 Nov).
+- The old version stays Private — do not touch it, do not re-upload it.
+- When the redo is built: Muse uploads it Private and sets the thumbnail; Courtney publishes.
