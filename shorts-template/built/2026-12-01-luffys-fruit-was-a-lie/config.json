@@ -1,0 +1,48 @@
+{
+ "slug": "luffys-fruit-was-a-lie",
+ "slides": true,
+ "headline": "LUFFY'S FRUIT WAS A LIE",
+ "music": "../../parts/montagem-gloria-slowed-cut.m4a",
+ "background": {
+  "file": "Luffy_Gear_5_Elbaph_Outfit.png",
+  "box": [
+   45,
+   0,
+   652,
+   1080
+  ]
+ },
+ "panels": [
+  {
+   "file": "Luffy_Eating_Devil_Fruit.png",
+   "grade": false,
+   "fact": "Luffy's fruit was never the Gum-Gum Fruit. The Government renamed it to hide what it is."
+  },
+  {
+   "file": "Current_Five_elders.png",
+   "grade": false,
+   "fact": "They hunted that fruit for 800 years. They only caught it 13 years ago."
+  },
+  {
+   "file": "Red_Hair_Pirates_Attack_Cipher_Pol_Ship.png",
+   "grade": false,
+   "fact": "Then Shanks stole it off their ship. The guard got fired and thrown in prison."
+  },
+  {
+   "file": "Joy_Boy_Anime_Infobox.png",
+   "grade": false,
+   "box": [
+    0,
+    0,
+    846,
+    529
+   ],
+   "fact": "The last man to eat it was Joy Boy. The first pirate in history."
+  },
+  {
+   "file": "Imu_Face_Silhouette.png",
+   "grade": false,
+   "fact": "Imu secretly rules the world. This is the one fruit Imu is scared of."
+  }
+ ]
+}

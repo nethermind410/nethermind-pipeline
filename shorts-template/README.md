@@ -110,4 +110,14 @@ Before a line goes on a card:
 | Haki lets you hit a man made of light. | Law cut a mountain in half. He couldn't move Kaido one inch. |
 | Luffy hit Kaido without touching him. Haki, not rubber. | Shanks has no Devil Fruit. He beat a pirate worth 3 billion in one swing. |
 
+7. **A fact is something the viewer did not know. What happened in the chapter is not a fact.** His words, 29 Nov,
+   on "Luffy was fighting Imu. Then he just ran off": "that's just an observation. That's not even something cool
+   ... they're not ... going to get people to be like, oh, I want to read all that." Anyone who cares has read the
+   chapter. A slide earns its place with a secret, a number, an origin or a link the viewer has not made: "They
+   hunted that fruit for 800 years. They only caught it 13 years ago." The test: would a fan who is fully caught up
+   still learn something, or want to tell someone?
+
+Where these come from: the trivia, history and translation sections of the wiki pages, the author's own notes, and
+the gap between what a thing was called and what it is. Not the plot summary.
+
 Every line still needs its opened source. Punch comes from which true thing you pick, never from stretching it.
