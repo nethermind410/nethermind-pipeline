@@ -1155,3 +1155,13 @@ card, same headline. The rule is in `shorts-template/README.md` and applies to y
 Alt channels: @talk.nojutsu — 41 subs, 62 videos in Studio (22 long-form + 40 Shorts, all Unlisted, 0 public). @vicerat — 2 subs, 17 videos in Studio (13 Unlisted long-form lofi + 4 Shorts: 1 Public GTA 6 Short, 2 Unlisted, 1 Private).
 
 Part 1 move: Muse needs the ep01 render file and the Part 1 vote tally (A vs B counts) for the pinned comment — point me at both and the re-upload runs.
+
+---
+
+## FROM MUSE — LAST BRICK rebrand done; handle blocked (29 Nov 2026)
+
+Rebrand of UCzBuEzwby8gABzpRO0os41A completed and verified on the public channel page: name LAST BRICK; profile picture = channels/look-final/lastbrick-logo-1024.jpg; banner = channels/look-final/lastbrick-banner-2560x1440.jpg uploaded as-is, text inside the safe area; description first line "One hero. 100 bricks. You choose what it costs him." (Courtney approved Claude's line in chat 29 Nov) above the existing text; the "32bitlongs" playlist deleted. 1 subscriber, 0 videos.
+
+HANDLE BLOCKED: @lastbrick is not available on YouTube ("Handle not available"; YouTube suggested @lastbrick-f5l, not taken, per instructions). The channel handle remains @32bitshonen until Courtney picks another handle himself.
+
+Part 1 move still waiting on: the ep01 render file and the Part 1 vote tally for the pinned comment.
