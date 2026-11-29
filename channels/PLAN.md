@@ -89,6 +89,18 @@ it really does need to be compatible for all formats and screens." The upscale p
 54888e7d-c804-4cd4-8d4d-d62e65ec7b20) and was not charged; the balance before and after was checked. Step 2 waits
 on his yes to the phone view.
 
+**His yes to the phone view, 29 Nov:** "Looks good".
+
+**Step 2 done, 2 credits.** Job fd28b035-2ef5-45f5-b72e-0c175191e346 (high, 2k, 16:9), from a canvas with the approved
+picture placed dead centre. The model redrew the middle a little smaller than it was given, so the plan's last step
+mattered: in code the surround was resized to 2560x1440, its left half mirrored onto the right, and the approved
+picture pasted back over the middle with a soft edge. The phone strip is the approved picture; only its outer 22
+pixels each side are blended into the surround. Result: `look-drafts/lastbrick-banner-2560x1440.jpg`, and
+`look-drafts/lastbrick-banner-screens-check.jpg` with the phone, tablet, desktop and TV frames drawn on it.
+Waiting on his yes to the finished banner. Logo final: `look-final/lastbrick-logo-1024.jpg`.
+
+**Spend on the LAST BRICK look: 5.5 credits** (two drafts at 0.75, the strip at 2, the surround at 2).
+
 If step 2 comes back wrong the strip still stands, and the surround falls back to a fade to black in code, as on the
 vicerat banner.
 
