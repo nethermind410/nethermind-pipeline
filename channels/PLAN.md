@@ -57,6 +57,14 @@ it moves up beside or under the lettering inside that band.
 If the generation misses (a letter wrong, the brick still low), it is fixed in code by moving or pasting from the
 draft. No second generation without a new plan.
 
+**Banner plan revised the same day, after marking the safe strip on the draft** (`lastbrick-banner-safe-area.png`).
+The lettering already fills the strip phones show, so the brick cannot fit under it without shrinking the name. New
+plan, still 2 credits: do not redraw anything. **Upscale the draft as it is** (Higgsfield upscale to 4k, quoted at 2
+credits with a cost check, no job run), then resize to 2560x1440 and mirror one half outside the lettering in code.
+The brick stays on the floor as a detail for TVs and wide screens. On a phone the brick is still there, because the
+profile picture beside the banner is the brick. An upscale cannot change a letter or move anything, so there is no
+version to argue about.
+
 - **Lane:** series that are built by hand in a retro look: pixel and brick.
 - **Series:** 100 BRICKS moves here (his call, 29 Nov: "moves 100 bricks to a channel we repurpose"). Part 1 is
   re-uploaded here and Part 2 follows.
