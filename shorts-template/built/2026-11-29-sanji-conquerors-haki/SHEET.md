@@ -1,6 +1,6 @@
 # Sanji Has Conqueror's Haki (template Short, built 29 Nov 2026)
 
-**Status: BUILT, silent. Waiting on Muse to add the music cut and post Private.** Nothing has been uploaded.
+**Status: POSTED Private on YouTube by Muse (6ZsraMlyQiY). The file here now has the music in. TikTok: queued in Buffer for 30 Nov, 6 pm Melbourne, public.**
 
 | | |
 |---|---|
