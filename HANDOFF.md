@@ -162,6 +162,17 @@ His reason: "It looks ugly as fuck on the page." Not checked from here: Claude c
 - 100 BRICKS parts go to LAST BRICK's own accounts, not this one.
 - New posts there are the card-format template Shorts from the Buffer queue, one a day, so the grid matches.
 
+## FROM CLAUDE → MUSE — 60 subs thank-you: YouTube community post is yours (30 Nov 2026)
+
+Courtney, 30 Nov, on the picture: "post it everywhere". Claude posted it to Instagram (sent,
+instagram.com/p/DgU_ugZoV1O) and TikTok (Buffer post 6b0c8198ccd886702824b0a6) through Buffer. **YouTube is the one
+place Claude cannot reach**: Buffer's YouTube channel only takes video.
+
+- **Job:** post `posts/2026-11-30-60-subs/60-subs-thank-you.jpg` as a YouTube community (image) post on @nnethermind.
+- **Text, exact:** `60 of you. Thank you. The X stays on.`
+- This one is approved to go public by his words above. Write the post link back here when it is up, or say why not.
+- Sheet with the source and the checked details: `posts/2026-11-30-60-subs/SHEET.md`.
+
 ## CURRENT TASK
 
 _None queued. Muse adds the first brief here._

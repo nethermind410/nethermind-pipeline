@@ -1,6 +1,6 @@
 # 60 subs thank-you post (made 30 Nov 2026)
 
-**Status: MADE, second look, waiting on Courtney's yes.** Nothing posted. The first look (party frame, big joke
+**Status: APPROVED ("post it everywhere", 30 Nov). Instagram: sent, instagram.com/p/DgU_ugZoV1O. TikTok: sent to Buffer 30 Nov (post 6b0c8198ccd886702824b0a6). YouTube community post: with Muse, see HANDOFF.md.** The first look (party frame, big joke
 card) he called "a bit naff"; this one is one picture and three lines.
 
 | | |
