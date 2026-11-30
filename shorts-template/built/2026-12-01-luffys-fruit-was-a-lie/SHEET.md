@@ -36,7 +36,7 @@ close-up from episode 1118 (t=35s). If it is the same frame, tell me and I will 
 
 ```
 Five things about Luffy's Devil Fruit the World Government did not want you to know.
-Tomorrow: what Imu is hunting on Elbaph.
+Tomorrow: why Loki's dragon is fighting beside Luffy.
 
 Spoilers for One Piece chapter 1044 onward.
 

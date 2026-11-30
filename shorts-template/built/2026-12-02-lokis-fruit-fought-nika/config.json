@@ -1,0 +1,13 @@
+{
+ "slug": "lokis-fruit-fought-nika",
+ "headline": "Loki's fruit fought Nika?! Its last owner went to war with the Sun God. Now it fights beside Luffy!",
+ "background": {"file": "Loki_Confronts_Imu.png", "box": [285, 0, 1115, 1477]},
+ "panels": [
+  {"file": "Thorheim.png"},
+  {"file": "Nika_Elbaph_History.png"},
+  {"file": "Omen_Lightning_Clash.png"},
+  {"file": "Ragna_Quint_Arrows.png"},
+  {"file": "Gomu_Gomu_no_Dawn_Thor_Bullet.png"}
+ ],
+ "music": "../../parts/montagem-gloria-slowed-cut.m4a"
+}
