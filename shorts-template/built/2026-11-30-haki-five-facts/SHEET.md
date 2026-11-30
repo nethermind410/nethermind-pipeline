@@ -44,7 +44,7 @@ Music: MONTAGEM GLORIA (Slowed) — Rushex, Avenxir & Montagem
 
 **Pinned comment:** `Which one ends the argument: 1, 2, 3, 4 or 5?`
 
-**Related video:** the Haki flagship, once it is up.
+**Related video (long-form, always):** `Why Did Luffy Stop Using 2nd Gear?` (2FrDd8VD48U) now. Switch to the Haki flagship the day it is public.
 
 ## The swipe versions (same five stills)
 

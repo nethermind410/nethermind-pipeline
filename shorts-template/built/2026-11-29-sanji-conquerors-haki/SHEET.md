@@ -23,7 +23,7 @@ Music: MONTAGEM GLORIA (Slowed) — Rushex, Avenxir & Montagem
 
 **Pinned comment:** `Zoro is the sword, Sanji is the shield. Who's stronger right now: Zoro or Sanji? Tomorrow: Imu can die.`
 
-**Related video:** none yet. When the Haki flagship is up, set it here.
+**Related video (long-form, always):** `Why Did Luffy Stop Using 2nd Gear?` (2FrDd8VD48U) now. Switch to the Haki flagship the day it is public.
 
 ## Checked facts
 
