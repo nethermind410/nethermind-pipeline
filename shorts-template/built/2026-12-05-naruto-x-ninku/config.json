@@ -1,0 +1,60 @@
+{
+ "slug": "naruto-x-ninku",
+ "slides": true,
+ "headline": "THE MANGA BEHIND NARUTO",
+ "music": "../../parts/montagem-gloria-slowed-cut.m4a",
+ "background": {
+  "file": "kv_naruto.png",
+  "box": [
+   200,
+   280,
+   1000,
+   1702
+  ]
+ },
+ "panels": [
+  {
+   "file": "message_img.png",
+   "grade": false,
+   "box": [
+    0,
+    440,
+    950,
+    1034
+   ],
+   "fact": "Naruto's creator says it out loud: \"Without Ninku, Naruto would not exist.\""
+  },
+  {
+   "file": "ninku_comic_padded.png",
+   "grade": false,
+   "fact": "Ninku is a 1993 Shonen Jump manga. The name is ninjutsu plus karate."
+  },
+  {
+   "file": "kv_ninku.png",
+   "grade": false,
+   "box": [
+    100,
+    300,
+    1108,
+    930
+   ],
+   "fact": "Ninku's hero Fusuke is 12 and fights with wind. Kishimoto calls him Naruto's secret mentor."
+  },
+  {
+   "file": "fusuke_and_hiroyuki.png",
+   "grade": false,
+   "fact": "Fusuke's pet penguin farts so hard it launches them both into the air."
+  },
+  {
+   "file": "kv_naruto.png",
+   "grade": false,
+   "box": [
+    100,
+    150,
+    1108,
+    780
+   ],
+   "fact": "A new Naruto anime is coming where kid Naruto meets Fusuke. Four episodes."
+  }
+ ]
+}
