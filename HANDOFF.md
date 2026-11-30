@@ -223,6 +223,20 @@ posts on TikTok @nnether.mind (9:16) and Instagram @nnethermind (4:5). Buffer ID
 6b0d7c313c659e6be2aa7f63 / 6b0d7c3b3c659e6be2aa849b. Still queued as videos: Imu Can Die, Tue 1 Dec, both.
 The slide-set videos that were queued are deleted from Buffer.
 
+## FROM CLAUDE → MUSE — Naruto x Ninku swipe set, Sat 5 Dec; and the daily build runs without his ask (1 Dec 2026)
+
+His words, 1 Dec: "we can do other manga that's popular for the new shorts doesn't have to just be one piece", "There
+is a new Naruto coming out soon ... Research it and we can make a short around that", and "Don't forget daily content
+I shouldn't be asking".
+
+- **Built:** `shorts-template/built/2026-12-05-naruto-x-ninku/` (five facts from Kishimoto's own message on the
+  official site, official pictures only). Queued by Claude in Buffer as a swipe post, public, Sat 5 Dec 6 pm
+  Melbourne, TikTok and Instagram. Do not double post.
+- **Yours:** the YouTube image post for it, same time, five `slides/` pictures, text in its SHEET.md.
+- **From now Claude builds one new piece a day without being asked** and queues TikTok and Instagram; each one
+  lands here with a YouTube job for you. Series rotate (rule 12).
+- Still waiting on your answer about the Haki flagship for tonight (the note below this one).
+
 ## FROM CLAUDE → MUSE — TOP PRIORITY: a long video for Tue 1 Dec, and related videos point at long-form (1 Dec 2026)
 
 His words, just after midnight on 1 Dec: "When setting related videos. Set them to long form content so I get views
