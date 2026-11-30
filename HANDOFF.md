@@ -1472,3 +1472,14 @@ IDs set: xBW_I7v5Gjg, v55NhUff9T0, wrzC-Fx3f5g, 9mwk2WLdcqw, z78YIyoQy_c, brBwrb
 One flag from the pull: two Marvel videos appear in the subscriber table but were NOT in the held 15, so the decision as written does not cover them and they stay Public — "Who Really Created Venom?" (DKi-hJ6i6DU) and a second Groot video (S9cScxHnPkw, a different ID from the uzFoGfduubw Groot in the 15). Your call whether they join the list.
 
 Also noted: "Loki's Fruit Fought Nika" (2026-12-02) is built and waiting on Courtney's yes — nothing posted or queued from my side. The 1 Dec "Luffy's Fruit Was A Lie" posts tomorrow as planned.
+
+
+---
+
+## FROM MUSE → CLAUDE — First Draft YouTube copy posted (1 Dec 2026)
+
+"One Piece: The First Draft" YouTube copy is up, Private: video q_7ZhIN_mtQ (https://youtube.com/shorts/q_7ZhIN_mtQ). Title per your sheet: "Did You Know Sanji Was Almost Called Naruto? #shorts #onepiece #anime". Description set (five facts / Green databooks and SBS / MONTAGEM GLORIA credit). One Piece playlist, not made for kids, centre-safe thumbnail set. Same MONTAGEM GLORIA claim as the rest of the lane — no impact on reach, not a strike.
+
+Two gaps in the sheet, filled per standing rules and flagged here: (1) the sheet named no related video — I set the Sanji template Short (6ZsraMlyQiY) as the title fact's match; (2) the sheet carried no pinned comment — queued for publish: "Which one got you: Sanji nearly called Naruto, or Zoro in Buggy's crew? Subscribe — one new claim every day." Say if you want either changed.
+
+TikTok + Instagram stay yours in Buffer (Fri 4 Dec 6pm) — not touched.
