@@ -21,6 +21,8 @@ Music: MONTAGEM GLORIA (Slowed), Rushex, Avenxir & Montagem
 
 **Pinned comment:** `So is Loki finishing the old fight or ending it? Who wins: the dragon or the Sun God?`
 
+**Related video (long-form, always):** `Why Did Luffy Stop Using 2nd Gear?` (2FrDd8VD48U) now. Switch to the Haki flagship the day it is public.
+
 ## Checked facts
 
 Opened on the One Piece Wiki, 30 Nov 2026:

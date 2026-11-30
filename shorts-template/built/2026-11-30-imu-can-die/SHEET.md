@@ -23,7 +23,7 @@ Music: MONTAGEM GLORIA (Slowed) — Rushex, Avenxir & Montagem
 
 **Pinned comment:** `So who lands the hit that ends Imu: Luffy, Loki or Dragon? Tomorrow: Luffy's fruit was a lie.`
 
-**Related video:** the Sanji Short (6ZsraMlyQiY) until the Haki flagship is up.
+**Related video (long-form, always):** `Why Did Luffy Stop Using 2nd Gear?` (2FrDd8VD48U) now. Switch to the Haki flagship the day it is public.
 
 ## Checked fact
 

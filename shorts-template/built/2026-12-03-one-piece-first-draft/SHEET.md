@@ -12,6 +12,8 @@ facts about how One Piece was made.
 | Carousel | `slides/slide1.jpg` to `slide5.jpg` |
 | Title | `Did You Know Sanji Was Almost Called Naruto? #shorts #onepiece #anime` |
 
+**Related video (long-form, always):** `Why Did Luffy Stop Using 2nd Gear?` (2FrDd8VD48U) now. Switch to the Haki flagship the day it is public.
+
 ## The five facts, each opened on the One Piece Wiki, 30 Nov 2026
 
 | # | On the slide | Where it is from |

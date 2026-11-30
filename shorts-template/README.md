@@ -128,6 +128,18 @@ Before a line goes on a card:
    carousel). The auto-changing mp4 of a slide set is not posted anywhere. Single-headline Shorts stay videos.
 10. **Everything finished goes to Muse.** His words, 30 Nov: "always send to muse that's the idea." Every built piece
    gets a HANDOFF note with its files, words and what is already queued, the same turn it is finished.
+11. **Related video is always a long video.** His words, 30 Nov: "When setting related videos. Set them to long form
+   content so I get views on those considering they are how I get real hours viewed for monetisation." Never
+   another Short. Pick the long video from the same series:
+
+   | Series | Long video to link | ID |
+   |---|---|---|
+   | One Piece | Why Did Luffy Stop Using 2nd Gear? (the Haki flagship once it is public) | 2FrDd8VD48U |
+   | Bleach | Bleach Just Ended After 22 Years | Ayd4GUWVuak |
+   | Jujutsu Kaisen | The Hercules Gene Is Real: Is It Toji-Level? | QGHQ0ZngRag |
+   | Anything else | the newest anime long video on the channel | |
+
+   The same link goes in the first line of the description and in the pinned comment where the Short has one.
 
 Where these come from: the trivia, history and translation sections of the wiki pages, the author's own notes, and
 the gap between what a thing was called and what it is. Not the plot summary.
