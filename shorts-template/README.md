@@ -141,6 +141,12 @@ Before a line goes on a card:
 
    The same link goes in the first line of the description and in the pinned comment where the Short has one.
 
+12. **Not just One Piece.** His words, 1 Dec: "we can do other manga that's popular for the new shorts doesn't have to
+   just be one piece". Rotate the popular Shonen series: Jujutsu Kaisen, Naruto, Bleach, Dragon Ball, Demon Slayer,
+   My Hero Academia, Attack on Titan, Chainsaw Man, Hunter x Hunter. No more than two One Piece posts in a row.
+   Each series needs a long video to link to (rule 11); where there is none, link the newest anime long video and
+   put that series on the flagship board.
+
 Where these come from: the trivia, history and translation sections of the wiki pages, the author's own notes, and
 the gap between what a thing was called and what it is. Not the plot summary.
 
