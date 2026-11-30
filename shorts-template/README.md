@@ -121,6 +121,13 @@ Before a line goes on a card:
    before it ("it", "then", "so"). His words, 30 Nov, on the thrown-out Loki's fruit set: "We aren't telling a shitty
    story" and "It needs to be interesting facts and information". The kind that works: how the series was made,
    what a thing was nearly called, a number nobody expects.
+9. **A slide set is a swipe post, never a video that flips by itself.** The viewer drags to the next slide; that is
+   the point, because it makes them interact. His words, 30 Nov: "I want the fucking clips where you have to scroll
+   to see the other slides ... I don't want it to just say 1 of 5 and then change. People have to slide." So a slide
+   set goes out as `slides/` (9:16, TikTok photo post and YouTube image post) and `slides-4x5/` (1080x1350, Instagram
+   carousel). The auto-changing mp4 of a slide set is not posted anywhere. Single-headline Shorts stay videos.
+10. **Everything finished goes to Muse.** His words, 30 Nov: "always send to muse that's the idea." Every built piece
+   gets a HANDOFF note with its files, words and what is already queued, the same turn it is finished.
 
 Where these come from: the trivia, history and translation sections of the wiki pages, the author's own notes, and
 the gap between what a thing was called and what it is. Not the plot summary.

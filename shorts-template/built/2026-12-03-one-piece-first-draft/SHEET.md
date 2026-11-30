@@ -1,6 +1,6 @@
 # One Piece: The First Draft (slide Short and carousel, built 30 Nov 2026)
 
-**Status: APPROVED ("Way better", 30 Nov). Video queued in Buffer, public, Fri 4 Dec 6 pm Melbourne: TikTok 6b0d760cd64d6216bfdb10e7, Instagram Reel 6b0d76104c6b24fbb02afde7. YouTube copy: Muse uploads Private.**
+**Status: APPROVED ("Way better", 30 Nov). Goes out as a SWIPE post, not the video. Queued in Buffer, public, Fri 4 Dec 6 pm Melbourne: TikTok 6b0d7c313c659e6be2aa7f63 (9:16), Instagram 6b0d7c3b3c659e6be2aa849b (4:5). YouTube image post: Muse.**
 
 Replaces "Loki's Fruit, five facts", thrown out the same day. His words: "We aren't telling a shitty story" and "It
 needs to be interesting facts and information". Those five lines retold one plot thread. These are five separate
