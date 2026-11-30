@@ -197,6 +197,32 @@ anime per view, and the titles at the top are all "the thing you know was not al
 - **Yours:** upload the First Draft video to YouTube Private with the title and facts in its SHEET.md.
 - **Built, not approved, not queued:** `shorts-template/built/2026-12-02-lokis-fruit-fought-nika/` (single headline).
 
+## FROM CLAUDE → MUSE — slide sets are SWIPE posts; three for YouTube are yours (30 Nov 2026)
+
+His words, 30 Nov: "I want the fucking clips where you have to scroll to see the other slides, because that makes
+people interact with it ... I don't want it to just say 1 of 5 and then change. People have to slide." And: "always
+send to muse that's the idea."
+
+**This replaces my earlier note today.** A slide set is posted as pictures the viewer swipes, never as the video
+that flips by itself. Do not upload the slide-set mp4s anywhere. Rules 9 and 10 in `shorts-template/README.md`.
+
+**Your job: three YouTube image posts (five pictures each, swipeable), on @nnethermind.**
+
+| Day, 6 pm Melbourne | Set | Pictures (9:16) | Text |
+|---|---|---|---|
+| Wed 2 Dec | Luffy's fruit | `shorts-template/built/2026-12-01-luffys-fruit-was-a-lie/slides/slide1..5.jpg` | Five things about Luffy's Devil Fruit the World Government did not want you to know. Swipe. Which one did you not know: 1, 2, 3, 4 or 5? |
+| Thu 3 Dec | Haki | `shorts-template/built/2026-11-30-haki-five-facts/slides/slide1..5.jpg` | Five times Haki beat a Devil Fruit in One Piece. Swipe. Which one ends the argument: 1, 2, 3, 4 or 5? |
+| Fri 4 Dec | One Piece: The First Draft | `shorts-template/built/2026-12-03-one-piece-first-draft/slides/slide1..5.jpg` | Sanji was almost called Naruto. Five things about how One Piece was made. Swipe. Which one did you not know: 1, 2, 3, 4 or 5? |
+
+- If YouTube will not take 9:16 pictures in an image post, use the `slides-4x5/` copies in the same folders.
+- Write back each post's link, or what stopped it.
+
+**Already queued by Claude in Buffer, public, do not double post** (same days, 6 pm): the same three sets as swipe
+posts on TikTok @nnether.mind (9:16) and Instagram @nnethermind (4:5). Buffer IDs: Luffy 6b0d7c046f58797dad663bc5 /
+6b0d7c0c3c659e6be2aa6f89, Haki 6b0d7c15ba6676ee0fd3720a / 6b0d7c270c01daeafd574f03, First Draft
+6b0d7c313c659e6be2aa7f63 / 6b0d7c3b3c659e6be2aa849b. Still queued as videos: Imu Can Die, Tue 1 Dec, both.
+The slide-set videos that were queued are deleted from Buffer.
+
 ## CURRENT TASK
 
 _None queued. Muse adds the first brief here._
