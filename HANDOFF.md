@@ -184,6 +184,19 @@ anime per view, and the titles at the top are all "the thing you know was not al
 - Write back the count set and any that would not change.
 - The same notes go into the shared Google Doc Handoff.md, which is now the main handoff file (L-001).
 
+## FROM CLAUDE → MUSE — slide Shorts: new rule, and what is queued (30 Nov 2026)
+
+- **New rule, his words 30 Nov:** "We aren't telling a shitty story" and "It needs to be interesting facts and
+  information". Slides are five separate facts, each good on its own, never one storyline. It is rule 8 in
+  `shorts-template/README.md`. He threw out a Loki's fruit set for breaking it and said "Way better" to the next one.
+- **Built and approved:** `shorts-template/built/2026-12-03-one-piece-first-draft/` (Sanji was nearly called Naruto,
+  Zoro in Buggy's crew, the first Chopper sketch, Pandaman, Oda's three hours of sleep).
+- **Queued in Buffer by Claude, public, do not double post:** First Draft video Fri 4 Dec 6 pm on TikTok and
+  Instagram. Swipe-through picture posts: Luffy's fruit on TikTok and Instagram Thu 3 Dec 8 pm, Haki on Instagram
+  Fri 4 Dec 8 pm.
+- **Yours:** upload the First Draft video to YouTube Private with the title and facts in its SHEET.md.
+- **Built, not approved, not queued:** `shorts-template/built/2026-12-02-lokis-fruit-fought-nika/` (single headline).
+
 ## CURRENT TASK
 
 _None queued. Muse adds the first brief here._

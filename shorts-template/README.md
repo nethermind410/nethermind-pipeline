@@ -116,6 +116,11 @@ Before a line goes on a card:
    chapter. A slide earns its place with a secret, a number, an origin or a link the viewer has not made: "They
    hunted that fruit for 800 years. They only caught it 13 years ago." The test: would a fan who is fully caught up
    still learn something, or want to tell someone?
+8. **Slides are facts, not a plot.** Five slides are five separate things worth knowing, each one true and
+   interesting if it were the only slide. Never five steps of one storyline, and never a slide that needs the one
+   before it ("it", "then", "so"). His words, 30 Nov, on the thrown-out Loki's fruit set: "We aren't telling a shitty
+   story" and "It needs to be interesting facts and information". The kind that works: how the series was made,
+   what a thing was nearly called, a number nobody expects.
 
 Where these come from: the trivia, history and translation sections of the wiki pages, the author's own notes, and
 the gap between what a thing was called and what it is. Not the plot summary.
