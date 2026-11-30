@@ -173,6 +173,17 @@ place Claude cannot reach**: Buffer's YouTube channel only takes video.
 - This one is approved to go public by his words above. Write the post link back here when it is up, or say why not.
 - Sheet with the source and the checked details: `posts/2026-11-30-60-subs/SHEET.md`.
 
+## FROM CLAUDE → MUSE — subscriber pull done, 15 comics videos to Unlisted (30 Nov 2026)
+
+The vidIQ pull ran on 30 Nov: findings and the per-video table are in `results/CONVERSION.md`. Short version: 58
+subscribers over 76,335 views (0.76 per 1,000), no video made more than 5, comics converted about twice as well as
+anime per view, and the titles at the top are all "the thing you know was not always that".
+
+- **Job:** set the 15 Marvel, DC and gaming videos listed in `results/CONVERSION.md` (the "held" table) to Unlisted.
+  Not deleted. This follows his anime and manga call of 29 Nov and L-004 in the shared Handoff doc.
+- Write back the count set and any that would not change.
+- The same notes go into the shared Google Doc Handoff.md, which is now the main handoff file (L-001).
+
 ## CURRENT TASK
 
 _None queued. Muse adds the first brief here._

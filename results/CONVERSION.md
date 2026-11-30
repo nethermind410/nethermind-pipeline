@@ -17,21 +17,48 @@ Outside figures do not agree with each other (one report says about 1.7 subscrib
 0.5 to 5 per 1,000, a third 3 to 8), and all are from tool vendors. So the target is our own number: **get the 28-day
 rate from 0.49 to 1.9**, and judge every change against our own videos.
 
-## What we do not know yet, and when we will
+## What the 30 Nov pull found
 
-Which videos made the 58 subscribers. Nobody has looked: Muse's Analytics pipe is off, and `results/log.csv` has no
-subscriber numbers in it. vidIQ can pull subscribers gained per video straight from Studio for 5 credits. It has 1
-credit until the reset on 30 Nov, so **the pull runs on 30 Nov** and the table goes at the bottom of this file. Until
-then everything under "Why" is a reading of the record, not a finding.
+One vidIQ pull on 30 Nov 2026 (5 credits, Studio numbers, 1 Sep to 30 Nov, by video). 74 videos, 76,335 views, 58
+subscribers gained on a video. That is **0.76 per 1,000 views**. The full table is at the bottom.
 
-## Why a viewer does not subscribe (reading of the record)
+| Kind | Videos | Views | Subs gained | Per 1,000 |
+|---|---|---|---|---|
+| Anime and manga | 20 | 41,459 | 24 | 0.58 |
+| Marvel | 14 | 18,738 | 20 | 1.07 |
+| Not public now (title not readable) | 6 | 4,896 | 10 | 2.04 |
+| DC | 2 | 2,028 | 2 | 0.99 |
+| Pixel "Nether" | 1 | 505 | 1 | 1.98 |
+| Gaming | 2 | 3,264 | 1 | 0.31 |
+| Everything else, 29 small videos | 29 | 5,445 | 0 | 0 |
+
+1. **No video is a subscriber machine.** The most any one made is 5. The 58 are spread over 34 videos, one or two
+   each. 40 videos made none.
+2. **The biggest video barely converted.** "Jujutsu Kaisen Was Supposed to End in 2023": 11,882 views, 5
+   subscribers, 0.4 per 1,000. Views alone did not make followers.
+3. **Comics converted about twice as well as anime per view** (1.07 against 0.58), and Marvel, DC and gaming
+   together made 23 of the 58. So about four in ten of today's subscribers followed for something the channel no
+   longer makes. Expect them to be quiet on anime uploads.
+4. **The titles at the top share one shape, in both subjects: "the thing you know was not always that".** Wolverine
+   Wasn't Always a Mutant (5 from 1,355 views, 3.7 per 1,000), Doctor Doom's Face Wasn't Always Ruined (3, 2.3), One
+   Piece Was Supposed to End in 2002 (2, 2.0), Luffy's Fruit Was Never Gum Gum (2, 1.0), Jujutsu Kaisen Was Supposed
+   to End in 2023 (5). These are counts of 2 to 5, so this is a hint, not a result.
+5. **The long videos did not convert.** "Why Did Luffy Stop Using 2nd Gear?": 2,297 views, 1 subscriber, 21.6% of it
+   watched on average. The Batman essay: 848 views, 1. Two videos is too few to judge long-form.
+6. **Shares and comments are close to zero everywhere.** No video has more than 4 shares or 3 comments.
+
+What this cannot show: subscribers who followed from the channel page or search without a video being credited, and
+the six videos that are no longer public, whose titles could not be read.
+
+## Why a viewer does not subscribe (checked against the 30 Nov pull)
 
 1. **The channel page does not say what it is.** A viewer who taps through from a Hulk Short finds One Piece essays,
    rain ambience loops, a new-anime roundup and GTA. There is no one thing to subscribe to.
 2. **Most Shorts end finished.** One fact, told, done. Nothing is promised next, so following gains the viewer nothing.
 3. **The pieces that chained did best on views.** The Jujutsu Kaisen ending Short (11,882) was followed by two
    sequels that named it in their descriptions ("Part 2 to our Jujutsu Kaisen ending Short"): 1,699 and 3,729, both
-   above the channel's usual 1,585. Whether they also made subscribers is what the 30 Nov pull shows.
+   above the channel's usual 1,585. **Found 30 Nov: the chain made views, not followers.** The first made 5 subscribers, the
+   two sequels 0 and 1.
 4. **Nothing asks for a reply.** Zero comments on six Shorts. A viewer who comments has started a relationship; one
    who swipes has not.
 5. **No Short points at a long video.** `linked_long_video_id` is empty on all 44 rows of `titles-current.csv`.
@@ -58,6 +85,11 @@ These are on the channel itself, so they are his to approve and Muse's to set.
    trailer for people who have not subscribed is the best flagship (today: the Luffy 2nd Gear essay).
 3. **The off-subject videos.** The two rain ambience loops (1 and 2 views) and the roundup sit on the page a new
    viewer judges. Proposal: set them Unlisted. Nothing is deleted. His call.
+
+**After the pull, which of the five held up:** point 1 fits (four in ten subscribers came for comics on a channel
+that is now anime). Point 3 is answered above. Points 2, 4 and 5 are still readings: the pull has no before and after
+for them yet. The "Tomorrow" line, the pinned question and the related video went on from 29 Nov, so the first
+comparison is due once five Shorts with them have a week of numbers.
 
 ## The clean-up to anime and manga (his call, 29 Nov 2026)
 
@@ -116,6 +148,12 @@ for Marvel, and that changes what the first anime weeks need to do. Either way n
 | uzFoGfduubw | Marvel | short | 263 | Before "I Am Groot", Groot Was a Talking Monster Who Wanted to Kidnap  |
 | fwBrTEHKDGU | Marvel | long | 114 | Who Is Marvel's Sun King? |
 
+**Decided 30 Nov, after the pull: all 15 go Unlisted.** They made 23 of the 58 subscribers, so they were not dead
+weight, but the channel is anime and manga only (his call 29 Nov, locked as L-004 in the shared Handoff doc on 30
+Nov), and a visitor who sees Marvel on the page is the "what is this channel" problem in point 1. Unlisted, not
+deleted: the links still work and any of them can come back. Muse sets them; Claude cannot reach Studio.
+What to carry over from them is the title shape in finding 4, used on anime.
+
 ### 100 BRICKS: decided
 
 **100 BRICKS** is Lego stop-motion, not anime, and it is a live series on this channel with Part 2 in production and a
@@ -132,8 +170,44 @@ for Marvel, and that changes what the first anime weeks need to do. Either way n
 
 ## Subscribers gained per video (filled 30 Nov)
 
-| video | type | views | subs gained | per 1,000 |
-|---|---|---|---|---|
+Every video that gained at least one subscriber, 1 Sep to 30 Nov 2026, most first. The other 40 gained none.
+
+| video | kind | type | views | subs gained | per 1,000 | avg viewed % |
+|---|---|---|---|---|---|---|
+| Jujutsu Kaisen Was Supposed to End in 2023 (`NhG1nnZaTHU`) | Anime | short | 11,882 | 5 | 0.4 | 87 |
+| Wolverine Wasn't Always a Mutant (`z78YIyoQy_c`) | Marvel | short | 1,355 | 5 | 3.7 | 59 |
+| (not public now, title not readable) (`QwR2wpzzhCU`) | ? | ? | 1,086 | 4 | 3.7 | 56 |
+| Doctor Doom's Face Wasn't Always Ruined (`brBwrbfyDck`) | Marvel | short | 1,314 | 3 | 2.3 | 65 |
+| Benimaru Doesn't Have Rivals. He Has Witnesses. (`0z137P4giBw`) | Anime | short | 1,151 | 2 | 1.7 | 64 |
+| Luffy's Fruit Was Never Gum Gum (`4hcuBfGKpNo`) | Anime | short | 1,944 | 2 | 1.0 | 105 |
+| Banner Dies. Then Night Falls. (`9mwk2WLdcqw`) | Marvel | short | 1,530 | 2 | 1.3 | 82 |
+| Who Really Created Venom? (`DKi-hJ6i6DU`) | Marvel | short | 1,314 | 2 | 1.5 | 50 |
+| Kashimo Dodged the Slash That Killed Gojo (`Dy2xYXiIbto`) | Anime | short | 1,117 | 2 | 1.8 | 71 |
+| Why Sukuna Saved Megumi (`HhOtn9BAwp0`) | Anime | short | 1,384 | 2 | 1.4 | 74 |
+| The fight was rigged. Itachi's final act. (`I6-0yzlOwwQ`) | Anime | short | 1,225 | 2 | 1.6 | 83 |
+| Marvel Made a Hero Whose Stomach Lives Outside His Body (`P7jpjQNTy8A`) | Marvel | short | 1,297 | 2 | 1.5 | 55 |
+| (not public now, title not readable) (`qfc9qXx-aCE`) | ? | ? | 1,022 | 2 | 2.0 | 84 |
+| One Piece Was Supposed to End in 2002 (`x4i9iUnvjuc`) | Anime | short | 1,024 | 2 | 2.0 | 57 |
+| Thor's Hammer Had One Brutal Side Effect (`xBW_I7v5Gjg`) | Marvel | short | 3,709 | 2 | 0.5 | 85 |
+| The Nether is coming for you (pixel) (`1P9RgvLhAtw`) | Pixel | short | 505 | 1 | 2.0 | 31 |
+| Why Did Luffy Stop Using 2nd Gear? (`2FrDd8VD48U`) | Anime | long | 2,297 | 1 | 0.4 | 22 |
+| (not public now, title not readable) (`2KVfpBJGhRo`) | ? | ? | 1,255 | 1 | 0.8 | 56 |
+| Why Is Mayuri's Bankai So Nasty!? (`6o2rKsUxB-k`) | Anime | short | 2,213 | 1 | 0.5 | 78 |
+| Bruce Wayne Isn't the Mask. Neither Is Batman. (`9uW5gABPMww`) | DC | long | 848 | 1 | 1.2 | 22 |
+| (not public now, title not readable) (`A07yU1LFyjY`) | ? | ? | 55 | 1 | 18.2 | 20 |
+| Luffy Isn't in Control Anymore. Nika Is. (`BHaJECuQav8`) | Anime | short | 1,306 | 1 | 0.8 | 41 |
+| The First Avengers Call Was Meant for Someone Else (`Em7US5CpsPE`) | Marvel | short | 1,227 | 1 | 0.8 | 45 |
+| Before "I Am Groot", Groot Was a Talking Monster (`S9cScxHnPkw`) | Marvel | short | 1,055 | 1 | 0.9 | 35 |
+| Wonder Woman Saved a Planet. Her Reward Was Weird. (`Us9Fru9LOn4`) | DC | short | 1,180 | 1 | 0.8 | 46 |
+| Why Is Shunsui's Shikai So Broken!? (`a6CEuYQy3rI`) | Anime | short | 1,766 | 1 | 0.6 | 77 |
+| (not public now, title not readable) (`klDYZT91XmM`) | ? | ? | 472 | 1 | 2.1 | 37 |
+| 5th Gear Doesn't Run on Haki. It Runs on Lunch. (`rY3UToJ7ZbI`) | Anime | short | 876 | 1 | 1.1 | 36 |
+| Nobody Laughs at Takaba's Jokes. Kenjaku Did. (`tjREBjmbWtU`) | Anime | short | 3,733 | 1 | 0.3 | 83 |
+| Before "I Am Groot" (second upload) (`uzFoGfduubw`) | Marvel | short | 264 | 1 | 3.8 | 41 |
+| New Anime Just Got Announced and They Look CRAZY (`vm1hhAcAZY0`) | Anime | long | 89 | 1 | 11.2 | 18 |
+| The Hulk Wasn't Always Green (`wrzC-Fx3f5g`) | Marvel | short | 1,644 | 1 | 0.6 | 68 |
+| Breath of the Wild Started as an NES Game (`wvq9HsFAY18`) | Gaming | short | 1,301 | 1 | 0.8 | 68 |
+| (not public now, title not readable) (`xKt4U3sMHqo`) | ? | ? | 1,006 | 1 | 1.0 | 33 |
 
 ## Sources
 
