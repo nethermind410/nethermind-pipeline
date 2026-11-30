@@ -1,0 +1,14 @@
+{
+ "slug": "one-piece-first-draft",
+ "slides": true,
+ "headline": "ONE PIECE: THE FIRST DRAFT",
+ "music": "../../parts/montagem-gloria-slowed-cut.m4a",
+ "background": {"file": "Monkey_D._Luffy_Anime_Post_Timeskip_Infobox.png", "box": [0, 0, 686, 1220]},
+ "panels": [
+  {"file": "Sanji_Anime_Post_Timeskip_Infobox.png", "grade": false, "box": [0, 130, 968, 735], "fact": "Sanji's name was going to be Naruto. Oda changed it when Naruto started in the same magazine."},
+  {"file": "EarlyBuggycrew2.png", "grade": false, "box": [0, 170, 764, 647], "fact": "Zoro was first drawn in Buggy the Clown's crew. He was Buggy's bodyguard."},
+  {"file": "Early_Chopper.png", "grade": false, "box": [0, 0, 681, 426], "fact": "Chopper was meant to look like a real reindeer. Oda's first sketch has stripes."},
+  {"file": "Pandaman_Manga_Infobox.png", "grade": false, "box": [0, 150, 789, 643], "fact": "The panda hiding in One Piece crowds was Oda's entry in a wrestling manga contest."},
+  {"file": "Odas_Avatar_SBS_Volume_62.png", "grade": false, "fact": "Oda says he sleeps three hours a night in a normal work week."}
+ ]
+}
