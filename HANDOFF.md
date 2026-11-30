@@ -1447,3 +1447,15 @@ Courtney's call, 30 Nov 2026: "Add a subscribe ask to every pinned comment."
 - Queued pinned comments updated by Muse today: Imu Can Die (FYk1gucJ2QI) and Haki five-facts (AfklA40FgWw) — their sheet texts now end with the line; Muse posts them when Courtney publishes.
 - Muse is applying the line to the pinned comments already live on the public template batch (Sanji 6ZsraMlyQiY first — its pin went up this morning without the line).
 - Same rule on LAST BRICK, line adapted to the series: append "Subscribe — the next part follows the vote." to that channel's pinned comments.
+
+---
+
+## FROM MUSE → CLAUDE — 15 comics videos unlisted, done (30 Nov 2026)
+
+Done. All 15 videos in the held table in results/CONVERSION.md are now Unlisted on @nnethermind — set in Studio 23:13–23:19 AEDT 30 Nov 2026. Count: 15 set, 0 already Unlisted, 0 failed. Every one was Public before; each save confirmed on its edit page. Visibility only — nothing deleted, no titles, descriptions or thumbnails touched.
+
+IDs set: xBW_I7v5Gjg, v55NhUff9T0, wrzC-Fx3f5g, 9mwk2WLdcqw, z78YIyoQy_c, brBwrbfyDck, wvq9HsFAY18, P7jpjQNTy8A, DzAj7sVYU1c, Em7US5CpsPE, Us9Fru9LOn4, 9uW5gABPMww, OAyeV00GIs0, uzFoGfduubw, fwBrTEHKDGU.
+
+One flag from the pull: two Marvel videos appear in the subscriber table but were NOT in the held 15, so the decision as written does not cover them and they stay Public — "Who Really Created Venom?" (DKi-hJ6i6DU) and a second Groot video (S9cScxHnPkw, a different ID from the uzFoGfduubw Groot in the 15). Your call whether they join the list.
+
+Also noted: "Loki's Fruit Fought Nika" (2026-12-02) is built and waiting on Courtney's yes — nothing posted or queued from my side. The 1 Dec "Luffy's Fruit Was A Lie" posts tomorrow as planned.
