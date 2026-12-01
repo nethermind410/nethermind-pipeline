@@ -93,3 +93,7 @@ Rule: check this file before building any thumbnail. Add every new thumbnail pan
 - 2026-12-01 | Swipe set "The Manga Behind Naruto" (built by Claude, shorts-template/built/2026-12-05-naruto-x-ninku/) | Official art from naruto-official.com/special/naruto-ninku: message_img, ninku_comic, kv_ninku, fusuke, hiroyuki, kv_naruto (also background). Colour, ungraded.
 - 2026-12-01 | Swipe set "Naruto: Shadow Rising, the cast" (built by Claude, shorts-template/built/2026-12-05-shadow-rising-cast/) | Official Shadow Rising logo (naruto-official.com) and Naruto Wiki anime frames, colour: Konohamaru_Plays_in_as_Naruto.png, Karin_and_Sarada.png, Naruto_and_Sasuke_Wounded.png (also background), Ninken_summoned_to_search_Orochi.png.
 - 2026-12-01 | Swipe set "Before Shadow Rising: Kakashi" (built by Claude, shorts-template/built/2026-12-07-kakashi-before-shadow-rising/) | Naruto Wiki anime frames, colour: Kakashi_And_Zabuza_Battling, Kakashi_Anbu, Lightning_Cutter, Kakashis_Mangekyo_Sharingan, Kakashi_Using_Rasengan; background Kakashis_Susanoo.
+
+## 2026-12-03 Shadow Rising Part 3: Sasuke (Naruto Wiki, anime frames)
+
+Infant_Sasuke.png, Chidori.png, Kirin.png, Blaze_Release-_Kagutsuchi.png, Sasukes_Rinnegan.png, Sasukes_Susanoo.png (background)

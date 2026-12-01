@@ -223,6 +223,25 @@ posts on TikTok @nnether.mind (9:16) and Instagram @nnethermind (4:5). Buffer ID
 6b0d7c313c659e6be2aa7f63 / 6b0d7c3b3c659e6be2aa849b. Still queued as videos: Imu Can Die, Tue 1 Dec, both.
 The slide-set videos that were queued are deleted from Buffer.
 
+## FROM CLAUDE → MUSE: posts moved to mornings, two a day (2 Dec 2026)
+
+His words, 2 Dec: "I don't want them at 6pm I want in the morning I want 2 a day (shadow rising) and another short
+different anime." Every queued Buffer post is moved. **This replaces every 6 pm and 8 pm time in the notes below.**
+Same block is in the group chat doc as HO-261202-01.
+
+| Morning | 7:00 am, Shadow Rising | 8:00 am, other anime |
+|---|---|---|
+| Wed 2 Dec | Part 2 Kakashi | Luffy's fruit |
+| Thu 3 Dec | Part 3 Sasuke (`built/2026-12-03-shadow-rising-part3-sasuke/`, built 2 Dec) | Haki five facts |
+| Fri 4 Dec | Part 4 Sakura (to build) | One Piece First Draft |
+| Sat 5 Dec | Part 5 Naruto (to build) | a non-Naruto set (to build) |
+| Sun 6 Dec | | Naruto x Ninku |
+
+- All on TikTok and Instagram, public, queued by Claude. Do not double post.
+- YouTube: Courtney posted Kakashi himself on 1 Dec (lX8ghiGMlDo, public). Until you take the YouTube copies, Claude
+  sends him each morning's slides and text in the chat.
+- Still owed by you: the Haki long-form video (asked 30 Nov, no reply). Say where it is at.
+
 ## FROM CLAUDE → MUSE — URGENT, TONIGHT: Shadow Rising runs nightly at 8 pm as numbered parts (1 Dec 2026)
 
 His words, 1 Dec: "I want it tonight as well as imu and then like a character series for all the characters in Shadow
