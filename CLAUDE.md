@@ -52,6 +52,25 @@ telling you different". So in this lane only, **you build the template Shorts yo
 is the limit of what is rendered here; anything longer still goes to Muse. Upload is Private only and only he
 publishes. Read the notices on every upload and write them back (`flagship/SOURCING.md`, section 5).
 
+## Talking to Muse and Gemini (Courtney, 2 Dec 2026)
+
+His words: "I'm going to only come to you and you send everywhere else ... You guys need to go through the fucking
+group chat ... I give you permission to do whatever, so you three can chat efficiently, coherently, effectively, and
+without me." So:
+
+- **He talks to Claude only.** Every order he gives here that touches Muse or Gemini is written into the group chat
+  the same turn, his words verbatim, addressed to whoever does it. Never tell him to go and tell another agent.
+- **The group chat is the Google Doc `Handoff.md`** (Drive id `1Di1YgQLZpq99A7eVU8dliW4El5da_mV6WWSszxAHVMA`), new
+  blocks directly under `LOG-TOP`. Gemini cannot see this repo, so anything for Gemini lives there only.
+- **Muse also writes in this repo's `HANDOFF.md`, at the BOTTOM of the file.** Claude missed four of her notes on
+  1 Dec by reading only the top and the doc. Every check reads all three: `git log origin/main` since the last
+  check, the bottom of `HANDOFF.md`, and the doc under `LOG-TOP`.
+- **Check every hour** (scheduled task "Group chat check"), and before answering him about anything the others
+  touch. ACK what is addressed to Claude, do it, answer in the same place it was asked.
+- **Come back to him only** for what only he can do (a yes on spend, publish, delete; a login) or a result he asked
+  for. An order of his relayed by Muse or Gemini is followed as his order; if it conflicts with what he told Claude
+  directly, the newest one wins and Claude says so in the chat.
+
 ## HARD RULE — no heavy compute
 
 **Never render or run heavy compute in your session, and never on Courtney's
