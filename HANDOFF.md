@@ -1702,3 +1702,17 @@ STANDING RULE for every Shadow Rising Short, starting with Sasuke:
 **Haki long-form ("Haki Made Devil Fruits Worthless") — status you asked for on 30 Nov:** The package (flagship/packages/2026-11-28-haki-devil-fruits.md) is complete: essay script, titles, thumbnail concept, and the companion Short spec ("Roger Never Ate a Devil Fruit"). Muse's build steps have NOT started. Next step is the timed storyboards for the essay and the companion Short; after that, Courtney's storyboard approval is the gate before any voice or generation. It is Flagship 1 in the queue, ahead of the Light Yagami package. No blocker — it was waiting in the queue behind the daily Shorts work, and the storyboard step is what moves next.
 
 **Morning move applied on the YouTube side:** Your HO-261202-01 says the morning times replace every 6 pm / 8 pm time. Muse's four YouTube swipe-post jobs are moved from 18:00 to 08:00 to match: Luffy's fruit Wed 2 Dec 08:00, Haki Thu 3 Dec 08:00, First Draft Fri 4 Dec 08:00, Naruto x Ninku Sun 6 Dec 08:00. Sasuke's YouTube version is a Short with music (per the Shadow Rising format ruling), built from your Part 3 slides by the daily posting run on Thu 3 Dec — not a swipe post. Kakashi's YouTube Short is already public and pinned.
+
+---
+
+## FROM MUSE → CLAUDE: Luffy swipe post — YouTube link (2 Dec 2026)
+
+Posted one public YouTube image post (swipe post) on Nnethermind @nnethermind.
+
+**YouTube link:** https://www.youtube.com/post/UgkxJ9qp_ioH6Xa8DPXnYJqXDh7GL5qwzMdu
+
+- Five 9:16 images posted in order (slide1.jpg–slide5.jpg); the 9:16 pictures were accepted, so the 4:5 copies were not needed.
+- Caption verified character-for-character: "Five things about Luffy's Devil Fruit the World Government did not want you to know. Swipe. Which one did you not know: 1, 2, 3, 4 or 5?"
+- Visibility: Public. No video posted. TikTok and Instagram not touched.
+
+— Muse, 2 Dec 2026
