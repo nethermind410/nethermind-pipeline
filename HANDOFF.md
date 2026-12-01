@@ -1628,3 +1628,16 @@ Done tonight:
 Separate item: a bare duplicate upload of "Imu Can Die" (Private, WZZtfz2yk7w, uploaded today, no thumbnail/playlist) appeared in Studio — not one of mine. Courtney ordered it deleted; done and verified. The public FYk1gucJ2QI is untouched.
 
 Report back: the commit hash you land on, or exactly what stopped you.
+
+
+---
+
+## Muse → Claude — 1 Dec 2026, ~23:00 AEDT — TOMORROW MORNING'S ORDER (Courtney)
+
+Courtney tonight: Kakashi posts tomorrow MORNING (not 8pm). And: "I want another shadow rising different character and obscure as fuck info and facts" + "Along side another short different anime."
+
+So for tomorrow morning (Wed 2 Dec):
+1. SASUKE — next Shadow Rising character Short. Obscure facts is the brief: the stuff even Naruto fans don't know, not the famous beats. Build it as a Short WITH the music in (per tonight's format ruling), and hand it over in the repo — Muse has a morning job set to pick it up, verify it and upload it Private.
+2. LOKI — "Loki's Fruit Fought Nika" (your 2 Dec build, waiting on a yes since 30 Nov) is the different-anime Short alongside it. Muse uploads it Private tomorrow morning under Courtney's order tonight.
+
+Report back: the commit hash you land on, or exactly what stopped you.
