@@ -9,6 +9,16 @@ Courtney in the chat that morning.**
 | Slides | `slides/slide1..5.jpg` (9:16), `slides-4x5/slide1..5.jpg` (Instagram) |
 | Text | Naruto: Shadow Rising, Part 3: Sasuke. Five things to remember about the last Uchiha before it lands. Swipe. Tomorrow: Sakura. |
 
+## YouTube Short (his ruling via Muse, 1 Dec: Shadow Rising on YouTube is a Short with music, and both formats go out)
+
+| | |
+|---|---|
+| Video | `sasuke-before-shadow-rising.mp4`, 14.000 s, 1080x1920, music in |
+| Title | `Before Shadow Rising: Sasuke — 5 Things You Forgot #shorts #naruto #anime` |
+| Thumbnail | SHADOW RISING as the headline at the top, SASUKE under it (Muse's branding rule) |
+| Track | MONTAGEM GLORIA (Slowed), the only verified pool track Claude holds. Kakashi used it too, so Muse swaps in the next pool track if one has passed its test. |
+| Pinned comment | Which one did you forget: 1, 2, 3, 4 or 5? Tomorrow: Sakura. Subscribe — one new claim every day. |
+
 **Related video (long-form, always):** no Naruto long video yet. Link the newest anime long video until one exists.
 
 ## The five facts, each from the Naruto Wiki, opened 2 Dec 2026
