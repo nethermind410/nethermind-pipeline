@@ -1,6 +1,6 @@
 # The Manga Behind Naruto (swipe set, built 1 Dec 2026)
 
-**Status: BUILT and QUEUED as a swipe post, public, Sat 5 Dec 6 pm Melbourne: TikTok 6b0de6902b6c81256868e048
+**Status: BUILT and QUEUED as a swipe post, public, Sun 6 Dec 6 pm Melbourne (moved from Sat so Shadow Rising goes first): TikTok 6b0de6902b6c81256868e048
 (9:16), Instagram 6b0de6945e19fb965a205905 (4:5). YouTube image post: Muse.** Built without waiting for a yes, on
 his word of 1 Dec: "Don't forget daily content I shouldn't be asking". He can pull it.
 

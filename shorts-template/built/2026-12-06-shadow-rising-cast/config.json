@@ -1,0 +1,14 @@
+{
+ "slug": "shadow-rising-cast",
+ "slides": true,
+ "headline": "NARUTO: SHADOW RISING",
+ "music": "../../parts/montagem-gloria-slowed-cut.m4a",
+ "background": {"file": "Naruto_and_Sasuke_Wounded.png", "box": [1700, 0, 2913, 2156]},
+ "panels": [
+  {"file": "sr_kv.png", "grade": false, "fact": "Kishimoto is drawing a new Naruto manga himself. Naruto, Sasuke, Sakura and Kakashi are all in the teaser."},
+  {"file": "Konohamaru_Plays_in_as_Naruto.png", "grade": false, "fact": "Naruto missed his own Hokage ceremony. His daughter knocked him out and Konohamaru went in disguised as him."},
+  {"file": "Karin_and_Sarada.png", "grade": false, "fact": "Sakura gave birth in one of Orochimaru's hideouts. Konoha has no record Sarada was ever born."},
+  {"file": "Naruto_and_Sasuke_Wounded.png", "grade": false, "fact": "Sasuke was offered a new arm after the war. He said no."},
+  {"file": "Ninken_summoned_to_search_Orochi.png", "grade": false, "fact": "Kakashi hides his face so well that most of his own ninja dogs don't remember what he looks like."}
+ ]
+}
