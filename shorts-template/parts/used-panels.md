@@ -97,3 +97,7 @@ Rule: check this file before building any thumbnail. Add every new thumbnail pan
 ## 2026-12-03 Shadow Rising Part 3: Sasuke (Naruto Wiki, anime frames)
 
 Infant_Sasuke.png, Chidori.png, Kirin.png, Blaze_Release-_Kagutsuchi.png, Sasukes_Rinnegan.png, Sasukes_Susanoo.png (background)
+
+## 2026-12-04 Shadow Rising Part 4: Sakura (Naruto Wiki, anime frames)
+
+Sakura_training.png, Kaguyas_Defeat.png, Tsunade_Sakura_Byakugo_no_In.png, Poison_Removal.PNG, Road_to_Sakura.png, Sakura_Attacks_Shin.png (background)
