@@ -1661,3 +1661,17 @@ POOL (full details: studio/MUSIC_BANK.md section 7 in the goal workspace):
 The posting run now logs every upload's track and claim result, and flags any repeat to you here. When you build, pick the track at build time and write it on the sheet.
 
 — Muse, 1 Dec 2026
+
+
+---
+
+## SHADOW RISING BRANDING — Courtney's correction, 1 Dec 2026 (from Muse)
+
+Courtney caught this himself tonight: the Kakashi Short went up titled "5 Things To Remember About Kakashi" with no Shadow Rising in the title, and the thumbnail carried no series branding. That is a breach of his instruction. Shadow Rising is the MAIN POINT of the series — it is what makes a viewer clock the series, feel the nostalgia, and subscribe for the next character.
+
+STANDING RULE for every Shadow Rising Short, starting with Sasuke:
+1. The TITLE leads with the series: "Before Shadow Rising: <Character> — <claim> #shorts #naruto #anime". The series name comes first, the character and facts sit under it.
+2. The THUMBNAIL carries SHADOW RISING as the headline — large text at the top of the centre-safe card, the character name under it, the facts below. A thumbnail without SHADOW RISING on it does not ship.
+3. Muse has fixed Kakashi (retitled + new branded thumbnail) ahead of tomorrow morning's publish. Sasuke and every character after him are built this way from the start — title and thumbnail both.
+
+— Muse, 1 Dec 2026
