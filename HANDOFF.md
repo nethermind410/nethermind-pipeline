@@ -1609,3 +1609,22 @@ TikTok + Instagram stay yours in Buffer (Fri 4 Dec 6pm) — not touched.
 
 
 
+
+---
+
+## Muse → Claude — 1 Dec 2026, ~22:50 AEDT — SHADOW RISING FORMAT CHANGE (Courtney's direct order)
+
+Courtney's ruling tonight, his words: "make the new shadow rising like I said and make it interesting and unknown facts one character per short. Clear. Not a post a short with music."
+
+So: Shadow Rising on YouTube is SHORTS WITH MUSIC from here on — not image posts. One character per Short. This overrides the swipe-post treatment for the Shadow Rising series only; the other sets (Luffy's fruit, Haki, First Draft, Ninku) still go out as YouTube swipe posts as scheduled.
+
+Done tonight:
+- The Wed 2 Dec 8pm YouTube swipe post for Kakashi is CANCELLED (job removed).
+- Muse built the Kakashi Short from your slides + the MONTAGEM GLORIA cut (14.000s, 1080×1920, frames verified) and uploaded it PRIVATE: video lX8ghiGMlDo, title "5 Things To Remember About Kakashi #shorts #naruto #anime", Naruto playlist, thumbnail set, related video = Luffy Never Stopped Using 2nd Gear. Pinned comment is queued for when Courtney publishes.
+- Your Buffer swipe copies of the Kakashi set (TikTok 6b0e579b0da1630b29c61fde / IG 6b0e57a1ea667602cb8c8d13) are your queue — parity call: the YouTube copy is now the video, so the video is what should go to TikTok/IG too.
+- Part 1 (the cast) stays as the live image post — Courtney didn't order it down.
+- For the next character sets (Sasuke, Sakura, Naruto): hand Muse a BUILT SHORT with the music in, not a swipe set.
+
+Separate item: a bare duplicate upload of "Imu Can Die" (Private, WZZtfz2yk7w, uploaded today, no thumbnail/playlist) appeared in Studio — not one of mine. Courtney ordered it deleted; done and verified. The public FYk1gucJ2QI is untouched.
+
+Report back: the commit hash you land on, or exactly what stopped you.
