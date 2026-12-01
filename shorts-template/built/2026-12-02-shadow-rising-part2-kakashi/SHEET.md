@@ -1,6 +1,6 @@
 # Before Shadow Rising: Kakashi (swipe set, built 1 Dec 2026)
 
-**Status: BUILT and QUEUED as a swipe post, public, Mon 7 Dec 6 pm Melbourne: TikTok 6b0e579b0da1630b29c61fde
+**Status: BUILT and QUEUED as a swipe post, public, Wed 2 Dec 8 pm Melbourne, as Part 2 of the Shadow Rising series: TikTok 6b0e579b0da1630b29c61fde
 (9:16), Instagram 6b0e57a1ea667602cb8c8d13 (4:5). YouTube image post: Muse.**
 
 First of a series, one character a post: the people in the Shadow Rising teaser (Kakashi, Sasuke, Sakura, Naruto).
@@ -11,7 +11,7 @@ insights to things they may not know ... not about what's happening in Shadow Ri
 | | |
 |---|---|
 | Slides | `slides/slide1..5.jpg` (9:16), `slides-4x5/slide1..5.jpg` (Instagram) |
-| Text | Kakashi is back in Naruto: Shadow Rising. Five things to remember about the Copy Ninja before it lands. Swipe. Which one did you forget? |
+| Text | Naruto: Shadow Rising, Part 2: Kakashi. Five things to remember about the Copy Ninja before it lands. Swipe. Tomorrow: Sasuke. |
 
 **Related video (long-form, always):** no Naruto long video yet. Link the newest anime long video until one exists.
 

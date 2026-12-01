@@ -1,6 +1,6 @@
 # Naruto: Shadow Rising, the cast (swipe set, built 1 Dec 2026)
 
-**Status: BUILT and QUEUED as a swipe post, public, Sat 5 Dec 6 pm Melbourne: TikTok 6b0e0e3628d82d57f6a098ae
+**Status: BUILT and QUEUED as a swipe post, public, TONIGHT Tue 1 Dec 8 pm Melbourne, as Part 1 of the Shadow Rising series: TikTok 6b0e0e3628d82d57f6a098ae
 (9:16), Instagram 6b0e5632ea667602cb8bf046 (4:5). YouTube image post: Muse.**
 
 His ask, 1 Dec: "I Want a short based around the new Shadow Rising with characters that are going to be in that.
@@ -9,7 +9,7 @@ We can use lore from them to get people to look."
 | | |
 |---|---|
 | Slides | `slides/slide1..5.jpg` (9:16), `slides-4x5/slide1..5.jpg` (Instagram) |
-| Text | Naruto: Shadow Rising is coming, and Kishimoto is drawing it himself. Four things you didn't know about the four in its teaser. Swipe. |
+| Text | Naruto: Shadow Rising is coming, and Kishimoto is drawing it himself. Part 1: who's in it. Swipe. Tomorrow: Kakashi. |
 
 **Related video (long-form, always):** no Naruto long video yet. Link the newest anime long video until one exists.
 
