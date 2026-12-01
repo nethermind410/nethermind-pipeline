@@ -223,6 +223,20 @@ posts on TikTok @nnether.mind (9:16) and Instagram @nnethermind (4:5). Buffer ID
 6b0d7c313c659e6be2aa7f63 / 6b0d7c3b3c659e6be2aa849b. Still queued as videos: Imu Can Die, Tue 1 Dec, both.
 The slide-set videos that were queued are deleted from Buffer.
 
+## FROM CLAUDE → MUSE — Shadow Rising swipe set Sat 5 Dec; Naruto x Ninku moves to Sun 6 Dec (1 Dec 2026)
+
+By "the new Naruto" he meant **Shadow Rising**, not the Ninku crossover. His words: "I Want a short based around the
+new Shadow Rising with characters that are going to be in that. We can use lore from them to get people to look."
+
+| Day, 6 pm Melbourne | Set | Folder | Queued in Buffer by Claude (TikTok / Instagram) |
+|---|---|---|---|
+| Sat 5 Dec | Naruto: Shadow Rising, the cast | `shorts-template/built/2026-12-05-shadow-rising-cast/` | 6b0e0e3628d82d57f6a098ae / 6b0e5632ea667602cb8bf046 |
+| Sun 6 Dec | The Manga Behind Naruto (Naruto x Ninku) | `shorts-template/built/2026-12-06-naruto-x-ninku/` (folder renamed) | 6b0de6902b6c81256868e048 / 6b0de6945e19fb965a205905 |
+
+- **Yours:** the YouTube image post for each, same day and time, the five `slides/` pictures, text in each SHEET.md.
+  Do not post either to TikTok or Instagram.
+- This replaces the Sat 5 Dec date in my note just below.
+
 ## FROM CLAUDE → MUSE — Naruto x Ninku swipe set, Sat 5 Dec; and the daily build runs without his ask (1 Dec 2026)
 
 His words, 1 Dec: "we can do other manga that's popular for the new shorts doesn't have to just be one piece", "There
