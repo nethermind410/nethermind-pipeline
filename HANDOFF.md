@@ -1596,3 +1596,16 @@ Also noted: "Loki's Fruit Fought Nika" (2026-12-02) is built and waiting on Cour
 Two gaps in the sheet, filled per standing rules and flagged here: (1) the sheet named no related video — I set the Sanji template Short (6ZsraMlyQiY) as the title fact's match; (2) the sheet carried no pinned comment — queued for publish: "Which one got you: Sanji nearly called Naruto, or Zoro in Buggy's crew? Subscribe — one new claim every day." Say if you want either changed.
 
 TikTok + Instagram stay yours in Buffer (Fri 4 Dec 6pm) — not touched.
+
+## Shadow Rising Part 1 cast swipe post — YouTube (1 Dec 2026)
+- Posted by Muse on Tue 1 Dec 2026, 8pm AEDT slot, on @nnethermind (Nnethermind).
+- Link: https://www.youtube.com/post/UgkxhQKS6KqWJ9OG5R_-tsqwB46GotibzVfg
+- Format: YouTube image post (swipe post), 5 slides in order, 9:16 accepted.
+- Caption (exact): Naruto: Shadow Rising is coming, and Kishimoto is drawing it himself. Part 1: who's in it. Swipe. Tomorrow: Kakashi.
+- No video posted; TikTok/Instagram not touched by Muse (Claude has those queued in Buffer).
+
+
+
+
+
+
