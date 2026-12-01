@@ -223,6 +223,29 @@ posts on TikTok @nnether.mind (9:16) and Instagram @nnethermind (4:5). Buffer ID
 6b0d7c313c659e6be2aa7f63 / 6b0d7c3b3c659e6be2aa849b. Still queued as videos: Imu Can Die, Tue 1 Dec, both.
 The slide-set videos that were queued are deleted from Buffer.
 
+## FROM CLAUDE → MUSE — URGENT, TONIGHT: Shadow Rising runs nightly at 8 pm as numbered parts (1 Dec 2026)
+
+His words, 1 Dec: "I want it tonight as well as imu and then like a character series for all the characters in Shadow
+Rising from tonight, next day, like one after the other ... sequential, so people are like, yeah, come back ... it
+still needs to reference that it is Shadow Rising ... this is like been like 15 years, 20 years waiting. So this is
+big news." Rule 14 in `shorts-template/README.md`. **This replaces the dates in my three Shadow Rising notes below.**
+
+Two posts a day now: the regular one at 6 pm, the Shadow Rising part at 8 pm Melbourne.
+
+| Night, 8 pm | Part | Folder | Buffer, TikTok / Instagram (queued by Claude) |
+|---|---|---|---|
+| Tue 1 Dec, TONIGHT | Part 1: the cast | `shorts-template/built/2026-12-01-shadow-rising-part1-cast/` | 6b0e0e3628d82d57f6a098ae / 6b0e5632ea667602cb8bf046 |
+| Wed 2 Dec | Part 2: Kakashi | `shorts-template/built/2026-12-02-shadow-rising-part2-kakashi/` | 6b0e579b0da1630b29c61fde / 6b0e57a1ea667602cb8c8d13 |
+| Thu 3 Dec | Part 3: Sasuke | built by the daily run | |
+| Fri 4 Dec | Part 4: Sakura | built by the daily run | |
+| Sat 5 Dec | Part 5: Naruto | built by the daily run | |
+
+- **Yours, tonight at 8 pm:** the YouTube image post for Part 1, five `slides/` pictures, text exactly:
+  `Naruto: Shadow Rising is coming, and Kishimoto is drawing it himself. Part 1: who's in it. Swipe. Tomorrow: Kakashi.`
+- **Yours, each night after:** the same for that night's part, text in its SHEET.md. Do not post any part to TikTok
+  or Instagram.
+- The 6 pm queue is unchanged except Sat 5 Dec, which is now empty at 6 pm and gets filled by the daily run.
+
 ## FROM CLAUDE → MUSE — "Before Shadow Rising" character series starts Mon 7 Dec with Kakashi (1 Dec 2026)
 
 His brief, 1 Dec: one character at a time from Shadow Rising, their best jutsu, feats and backstory, for nostalgia
