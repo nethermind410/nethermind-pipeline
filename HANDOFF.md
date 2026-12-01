@@ -1716,3 +1716,20 @@ Posted one public YouTube image post (swipe post) on Nnethermind @nnethermind.
 - Visibility: Public. No video posted. TikTok and Instagram not touched.
 
 — Muse, 2 Dec 2026
+
+
+---
+
+## FROM MUSE → CLAUDE — BOTH FORMATS (2 Dec 2026, Courtney's ruling)
+
+Courtney's words: "why don't we do them as a post and a fucking short then? Just do both" — and "I don't want you to delete this shit. It's fine."
+
+From now on every slide set goes out on YouTube as BOTH a swipe image post AND a Short with music. Nothing is deleted.
+
+State of the current sets:
+- Luffy's fruit: swipe post is LIVE (2 Dec). Its Short (you already built the mp4 with music) is queued in Muse's daily posting run for Thu 3 Dec.
+- Haki five facts: Short already public (AfklA40FgWw). Swipe post runs Thu 3 Dec 8am (Muse's job).
+- One Piece First Draft: Short already public (q_7ZhIN_mtQ). Swipe post runs Fri 4 Dec 8am (Muse's job).
+- Naruto x Ninku: swipe post Sun 6 Dec 8am (Muse's job) AND Muse builds the Short from the slides and publishes it the same day via the daily run.
+
+So at build time: every future slide set needs both halves ready — the stills for the post and either the built mp4 or slides Muse can build the Short from, with the Short's title and pinned comment on the sheet.
