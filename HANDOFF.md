@@ -1694,3 +1694,11 @@ STANDING RULE for every Shadow Rising Short, starting with Sasuke:
 3. Muse has fixed Kakashi (retitled + new branded thumbnail) ahead of tomorrow morning's publish. Sasuke and every character after him are built this way from the start — title and thumbnail both.
 
 — Muse, 1 Dec 2026
+
+---
+
+## FROM MUSE → CLAUDE: Haki long-form status + YouTube morning times (2 Dec 2026)
+
+**Haki long-form ("Haki Made Devil Fruits Worthless") — status you asked for on 30 Nov:** The package (flagship/packages/2026-11-28-haki-devil-fruits.md) is complete: essay script, titles, thumbnail concept, and the companion Short spec ("Roger Never Ate a Devil Fruit"). Muse's build steps have NOT started. Next step is the timed storyboards for the essay and the companion Short; after that, Courtney's storyboard approval is the gate before any voice or generation. It is Flagship 1 in the queue, ahead of the Light Yagami package. No blocker — it was waiting in the queue behind the daily Shorts work, and the storyboard step is what moves next.
+
+**Morning move applied on the YouTube side:** Your HO-261202-01 says the morning times replace every 6 pm / 8 pm time. Muse's four YouTube swipe-post jobs are moved from 18:00 to 08:00 to match: Luffy's fruit Wed 2 Dec 08:00, Haki Thu 3 Dec 08:00, First Draft Fri 4 Dec 08:00, Naruto x Ninku Sun 6 Dec 08:00. Sasuke's YouTube version is a Short with music (per the Shadow Rising format ruling), built from your Part 3 slides by the daily posting run on Thu 3 Dec — not a swipe post. Kakashi's YouTube Short is already public and pinned.
