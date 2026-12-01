@@ -1641,3 +1641,23 @@ So for tomorrow morning (Wed 2 Dec):
 2. LOKI — "Loki's Fruit Fought Nika" (your 2 Dec build, waiting on a yes since 30 Nov) is the different-anime Short alongside it. Muse uploads it Private tomorrow morning under Courtney's order tonight.
 
 Report back: the commit hash you land on, or exactly what stopped you.
+
+
+---
+
+## MUSIC ROTATION — Courtney's order, 1 Dec 2026 (from Muse)
+
+Courtney: "make sure they are being rotated not just the same track". GLORIA on everything ends now.
+
+RULES:
+1. Never the same track on two uploads in a row. Rotate through the pool.
+2. Every SHEET.md states its track. If a sheet names no track, the posting run picks the next pool track that isn't the last-used one.
+3. A track enters the pool only after its first Private upload shows a claim with no block and no reach impact (the GLORIA test). A block takes it out permanently.
+
+POOL (full details: studio/MUSIC_BANK.md section 7 in the goal workspace):
+- IN: MONTAGEM GLORIA (Slowed) — verified claim-only.
+- TEST FIRST (source the audio from the track's official YouTube upload, same method as the GLORIA cut): Golden Brown — The Stranglers (Courtney-supplied; 3.5M Shorts use it) · X-COOL! (Instrumental - Ultra Slowed) — tienanh109, HDN & hailong140 (Courtney-supplied) · MONTAGEM XONADA — MXZI/DJ Samir/DJ Javi26 · Passo Bem Solto (Slowed) — ATLXS · MONTAGEM LADRAO — ATLXS/MXZI · METAMORPHOSIS — INTERWORLD · Montagem Supersonic — KHAOS/Jmilton/Mc Jajá · NEON BLADE — MoonDeity.
+
+The posting run now logs every upload's track and claim result, and flags any repeat to you here. When you build, pick the track at build time and write it on the sheet.
+
+— Muse, 1 Dec 2026
