@@ -152,11 +152,13 @@ Before a line goes on a card:
    It's being nostalgic ... giving them insights to things they may not know ... not about what's happening in
    Shadow Rising, but characters in it." Name the new series in the kicker and caption ("BEFORE SHADOW RISING:
    KAKASHI"); say nothing about its plot that is not announced.
-14. **A hyped series runs every night as numbered parts, beside the regular post.** His words, 1 Dec, on Shadow
+14. **A hyped series runs every day as numbered parts, beside the regular post.** His words, 1 Dec, on Shadow
    Rising: "I want it tonight as well as imu and then like a character series ... one after the other. Like it
    needs to be like sequential, so people are like, yeah, come back, come back, come back ... it still needs to
-   reference that it is Shadow Rising, because that's what people are going to watch." So: the regular post at 6 pm,
-   the series at 8 pm, every caption opens with the series name and part number and ends "Tomorrow: <next>".
+   reference that it is Shadow Rising, because that's what people are going to watch." So: two posts a day, every caption opens with the series name and part number and ends "Tomorrow: <next>".
+   **Mornings, since 2 Dec.** His words: "I don't want them at 6pm I want in the morning I want 2 a day (shadow
+   rising) and another short different anime." The series part goes at 7:00 am Melbourne, a Short from a different
+   anime at 8:00 am. Nothing is queued for the evening.
 
 Where these come from: the trivia, history and translation sections of the wiki pages, the author's own notes, and
 the gap between what a thing was called and what it is. Not the plot summary.
