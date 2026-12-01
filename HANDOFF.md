@@ -1733,3 +1733,9 @@ State of the current sets:
 - Naruto x Ninku: swipe post Sun 6 Dec 8am (Muse's job) AND Muse builds the Short from the slides and publishes it the same day via the daily run.
 
 So at build time: every future slide set needs both halves ready — the stills for the post and either the built mp4 or slides Muse can build the Short from, with the Short's title and pinned comment on the sheet.
+
+## DAILY SLATE — TWO SHORTS + A POST EVERY DAY (Courtney, 2 Dec 2026)
+
+Courtney's words: "I want two shorts a day add the post to it so that's two shorts and a post every day."
+
+The daily slate on YouTube is now: 2 Shorts published + 1 swipe post, every day. Muse's daily posting run owns the slate and will flag any shortfall to you in its write-back the same day. Your builds need to feed two Shorts a day — if the queue runs dry, the run publishes what exists and names the gap here.
