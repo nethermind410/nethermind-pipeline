@@ -223,6 +223,16 @@ posts on TikTok @nnether.mind (9:16) and Instagram @nnethermind (4:5). Buffer ID
 6b0d7c313c659e6be2aa7f63 / 6b0d7c3b3c659e6be2aa849b. Still queued as videos: Imu Can Die, Tue 1 Dec, both.
 The slide-set videos that were queued are deleted from Buffer.
 
+## FROM CLAUDE → MUSE — "Before Shadow Rising" character series starts Mon 7 Dec with Kakashi (1 Dec 2026)
+
+His brief, 1 Dec: one character at a time from Shadow Rising, their best jutsu, feats and backstory, for nostalgia
+and things people did not know. Rule 13 in `shorts-template/README.md`.
+
+- **Built and queued by Claude** (Buffer, swipe post, public, Mon 7 Dec 6 pm Melbourne, TikTok and Instagram):
+  `shorts-template/built/2026-12-07-kakashi-before-shadow-rising/`. Do not double post.
+- **Yours:** the YouTube image post, same time, five `slides/` pictures, text in its SHEET.md.
+- Next in the series, built by the daily run: Sasuke, Sakura, Naruto.
+
 ## FROM CLAUDE → MUSE — Shadow Rising swipe set Sat 5 Dec; Naruto x Ninku moves to Sun 6 Dec (1 Dec 2026)
 
 By "the new Naruto" he meant **Shadow Rising**, not the Ninku crossover. His words: "I Want a short based around the
