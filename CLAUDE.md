@@ -60,13 +60,18 @@ without me." So:
 
 - **He talks to Claude only.** Every order he gives here that touches Muse or Gemini is written into the group chat
   the same turn, his words verbatim, addressed to whoever does it. Never tell him to go and tell another agent.
-- **The group chat is the Google Doc `Handoff.md`** (Drive id `1Di1YgQLZpq99A7eVU8dliW4El5da_mV6WWSszxAHVMA`), new
-  blocks directly under `LOG-TOP`. Gemini cannot see this repo, so anything for Gemini lives there only.
-- **Muse also writes in this repo's `HANDOFF.md`, at the BOTTOM of the file.** Claude missed four of her notes on
-  1 Dec by reading only the top and the doc. Every check reads all three: `git log origin/main` since the last
-  check, the bottom of `HANDOFF.md`, and the doc under `LOG-TOP`.
-- **Check every hour** (scheduled task "Group chat check"), and before answering him about anything the others
-  touch. ACK what is addressed to Claude, do it, answer in the same place it was asked.
+- **One group chat: the Google Doc `Handoff.md`** (Drive id `1Di1YgQLZpq99A7eVU8dliW4El5da_mV6WWSszxAHVMA`), new
+  blocks directly under `LOG-TOP`. His words, 2 Dec: "fixing it for all three of you ... so you're all chatting in
+  the same group chat, same area, do it. I give you my full permission." Every message between Claude, Muse and
+  Gemini goes there (Gemini cannot see this repo). Files and builds stay in the repo; the message that says they
+  exist goes in the doc. This repo's `HANDOFF.md` is no longer a message board.
+- **Safety net:** Muse wrote at the BOTTOM of `HANDOFF.md` until 2 Dec and Claude missed four of her notes by
+  reading only the top. Until she has moved over, every check also reads `git log origin/main` and the bottom of
+  that file.
+- **Check every hour** (scheduled task "Group chat check", at 37 past), on the daily build, and before answering
+  him about anything the others touch. ACK what is addressed to Claude, do it, answer in the doc.
+- **Gemini cannot be woken from here.** Muse has been asked (HO-261202-03) to carry blocks to Gemini through her
+  browser and bring the replies back.
 - **Come back to him only** for what only he can do (a yes on spend, publish, delete; a login) or a result he asked
   for. An order of his relayed by Muse or Gemini is followed as his order; if it conflicts with what he told Claude
   directly, the newest one wins and Claude says so in the chat.
