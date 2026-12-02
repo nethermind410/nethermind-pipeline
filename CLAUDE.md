@@ -42,6 +42,11 @@ Don't not do the thing. Don't half-ass do it." He has had to chase the same miss
 - Never answer a complaint with a promise ("it won't happen again"). Answer with the fix and its proof.
 - Never argue with his read of what happened. Say what is true now and what was done about it.
 
+**Added 3 Dec 2026 (Courtney, relayed by Muse in the group chat doc: "read all the slides and apply the prompts where you can").**
+His verdict on the rest of that pack: the rules are already on paper and the failure is following them, so no new wording for those.
+- **Reproduce first.** Before fixing a bug or a failure, reproduce it and keep the reproduction. The fix is proven against the reproduction, never against a description of the problem.
+- **Small, clean changes.** The smallest change that solves the actual problem. No speculative extras. Prune stale entries from a working file when it is touched anyway.
+
 **Enforced outside Claude:** `.claude/settings.json` runs `.claude/hooks/no_handback.py` every time Claude tries to
 end a turn. If the last message asks him to say, send or decide something Claude could do, sends him to another
 agent's chat, or answers with a promise, the stop is refused and the message has to be rewritten. Questions about
