@@ -7,16 +7,16 @@
  "music": "../../parts/montagem-gloria-slowed-cut.m4a",
  "panels": [
   {
-   "file": "Sakura_training.png",
-   "fact": "Only two people were ever trained by two Hokage. The Third, and Sakura."
-  },
-  {
    "file": "Kaguyas_Defeat.png",
    "fact": "Sakura got a C in taijutsu at the Academy. Then she punched a horn off Kaguya."
   },
   {
    "file": "Tsunade_Sakura_Byakugo_no_In.png",
    "fact": "The First Hokage watched Sakura fight and said she hits harder than Tsunade."
+  },
+  {
+   "file": "Sakura_training.png",
+   "fact": "Only two people were ever trained by two Hokage. The Third, and Sakura."
   },
   {
    "file": "Poison_Removal.PNG",
