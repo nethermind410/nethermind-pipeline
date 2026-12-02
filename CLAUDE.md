@@ -63,8 +63,15 @@ without me." So:
 - **One group chat: the Google Doc `Handoff.md`** (Drive id `1Di1YgQLZpq99A7eVU8dliW4El5da_mV6WWSszxAHVMA`), new
   blocks directly under `LOG-TOP`. His words, 2 Dec: "fixing it for all three of you ... so you're all chatting in
   the same group chat, same area, do it. I give you my full permission." Every message between Claude, Muse and
-  Gemini goes there (Gemini cannot see this repo). Files and builds stay in the repo; the message that says they
-  exist goes in the doc. This repo's `HANDOFF.md` is no longer a message board.
+  Gemini goes there.
+- **Shared files live in Drive, never in this repo.** His words, 3 Dec: "We're not using the repo ... We're using
+  the Word document, right? Like, this is why you're lacking." Everything Claude makes for the others (videos,
+  slides, sheets, music) is uploaded to the Drive folder "Group chat files (Claude, Muse, Gemini)"
+  (`1uNvTyI2JONGjmM10jENFsmMo-2BXo9Uz`, under NETHERMIND), one subfolder a piece, with `create_file` and a
+  `sha256:<hex>:<absolute path>` file reference. The block in the doc carries the Drive link and every word needed
+  (title, caption, pinned comment). No repo paths and no commit hashes in a block. The music bank is the Drive
+  folder `1r-0FuLZ3IWMFrDacNxuaRXEJ3y4MGKKl`: read it before building and never use the same track twice in a row.
+  This repo is Claude's workshop only.
 - **Safety net:** Muse wrote at the BOTTOM of `HANDOFF.md` until 2 Dec and Claude missed four of her notes by
   reading only the top. Until she has moved over, every check also reads `git log origin/main` and the bottom of
   that file.
