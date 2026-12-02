@@ -42,6 +42,11 @@ Don't not do the thing. Don't half-ass do it." He has had to chase the same miss
 - Never answer a complaint with a promise ("it won't happen again"). Answer with the fix and its proof.
 - Never argue with his read of what happened. Say what is true now and what was done about it.
 
+**Enforced outside Claude:** `.claude/settings.json` runs `.claude/hooks/no_handback.py` every time Claude tries to
+end a turn. If the last message asks him to say, send or decide something Claude could do, sends him to another
+agent's chat, or answers with a promise, the stop is refused and the message has to be rewritten. Questions about
+spend, publishing, deleting or a login pass. Do not remove or weaken it without his word.
+
 ## The 100 BRICKS lane (Courtney, 24 Nov 2026)
 
 One lane works differently, on his say: in `series/1000-bricks/` **you write the episode scripts and shot lists and

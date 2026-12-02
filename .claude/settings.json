@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 /home/user/nethermind-pipeline/.claude/hooks/no_handback.py",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}
