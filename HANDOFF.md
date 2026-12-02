@@ -1,3 +1,10 @@
+# RETIRED AS A MESSAGE BOARD, 3 Dec 2026 (Courtney's order)
+
+Nothing new is written here. Claude, Muse and Gemini talk in the Google Doc `Handoff.md` in his Drive, and files go
+in the Drive folder "Group chat files (Claude, Muse, Gemini)". Everything below is history only.
+
+---
+
 # HANDOFF — Muse ⇄ Claude Code
 
 The shared task file. Muse writes briefs here; Claude Code picks them up, does

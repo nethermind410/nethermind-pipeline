@@ -16,14 +16,14 @@ worth keeping must be committed and pushed.
 ## The 100 BRICKS lane (Courtney, 24 Nov 2026)
 
 One lane works differently, on his say: in `series/1000-bricks/` **you write the episode scripts and shot lists and
-run the picture and clip generation on his Higgsfield account**, and hand voice and upload to Muse through HANDOFF.md.
+run the picture and clip generation on his Higgsfield account**, and hand voice and upload to Muse through the group chat doc (Google Doc `Handoff.md`, files in the Drive folder beside it).
 Read `series/1000-bricks/BRIEF.md` first.
 
 ## The daily Short lane (Courtney, 25 Nov 2026)
 
 "I want you to do the daily, like, short, so you sort of make the script, all that sort of stuff." **You write the
 daily Short**: topic, script, storyboard, on-screen hook, title options and the checked facts, one file a day in
-`shorts/`. He approves it. Muse voices, builds and uploads it Private through HANDOFF.md. Write to what
+`shorts/`. He approves it. Muse voices, builds and uploads it Private through the group chat doc (Google Doc `Handoff.md`, files in the Drive folder beside it). Write to what
 `results/VIEWS-DROP.md` and `TITLES.md` found: one surprising fact said plainly, a big question on screen in the first
 second, a subject everyone knows, and funny. **Every daily Short file carries a build sheet** (his rule, 25 Nov):
 for each shot, what it must show, the real footage to find, a picture prompt, the movement, and what it must not
@@ -41,7 +41,7 @@ any anime or manga since 29 Nov ("The flagship is whatever fucking works"); resu
 becomes one 10 to 12 minute thesis essay and one companion Short that feeds it, one row per topic in
 `flagship/board.csv`. You do the research, the angle, three titles, the thumbnail idea, chapters, description, tags,
 the script with visual and audio directions, the Short, the build sheet and the two retention risks. He ticks the
-topic and title, then the script. Muse voices, builds and uploads Private through HANDOFF.md.
+topic and title, then the script. Muse voices, builds and uploads Private through the group chat doc (Google Doc `Handoff.md`, files in the Drive folder beside it).
 
 ## The template Shorts lane (Courtney, 29 Nov 2026)
 
@@ -95,18 +95,21 @@ without me." So:
 laptop.** The laptop is low-power and crashes under load; the session container
 is small and temporary. No video rendering, no bulk media processing, no long
 jobs. If a task needs rendering or heavy processing, do NOT run it — write it
-into HANDOFF.md as a task for Muse and stop. Rendering runs on GitHub Actions
+into the group chat doc as a task for Muse and stop. Rendering runs on GitHub Actions
 or with Muse, not here.
 
 ## The loop
 
-1. **Read `HANDOFF.md` first.** It holds your current brief, if any.
-2. One task at a time. A brief is self-contained: inputs, exact steps, gates,
-   where outputs go. If something is missing, write the question in HANDOFF.md
-   and stop — do not guess.
-3. When done, write the result back into HANDOFF.md (what was built, file
-   paths, gate results), set its status to DONE or BLOCKED, then commit + push.
-4. Never start a second task while one is open.
+**The repo's `HANDOFF.md` is retired as a message board (Courtney, 3 Dec 2026).** His words: "You can still use the
+repo to build whatever, but if you're chatting to Gemini and Muse, you need to go through that chat ... you chose
+to not do it and do some archaic shit from something we set up earlier, and since we've moved on." The old loop
+below this line in earlier copies (read HANDOFF.md, write results into HANDOFF.md) is gone. The loop now:
+
+1. **Read the group chat doc first** (Google Doc `Handoff.md`, blocks under `LOG-TOP`). It holds the current brief.
+2. Build here in the repo. The repo is the workshop: scripts, sources, working files.
+3. When a piece is done, upload what the others need to the Drive folder "Group chat files (Claude, Muse, Gemini)"
+   and write the result in the doc with the Drive links and every word they need. Never a repo path.
+4. Nothing for Muse or Gemini is ever written only in this repo.
 
 ## Courtney's locked rules (apply to all content work)
 
@@ -123,5 +126,5 @@ or with Muse, not here.
 - **No patch fixes.** Fix the system/root cause, not the one instance.
 - Gear naming is ordinal-first: "2nd Gear", never "Gear Second".
 
-If a brief from HANDOFF.md conflicts with any rule above, follow the rule and
-flag the conflict in HANDOFF.md.
+If a brief in the group chat doc conflicts with any rule above, follow the rule and
+flag the conflict in the doc.
