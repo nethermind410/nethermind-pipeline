@@ -1,46 +1,30 @@
 {
  "slug": "sasuke-before-shadow-rising",
- "slides": true,
- "headline": "PART 3: SASUKE",
+ "layout": "series",
+ "logo": "sr_kv.png",
+ "part": "PART 3",
+ "name": "SASUKE",
  "music": "../../parts/montagem-gloria-slowed-cut.m4a",
- "background": {
-  "file": "Sasukes_Susanoo.png",
-  "box": [
-   880,
-   0,
-   1685,
-   1432
-  ]
- },
  "panels": [
   {
    "file": "Infant_Sasuke.png",
-   "grade": false,
    "fact": "Sasuke was named after the Third Hokage's father. His mum hoped he'd grow up just as strong."
   },
   {
    "file": "Chidori.png",
-   "grade": false,
    "fact": "Kid Sasuke could only use Chidori twice a day. The third one took the cursed seal and left him paralysed."
   },
   {
    "file": "Kirin.png",
-   "grade": false,
    "fact": "Kirin isn't Sasuke's lightning. He heats the sky with fire jutsu until a real storm forms, then aims it."
   },
   {
    "file": "Blaze_Release-_Kagutsuchi.png",
-   "grade": false,
    "fact": "Sasuke is better with Amaterasu than Itachi was. He can shape the black flames into spikes, a wall or a sword."
   },
   {
    "file": "Sasukes_Rinnegan.png",
-   "grade": false,
    "fact": "Madara went for Sasuke's eye. Sasuke swapped places with his own sword and Madara stabbed himself."
   }
- ],
- "banner": {
-  "top": "NARUTO",
-  "main": "SHADOW RISING"
- }
+ ]
 }

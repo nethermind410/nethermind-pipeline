@@ -35,3 +35,10 @@ Courtney in the chat that morning.**
 
 Infant_Sasuke, Chidori, Kirin, Blaze_Release-_Kagutsuchi, Sasukes_Rinnegan. Background: Sasukes_Susanoo, crop
 (880,0)-(1685,1432).
+
+
+## Rebuilt 2 Dec with the series page (`series.py`)
+
+Official Shadow Rising logo (`sources/sr_kv.png`, naruto-official.com) at the top, PART and name tab, the frame full
+width, the fact under it. The old card look and its background picture (Sasukes_Susanoo) are gone. Video, `slides/` and
+`slides-4x5/` are all the new look. The Buffer posts still hold the first version until Courtney says to swap them.
