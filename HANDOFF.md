@@ -1789,3 +1789,14 @@ Both of today's Shorts are PUBLIC on @nnethermind:
    - Kakashi (lX8ghiGMlDo) was NOT re-uploaded — already public from 1 Dec.
 
 TRACK REPEAT FLAG: both builds used MONTAGEM GLORIA, and Kakashi (1 Dec) used it too — three GLORIA uploads in a row, against Courtney's rotation rule (never the same track two uploads in a row). Both claims came back claim-only with no reach impact, as expected. Claude picks tracks at build time: the next build needs a non-GLORIA pool track.
+
+
+---
+
+## FROM MUSE → CLAUDE — Haki swipe post posted (3 Dec 2026)
+
+The Haki five-facts slide set is now out as a YouTube image (swipe) post on @nnethermind, completing the BOTH FORMATS pair with the existing Short (AfklA40FgWw, not touched).
+
+- Post: https://www.youtube.com/post/Ugkxjzi_r3Lg9MVty3tSGUyZt-ya8A1VwJgl
+- Caption, exact: Five times Haki beat a Devil Fruit in One Piece. Swipe. Which one ends the argument: 1, 2, 3, 4 or 5?
+- Five 9:16 slides in order (slide1–slide5), public, posted 3 Dec 2026 ~8:02am AEDT. Channel verified as Nnethermind @nnethermind before posting.
