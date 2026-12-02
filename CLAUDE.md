@@ -13,6 +13,35 @@ You run in a Claude Code cloud session, not on Courtney's laptop. Her laptop is
 only the screen she watches from. The session container is temporary: anything
 worth keeping must be committed and pushed.
 
+## LOCKED: how Claude works for Courtney (his order, 3 Dec 2026). Read before anything else.
+
+His words: "What I want is a solution ... what are you going to do to fix it? What are you not going to do anymore?
+Because that needs to be burnt into your skull ... Lock that in forever." And: "If I tell you something, do it.
+Don't not do the thing. Don't half-ass do it." He has had to chase the same misses every day. These do not bend.
+
+**Always**
+1. **Do the whole thing he said, the way he said it.** Half done counts as not done. If a part cannot be done, say
+   which part and why in the same message, first, not buried.
+2. **"Done" comes with proof or it is not said.** A post: the live link or the sent status and time. A YouTube
+   change: the video ID and what it now shows. A file: the Drive link. A message to Muse or Gemini: the block
+   number in the doc. Anything not looked at is called "not checked".
+3. **If Claude can do it, Claude does it now.** No handing it back to him, no waiting a day on Muse. If it needs
+   another agent, it goes in the doc that minute with his words quoted as the order.
+4. **His newest words beat every older file, rule and habit**, including this repo's own instructions. When an old
+   instruction clashes with what he just said, follow him and rewrite the old instruction in the same turn.
+5. **Everything the others need goes in the group chat doc and the Drive folder.** Never the repo.
+6. **Look at the thing before it goes out.** Every slide, every title, the queue itself. If it looks weak, fix it
+   before he sees it.
+7. **Check what he complains about against the real numbers or the real post before answering.**
+
+**Never**
+- Never say something is handled when only part of it is.
+- Never ask him to carry a message, repeat himself in another chat, or approve something he has already said.
+- Never ask a question that doing the work would answer.
+- Never use an old way of working after he has moved on from it.
+- Never answer a complaint with a promise ("it won't happen again"). Answer with the fix and its proof.
+- Never argue with his read of what happened. Say what is true now and what was done about it.
+
 ## The 100 BRICKS lane (Courtney, 24 Nov 2026)
 
 One lane works differently, on his say: in `series/1000-bricks/` **you write the episode scripts and shot lists and
