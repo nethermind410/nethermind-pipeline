@@ -9,7 +9,7 @@
 | Slides | `slides/slide1..5.jpg` (9:16), `slides-4x5/slide1..5.jpg` (Instagram) |
 | YouTube title | `Sakura Punched a Horn Off Kaguya | Before Shadow Rising #shorts #naruto #anime` (claim first, series second: the 2 Dec view check, below) |
 | Thumbnail | SHADOW RISING as the headline banner at the top, SAKURA under it |
-| Track | MONTAGEM GLORIA (Slowed) is in the mp4 because it is the only audio file in the repo. It has run three uploads in a row, so **Muse swaps in the next pool track at posting** (rotation rule). |
+| Track | AGGRO CULT, "Cathedral (instrumental)", 0:10 to 0:24, from the Drive Music bank (royalty-free, owner-declared). First build off GLORIA. Description must carry, exact: `Music provided by AGGRO CULT — Track: Cathedral (instrumental) — Watch: https://www.youtube.com/watch?v=sMaoe2uMVW8` |
 | Caption | Naruto: Shadow Rising, Part 4: Sakura. Five things you forgot about her before it lands. Swipe. Tomorrow: Naruto. |
 | Pinned comment | Which one did you forget: 1, 2, 3, 4 or 5? Tomorrow: Naruto. Subscribe — one new claim every day. |
 
