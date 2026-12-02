@@ -165,6 +165,9 @@ def main(cfgp):
             "-movflags", "+faststart", out]
     subprocess.run(cmd, check=True)
     print(out)
+    silent = os.path.join(root, cfg["slug"] + "-nomusic.mp4")     # same picture, no audio: Muse lays the next pool track on it
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", out, "-an", "-c:v", "copy", "-movflags", "+faststart", silent], check=True)
+    print(silent)
 
 
 if __name__ == "__main__":
