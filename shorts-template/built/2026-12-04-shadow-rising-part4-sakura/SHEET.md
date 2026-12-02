@@ -35,7 +35,7 @@ Sakura_Attacks_Shin, crop (1800,0)-(3010,2151).
 
 Official Shadow Rising logo (`sources/sr_kv.png`, naruto-official.com) at the top, PART and name tab, the frame full
 width, the fact under it. The old card look and its background picture (Sakura_Attacks_Shin) are gone. Video, `slides/` and
-`slides-4x5/` are all the new look. The Buffer posts still hold the first version until Courtney says to swap them.
+`slides-4x5/` are all the new look. The Buffer posts carry the new look and the new order since 3 Dec.
 
 ## Order and title changed 2 Dec, after the view check
 

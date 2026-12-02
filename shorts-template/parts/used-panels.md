@@ -101,3 +101,11 @@ Infant_Sasuke.png, Chidori.png, Kirin.png, Blaze_Release-_Kagutsuchi.png, Sasuke
 ## 2026-12-04 Shadow Rising Part 4: Sakura (Naruto Wiki, anime frames)
 
 Sakura_training.png, Kaguyas_Defeat.png, Tsunade_Sakura_Byakugo_no_In.png, Poison_Removal.PNG, Road_to_Sakura.png, Sakura_Attacks_Shin.png (background)
+
+## 2026-12-05 Shadow Rising Part 5: Naruto (Naruto Wiki, anime frames)
+
+Minato_and_Naruto_bump_fists.png, Naruto's_Ninja_Registration_Photo.png, Naruto_welcoming_Academy_students.png, Kurama_extracted_from_Naruto.png, Naruto_and_Kushina_meet.png
+
+## 2026-12-05 Goku Went Blond (Dragon Ball Wiki, anime frames)
+
+Super_Saiyan_Goku_(Kai).png, Battle_of_Gods_-_Goku_meets_Bulma_for_the_first_time.png, Goku_jumps_on_Nimbus_for_the_first_time.png, Broly_-_Bardock_and_Gine_bidding_farewell_to_Goku.png, SuperSaiyan_Goku_264357i8.JPG, Goku_arrives_colored.PNG (background)
