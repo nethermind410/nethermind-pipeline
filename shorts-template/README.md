@@ -160,11 +160,13 @@ Before a line goes on a card:
    rising) and another short different anime." The series part goes at 7:00 am Melbourne, a Short from a different
    anime at 8:00 am. Nothing is queued for the evening.
 
-15. **A series shows its name big on the picture.** His words, 2 Dec: "There needs to be more shadow risingness on
-   the shorts a little title doesn't show visually." A numbered series sets `"banner": {"top": "NARUTO", "main":
-   "SHADOW RISING"}` in its config: the name sits large above the card on every slide and every frame of the video,
-   and the small line in the card becomes "PART N: <NAME>". The 4:5 copy is cropped from 245 px above the card so
-   the banner stays in.
+15. **A numbered series uses its own page and the official logo** (`series.py`, not the card). His words, 2 Dec:
+   "There needs to be more shadow risingness on the shorts a little title doesn't show visually", "Just get the
+   logo", "what's that background image? Can't see anything just a foot", "It still needs to be good ... Humans
+   react to visual. If it looks shit it's not getting watched." So: the official logo at the top (keyed off its
+   white, never redrawn), a PART N / NAME tab, the fact's own anime frame across the full width, the fact big under
+   it. The backdrop is that same frame blurred and darkened, never a second picture cropped behind a card. Look at
+   every slide before it is queued; if one looks weak, change the frame.
 
 Where these come from: the trivia, history and translation sections of the wiki pages, the author's own notes, and
 the gap between what a thing was called and what it is. Not the plot summary.

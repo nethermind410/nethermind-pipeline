@@ -29,3 +29,10 @@
 
 Sakura_training, Kaguyas_Defeat, Tsunade_Sakura_Byakugo_no_In, Poison_Removal, Road_to_Sakura. Background:
 Sakura_Attacks_Shin, crop (1800,0)-(3010,2151).
+
+
+## Rebuilt 2 Dec with the series page (`series.py`)
+
+Official Shadow Rising logo (`sources/sr_kv.png`, naruto-official.com) at the top, PART and name tab, the frame full
+width, the fact under it. The old card look and its background picture (Sakura_Attacks_Shin) are gone. Video, `slides/` and
+`slides-4x5/` are all the new look. The Buffer posts still hold the first version until Courtney says to swap them.
