@@ -169,10 +169,10 @@ Before a line goes on a card:
    every slide before it is queued; if one looks weak, change the frame.
 
 16. **Never the same track twice in a row.** His words, 3 Dec: "Why are we using the same music for every single
-   track ... There's like a bank of music to use, and you're using the same one." The bank's audio files live with
-   Muse, not in this repo: the only file here is MONTAGEM GLORIA. So every build also writes `<slug>-nomusic.mp4`,
+   track ... There's like a bank of music to use, and you're using the same one." The bank's audio files live in Drive (folder
+   `1r-0FuLZ3IWMFrDacNxuaRXEJ3y4MGKKl`, filled by Muse); the only file in this repo is MONTAGEM GLORIA. So every build also writes `<slug>-nomusic.mp4`,
    the same picture with no audio, and Muse lays the next track from the bank on that one. The GLORIA copy is a
-   fallback only. When Muse commits a track's cut to `parts/`, the build rotates through them itself.
+   fallback only. Finished files go to Drive, not here (CLAUDE.md, "Shared files live in Drive").
 
 Where these come from: the trivia, history and translation sections of the wiki pages, the author's own notes, and
 the gap between what a thing was called and what it is. Not the plot summary.
