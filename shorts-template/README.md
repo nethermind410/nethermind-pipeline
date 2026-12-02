@@ -168,6 +168,12 @@ Before a line goes on a card:
    it. The backdrop is that same frame blurred and darkened, never a second picture cropped behind a card. Look at
    every slide before it is queued; if one looks weak, change the frame.
 
+16. **Never the same track twice in a row.** His words, 3 Dec: "Why are we using the same music for every single
+   track ... There's like a bank of music to use, and you're using the same one." The bank's audio files live with
+   Muse, not in this repo: the only file here is MONTAGEM GLORIA. So every build also writes `<slug>-nomusic.mp4`,
+   the same picture with no audio, and Muse lays the next track from the bank on that one. The GLORIA copy is a
+   fallback only. When Muse commits a track's cut to `parts/`, the build rotates through them itself.
+
 Where these come from: the trivia, history and translation sections of the wiki pages, the author's own notes, and
 the gap between what a thing was called and what it is. Not the plot summary.
 
