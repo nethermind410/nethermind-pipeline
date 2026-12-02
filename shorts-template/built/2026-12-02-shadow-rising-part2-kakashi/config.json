@@ -1,14 +1,30 @@
 {
  "slug": "kakashi-before-shadow-rising",
- "slides": true,
- "headline": "BEFORE SHADOW RISING: KAKASHI",
+ "layout": "series",
+ "logo": "sr_kv.png",
+ "part": "PART 2",
+ "name": "KAKASHI",
  "music": "../../parts/montagem-gloria-slowed-cut.m4a",
- "background": {"file": "Kakashis_Susanoo.png", "box": [1310, 0, 2520, 2152]},
  "panels": [
-  {"file": "Kakashi_And_Zabuza_Battling.png", "grade": false, "fact": "Kakashi has copied over a thousand jutsu. That's why they call him the Copy Ninja."},
-  {"file": "Kakashi_Anbu.png", "grade": false, "fact": "Kakashi was a jonin at 12. Then he ran his own Anbu squad."},
-  {"file": "Lightning_Cutter.png", "grade": false, "fact": "Kakashi once split a bolt of lightning with Chidori. That's where the name Lightning Cutter comes from."},
-  {"file": "Kakashis_Mangekyo_Sharingan.png", "grade": false, "fact": "Kakashi's Sharingan was never his. Obito gave it to him as he died, and the Uchiha let him keep it."},
-  {"file": "Kakashi_Using_Rasengan.png", "grade": false, "fact": "Chidori exists because Kakashi failed. He couldn't add lightning to the Rasengan, so he built his own jutsu."}
+  {
+   "file": "Lightning_Cutter.png",
+   "fact": "Kakashi once split a bolt of lightning with Chidori. That's where the name Lightning Cutter comes from."
+  },
+  {
+   "file": "Kakashi_And_Zabuza_Battling.png",
+   "fact": "Kakashi has copied over a thousand jutsu. That's why they call him the Copy Ninja."
+  },
+  {
+   "file": "Kakashi_Anbu.png",
+   "fact": "Kakashi was a jonin at 12. Then he ran his own Anbu squad."
+  },
+  {
+   "file": "Kakashis_Mangekyo_Sharingan.png",
+   "fact": "Kakashi's Sharingan was never his. Obito gave it to him as he died, and the Uchiha let him keep it."
+  },
+  {
+   "file": "Kakashi_Using_Rasengan.png",
+   "fact": "Chidori exists because Kakashi failed. He couldn't add lightning to the Rasengan, so he built his own jutsu."
+  }
  ]
 }
