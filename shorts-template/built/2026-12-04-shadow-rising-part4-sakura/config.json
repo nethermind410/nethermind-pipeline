@@ -1,14 +1,46 @@
 {
  "slug": "sakura-before-shadow-rising",
  "slides": true,
- "headline": "BEFORE SHADOW RISING: SAKURA",
+ "headline": "PART 4: SAKURA",
  "music": "../../parts/montagem-gloria-slowed-cut.m4a",
- "background": {"file": "Sakura_Attacks_Shin.png", "box": [1800, 0, 3010, 2151]},
+ "background": {
+  "file": "Sakura_Attacks_Shin.png",
+  "box": [
+   1800,
+   0,
+   3010,
+   2151
+  ]
+ },
  "panels": [
-  {"file": "Sakura_training.png", "grade": false, "fact": "Only two people were ever trained by two Hokage. The Third, and Sakura."},
-  {"file": "Kaguyas_Defeat.png", "grade": false, "fact": "Sakura got a C in taijutsu at the Academy. Then she punched a horn off Kaguya."},
-  {"file": "Tsunade_Sakura_Byakugo_no_In.png", "grade": false, "fact": "The First Hokage watched Sakura fight and said she hits harder than Tsunade."},
-  {"file": "Poison_Removal.PNG", "grade": false, "fact": "Sasori thought nobody else alive could cure his poison. Sakura made the antidote."},
-  {"file": "Road_to_Sakura.png", "grade": false, "fact": "Sakura is the only one in Team 7 whose parents were alive when the story started."}
- ]
+  {
+   "file": "Sakura_training.png",
+   "grade": false,
+   "fact": "Only two people were ever trained by two Hokage. The Third, and Sakura."
+  },
+  {
+   "file": "Kaguyas_Defeat.png",
+   "grade": false,
+   "fact": "Sakura got a C in taijutsu at the Academy. Then she punched a horn off Kaguya."
+  },
+  {
+   "file": "Tsunade_Sakura_Byakugo_no_In.png",
+   "grade": false,
+   "fact": "The First Hokage watched Sakura fight and said she hits harder than Tsunade."
+  },
+  {
+   "file": "Poison_Removal.PNG",
+   "grade": false,
+   "fact": "Sasori thought nobody else alive could cure his poison. Sakura made the antidote."
+  },
+  {
+   "file": "Road_to_Sakura.png",
+   "grade": false,
+   "fact": "Sakura is the only one in Team 7 whose parents were alive when the story started."
+  }
+ ],
+ "banner": {
+  "top": "NARUTO",
+  "main": "SHADOW RISING"
+ }
 }

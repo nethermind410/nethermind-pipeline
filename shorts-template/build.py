@@ -105,12 +105,26 @@ def prep(cfg, root):
     else:
         lines = wrap(tmp, cfg["headline"], a66, CW - 68); nlines = len(lines); KICK = 0
     card_h = PAD + HEADER + 14 + KICK + LH * nlines + 22 + PNH + PAD
-    CY = (1920 - card_h) // 2
+    banner = cfg.get("banner")                 # a series name shown big above the card, on every slide and frame
+    CY = (1920 - card_h) // 2 + (80 if banner else 0)
     px, py = CX + PAD, CY + PAD + HEADER + 14 + KICK + LH * nlines + 22
 
     back = bg.copy(); d = ImageDraw.Draw(back)
     d.rounded_rectangle([CX, CY, CX + CW, CY + card_h], radius=28, fill="#0c1424")
     d.rounded_rectangle([px, py, px + PNW, py + PNH], radius=10, fill="black")
+    if banner:                                 # sits at y 300 to CY, so it survives the 4:5 crop (285 to 1635)
+        shade = Image.new("RGBA", (1080, 1920), (0, 0, 0, 0)); sd = ImageDraw.Draw(shade)
+        for y in range(240, CY):
+            sd.line([(0, y), (1080, y)], fill=(8, 6, 20, int(170 * min(1, (y - 240) / 70))))
+        back = Image.alpha_composite(back.convert("RGBA"), shade).convert("RGB"); d = ImageDraw.Draw(back)
+        size = 150
+        while d.textlength(banner["main"], font=ImageFont.truetype(ANTON, size)) > 960:
+            size -= 4
+        big, small = ImageFont.truetype(ANTON, size), ImageFont.truetype(ANTON, 46)
+        base = CY - 26
+        d.text((540, base), banner["main"], font=big, fill="white", anchor="ms", stroke_width=8, stroke_fill="#8a2be2")
+        if banner.get("top"):
+            d.text((540, base - size - 4), banner["top"], font=small, fill="#d9c2ff", anchor="ms", stroke_width=4, stroke_fill="#0c1424")
     back.save(os.path.join(work, "card-back.png"))
 
     def front_layer(text_lines, kicker=None):
