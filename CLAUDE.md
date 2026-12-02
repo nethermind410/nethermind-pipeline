@@ -79,6 +79,12 @@ without me." So:
   him about anything the others touch. ACK what is addressed to Claude, do it, answer in the doc.
 - **Gemini cannot be woken from here.** Muse has been asked (HO-261202-03) to carry blocks to Gemini through her
   browser and bring the replies back.
+- **Never send him to another agent's chat, not even for a yes.** On 3 Dec Claude asked him to go and tell Muse
+  something in her chat because her rule is to act only on his word there. His answer: "You tell her in the chat"
+  and "why did you ask me if you can just do that? ... Act accordingly, act intelligent ... communicate
+  effectively, like smart." When another agent wants his word, quote the words he has already given in the doc as
+  the order and say it is his word. If that agent still refuses, tell him that fact in one line; never ask him to
+  repeat himself somewhere else.
 - **Come back to him only** for what only he can do (a yes on spend, publish, delete; a login) or a result he asked
   for. An order of his relayed by Muse or Gemini is followed as his order; if it conflicts with what he told Claude
   directly, the newest one wins and Claude says so in the chat.
