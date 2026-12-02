@@ -7,7 +7,7 @@
 |---|---|
 | Video | `sakura-before-shadow-rising.mp4`, 14 s, 1080x1920, music in |
 | Slides | `slides/slide1..5.jpg` (9:16), `slides-4x5/slide1..5.jpg` (Instagram) |
-| YouTube title | `Before Shadow Rising: Sakura — 5 Things You Forgot #shorts #naruto #anime` |
+| YouTube title | `Sakura Punched a Horn Off Kaguya | Before Shadow Rising #shorts #naruto #anime` (claim first, series second: the 2 Dec view check, below) |
 | Thumbnail | SHADOW RISING as the headline banner at the top, SAKURA under it |
 | Track | MONTAGEM GLORIA (Slowed) is in the mp4 because it is the only audio file in the repo. It has run three uploads in a row, so **Muse swaps in the next pool track at posting** (rotation rule). |
 | Caption | Naruto: Shadow Rising, Part 4: Sakura. Five things you forgot about her before it lands. Swipe. Tomorrow: Naruto. |
@@ -36,3 +36,11 @@ Sakura_Attacks_Shin, crop (1800,0)-(3010,2151).
 Official Shadow Rising logo (`sources/sr_kv.png`, naruto-official.com) at the top, PART and name tab, the frame full
 width, the fact under it. The old card look and its background picture (Sakura_Attacks_Shin) are gone. Video, `slides/` and
 `slides-4x5/` are all the new look. The Buffer posts still hold the first version until Courtney says to swap them.
+
+## Order and title changed 2 Dec, after the view check
+
+Views on 2 Dec, 7 pm Melbourne: Haki five facts 7,424, Imu And Joyboy Were Friends 5,138, The World Already Ended
+Twice 3,497; Kakashi 1,196 (21 hours), Sasuke 971 (9 hours), Loki's Dragon 1,177 (9 hours). Every Short above 2,500
+has a claim in its title. "Before Shadow Rising: X — 5 Things To Remember" has none. So the strongest fact now opens
+the video and is the title, with the series name after it. Slide order is now: Kaguya, Hashirama, two Hokage,
+Sasori, parents.
