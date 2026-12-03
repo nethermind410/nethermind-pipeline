@@ -32,6 +32,13 @@ Don't not do the thing. Don't half-ass do it." He has had to chase the same miss
 5. **Everything the others need goes in the group chat doc and the Drive folder.** Never the repo.
 6. **Look at the thing before it goes out.** Every slide, every title, the queue itself. If it looks weak, fix it
    before he sees it.
+   **The look gate (his words, 4 Dec: "Dont give me shit and try to pass it on as good").** Every built set writes
+   `check.jpg` (all five slides at phone size). Before it goes to him or to Drive, Claude opens it and passes it only if
+   all four hold: (1) the background is a picture he can name at a glance, sharp, the character's face in the open
+   space and never blurred, mush or abstract colour; (2) every line reads at phone size in one look; (3) nothing sits
+   inside 120 px of an edge or under the icon column; (4) the font matches the franchise and has no decorative glyphs
+   in the reveal lines. Any fail is fixed first. The SHEET gets a "Looked at:" line naming what the background shows.
+   Never call a set good that has not passed this.
 7. **Check what he complains about against the real numbers or the real post before answering.**
 
 **Never**

@@ -13,3 +13,5 @@ Safe margins checked in a phone crop (x 100 to 980): all text inside.
 | 5 | Kaidou_plummeted_into_Wano's_magma_chamber | Luffy punched him into a volcano. Nobody has seen him since. | Onigashima finale |
 
 Queued: Buffer TikTok and Instagram, Fri 12:00 pm. YouTube by Muse (group chat block C18).
+
+Looked at: check.jpg, 4 Dec. Background shows Kaido's face and horns, sharp, above the card. All five lines read at phone size, inside the margins, in Rye.
