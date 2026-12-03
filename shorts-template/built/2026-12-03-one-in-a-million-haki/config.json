@@ -1,0 +1,14 @@
+{
+ "slug": "one-in-a-million-haki",
+ "slides": true,
+ "headline": "1 IN A MILLION GET THIS HAKI",
+ "music": "../../parts/pool-montagem-supersonic-cut.m4a",
+ "background": {"file": "Supreme_King_Haki_Clash.png", "box": [760, 0, 1366, 1078]},
+ "panels": [
+  {"file": "Luffy's_Supreme_King_Haki_at_Marineford.png", "grade": false, "fact": "Only 1 in a million people are born with Conqueror's Haki. You can't train for it."},
+  {"file": "Zoro_Using_Supreme_King_Haki.png", "grade": false, "fact": "Zoro didn't know he had it. Kaido clocked it first, mid-swing."},
+  {"file": "Shanks_Intimidates_Ryokugyu_with_Supreme_King_Haki.png", "box": [0, 330, 802, 832], "fact": "Shanks froze an Admiral without throwing a punch."},
+  {"file": "Luffy_Punches_Kaidou.png", "box": [0, 280, 715, 728], "fact": "Only a handful can wrap it round a fist. Kaido said so himself."},
+  {"file": "Roger_vs._Newgate.png", "fact": "When Roger and Whitebeard clashed, their Haki split the sky."}
+ ]
+}
