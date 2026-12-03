@@ -92,6 +92,10 @@ manga then"): no Marvel, DC, gaming or ambience on @nnethermind in any lane.
 - **Safe margins** (his words, 3 Dec: "Be careful with formatting. Being cut off screen."): every card, line, tab and
   logo sits at least 120 px in from each side of the 1080 frame and clear of the right-hand icon column. Built into
   `build.py` (card 840 wide) and `series.py` (SAFE, ICONS). Check every slide in a phone crop before it goes out.
+- **Every slot is a Short AND a swipe post** (his words, 4 Dec: "I still want the swipes I also want shorts please sort
+  it out. The carousels get good views"). Each built set goes out twice at its slot: the 14-second video as a YouTube
+  Short and the five slides as a swipe post (TikTok, Instagram, YouTube post). No set is handed over swipe-only or
+  video-only; every C-block names both for every slot.
 - **Four Shorts a day** (his yes, 3 Dec, HO-261203-M12): 7 am, 8 am, 12 pm, 6 pm. Build supply is the constraint: keep
   two days ahead in Drive and flag an empty slot in the group chat the moment it is seen. Proven shapes only (payoff
   and countdown lists, CAN DIE, comment games, single claims), each through the retention gate in HO-261203-M11.
