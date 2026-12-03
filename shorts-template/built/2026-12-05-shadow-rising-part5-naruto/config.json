@@ -1,15 +1,31 @@
 {
+ "font": "NinjaNaruto.ttf",
  "slug": "naruto-before-shadow-rising",
  "layout": "series",
  "logo": "sr_kv.png",
  "part": "PART 5",
  "name": "NARUTO",
- "music": "../../parts/aggro-breathe-fire-cut.m4a",
+ "music": "../../parts/pool-neon-blade-cut.m4a",
  "panels": [
-  {"file": "Minato_and_Naruto_bump_fists.png", "fact": "In the first draft, Naruto was a demon fox living as a boy. The Nine-Tails was his dad."},
-  {"file": "Naruto's_Ninja_Registration_Photo.png", "fact": "Naruto's Academy report card: four Fs. His only A was in positivity."},
-  {"file": "Naruto_welcoming_Academy_students.png", "fact": "Naruto was still a genin when they made him Hokage. 16 official missions. Zero S-rank."},
-  {"file": "Kurama_extracted_from_Naruto.png", "fact": "Only four people ever lived through having a tailed beast ripped out. Naruto is one."},
-  {"file": "Naruto_and_Kushina_meet.png", "fact": "His mum was the Red Habanero. His dad was the Yellow Flash. Naruto calls himself the Orange Hokage."}
+  {
+   "file": "Minato_and_Naruto_bump_fists.png",
+   "fact": "In the first draft, Naruto was a demon fox living as a boy. The Nine-Tails was his dad."
+  },
+  {
+   "file": "Naruto's_Ninja_Registration_Photo.png",
+   "fact": "Naruto's Academy report card: four Fs. His only A was in positivity."
+  },
+  {
+   "file": "Naruto_welcoming_Academy_students.png",
+   "fact": "Naruto was still a genin when they made him Hokage. 16 official missions. Zero S-rank."
+  },
+  {
+   "file": "Kurama_extracted_from_Naruto.png",
+   "fact": "Only four people ever lived through having a tailed beast ripped out. Naruto is one."
+  },
+  {
+   "file": "Naruto_and_Kushina_meet.png",
+   "fact": "His mum was the Red Habanero. His dad was the Yellow Flash. Naruto calls himself the Orange Hokage."
+  }
  ]
 }

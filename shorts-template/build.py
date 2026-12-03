@@ -56,11 +56,43 @@ def cel(img):
     return Image.fromarray(cv2.cvtColor(out, cv2.COLOR_BGR2RGB))
 
 
+class Face:
+    """A franchise display font at one size (config "font": a file in fonts/). Characters the font lacks are set in Anton."""
+    def __init__(self, name, size):
+        self.f = ImageFont.truetype(os.path.join(HERE, "fonts", name) if name else ANTON, size)
+        self.fb = ImageFont.truetype(ANTON, size); self.has = {}
+
+    def runs(self, text):
+        out = []
+        for ch in text:
+            if ch not in self.has:
+                self.has[ch] = ch == " " or self.f.getmask(ch).getbbox() is not None
+            f = self.f if self.has[ch] else self.fb
+            if out and out[-1][0] is f:
+                out[-1][1] += ch
+            else:
+                out.append([f, ch])
+        return out
+
+    def length(self, text):
+        return sum(f.getlength(t) for f, t in self.runs(text))
+
+    def draw(self, d, xy, text, anchor="la", **kw):
+        runs = self.runs(text)
+        if len(runs) == 1:
+            return d.text(xy, text, font=runs[0][0], anchor=anchor, **kw)
+        asc, desc = self.f.getmetrics(); x, y = xy
+        x -= {"l": 0, "m": 0.5, "r": 1}[anchor[0]] * self.length(text)
+        y += {"a": asc, "m": (asc - desc) / 2, "s": 0}[anchor[1]]
+        for f, t in runs:
+            d.text((x, y), t, font=f, anchor="ls", **kw); x += f.getlength(t)
+
+
 def wrap(draw, text, font, maxw):
     lines, cur = [], ""
     for w in text.split():
         t = (cur + " " + w).strip()
-        if draw.textlength(t, font=font) <= maxw:
+        if (font.length(t) if isinstance(font, Face) else draw.textlength(t, font=font)) <= maxw:
             cur = t
         else:
             lines.append(cur); cur = w
@@ -92,13 +124,13 @@ def prep(cfg, root):
     bg = bg.filter(ImageFilter.UnsharpMask(radius=2, percent=60, threshold=2))
 
     CW = 918; CX = (1080 - CW) // 2; PAD = 24; PNW, PNH = CW - 2 * PAD, 544
-    a56, a66 = ImageFont.truetype(ANTON, 56), ImageFont.truetype(ANTON, 66)
+    a56, a66 = ImageFont.truetype(ANTON, 56), Face(cfg.get("font"), 66)   # a66: the fact line, in the franchise font
     d30 = ImageFont.truetype(DEJAVU, 30)
     tmp = ImageDraw.Draw(Image.new("RGB", (10, 10)))
     slides = cfg.get("slides", False)          # slides: one fact a panel under a small constant kicker
     LH, HEADER = 80, 108
     if slides:
-        a40 = ImageFont.truetype(ANTON, 40)
+        a40 = Face(cfg.get("font"), 40)
         facts = [wrap(tmp, p["fact"], a66, CW - 68) for p in cfg["panels"]]
         nlines = max(len(f) for f in facts); KICK = 58
         lines = facts[0]
@@ -140,11 +172,11 @@ def prep(cfg, root):
         d.text((ax + 84, ay + 62), "@nnethermind", font=d30, fill="#9fb4d8")
         hy = CY + PAD + HEADER + 14
         if kicker:
-            d.text((CX + 34, hy), kicker[0], font=a40, fill="#b98cff")
-            d.text((CX + CW - 34, hy), kicker[1], font=a40, fill="#9fb4d8", anchor="ra")
+            a40.draw(d, (CX + 34, hy), kicker[0], fill="#b98cff")
+            a40.draw(d, (CX + CW - 34, hy), kicker[1], anchor="ra", fill="#9fb4d8")
             hy += KICK
         for ln in text_lines:
-            d.text((CX + 34, hy), ln, font=a66, fill="white"); hy += LH
+            a66.draw(d, (CX + 34, hy), ln, fill="white"); hy += LH
         return front
 
     if slides:
