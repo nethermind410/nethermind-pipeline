@@ -33,3 +33,5 @@ side by side on white; the penguin is shown at 1.49x), `kv_naruto` (key visual, 
 ## Safe margins (3 Dec, his word: "Be careful with formatting. Being cut off screen.")
 Rebuilt so every line, tab and logo sits at least 120 px in from each side and clear of the right-hand icon column (tall phones crop about 100 px off each side of a 9:16). Checked in a 100 px phone crop. The queued Buffer posts (TikTok 9:16, Instagram 4:5) now carry these slides. Group chat block HO-261203-C15.
 Font: NinjaNaruto (franchise font, Naruto sets).
+
+Looked at: check.jpg, 4 Dec. Background recognisable at a glance and sharp; all five lines read at phone size, inside the margins.

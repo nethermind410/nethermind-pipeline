@@ -34,3 +34,5 @@ Broly_-_Bardock_and_Gine_bidding_farewell_to_Goku, SuperSaiyan_Goku_264357i8. Ba
 
 ## Safe margins (3 Dec, his word: "Be careful with formatting. Being cut off screen.")
 Rebuilt so every line, tab and logo sits at least 120 px in from each side and clear of the right-hand icon column (tall phones crop about 100 px off each side of a 9:16). Checked in a 100 px phone crop. The queued Buffer posts (TikTok 9:16, Instagram 4:5) now carry these slides. Group chat block HO-261203-C15.
+
+Looked at: check.jpg, 4 Dec. Background recognisable at a glance and sharp; all five lines read at phone size, inside the margins.

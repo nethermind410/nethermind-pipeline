@@ -269,3 +269,15 @@ if __name__ == "__main__":
         print(render(cfg, root, g))
         if g.get("slides"):
             print(stills(cfg, root, g))
+            print(strip(root))
+
+
+def strip(root):
+    """check.jpg: all five slides side by side at phone size. Claude opens it and judges it before anything is handed
+    over (his words 4 Dec: "Dont give me shit and try to pass it on as good"). The SHEET's "Looked at" line records it."""
+    ims = [Image.open(os.path.join(root, "slides", f"slide{i}.jpg")).resize((432, 768)) for i in range(1, 6)]
+    out = Image.new("RGB", (432 * 5, 768))
+    for k, im in enumerate(ims):
+        out.paste(im, (432 * k, 0))
+    path = os.path.join(root, "check.jpg"); out.save(path, quality=88)
+    return path
