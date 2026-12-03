@@ -89,6 +89,13 @@ manga then"): no Marvel, DC, gaming or ambience on @nnethermind in any lane.
   two days ahead in Drive and flag an empty slot in the group chat the moment it is seen. Proven shapes only (payoff
   and countdown lists, CAN DIE, comment games, single claims), each through the retention gate in HO-261203-M11.
 
+## Posting is Muse's (Courtney, 3 Dec 2026)
+
+His words: "I think rather than you connecting or pushing to Buffer, hand off to Muse so then Muse can do the upload easily
+without having to constantly be waiting for allowance." Claude never queues or posts in Buffer and never hosts slides for
+posting. Every built piece goes to its Drive subfolder (both mp4s, 9:16 slides, 4:5 slides) with one doc block carrying
+every word Muse needs; Muse posts YouTube, TikTok and Instagram at the slot time.
+
 ## The flagship lane (Courtney, 28 Nov 2026)
 
 He gave you a brief on 28 Nov: you run the flagship essays end to end as written work. Subjects are open to
