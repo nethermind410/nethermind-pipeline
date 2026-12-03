@@ -82,6 +82,12 @@ manga then"): no Marvel, DC, gaming or ambience on @nnethermind in any lane.
 - **Naruto: Shadow Rising is parked** until an official page confirms a new character. The 7:00 am slot is the
   **CAN DIE series**: one untouchable character a Short, the claim first, then five reveal lines.
 - **Music is a pool track whose file is held** in the Drive Music bank (`pool-<name>.mp3`). No file, no track name.
+- **Safe margins** (his words, 3 Dec: "Be careful with formatting. Being cut off screen."): every card, line, tab and
+  logo sits at least 120 px in from each side of the 1080 frame and clear of the right-hand icon column. Built into
+  `build.py` (card 840 wide) and `series.py` (SAFE, ICONS). Check every slide in a phone crop before it goes out.
+- **Four Shorts a day** (his yes, 3 Dec, HO-261203-M12): 7 am, 8 am, 12 pm, 6 pm. Build supply is the constraint: keep
+  two days ahead in Drive and flag an empty slot in the group chat the moment it is seen. Proven shapes only (payoff
+  and countdown lists, CAN DIE, comment games, single claims), each through the retention gate in HO-261203-M11.
 
 ## The flagship lane (Courtney, 28 Nov 2026)
 
