@@ -1,6 +1,7 @@
 # Kaido Can't Die. He Tried. (Fri 4 Dec 12pm)
 
 CAN DIE set, One Piece. Five reveal lines, real panels only, music MONTAGEM LADRAO (177.25 to 191.25 s).
+Font Rye (One Piece set). Background: Kaidou_scarred_by_Zoro crop 420-1028, his face above the card (rebuilt 4 Dec after "The background picture is atrocious").
 Safe margins checked in a phone crop (x 100 to 980): all text inside.
 
 | # | Panel | Line | Source |

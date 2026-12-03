@@ -121,8 +121,11 @@ def prep(cfg, root):
     bg = Image.open(os.path.join(src, b["file"])).convert("RGB").crop(tuple(b["box"]))
     bgup = 1080 / bg.size[0]
     bg = bg.resize((1080, 1920), Image.LANCZOS)
-    bg = ImageEnhance.Contrast(ImageEnhance.Color(bg).enhance(1.18)).enhance(1.05)
-    bg = bg.filter(ImageFilter.UnsharpMask(radius=2, percent=60, threshold=2))
+    # The background must be a picture you can name at a glance, sitting behind the card. Boosting colour and
+    # sharpening a blown-up strip made it loud mush (his words 4 Dec: "The background picture is atrocious"), and
+    # blurring it hid it ("I can't even see what the image is"). So: no blur, no boost, a light dim so the card
+    # leads, and the crop is chosen so the character's face sits in the open space above or below the card.
+    bg = ImageEnhance.Brightness(bg).enhance(0.8)
 
     CX = (1080 - CW) // 2; PAD = 24
     a56, a66 = ImageFont.truetype(ANTON, 56), Face(cfg.get("font"), 66)   # a66: the fact line, in the franchise font
