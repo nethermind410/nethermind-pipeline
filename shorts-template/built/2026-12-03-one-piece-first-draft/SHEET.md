@@ -30,3 +30,7 @@ One Piece Wiki files: Sanji_Anime_Post_Timeskip_Infobox.png crop (0,130)-(968,73
 sketch, Volume 3) crop (0,170)-(764,647), shown at 1.14x; Early_Chopper.png (One Piece Green) crop (0,0)-(681,426),
 shown at 1.28x; Pandaman_Manga_Infobox.png crop (0,150)-(789,643); Odas_Avatar_SBS_Volume_62.png. Background:
 Monkey_D._Luffy_Anime_Post_Timeskip_Infobox.png crop (0,0)-(686,1220), shown at 1.57x behind the card.
+
+
+## Safe margins (3 Dec, his word: "Be careful with formatting. Being cut off screen.")
+Rebuilt so every line, tab and logo sits at least 120 px in from each side and clear of the right-hand icon column (tall phones crop about 100 px off each side of a 9:16). Checked in a 100 px phone crop. The queued Buffer posts (TikTok 9:16, Instagram 4:5) now carry these slides. Group chat block HO-261203-C15.

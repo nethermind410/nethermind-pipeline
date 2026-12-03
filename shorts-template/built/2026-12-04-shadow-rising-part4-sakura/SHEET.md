@@ -44,3 +44,8 @@ Twice 3,497; Kakashi 1,196 (21 hours), Sasuke 971 (9 hours), Loki's Dragon 1,177
 has a claim in its title. "Before Shadow Rising: X — 5 Things To Remember" has none. So the strongest fact now opens
 the video and is the title, with the series name after it. Slide order is now: Kaguya, Hashirama, two Hokage,
 Sasori, parents.
+
+
+## Safe margins (3 Dec, his word: "Be careful with formatting. Being cut off screen.")
+Rebuilt so every line, tab and logo sits at least 120 px in from each side and clear of the right-hand icon column (tall phones crop about 100 px off each side of a 9:16). Checked in a 100 px phone crop. The queued Buffer posts (TikTok 9:16, Instagram 4:5) now carry these slides. Group chat block HO-261203-C15.
+Font: NinjaNaruto (franchise font, Naruto sets).

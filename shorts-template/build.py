@@ -12,7 +12,8 @@ from PIL import Image, ImageDraw, ImageFont, ImageOps, ImageEnhance, ImageFilter
 HERE = os.path.dirname(os.path.abspath(__file__))
 ANTON = os.path.join(HERE, "fonts", "Anton-Regular.ttf")
 DEJAVU = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
-PW, PH = 1740, 1088            # panels are prepared at 2x the 870x544 window
+CW, PNW, PNH = 840, 792, 496      # card and panel window. The card sits 120 px in from each side: tall phones crop about 100 px off each side of a 9:16 Short (his screenshot, 3 Dec: text "cut off screen")
+PW, PH = 2 * PNW, 2 * PNH         # panels are prepared at 2x the window
 FPS, SEG = 30, 84              # 84 frames a panel = 2.8 s; five panels = 14.000 s
 MOVES = ["in", "out", "right", "in", "left"]
 
@@ -107,7 +108,7 @@ def prep(cfg, root):
     for i, p in enumerate(cfg["panels"], 1):
         raw = Image.open(os.path.join(src, p["file"])).convert("RGB")
         crop, out = fit_panel(raw, p.get("box"))
-        up = 870 / crop.size[0]                      # enlargement at the size it is shown
+        up = PNW / crop.size[0]                      # enlargement at the size it is shown
         if p.get("style") == "cel":
             out = cel(out)
         elif p.get("grade", True):
@@ -123,7 +124,7 @@ def prep(cfg, root):
     bg = ImageEnhance.Contrast(ImageEnhance.Color(bg).enhance(1.18)).enhance(1.05)
     bg = bg.filter(ImageFilter.UnsharpMask(radius=2, percent=60, threshold=2))
 
-    CW = 918; CX = (1080 - CW) // 2; PAD = 24; PNW, PNH = CW - 2 * PAD, 544
+    CX = (1080 - CW) // 2; PAD = 24
     a56, a66 = ImageFont.truetype(ANTON, 56), Face(cfg.get("font"), 66)   # a66: the fact line, in the franchise font
     d30 = ImageFont.truetype(DEJAVU, 30)
     tmp = ImageDraw.Draw(Image.new("RGB", (10, 10)))
@@ -202,7 +203,7 @@ def move(kind):
         z = "1.12"; y = "ih/2-(ih/zoom/2)"
         t = f"on/{last}" if kind == "right" else f"(1-on/{last})"
         x = f"(iw-iw/zoom)*{t}"
-    return f"zoompan=z='{z}':x='{x}':y='{y}':d={SEG}:s=870x544:fps={FPS}"
+    return f"zoompan=z='{z}':x='{x}':y='{y}':d={SEG}:s={PNW}x{PNH}:fps={FPS}"
 
 
 def render(cfg, root, geom):

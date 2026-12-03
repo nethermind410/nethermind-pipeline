@@ -20,6 +20,8 @@ TOP = 240                             # the 4:5 window is TOP to TOP + 1350
 BOT = TOP + 1350
 FW, FH = 1080, 608                    # the frame: full width, 16:9; its y is set under the logo
 RED = "#e0162b"
+SAFE = 120                            # nothing with words nearer a side than this: tall phones crop about 100 px off each side
+ICONS = 230                           # the fact text also stays clear of the like/comment/share column on the right
 
 
 def key_logo(path, width):
@@ -72,10 +74,10 @@ def backdrop(frame):
 
 
 def fit_text(draw, text, maxw, maxh, font=None):
-    for size in range(84, 46, -2):
+    for size in range(84, 42, -2):
         f = Face(font, size); lh = int(size * 1.17)
         lines = wrap(draw, text, f, maxw)
-        if len(lines) * lh <= maxh and len(lines) <= 4:
+        if len(lines) * lh <= maxh and len(lines) <= 5:
             return f, lh, lines
     raise SystemExit("fact is too long for the slide: " + text)
 
@@ -89,14 +91,14 @@ def page(cfg, logo, frame, fact, i, n, FY):
     bg.putalpha(hole); d = ImageDraw.Draw(bg)
     part_f, name_f = Face(cfg.get("font"), 46), Face(cfg.get("font"), 64)       # tab on the frame's top edge
     pw = int(part_f.length(cfg["part"])) + 48; nw = int(name_f.length(cfg["name"])) + 56
-    d.rectangle([0, FY - 8, pw, FY + 84], fill=RED)
-    part_f.draw(d, (pw / 2, FY + 38), cfg["part"], anchor="mm", fill="white")
-    d.rectangle([pw, FY - 8, pw + nw, FY + 84], fill="#0a0508")
-    name_f.draw(d, (pw + nw / 2, FY + 38), cfg["name"], anchor="mm", fill="white")
+    d.rectangle([SAFE, FY - 8, SAFE + pw, FY + 84], fill=RED)
+    part_f.draw(d, (SAFE + pw / 2, FY + 38), cfg["part"], anchor="mm", fill="white")
+    d.rectangle([SAFE + pw, FY - 8, SAFE + pw + nw, FY + 84], fill="#0a0508")
+    name_f.draw(d, (SAFE + pw + nw / 2, FY + 38), cfg["name"], anchor="mm", fill="white")
     ty = FY + FH + 34
-    f, lh, lines = fit_text(d, fact, W - 96, BOT - 46 - ty, cfg.get("font"))
+    f, lh, lines = fit_text(d, fact, W - SAFE - ICONS, BOT - 46 - ty, cfg.get("font"))
     for ln in lines:
-        f.draw(d, (48, ty), ln, fill="white", stroke_width=3, stroke_fill="#060308"); ty += lh
+        f.draw(d, (SAFE, ty), ln, fill="white", stroke_width=3, stroke_fill="#060308"); ty += lh
     dy = BOT - 22                                             # progress: five bars, this one lit
     bw, gap = 150, 16; x0 = (W - (n * bw + (n - 1) * gap)) // 2
     for k in range(n):

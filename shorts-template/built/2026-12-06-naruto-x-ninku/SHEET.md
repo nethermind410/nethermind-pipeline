@@ -28,3 +28,8 @@ From naruto-official.com/special/naruto-ninku: `message_img` (Fusuke and Naruto 
 (logo and volume 1 cover, padded to 16:10), `kv_ninku` (key visual), `fusuke` and `hiroyuki` (character art, set
 side by side on white; the penguin is shown at 1.49x), `kv_naruto` (key visual, also the background, crop
 (200,280)-(1000,1702)).
+
+
+## Safe margins (3 Dec, his word: "Be careful with formatting. Being cut off screen.")
+Rebuilt so every line, tab and logo sits at least 120 px in from each side and clear of the right-hand icon column (tall phones crop about 100 px off each side of a 9:16). Checked in a 100 px phone crop. The queued Buffer posts (TikTok 9:16, Instagram 4:5) now carry these slides. Group chat block HO-261203-C15.
+Font: NinjaNaruto (franchise font, Naruto sets).
