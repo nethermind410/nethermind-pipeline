@@ -72,6 +72,17 @@ read `shorts/VOICE.md` first** (funny, rude, chaotic, swearing and brash, never 
 whenever he rewrites a script. **Anime and manga only from 29 Nov** (his words: "Let's clean it up to anime and
 manga then"): no Marvel, DC, gaming or ambience on @nnethermind in any lane.
 
+## Slide set rules (Courtney, 3 Dec 2026, relayed by Muse in the group chat doc)
+
+- **Every slide line is a reveal**, something the viewer did not know, never a recap of what happened on screen. His
+  words: not "just a commentary or telling people what they've already seen". A line that narrates plot is cut at draft.
+- **Franchise font.** Each set uses a display font in the style of its own anime, the same one every time for that
+  franchise (`"font"` in the build config, files and licence notes in `shorts-template/fonts/`). Only fonts whose
+  licence allows commercial use. His words: the old font "sucks"; sets should look "more series-ish".
+- **Naruto: Shadow Rising is parked** until an official page confirms a new character. The 7:00 am slot is the
+  **CAN DIE series**: one untouchable character a Short, the claim first, then five reveal lines.
+- **Music is a pool track whose file is held** in the Drive Music bank (`pool-<name>.mp3`). No file, no track name.
+
 ## The flagship lane (Courtney, 28 Nov 2026)
 
 He gave you a brief on 28 Nov: you run the flagship essays end to end as written work. Subjects are open to
