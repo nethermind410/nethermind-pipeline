@@ -1,14 +1,15 @@
 # Before Shadow Rising: Naruto (Part 5, built 3 Dec 2026)
 
 **Status: BUILT, both halves. Swipe post QUEUED public Sat 5 Dec 7:00 am Melbourne: TikTok 6b10a9165a3ee983ae268108
-(9:16), Instagram 6b10a91a5a3ee983ae2683d2 (4:5). YouTube Short and post: Muse's daily posting run (group chat block HO-261203-C12).**
+(9:16), Instagram 6b10a91a5a3ee983ae2683d2 (4:5). YouTube Short and post: Muse's daily posting run (group chat blocks HO-261203-C12 and C13).**
 
 | | |
 |---|---|
 | Video | `naruto-before-shadow-rising.mp4`, 14 s, 1080x1920, music in; `-nomusic.mp4` beside it |
 | Slides | `slides/slide1..5.jpg` (9:16), `slides-4x5/slide1..5.jpg` (Instagram) |
 | YouTube title | `Naruto Was Originally a Demon Fox | Before Shadow Rising #shorts #naruto #anime` |
-| Track | AGGRO CULT, "Breathe Fire, Move Steel", 0:25 to 0:39, Drive Music bank. Description must carry, exact: `Music provided by AGGRO CULT — Track: Breathe Fire, Move Steel — Watch: https://www.youtube.com/watch?v=Y7cVrnGz8Cw` |
+| Track | MoonDeity, "NEON BLADE", 0:24.3 to 0:38.3, pool file `pool-neon-blade.mp3` in the Drive Music bank (rebuilt 3 Dec on his word: pool tracks on the remakes). Commercial track: expect a claim notice, read it and write it back. Before the rebuild: AGGRO CULT "Breathe Fire, Move Steel". |
+| Font | Ninja Naruto (`fonts/NinjaNaruto.ttf`, by sk89q, free for personal and commercial use). Franchise font rule, 3 Dec. |
 | Caption | Naruto: Shadow Rising, Part 5: Naruto. Five things you never knew about him before it lands. Swipe. Which one did you not know: 1, 2, 3, 4 or 5? |
 | Pinned comment | Which one did you not know: 1, 2, 3, 4 or 5? Subscribe — one new claim every day. |
 

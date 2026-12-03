@@ -1,15 +1,16 @@
 # Goku Went Blond (Dragon Ball, built 3 Dec 2026)
 
 **Status: BUILT, both halves. Swipe post QUEUED public Sat 5 Dec 8:00 am Melbourne: TikTok 6b10a9205a3ee983ae268827
-(9:16), Instagram 6b10a92431d76fbe66aab3f3 (4:5). YouTube Short and post: Muse's daily posting run (group chat block HO-261203-C12).**
+(9:16), Instagram 6b10a92431d76fbe66aab3f3 (4:5). YouTube Short and post: Muse's daily posting run (group chat blocks HO-261203-C12 and C13).**
 
 | | |
 |---|---|
 | Video | `goku-went-blond.mp4`, 14 s, 1080x1920, music in; `-nomusic.mp4` beside it |
-| Slides | `slides/slide1..5.jpg` (9:16), `slides-4x5/slide1..5.jpg` (Instagram, crop y 212 to 1562) |
+| Slides | `slides/slide1..5.jpg` (9:16), `slides-4x5/slide1..5.jpg` (Instagram, crop y 285 to 1635) |
 | Headline | HOW GOKU WAS MADE |
 | YouTube title | `Goku Went Blond So Nobody Had To Colour His Hair #shorts #dragonball #anime` |
-| Track | Kevin MacLeod, "Undaunted", 1:49 to 2:03, Drive Music bank (CC BY 4.0). Description must carry, exact: `Undaunted Kevin MacLeod (incompetech.com)` / `Licensed under Creative Commons: By Attribution 4.0 License` / `http://creativecommons.org/licenses/by/4.0/` |
+| Track | INTERWORLD, "METAMORPHOSIS", 0:54.6 to 1:08.6, pool file `pool-metamorphosis.mp3` in the Drive Music bank (rebuilt 3 Dec on his word: pool tracks on the remakes). Commercial track: expect a claim notice, read it and write it back. Before the rebuild: Kevin MacLeod "Undaunted". |
+| Font | Saiyan Sans (`fonts/SaiyanSans.ttf`, freeware by Ben Palmer). It has letters only, so the facts are set in capitals and punctuation falls back to Anton. Franchise font rule, 3 Dec. |
 | Caption | Goku went blond so nobody had to colour his hair. Five things about how Dragon Ball was made. Swipe. Which one did you not know: 1, 2, 3, 4 or 5? |
 | Pinned comment | Which one did you not know: 1, 2, 3, 4 or 5? Subscribe — one new claim every day. |
 

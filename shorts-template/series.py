@@ -8,12 +8,12 @@ name, the fact's own anime frame across the full width, the fact under it. The b
 and darkened, so nothing on screen is a stray crop. Everything that matters sits between y 150 and y 1500, which is
 also the 4:5 Instagram copy.
 
-Config: slug, logo (file in sources/), part ("PART 4"), name ("SAKURA"), music, panels [{file, fact, box?}].
+Config: font (optional, a file in fonts/: the franchise display font), slug, logo (file in sources/), part ("PART 4"), name ("SAKURA"), music, panels [{file, fact, box?}].
 Writes slides/, slides-4x5/ and <slug>.mp4 in the config's folder.
 """
 import json, os, subprocess, sys
 from PIL import Image, ImageChops, ImageDraw, ImageEnhance, ImageFilter, ImageFont
-from build import ANTON, DEJAVU, FPS, SEG, MOVES, wrap
+from build import DEJAVU, FPS, SEG, MOVES, Face, wrap
 
 W, H = 1080, 1920
 TOP = 240                             # the 4:5 window is TOP to TOP + 1350
@@ -71,9 +71,9 @@ def backdrop(frame):
     return Image.composite(Image.new("RGB", (W, H), "#060308"), big, vig)
 
 
-def fit_text(draw, text, maxw, maxh):
+def fit_text(draw, text, maxw, maxh, font=None):
     for size in range(84, 46, -2):
-        f = ImageFont.truetype(ANTON, size); lh = int(size * 1.17)
+        f = Face(font, size); lh = int(size * 1.17)
         lines = wrap(draw, text, f, maxw)
         if len(lines) * lh <= maxh and len(lines) <= 4:
             return f, lh, lines
@@ -87,16 +87,16 @@ def page(cfg, logo, frame, fact, i, n, FY):
     d.rectangle([0, FY - 8, W, FY - 1], fill=RED); d.rectangle([0, FY + FH, W, FY + FH + 7], fill=RED)
     hole = Image.new("L", (W, H), 255); ImageDraw.Draw(hole).rectangle([0, FY, W, FY + FH - 1], fill=0)
     bg.putalpha(hole); d = ImageDraw.Draw(bg)
-    part_f, name_f = ImageFont.truetype(ANTON, 46), ImageFont.truetype(ANTON, 64)       # tab on the frame's top edge
-    pw = int(d.textlength(cfg["part"], font=part_f)) + 48; nw = int(d.textlength(cfg["name"], font=name_f)) + 56
+    part_f, name_f = Face(cfg.get("font"), 46), Face(cfg.get("font"), 64)       # tab on the frame's top edge
+    pw = int(part_f.length(cfg["part"])) + 48; nw = int(name_f.length(cfg["name"])) + 56
     d.rectangle([0, FY - 8, pw, FY + 84], fill=RED)
-    d.text((pw / 2, FY + 38), cfg["part"], font=part_f, fill="white", anchor="mm")
+    part_f.draw(d, (pw / 2, FY + 38), cfg["part"], anchor="mm", fill="white")
     d.rectangle([pw, FY - 8, pw + nw, FY + 84], fill="#0a0508")
-    d.text((pw + nw / 2, FY + 38), cfg["name"], font=name_f, fill="white", anchor="mm")
+    name_f.draw(d, (pw + nw / 2, FY + 38), cfg["name"], anchor="mm", fill="white")
     ty = FY + FH + 34
-    f, lh, lines = fit_text(d, fact, W - 96, BOT - 46 - ty)
+    f, lh, lines = fit_text(d, fact, W - 96, BOT - 46 - ty, cfg.get("font"))
     for ln in lines:
-        d.text((48, ty), ln, font=f, fill="white", stroke_width=3, stroke_fill="#060308"); ty += lh
+        f.draw(d, (48, ty), ln, fill="white", stroke_width=3, stroke_fill="#060308"); ty += lh
     dy = BOT - 22                                             # progress: five bars, this one lit
     bw, gap = 150, 16; x0 = (W - (n * bw + (n - 1) * gap)) // 2
     for k in range(n):

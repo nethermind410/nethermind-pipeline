@@ -1,14 +1,43 @@
 {
+ "font": "SaiyanSans.ttf",
  "slug": "goku-went-blond",
  "slides": true,
  "headline": "HOW GOKU WAS MADE",
- "music": "../../parts/undaunted-cut.m4a",
- "background": {"file": "Goku_arrives_colored.PNG", "box": [0, 0, 712, 1266]},
+ "music": "../../parts/pool-metamorphosis-cut.m4a",
+ "background": {
+  "file": "Goku_arrives_colored.PNG",
+  "box": [
+   0,
+   0,
+   712,
+   1266
+  ]
+ },
  "panels": [
-  {"file": "Super_Saiyan_Goku_(Kai).png", "grade": false, "fact": "Super Saiyan hair is blond so Toriyama's assistant could stop colouring Goku's hair black."},
-  {"file": "Battle_of_Gods_-_Goku_meets_Bulma_for_the_first_time.png", "grade": false, "fact": "In the first draft Goku was not a boy with a tail. He was a full monkey."},
-  {"file": "Goku_jumps_on_Nimbus_for_the_first_time.png", "grade": false, "fact": "In the second draft Goku wore a sailor suit and rode a flying robot, not a cloud."},
-  {"file": "Broly_-_Bardock_and_Gine_bidding_farewell_to_Goku.png", "grade": false, "fact": "Kakarot is a pun on carrot. Goku's whole family is named after root vegetables."},
-  {"file": "SuperSaiyan_Goku_264357i8.JPG", "grade": false, "fact": "The Super Saiyan stare is Bruce Lee's. Toriyama copied his glare for Goku's eyes."}
+  {
+   "file": "Super_Saiyan_Goku_(Kai).png",
+   "grade": false,
+   "fact": "SUPER SAIYAN HAIR IS BLOND SO TORIYAMA'S ASSISTANT COULD STOP COLOURING GOKU'S HAIR BLACK."
+  },
+  {
+   "file": "Battle_of_Gods_-_Goku_meets_Bulma_for_the_first_time.png",
+   "grade": false,
+   "fact": "IN THE FIRST DRAFT GOKU WAS NOT A BOY WITH A TAIL. HE WAS A FULL MONKEY."
+  },
+  {
+   "file": "Goku_jumps_on_Nimbus_for_the_first_time.png",
+   "grade": false,
+   "fact": "IN THE SECOND DRAFT GOKU WORE A SAILOR SUIT AND RODE A FLYING ROBOT, NOT A CLOUD."
+  },
+  {
+   "file": "Broly_-_Bardock_and_Gine_bidding_farewell_to_Goku.png",
+   "grade": false,
+   "fact": "KAKAROT IS A PUN ON CARROT. GOKU'S WHOLE FAMILY IS NAMED AFTER ROOT VEGETABLES."
+  },
+  {
+   "file": "SuperSaiyan_Goku_264357i8.JPG",
+   "grade": false,
+   "fact": "THE SUPER SAIYAN STARE IS BRUCE LEE'S. TORIYAMA COPIED HIS GLARE FOR GOKU'S EYES."
+  }
  ]
 }
