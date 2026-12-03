@@ -1,0 +1,14 @@
+{
+ "slug": "kaido-tried-to-die",
+ "slides": true,
+ "headline": "KAIDO CAN'T DIE. HE TRIED.",
+ "music": "../../parts/pool-montagem-ladrao-cut.m4a",
+ "background": {"file": "Kaidou_plummeted_into_Wano's_magma_chamber.png", "box": [508, 0, 1115, 1080]},
+ "panels": [
+  {"file": "Kaidou_Drunk.png", "grade": false, "fact": "Kaido's hobby was trying to kill himself. It never once worked."},
+  {"file": "Kaidou_Uses_Bolo_Breath.png", "grade": false, "fact": "The Marines and the Emperors tried to execute him 40 times. Every weapon broke."},
+  {"file": "Kaidou_Defeats_Oden.png", "grade": false, "fact": "Oden gave him his only scar. Kaido only won because Oden got distracted."},
+  {"file": "Kaidou_scarred_by_Zoro.png", "grade": false, "fact": "Twenty years later, Zoro gave him a second one."},
+  {"file": "Kaidou_plummeted_into_Wano's_magma_chamber.png", "grade": false, "fact": "Luffy punched him into a volcano. Nobody has seen him since."}
+ ]
+}
