@@ -34,3 +34,7 @@ Kurama_extracted_from_Naruto, Naruto_and_Kushina_meet. Official Shadow Rising lo
 
 The official site confirms only Naruto, Sasuke, Sakura and Kakashi for Shadow Rising, and all four are done. Part 6 is a
 recap unless a new name is confirmed on an official page.
+
+
+## Safe margins (3 Dec, his word: "Be careful with formatting. Being cut off screen.")
+Rebuilt so every line, tab and logo sits at least 120 px in from each side and clear of the right-hand icon column (tall phones crop about 100 px off each side of a 9:16). Checked in a 100 px phone crop. The queued Buffer posts (TikTok 9:16, Instagram 4:5) now carry these slides. Group chat block HO-261203-C15.
