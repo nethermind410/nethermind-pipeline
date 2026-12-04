@@ -1,0 +1,15 @@
+{
+ "slug": "muzan-can-die",
+ "slides": true,
+ "headline": "MUZAN CAN DIE",
+ "music": "../../parts/pool-neon-blade-cut.m4a",
+ "font": "ShipporiMinchoB1.ttf",
+ "background": {"file": "muzan_face.png", "box": [430, 0, 1240, 855]},
+ "panels": [
+  {"file": "muzan_aged.png", "grade": false, "box": [0, 0, 560, 766], "fact": "Tamayo's poison aged Muzan over 9,000 years in about five hours."},
+  {"file": "muzan_organs.png", "grade": false, "box": [0, 60, 630, 904], "fact": "He has seven hearts and five brains."},
+  {"file": "yoriichi_muzan.png", "grade": false, "fact": "Yoriichi's cuts are over 400 years old. They never fully healed."},
+  {"file": "blue_spider_lily.png", "grade": false, "fact": "The flower he hunted for 1,000 years only blooms in daylight, 2 to 3 days a year."},
+  {"file": "tanjiro_demon.png", "grade": false, "box": [0, 0, 670, 913], "fact": "His last move: turn Tanjiro into the new Demon King."}
+ ]
+}

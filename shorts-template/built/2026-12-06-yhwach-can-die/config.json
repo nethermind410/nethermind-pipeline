@@ -1,0 +1,8 @@
+{"slug":"yhwach-can-die","slides":true,"headline":"Yhwach Can Die","music":"../../parts/pool-neon-blade-cut.m4a","font":"GrenzeGotisch-ExtraBold.ttf",
+ "background":{"file":"yhwach_face.png","box":[300,0,1000,918]},
+ "panels":[
+  {"file":"uryu_arrowhead.png","grade":false,"box":[0,60,1100,730],"fact":"The weapon that killed Yhwach was cut out of a dead woman's heart."},
+  {"file":"yhwach_silver.png","grade":false,"box":[200,0,1470,770],"fact":"That silver only forms inside a Quincy his own power killed. Every time he culled his own people, he forged the thing that could stop him."},
+  {"file":"almighty_eyes.png","grade":false,"box":[0,60,1360,885],"fact":"He saw the night he died in a vision. He dismissed it as a dream."},
+  {"file":"aizen_chair.png","grade":false,"box":[400,40,1040,428],"fact":"Aizen never left his prison chair — and still fooled a man who could see every future."},
+  {"file":"soul_king_crystal.png","grade":false,"box":[100,0,1314,736],"fact":"Yhwach was never buried. His corpse is the thing holding all three worlds together right now."}]}

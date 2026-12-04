@@ -1,0 +1,73 @@
+{
+ "slug": "yuji-domain",
+ "slides": true,
+ "headline": "HIS DOMAIN IS HOME",
+ "music": "../../parts/pool-montagem-ladrao-cut.m4a",
+ "font": "PermanentMarker.ttf",
+ "background": {
+  "file": "yuji_vol30.png",
+  "box": [
+   650,
+   0,
+   2350,
+   3000
+  ]
+ },
+ "panels": [
+  {
+   "file": "domain_station.png",
+   "grade": false,
+   "box": [
+    0,
+    470,
+    1325,
+    1100
+   ],
+   "fact": "Yuji's domain is his hometown. The statue, the park, the department store."
+  },
+  {
+   "file": "yuji_hand_sign.png",
+   "grade": false,
+   "box": [
+    60,
+    180,
+    590,
+    520
+   ],
+   "fact": "He learned barrier basics in replacement training with Kusakabe."
+  },
+  {
+   "file": "sukuna_sure_hit.png",
+   "grade": false,
+   "box": [
+    290,
+    0,
+    840,
+    345
+   ],
+   "fact": "Then he cast it on the King of Curses himself."
+  },
+  {
+   "file": "sukuna_sure_hit.png",
+   "grade": false,
+   "box": [
+    0,
+    200,
+    1323,
+    951
+   ],
+   "fact": "Its sure-hit is a soul-cutting Dismantle. No touch needed."
+  },
+  {
+   "file": "yuji_sukuna_sendai.png",
+   "grade": false,
+   "box": [
+    0,
+    380,
+    1320,
+    774
+   ],
+   "fact": "Inside it, Yuji walked Sukuna round Sendai."
+  }
+ ]
+}

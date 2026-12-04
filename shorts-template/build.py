@@ -18,7 +18,7 @@ FPS, SEG = 30, 84              # 84 frames a panel = 2.8 s; five panels = 14.000
 MOVES = ["in", "out", "right", "in", "left"]
 # Each franchise gets its own card colour so sets stop looking the same (his words 4 Dec: "I don't want things to stay
 # static and the same"). A config "accent" overrides it.
-ACCENTS = {"Rye.ttf": "#e0a41b", "NinjaNaruto.ttf": "#ff7a1a", "SaiyanSans.ttf": "#2f8cff"}
+ACCENTS = {"Rye.ttf": "#e0a41b", "NinjaNaruto.ttf": "#ff7a1a", "SaiyanSans.ttf": "#2f8cff", "GrenzeGotisch-ExtraBold.ttf": "#8fd3ff", "ShipporiMinchoB1.ttf": "#d2283c", "PermanentMarker.ttf": "#6a5cff"}
 HOOK = 27                         # frames the hook card shows at the start and again at the end (0.9 s): payoff in
                                   # frame 1, and the last frame matches the first so the Short loops (M11 lever 4)
 
@@ -129,7 +129,14 @@ def prep(cfg, root):
         if up > 1.5:
             raise SystemExit(f"panel {i} would be enlarged {up:.2f}x (limit 1.5x): pick a bigger crop or source")
     b = cfg["background"]
-    bg = Image.open(os.path.join(src, b["file"])).convert("RGB").crop(tuple(b["box"]))
+    # Keep the picture's true shape: trim the box to 9:16 around its centre, never stretch it (a 900x918 box was
+    # being squashed into the frame, 4 Dec).
+    x0, y0, x1, y1 = b["box"]
+    if (x1 - x0) * 16 > (y1 - y0) * 9:
+        w = round((y1 - y0) * 9 / 16); cx = (x0 + x1) / 2; x0 = round(cx - w / 2); x1 = x0 + w
+    else:
+        h = round((x1 - x0) * 16 / 9); cy = (y0 + y1) / 2; y0 = round(cy - h / 2); y1 = y0 + h
+    bg = Image.open(os.path.join(src, b["file"])).convert("RGB").crop((x0, y0, x1, y1))
     bgup = 1080 / bg.size[0]
     bg = bg.resize((1080, 1920), Image.LANCZOS)
     # The background must be a picture you can name at a glance, sitting behind the card. Boosting colour and

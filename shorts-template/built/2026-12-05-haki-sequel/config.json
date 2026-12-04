@@ -1,0 +1,61 @@
+{
+ "slug": "haki-sequel",
+ "slides": true,
+ "headline": "HAKI CAN DO THIS",
+ "music": "../../parts/pool-montagem-supersonic-cut.m4a",
+ "font": "Rye.ttf",
+ "background": {
+  "file": "hyogoro_luffy.png",
+  "box": [
+   1150,
+   0,
+   2150,
+   1439
+  ]
+ },
+ "panels": [
+  {
+   "file": "katakuri.png",
+   "grade": false,
+   "box": [
+    1050,
+    100,
+    1920,
+    630
+   ],
+   "fact": "Katakuri's Observation Haki sees a few seconds into the future."
+  },
+  {
+   "file": "caesar.png",
+   "grade": false,
+   "fact": "Haki lets a punch land on a Logia. Without it, it goes straight through."
+  },
+  {
+   "file": "red_roc.png",
+   "grade": false,
+   "fact": "In Wano, Armament Haki has its own name: Ryuo.",
+   "box": [
+    450,
+    350,
+    1450,
+    960
+   ]
+  },
+  {
+   "file": "armament_training.png",
+   "grade": false,
+   "fact": "Advanced Armament can destroy a body from the inside, without a touch."
+  },
+  {
+   "file": "zunesha.png",
+   "grade": false,
+   "fact": "Roger heard the Voice of All Things. So did Oden, Momonosuke and Luffy.",
+   "box": [
+    240,
+    0,
+    840,
+    337
+   ]
+  }
+ ]
+}
