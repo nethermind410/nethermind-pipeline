@@ -1,7 +1,7 @@
 {
  "slug": "yuji-domain",
  "slides": true,
- "headline": "HIS DOMAIN IS HOME",
+ "headline": "HIS CHILDHOOD TOWN",
  "music": "../../parts/pool-montagem-ladrao-cut.m4a",
  "font": "PermanentMarker.ttf",
  "background": {
@@ -23,7 +23,9 @@
     1325,
     1100
    ],
-   "fact": "Yuji's domain is his hometown. The statue, the park, the department store."
+   "fact": "Yuji's domain is a real town from his childhood. The station, the park, the department store.",
+   "source": "https://www.animeexplained.com/spoilers/yujis-domain-expansion-has-finally-been-revealed-sukuna-enraged-for-the-first-time-jujutsu-kaisen-chapter-265-spoilers/",
+   "quote": "Yuji and Sukuna end up at a park where Yuji used to play"
   },
   {
    "file": "yuji_hand_sign.png",
@@ -34,7 +36,9 @@
     590,
     520
    ],
-   "fact": "He learned barrier basics in replacement training with Kusakabe."
+   "fact": "He learned barrier basics in replacement training with Kusakabe.",
+   "source": "https://www.oneesports.gg/anime/yuji-itadori-domain-expansion/",
+   "quote": "has gained barrier fundamentals during training with Kusakabe"
   },
   {
    "file": "sukuna_sure_hit.png",
@@ -45,7 +49,9 @@
     840,
     345
    ],
-   "fact": "Then he cast it on the King of Curses himself."
+   "fact": "Then he cast it on the King of Curses himself.",
+   "source": "https://www.oneesports.gg/anime/yuji-itadori-domain-expansion/",
+   "quote": "Yuji unlocks Domain Expansion and traps Sukuna in it"
   },
   {
    "file": "sukuna_sure_hit.png",
@@ -56,7 +62,9 @@
     1323,
     951
    ],
-   "fact": "Its sure-hit is a soul-cutting Dismantle. No touch needed."
+   "fact": "Its sure-hit is Dismantle, aimed at the seam between Sukuna's soul and Megumi's.",
+   "source": "https://www.viz.com/blog/posts/jujutsu-kaisen-s-final-volume-collector-s-guide",
+   "quote": "Itadori attacks the seam between Sukuna's soul and Fushiguro's in an attempt to separate them"
   },
   {
    "file": "yuji_sukuna_sendai.png",
@@ -67,7 +75,9 @@
     1320,
     774
    ],
-   "fact": "Inside it, Yuji walked Sukuna round Sendai."
+   "fact": "He was born in Sendai. The domain is the town he lived in at 6 or 7.",
+   "source": "https://www.animeexplained.com/spoilers/yujis-domain-expansion-has-finally-been-revealed-sukuna-enraged-for-the-first-time-jujutsu-kaisen-chapter-265-spoilers/",
+   "quote": "I was born in Sendai, but I lived around here when I was 6 or 7 years old"
   }
  ]
 }

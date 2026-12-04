@@ -16,3 +16,15 @@ Pinned comment: Which one did you not know: 1, 2, 3, 4 or 5? Subscribe — one n
 Courtney said "Build both" (relayed by Muse, HO-261204-M21). Line checks and the line-5 correction from Muse in M21.
 
 Looked at: check.jpg, 4 Dec. Background: young Luffy in the straw hat, grinning by the sea, face sharp above the cover title. Fixed before pass: Oda panel recropped to show the whole fish head, Blackbeard recropped to show his face. All five lines read at phone size, inside the margins, Rye, no stray glyphs.
+
+
+## Fact gate, 4 Dec 2026 (Courtney: "You need to get your facts correct")
+Every line re-checked word by word against a page opened on 4 Dec. Lines changed where the source said otherwise. These lines supersede any older wording above.
+
+| # | Line as built | Source | Words that prove it |
+|---|---|---|---|
+| 1 | Oda planned One Piece to last five years. | https://en.wikipedia.org/wiki/One_Piece | "originally planned One Piece to last five years" |
+| 2 | It began as a one-shot called Romance Dawn in 1996. | https://en.wikipedia.org/wiki/One_Piece | "The first was published in August 1996 in Shueisha's Akamaru Jump" |
+| 3 | Sanji was almost named Naruto. | https://en.wikipedia.org/wiki/Sanji_(One_Piece) | "originally, Sanji was going to be a gun-wielding black-haired character named Naruto" |
+| 4 | Zoro's family name comes from the real pirate François l'Olonnais. | https://en.wikipedia.org/wiki/Roronoa_Zoro | "Roronoa, is based on the Japanese pronunciation of the name of the French pirate François l'Olonnais" |
+| 5 | One Piece's Blackbeard is based on Edward Teach, the real Blackbeard. | https://en.wikipedia.org/wiki/One_Piece | "Marshall D. Teach is based on the historical pirate Edward "Blackbeard" Teach" |

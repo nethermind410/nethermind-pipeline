@@ -173,4 +173,6 @@ def main(cfgp):
 
 
 if __name__ == "__main__":
+    from build import fact_gate          # same gate as build.py: no line without an opened source and quote (4 Dec)
+    fact_gate(json.load(open(sys.argv[1])))
     main(os.path.abspath(sys.argv[1]))

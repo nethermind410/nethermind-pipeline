@@ -17,3 +17,15 @@ Facts checked by Muse on the fandom wiki pages (HO-261204-M17), or approved word
 Background box is trimmed to 9:16 by build.py (fixed 4 Dec, it was stretching).
 
 Looked at: check.jpg, 4 Dec. Background: Yhwach's face, red eyes, TYBW frame; dark scene, readable, face clear on the cover. All five lines read at phone size, inside the margins, franchise font, no stray glyphs.
+
+
+## Fact gate, 4 Dec 2026 (Courtney: "You need to get your facts correct")
+Every line re-checked word by word against a page opened on 4 Dec. Lines changed where the source said otherwise. These lines supersede any older wording above.
+
+| # | Line as built | Source | Words that prove it |
+|---|---|---|---|
+| 1 | The arrow that stopped Yhwach was cut out of a dead woman's heart. | https://animevania.com/what-is-the-still-silver-arrow-bleach/ | "extracts the Still Silver formed in Kanae's heart after Auswählen" |
+| 2 | That silver only forms inside a Quincy his own power killed. Every time he culled his own people, he forged the thing that could stop him. | https://noscriptneeded.com/bleach-calamity-episode-9-ishida-silver-arrow-explained/ | "forms in the hearts of Quincy targeted by Yhwach's Auswahlen" |
+| 3 | He saw Ichigo cut him in half in a dream. He shrugged it off as just a dream. | https://daddyjim.com/bleach/manga-chapter/672-Son-of-Darkness | "wakes from a dream where Ichigo steals close and cuts him apart" |
+| 4 | Aizen, still half sealed, fooled a man who could see every future. | https://en.wikipedia.org/wiki/S%C5%8Dsuke_Aizen | "allows Aizen to remove the other seals on his own with the exception of the last two" |
+| 5 | In the official novel, his corpse now holds all three worlds together. | https://beebom.com/who-becomes-new-soul-king-bleach | "the Soul Society's higher-ups deciding to use the remains of Yhwach ... make him the new Soul King" |

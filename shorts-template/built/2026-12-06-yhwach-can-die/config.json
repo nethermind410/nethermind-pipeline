@@ -1,8 +1,83 @@
-{"slug":"yhwach-can-die","slides":true,"headline":"Yhwach Can Die","music":"../../parts/pool-neon-blade-cut.m4a","font":"GrenzeGotisch-ExtraBold.ttf",
- "background":{"file":"yhwach_face.png","box":[300,0,1000,918]},
- "panels":[
-  {"file":"uryu_arrowhead.png","grade":false,"box":[0,60,1100,730],"fact":"The weapon that killed Yhwach was cut out of a dead woman's heart."},
-  {"file":"yhwach_silver.png","grade":false,"box":[200,0,1470,770],"fact":"That silver only forms inside a Quincy his own power killed. Every time he culled his own people, he forged the thing that could stop him."},
-  {"file":"almighty_eyes.png","grade":false,"box":[0,60,1360,885],"fact":"He saw the night he died in a vision. He dismissed it as a dream."},
-  {"file":"aizen_chair.png","grade":false,"box":[400,40,1040,428],"fact":"Aizen never left his prison chair — and still fooled a man who could see every future."},
-  {"file":"soul_king_crystal.png","grade":false,"box":[100,0,1314,736],"fact":"Yhwach was never buried. His corpse is the thing holding all three worlds together right now."}]}
+{
+ "slug": "yhwach-can-die",
+ "slides": true,
+ "headline": "Yhwach Can Die",
+ "music": "../../parts/pool-neon-blade-cut.m4a",
+ "font": "GrenzeGotisch-ExtraBold.ttf",
+ "background": {
+  "file": "yhwach_face.png",
+  "box": [
+   300,
+   0,
+   1000,
+   918
+  ]
+ },
+ "panels": [
+  {
+   "file": "uryu_arrowhead.png",
+   "grade": false,
+   "box": [
+    0,
+    60,
+    1100,
+    730
+   ],
+   "fact": "The arrow that stopped Yhwach was cut out of a dead woman's heart.",
+   "source": "https://animevania.com/what-is-the-still-silver-arrow-bleach/",
+   "quote": "extracts the Still Silver formed in Kanae's heart after Auswählen"
+  },
+  {
+   "file": "yhwach_silver.png",
+   "grade": false,
+   "box": [
+    200,
+    0,
+    1470,
+    770
+   ],
+   "fact": "That silver only forms inside a Quincy his own power killed. Every time he culled his own people, he forged the thing that could stop him.",
+   "source": "https://noscriptneeded.com/bleach-calamity-episode-9-ishida-silver-arrow-explained/",
+   "quote": "forms in the hearts of Quincy targeted by Yhwach's Auswahlen"
+  },
+  {
+   "file": "almighty_eyes.png",
+   "grade": false,
+   "box": [
+    0,
+    60,
+    1360,
+    885
+   ],
+   "fact": "He saw Ichigo cut him in half in a dream. He shrugged it off as just a dream.",
+   "source": "https://daddyjim.com/bleach/manga-chapter/672-Son-of-Darkness",
+   "quote": "wakes from a dream where Ichigo steals close and cuts him apart"
+  },
+  {
+   "file": "aizen_chair.png",
+   "grade": false,
+   "box": [
+    400,
+    40,
+    1040,
+    428
+   ],
+   "fact": "Aizen, still half sealed, fooled a man who could see every future.",
+   "source": "https://en.wikipedia.org/wiki/S%C5%8Dsuke_Aizen",
+   "quote": "allows Aizen to remove the other seals on his own with the exception of the last two"
+  },
+  {
+   "file": "soul_king_crystal.png",
+   "grade": false,
+   "box": [
+    100,
+    0,
+    1314,
+    736
+   ],
+   "fact": "In the official novel, his corpse now holds all three worlds together.",
+   "source": "https://beebom.com/who-becomes-new-soul-king-bleach",
+   "quote": "the Soul Society's higher-ups deciding to use the remains of Yhwach ... make him the new Soul King"
+  }
+ ]
+}

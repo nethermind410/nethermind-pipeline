@@ -23,12 +23,16 @@
     950,
     1034
    ],
-   "fact": "Naruto's creator says it out loud: \"Without Ninku, Naruto would not exist.\""
+   "fact": "Naruto's creator says it out loud: \"Without Ninku, Naruto would not exist.\"",
+   "source": "https://naruto-official.com/en/special/naruto-ninku",
+   "quote": "NARUTO was immensely influenced by NINKŪ. Without NINKŪ, NARUTO would not exist."
   },
   {
    "file": "ninku_comic_padded.png",
    "grade": false,
-   "fact": "Ninku is a 1993 Shonen Jump manga. The name is ninjutsu plus karate."
+   "fact": "Ninku is a 1993 Shonen Jump manga. Its martial art is ninjutsu crossed with karate.",
+   "source": "https://naruto-official.com/en/special/naruto-ninku",
+   "quote": "'NINKŪ' refers to a martial art unique to the series that resembles a combination of ninjutsu and karate"
   },
   {
    "file": "kv_ninku.png",
@@ -39,12 +43,16 @@
     1108,
     930
    ],
-   "fact": "Ninku's hero Fusuke is 12 and fights with wind. Kishimoto calls him Naruto's secret mentor."
+   "fact": "Ninku's hero Fusuke is 12 and fights with wind. Kishimoto calls him Naruto's secret mentor.",
+   "source": "https://naruto-official.com/en/special/naruto-ninku",
+   "quote": "Simply put, Fūsuke is Naruto's secret mentor."
   },
   {
    "file": "fusuke_and_hiroyuki.png",
    "grade": false,
-   "fact": "Fusuke's pet penguin farts so hard it launches them both into the air."
+   "fact": "Fusuke's pet penguin farts so hard it launches them both into the air.",
+   "source": "https://en.wikipedia.org/wiki/Ninku",
+   "quote": "release explosive farts powerful enough to propel Fūsuke and itself"
   },
   {
    "file": "kv_naruto.png",
@@ -55,7 +63,9 @@
     1108,
     780
    ],
-   "fact": "A new Naruto anime is coming where kid Naruto meets Fusuke. Four episodes."
+   "fact": "A new Naruto anime is coming where kid Naruto meets Fusuke. Four episodes.",
+   "source": "https://naruto-official.com/en/special/naruto-ninku",
+   "quote": "It consists of 4 episodes in total."
   }
  ]
 }

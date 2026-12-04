@@ -1,1 +1,71 @@
-{"slug": "one-piece-5-years", "slides": true, "headline": "OVER BY 2002", "music": "../../parts/pool-montagem-ladrao-cut.m4a", "font": "Rye.ttf", "background": {"file": "luffy_east_blue.png", "box": [118, 0, 725, 1080]}, "panels": [{"file": "oda_sbs.png", "grade": false, "box": [0, 150, 1540, 1113], "fact": "Oda planned One Piece to last five years."}, {"file": "romance_dawn.png", "grade": false, "box": [0, 0, 1261, 788], "fact": "It began as a one-shot called Romance Dawn in 1996."}, {"file": "sanji_card.png", "grade": false, "fact": "Sanji was almost named Naruto."}, {"file": "zoro_card.png", "grade": false, "fact": "Zoro's family name comes from the real pirate François l'Olonnais."}, {"file": "teach_grinning.png", "grade": false, "box": [160, 0, 1760, 1000], "fact": "Oda's favourite real pirate is Edward Teach, the real Blackbeard."}]}
+{
+ "slug": "one-piece-5-years",
+ "slides": true,
+ "headline": "OVER BY 2002",
+ "music": "../../parts/pool-montagem-ladrao-cut.m4a",
+ "font": "Rye.ttf",
+ "background": {
+  "file": "luffy_east_blue.png",
+  "box": [
+   118,
+   0,
+   725,
+   1080
+  ]
+ },
+ "panels": [
+  {
+   "file": "oda_sbs.png",
+   "grade": false,
+   "box": [
+    0,
+    150,
+    1540,
+    1113
+   ],
+   "fact": "Oda planned One Piece to last five years.",
+   "source": "https://en.wikipedia.org/wiki/One_Piece",
+   "quote": "originally planned One Piece to last five years"
+  },
+  {
+   "file": "romance_dawn.png",
+   "grade": false,
+   "box": [
+    0,
+    0,
+    1261,
+    788
+   ],
+   "fact": "It began as a one-shot called Romance Dawn in 1996.",
+   "source": "https://en.wikipedia.org/wiki/One_Piece",
+   "quote": "The first was published in August 1996 in Shueisha's Akamaru Jump"
+  },
+  {
+   "file": "sanji_card.png",
+   "grade": false,
+   "fact": "Sanji was almost named Naruto.",
+   "source": "https://en.wikipedia.org/wiki/Sanji_(One_Piece)",
+   "quote": "originally, Sanji was going to be a gun-wielding black-haired character named Naruto"
+  },
+  {
+   "file": "zoro_card.png",
+   "grade": false,
+   "fact": "Zoro's family name comes from the real pirate François l'Olonnais.",
+   "source": "https://en.wikipedia.org/wiki/Roronoa_Zoro",
+   "quote": "Roronoa, is based on the Japanese pronunciation of the name of the French pirate François l'Olonnais"
+  },
+  {
+   "file": "teach_grinning.png",
+   "grade": false,
+   "box": [
+    160,
+    0,
+    1760,
+    1000
+   ],
+   "fact": "One Piece's Blackbeard is based on Edward Teach, the real Blackbeard.",
+   "source": "https://en.wikipedia.org/wiki/One_Piece",
+   "quote": "Marshall D. Teach is based on the historical pirate Edward \"Blackbeard\" Teach"
+  }
+ ]
+}

@@ -17,3 +17,15 @@ Courtney said "Build both" (relayed by Muse, HO-261204-M21). Corrections from M2
 Joyboy has only ever been shown in silhouette, so the silhouette is the official look.
 
 Looked at: check.jpg, 4 Dec. Background: Joyboy's silhouette, arms up, against the gold sky beside the Iron Giant, sharp. Fixed before pass: Vegapunk panel recropped tight on his face (it read washed out). All five lines read at phone size, inside the margins, Rye, no stray glyphs.
+
+
+## Fact gate, 4 Dec 2026 (Courtney: "You need to get your facts correct")
+Every line re-checked word by word against a page opened on 4 Dec. Lines changed where the source said otherwise. These lines supersede any older wording above.
+
+| # | Line as built | Source | Words that prove it |
+|---|---|---|---|
+| 1 | Joyboy was born 900 years ago, in a kingdom with an impossibly advanced civilisation. | https://comicbook.com/anime/news/one-piece-manga-chapter-1114-joyboy-pirate | "born into a kingdom with an impossibly advanced civilization, 900 years ago" |
+| 2 | He broke a promise to Fish-Man Island and apologised on a Poneglyph. | https://piunikaweb.com/2020/01/01/one-piece-mysteries-joy-boy/ | "an apology letter from Joy Boy to the mermaid princess" |
+| 3 | Vegapunk said he fought with a body that stretched, like the Sun God Nika. | https://comicbook.com/anime/news/one-piece-manga-chapter-1114-joyboy-pirate | "Like the Sun God Nika spoke of in Elbaf legend, he fought with a body that stretched and contracted" |
+| 4 | Joyboy promised to raise the Noah for the Fish-Men. He never did. | https://beebom.com/joy-boy-one-piece | "With Poseidon's help, Joy Boy attempted to raise Noah" |
+| 5 | Vegapunk revealed Joyboy was the world's first pirate. | https://comicbook.com/anime/news/one-piece-manga-chapter-1114-joyboy-pirate | "He was the very first man on the sea to be called a pirate!" |

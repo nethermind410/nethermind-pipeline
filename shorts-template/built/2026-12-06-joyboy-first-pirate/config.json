@@ -1,1 +1,77 @@
-{"slug": "joyboy-first-pirate", "slides": true, "headline": "THE FIRST PIRATE", "music": "../../parts/pool-metamorphosis-cut.m4a", "font": "Rye.ttf", "background": {"file": "joyboy_iron_giant.png", "box": [1046, 0, 1654, 1080]}, "panels": [{"file": "joyboy_silhouette.png", "grade": false, "box": [0, 0, 846, 529], "fact": "Joyboy was born 900 years ago, at the start of the Void Century."}, {"file": "apology_poneglyph.png", "grade": false, "fact": "He broke a promise to Fish-Man Island and apologised on a Poneglyph."}, {"file": "gear5.png", "grade": false, "box": [0, 0, 1440, 900], "fact": "He ate the same fruit as Luffy: Hito Hito no Mi, Model: Nika."}, {"file": "noah.png", "grade": false, "box": [0, 0, 1156, 723], "fact": "Giants built the Noah. Joyboy promised to raise it for the Fish-Men. He never did."}, {"file": "vegapunk_broadcast.png", "grade": false, "box": [700, 140, 1460, 615], "fact": "Vegapunk revealed Joyboy was the world's first pirate."}]}
+{
+ "slug": "joyboy-first-pirate",
+ "slides": true,
+ "headline": "THE FIRST PIRATE",
+ "music": "../../parts/pool-metamorphosis-cut.m4a",
+ "font": "Rye.ttf",
+ "background": {
+  "file": "joyboy_iron_giant.png",
+  "box": [
+   1046,
+   0,
+   1654,
+   1080
+  ]
+ },
+ "panels": [
+  {
+   "file": "joyboy_silhouette.png",
+   "grade": false,
+   "box": [
+    0,
+    0,
+    846,
+    529
+   ],
+   "fact": "Joyboy was born 900 years ago, in a kingdom with an impossibly advanced civilisation.",
+   "source": "https://comicbook.com/anime/news/one-piece-manga-chapter-1114-joyboy-pirate",
+   "quote": "born into a kingdom with an impossibly advanced civilization, 900 years ago"
+  },
+  {
+   "file": "apology_poneglyph.png",
+   "grade": false,
+   "fact": "He broke a promise to Fish-Man Island and apologised on a Poneglyph.",
+   "source": "https://piunikaweb.com/2020/01/01/one-piece-mysteries-joy-boy/",
+   "quote": "an apology letter from Joy Boy to the mermaid princess"
+  },
+  {
+   "file": "gear5.png",
+   "grade": false,
+   "box": [
+    0,
+    0,
+    1440,
+    900
+   ],
+   "fact": "Vegapunk said he fought with a body that stretched, like the Sun God Nika.",
+   "source": "https://comicbook.com/anime/news/one-piece-manga-chapter-1114-joyboy-pirate",
+   "quote": "Like the Sun God Nika spoke of in Elbaf legend, he fought with a body that stretched and contracted"
+  },
+  {
+   "file": "noah.png",
+   "grade": false,
+   "box": [
+    0,
+    0,
+    1156,
+    723
+   ],
+   "fact": "Joyboy promised to raise the Noah for the Fish-Men. He never did.",
+   "source": "https://beebom.com/joy-boy-one-piece",
+   "quote": "With Poseidon's help, Joy Boy attempted to raise Noah"
+  },
+  {
+   "file": "vegapunk_broadcast.png",
+   "grade": false,
+   "box": [
+    700,
+    140,
+    1460,
+    615
+   ],
+   "fact": "Vegapunk revealed Joyboy was the world's first pirate.",
+   "source": "https://comicbook.com/anime/news/one-piece-manga-chapter-1114-joyboy-pirate",
+   "quote": "He was the very first man on the sea to be called a pirate!"
+  }
+ ]
+}
