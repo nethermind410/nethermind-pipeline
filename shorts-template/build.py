@@ -315,8 +315,18 @@ def strip(root):
     return path
 
 
+def fact_gate(cfg):
+    """Courtney, 4 Dec: "make sure you're being thorough and correct." No line is built unless it carries the page
+    it came from ("source", an opened URL) and the words on that page that prove it ("quote")."""
+    bad = [i for i, p in enumerate(cfg["panels"], 1)
+           if not str(p.get("source", "")).startswith("http") or len(str(p.get("quote", "")).strip()) < 15]
+    if bad:
+        sys.exit(f"FACT GATE: line(s) {bad} have no opened source URL and quote. Check the fact, then add both.")
+
+
 if __name__ == "__main__":
     cfgp = os.path.abspath(sys.argv[1]); root = os.path.dirname(cfgp); cfg = json.load(open(cfgp))
+    fact_gate(cfg)
     g = prep(cfg, root); print(json.dumps(g, indent=1))
     if "--prep-only" not in sys.argv:
         print(render(cfg, root, g))

@@ -40,6 +40,14 @@ Don't not do the thing. Don't half-ass do it." He has had to chase the same miss
    in the reveal lines. Any fail is fixed first. The SHEET gets a "Looked at:" line naming what the background shows.
    Never call a set good that has not passed this.
 7. **Check what he complains about against the real numbers or the real post before answering.**
+8. **Every fact is checked before it is written into a line** (his words, 4 Dec: "make sure that you're researching,
+   you're reading whatever panels, and you're researching the right information ... people are going to fucking kick
+   off at me ... make sure you're being thorough and correct."). Each line is checked word by word (every number,
+   name, who did what, confirmed or only implied) against a page Claude has opened: the chapter or panel itself, an
+   official source, or a reliable wiki. A relay ("Muse checked it") is not enough on its own. Each panel in a build
+   config carries `"source"` (the URL opened) and `"quote"` (the words that prove it); `build.py` refuses to build
+   without both. A line that cannot be proven is cut or rewritten to what the source says. Implied is never written
+   as confirmed.
 
 **Never**
 - Never say something is handled when only part of it is.
