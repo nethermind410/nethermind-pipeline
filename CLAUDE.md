@@ -125,7 +125,13 @@ becomes one 10 to 12 minute thesis essay and one companion Short that feeds it, 
 the script with visual and audio directions, the Short, the build sheet and the two retention risks. He ticks the
 topic and title, then the script. Muse voices, builds and uploads Private through the group chat doc (Google Doc `Handoff.md`, files in the Drive folder beside it).
 
-## The template Shorts lane (Courtney, 29 Nov 2026)
+## The template Shorts lane (Courtney, 29 Nov 2026; rendering moved to Muse 5 Dec 2026)
+
+**5 Dec 2026, his words: "But I've asked not to, and it's in the handover not to, so why are you doing that".** The
+14-second card format is retired (his five Short Production Standards, group chat C41/M25: full-bleed, no text boxes).
+Claude does NOT render in this lane any more. Claude writes the lines, fact gate, picture list beat by beat, titles,
+captions and pins, and checks Muse's renders against the five standards; Muse renders and posts. The paragraph below is
+kept only as history.
 
 Muse's note of 29 Nov handed this lane over as his call. Claude flagged it against the two rules below (no rendering
 here, only Muse uploads) and against the reused-content line in his flagship brief. His answer, in his words: "I'm
