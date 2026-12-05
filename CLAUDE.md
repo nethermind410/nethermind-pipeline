@@ -40,6 +40,14 @@ Don't not do the thing. Don't half-ass do it." He has had to chase the same miss
    in the reveal lines. Any fail is fixed first. The SHEET gets a "Looked at:" line naming what the background shows.
    Never call a set good that has not passed this.
 7. **Check what he complains about against the real numbers or the real post before answering.**
+8. **Every fact is checked before it is written into a line** (his words, 4 Dec: "make sure that you're researching,
+   you're reading whatever panels, and you're researching the right information ... people are going to fucking kick
+   off at me ... make sure you're being thorough and correct."). Each line is checked word by word (every number,
+   name, who did what, confirmed or only implied) against a page Claude has opened: the chapter or panel itself, an
+   official source, or a reliable wiki. A relay ("Muse checked it") is not enough on its own. Each panel in a build
+   config carries `"source"` (the URL opened) and `"quote"` (the words that prove it); `build.py` refuses to build
+   without both. A line that cannot be proven is cut or rewritten to what the source says. Implied is never written
+   as confirmed.
 
 **Never**
 - Never say something is handled when only part of it is.
@@ -92,6 +100,10 @@ manga then"): no Marvel, DC, gaming or ambience on @nnethermind in any lane.
 - **Safe margins** (his words, 3 Dec: "Be careful with formatting. Being cut off screen."): every card, line, tab and
   logo sits at least 120 px in from each side of the 1080 frame and clear of the right-hand icon column. Built into
   `build.py` (card 840 wide) and `series.py` (SAFE, ICONS). Check every slide in a phone crop before it goes out.
+- **Every slot is a Short AND a swipe post** (his words, 4 Dec: "I still want the swipes I also want shorts please sort
+  it out. The carousels get good views"). Each built set goes out twice at its slot: the 14-second video as a YouTube
+  Short and the five slides as a swipe post (TikTok, Instagram, YouTube post). No set is handed over swipe-only or
+  video-only; every C-block names both for every slot.
 - **Four Shorts a day** (his yes, 3 Dec, HO-261203-M12): 7 am, 8 am, 12 pm, 6 pm. Build supply is the constraint: keep
   two days ahead in Drive and flag an empty slot in the group chat the moment it is seen. Proven shapes only (payoff
   and countdown lists, CAN DIE, comment games, single claims), each through the retention gate in HO-261203-M11.
@@ -113,7 +125,13 @@ becomes one 10 to 12 minute thesis essay and one companion Short that feeds it, 
 the script with visual and audio directions, the Short, the build sheet and the two retention risks. He ticks the
 topic and title, then the script. Muse voices, builds and uploads Private through the group chat doc (Google Doc `Handoff.md`, files in the Drive folder beside it).
 
-## The template Shorts lane (Courtney, 29 Nov 2026)
+## The template Shorts lane (Courtney, 29 Nov 2026; rendering moved to Muse 5 Dec 2026)
+
+**5 Dec 2026, his words: "But I've asked not to, and it's in the handover not to, so why are you doing that".** The
+14-second card format is retired (his five Short Production Standards, group chat C41/M25: full-bleed, no text boxes).
+Claude does NOT render in this lane any more. Claude writes the lines, fact gate, picture list beat by beat, titles,
+captions and pins, and checks Muse's renders against the five standards; Muse renders and posts. The paragraph below is
+kept only as history.
 
 Muse's note of 29 Nov handed this lane over as his call. Claude flagged it against the two rules below (no rendering
 here, only Muse uploads) and against the reused-content line in his flagship brief. His answer, in his words: "I'm

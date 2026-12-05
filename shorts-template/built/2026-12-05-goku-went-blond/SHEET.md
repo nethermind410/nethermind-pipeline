@@ -36,3 +36,15 @@ Broly_-_Bardock_and_Gine_bidding_farewell_to_Goku, SuperSaiyan_Goku_264357i8. Ba
 Rebuilt so every line, tab and logo sits at least 120 px in from each side and clear of the right-hand icon column (tall phones crop about 100 px off each side of a 9:16). Checked in a 100 px phone crop. The queued Buffer posts (TikTok 9:16, Instagram 4:5) now carry these slides. Group chat block HO-261203-C15.
 
 Looked at: check.jpg, 4 Dec. Background recognisable at a glance and sharp; all five lines read at phone size, inside the margins.
+
+
+## Fact gate, 4 Dec 2026 (Courtney: "You need to get your facts correct")
+Every line re-checked word by word against a page opened on 4 Dec. Lines changed where the source said otherwise. These lines supersede any older wording above.
+
+| # | Line as built | Source | Words that prove it |
+|---|---|---|---|
+| 1 | SUPER SAIYAN HAIR IS BLOND SO TORIYAMA'S ASSISTANT COULD STOP COLOURING GOKU'S HAIR BLACK. | https://comicbook.com/anime/news/dragon-ball-why-do-super-saiyans-have-blonde-hair | "I gave him blonde hair so that it wouldn't be as much work for my assistant" |
+| 2 | IN THE FIRST DRAFT GOKU WAS NOT A BOY WITH A TAIL. HE WAS A FULL MONKEY. | https://www.kanzenshuu.com/manga/prototypes/ | "Even Goku is an actual monkey in traditional style." |
+| 3 | IN THE SECOND DRAFT GOKU WAS A NORMAL BOY IN A SAILOR SHIRT AND SHORTS. | https://fandomwire.com/dragon-ball-akira-toriyama-scrapped-goku-design/ | "wears a sailor-style shirt and shorts" |
+| 4 | KAKAROT IS CARROT. BARDOCK IS BURDOCK. RADITZ IS RADISH. SAIYANS ARE VEG PUNS. | https://sites.google.com/site/silvershenron/name-puns-manga | "'Kakarot' comes from 'carrot' ... named after burdock ... from the vegetable 'radish'" |
+| 5 | TORIYAMA BASED GOKU'S FIRST SUPER SAIYAN GLARE ON BRUCE LEE'S. | https://slashfilm.com/931545/a-defining-feature-of-dragon-ball-z-was-directly-inspired-by-bruce-lee | "His eyes from right after he transforms for the first time and looks up at Freeza... I based those off of Bruce Lee." |
