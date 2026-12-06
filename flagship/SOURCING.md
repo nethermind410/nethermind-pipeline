@@ -41,7 +41,7 @@ What the cloud can reach, tested 6 Dec:
   their own. Every other chapter and full quality need his subscription login, signed in by him in Muse's browser.
 - one-piece.com news art: up to 1200 x 800, under the bar.
 - Fan wiki and YouTube: blocked by bot checks from the cloud. Do not try to get around them.
-So full-size pages come through his subscription in Muse's browser, and Gemini sources through that same browser.
+Sourcing is Gemini's station (group chat M42): Gemini hands forward direct links to full-size pictures with their sizes; Claude downloads, checks the size, picks per beat and packages; Claude never sources.
 
 ## 3. The quality floor
 

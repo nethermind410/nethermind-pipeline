@@ -115,11 +115,8 @@ manga then"): no Marvel, DC, gaming or ambience on @nnethermind in any lane.
   1080 short side or saved on a flat border; every panel needs a `"focus"` (the named character's face) so the cut is
   centred on them; `pick_band` places each line where the picture is emptiest and never within 260 px of the face;
   `halftone` gives every picture the two-tone dot print. Pictures come from his manga subscription at full quality and
-  official 1080p clips, never small grabs from official sites. **There is no Mac** (his words, 6 Dec: "I don't have a laptop anymore ... Haven't in so fucking long"): never hand a job to the Mac or the Quiet Empire ticket board. Pictures are fetched in the cloud, by Claude or by Muse and Gemini in their browsers (`flagship/SOURCING.md`).
-  **The check before every post** (his words, 6 Dec: "What's the check?"; group chat C58): Muse puts the finished mp4
-  in Drive 90 minutes before its slot; the hourly check runs `shorts-template/check_render.py` (machine: 1080x1920, no
-  picture twice across lines) and Claude looks at every beat on the beat sheet it writes (words clear of every face,
-  full frame with no box or bars, sharp, dots show), then writes PASS or FAIL per beat in the doc. No PASS, no post.
+  official 1080p clips, never small grabs from official sites. **There is no Mac** (his words, 6 Dec: "I don't have a laptop anymore ... Haven't in so fucking long"): never hand a job to the Mac or the Quiet Empire ticket board. **Claude never sources pictures** (his words, 6 Dec: "No, you don't source the images ... You're the fucking middle tier. Use the fucking workflow"). The train is one way (group chat M42): Gemini researches and sources (links to full-size pictures with sizes) -> Claude writes the lines, picks the picture per beat, sets the focus and writes the package -> Muse builds, checks inside her build and posts. A gap is named once, never bounced back.
+  **The check** sits inside Muse's build (M42): the renderer's refusals plus `shorts-template/check_render.py` (1080x1920, no picture twice). The separate Claude PASS step of C58 is withdrawn.
   The loop back to the hook is made with the words, never by showing the first picture again.
 - **Four Shorts a day** (his yes, 3 Dec, HO-261203-M12): 7 am, 8 am, 12 pm, 6 pm. Build supply is the constraint: keep
   two days ahead in Drive and flag an empty slot in the group chat the moment it is seen. Proven shapes only (payoff
