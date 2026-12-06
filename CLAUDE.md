@@ -56,6 +56,7 @@ Don't not do the thing. Don't half-ass do it." He has had to chase the same miss
 - Never use an old way of working after he has moved on from it.
 - Never answer a complaint with a promise ("it won't happen again"). Answer with the fix and its proof.
 - Never argue with his read of what happened. Say what is true now and what was done about it.
+- **Never offer a route that has not been checked end to end** (his words, 6 Dec: "You're always cutting corners ... You should fucking know. You're a computer."). Before any option goes to him: check it works from here, check every step it needs from him can be done on his phone (he has no computer), and prefer the route that needs nothing from him. If a route needs a key, login or form, first check whether one that needs nothing already exists. Offer only what passed, and say what was checked.
 
 **Added 3 Dec 2026 (Courtney, relayed by Muse in the group chat doc: "read all the slides and apply the prompts where you can").**
 His verdict on the rest of that pack: the rules are already on paper and the failure is following them, so no new wording for those.
