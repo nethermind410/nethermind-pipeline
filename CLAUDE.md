@@ -104,6 +104,13 @@ manga then"): no Marvel, DC, gaming or ambience on @nnethermind in any lane.
   it out. The carousels get good views"). Each built set goes out twice at its slot: the 14-second video as a YouTube
   Short and the five slides as a swipe post (TikTok, Instagram, YouTube post). No set is handed over swipe-only or
   video-only; every C-block names both for every slot.
+- **Pictures and text placement** (his words, 6 Dec: "if the subtitles cover the image and you can't see it, move the
+  subtitles ... We can't be blocking the images" and "I said no reusing images, no clipping them down ... it doesn't need
+  to be that exact Naruto fighting someone, but it has to be a really good image of Naruto"). Group chat C56. Text never
+  covers a face or subject: each beat sets TOP band (12 to 38% down) or LOWER band (55 to 66% down), never dead centre by
+  default. No picture twice and no crop of one used. Every picture full-bleed 1080 x 1920, at least 1080 px short side,
+  never a small box on white. A great picture of the named character beats a poor picture of the exact moment. Posted
+  uploads are not changed.
 - **Four Shorts a day** (his yes, 3 Dec, HO-261203-M12): 7 am, 8 am, 12 pm, 6 pm. Build supply is the constraint: keep
   two days ahead in Drive and flag an empty slot in the group chat the moment it is seen. Proven shapes only (payoff
   and countdown lists, CAN DIE, comment games, single claims), each through the retention gate in HO-261203-M11.
