@@ -115,7 +115,7 @@ manga then"): no Marvel, DC, gaming or ambience on @nnethermind in any lane.
   1080 short side or saved on a flat border; every panel needs a `"focus"` (the named character's face) so the cut is
   centred on them; `pick_band` places each line where the picture is emptiest and never within 260 px of the face;
   `halftone` gives every picture the two-tone dot print. Pictures come from his manga subscription at full quality and
-  official 1080p clips, fetched on the Mac (`flagship/SOURCING.md`), never small grabs from official sites.
+  official 1080p clips, never small grabs from official sites. **There is no Mac** (his words, 6 Dec: "I don't have a laptop anymore ... Haven't in so fucking long"): never hand a job to the Mac or the Quiet Empire ticket board. Pictures are fetched in the cloud, by Claude or by Muse and Gemini in their browsers (`flagship/SOURCING.md`).
   **The check before every post** (his words, 6 Dec: "What's the check?"; group chat C58): Muse puts the finished mp4
   in Drive 90 minutes before its slot; the hourly check runs `shorts-template/check_render.py` (machine: 1080x1920, no
   picture twice across lines) and Claude looks at every beat on the beat sheet it writes (words clear of every face,

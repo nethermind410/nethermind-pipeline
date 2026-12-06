@@ -33,11 +33,15 @@ used when the script is about it, and it is labelled on screen.
 
 ## 2. Where the fetch runs
 
-On the Mac, through the Quiet Empire source desk (`studio/runner/sourcedesk.py`), not from a cloud machine. Its own
-notes say why: "YouTube blocks datacentre internet", and the Mac's home internet does not get blocked. The desk already
-tries every legal route in the order above and writes a manifest of what it got. Muse builds from that material.
+**In the cloud. There is no Mac** (Courtney, 6 Dec: "I don't have a laptop anymore. I'm not using it ... Haven't in so
+fucking long"). Never hand a fetch to the Mac or the Quiet Empire ticket board.
 
-A 360p pull is a failed fetch. It is never the fallback.
+What the cloud can reach, tested 6 Dec:
+- MANGA Plus web reader: opens; free chapters (first and latest few) come as 784 x 1145 pages, under the 1080 bar on
+  their own. Every other chapter and full quality need his subscription login, signed in by him in Muse's browser.
+- one-piece.com news art: up to 1200 x 800, under the bar.
+- Fan wiki and YouTube: blocked by bot checks from the cloud. Do not try to get around them.
+So full-size pages come through his subscription in Muse's browser, and Gemini sources through that same browser.
 
 ## 3. The quality floor
 
