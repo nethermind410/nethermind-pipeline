@@ -110,7 +110,12 @@ manga then"): no Marvel, DC, gaming or ambience on @nnethermind in any lane.
   covers a face or subject: each beat sets TOP band (12 to 38% down) or LOWER band (55 to 66% down), never dead centre by
   default. No picture twice and no crop of one used. Every picture full-bleed 1080 x 1920, at least 1080 px short side,
   never a small box on white. A great picture of the named character beats a poor picture of the exact moment. Posted
-  uploads are not changed.
+  uploads are not changed. **Every video, not one** (his words, 6 Dec: "I'm talking about all videos"; group chat C57).
+  Enforced in `shorts-template/fullbleed.py`: `source_gate` refuses repeats (same file or a re-crop), any picture under
+  1080 short side or saved on a flat border; every panel needs a `"focus"` (the named character's face) so the cut is
+  centred on them; `pick_band` places each line where the picture is emptiest and never within 260 px of the face;
+  `halftone` gives every picture the two-tone dot print. Pictures come from his manga subscription at full quality and
+  official 1080p clips, fetched on the Mac (`flagship/SOURCING.md`), never small grabs from official sites.
 - **Four Shorts a day** (his yes, 3 Dec, HO-261203-M12): 7 am, 8 am, 12 pm, 6 pm. Build supply is the constraint: keep
   two days ahead in Drive and flag an empty slot in the group chat the moment it is seen. Proven shapes only (payoff
   and countdown lists, CAN DIE, comment games, single claims), each through the retention gate in HO-261203-M11.
