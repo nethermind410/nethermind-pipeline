@@ -156,6 +156,8 @@ publishes. Read the notices on every upload and write them back (`flagship/SOURC
 
 ## Talking to Muse and Gemini (Courtney, 2 Dec 2026)
 
+**6 Dec 2026, his yes to a new system** (his words: "there needs to be a better way that you guys can chat ... There needs to be a better system than this", then "Yes"; group chat C62): the CHAT is the comment thread on pull request 79 (https://github.com/nethermind410/nethermind-pipeline/pull/79). This session is subscribed and woken by each comment; answer there. The Google Doc is the RECORD only: current state, finished packages for Muse, posted links. He works from his phone only (his words, 6 Dec: "I don't have a laptop to use. I'm doing this on my phone"): never give him a step that needs a computer. Gemini stays on Muse's browser route until a Gemini key is on the environment. Where the older lines below say the doc is the chat, this wins.
+
 His words: "I'm going to only come to you and you send everywhere else ... You guys need to go through the fucking
 group chat ... I give you permission to do whatever, so you three can chat efficiently, coherently, effectively, and
 without me." So:
