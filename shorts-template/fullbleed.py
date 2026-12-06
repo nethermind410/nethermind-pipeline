@@ -16,13 +16,16 @@
 Same config as build.py (headline, background, five panels with fact/source/quote, font, music). Optional per panel:
   "fb":    [x0, y0, x1, y1]  the region of the source to fill the frame with (cut to 9:16 around its centre).
                               Default: the full height of the source around the centre of "box".
-  "focus": [x, y]            where the second shot punches in (the face). Default: centre of "box".
-  "text":  "top" | "bottom"  where the words sit, in the art's open space. Default bottom.
+  "focus": [x, y]            REQUIRED: the face of the character the line names. The 9:16 cut and the punch-in centre on it.
+  Words are placed by the picture, not the config: each line goes in the top or lower band, whichever is emptiest on
+  every frame it sits over (pick_band), so text never covers the character (Courtney, 6 Dec).
+  Every picture passes source_gate first: no picture twice (same file or a re-crop), short side 1080+, no picture
+  saved on a flat border. Every plate gets the two-tone halftone print (halftone).
   "file2", "box2", "fb2", "focus2": a second picture for shot two (the thing the punchline names). Default: punch in.
 "music" must be at least 17.6 s long. Writes <slug>.mp4 (17.6 s), slides/ (cover + five) and check.jpg, like build.py.
 """
 import json, os, random, subprocess, sys
-from PIL import Image, ImageDraw, ImageFilter, ImageEnhance
+from PIL import Image, ImageDraw, ImageFilter, ImageEnhance, ImageStat
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from build import Face, ACCENTS, fact_gate, strip
 
@@ -32,7 +35,9 @@ FACT_F = 96                       # 3.2 s a line: two shots of 1.6 s (wide, then
 PUNCH = 0.58                      # the punchline phrase lands 58% into the line (just after the cut to shot two)
 SAFE, ICONS = 120, 230            # words stay 120 px from the sides and clear of the right-hand icon column
 TOP_Y, BOT_Y = 300, 1470          # text top (top placement) / text bottom (bottom placement): inside the 4:5 crop
-MAX_UP = 2.0                      # a picture is never shown more than 2x its real size (soft, mushy art fails the look gate)
+MAX_UP = 1.8                      # a picture is never shown more than 1.8x its real size (a 1080p frame cut to 9:16 is 1.78x)
+MIN_SIDE = 1080                   # Courtney, 6 Dec: "the images picked need to be better quality". Short side under 1080: refused
+BAND_H = 560                      # height of the block the words can take in a band
 
 
 def cover(img, box, focus=None):
@@ -45,7 +50,8 @@ def cover(img, box, focus=None):
         w = bw; h = round(w * 16 / 9)
     cx, cy = focus or ((x0 + x1) / 2, (y0 + y1) / 2)
     l = min(max(round(cx - w / 2), x0), x1 - w); t = min(max(round(cy - h / 2), y0), y1 - h)
-    return img.crop((l, t, l + w, t + h))
+    cut = img.crop((l, t, l + w, t + h)); cut.face_y = (cy - t) / h * H   # where the face lands in the frame
+    return cut
 
 
 def plate(src, p):
@@ -69,6 +75,104 @@ def texture(seed):
     return t
 
 
+def _dhash(img, n=16):
+    g = img.convert("L").resize((n + 1, n), Image.LANCZOS); px = list(g.getdata())
+    return [px[r * (n + 1) + c] > px[r * (n + 1) + c + 1] for r in range(n) for c in range(n)]
+
+
+def _padded(img):
+    """True when the picture was saved sitting on a flat border (white, black or any one colour): a boxed or
+    letterboxed picture, which is never full-bleed (Courtney, 6 Dec: "no clipping them down")."""
+    g = img.convert("L"); w, h = g.size
+    def flat(box):
+        st = ImageStat.Stat(g.crop(box)); return st.stddev[0] < 4
+    bw, bh = max(2, w // 25), max(2, h // 25)
+    sides = [flat((0, 0, w, bh)), flat((0, h - bh, w, h)), flat((0, 0, bw, h)), flat((w - bw, 0, w, h))]
+    return (sides[0] and sides[1]) or (sides[2] and sides[3])
+
+
+def source_gate(cfg, src):
+    """Every picture in a set is its own picture, big and unpadded. Courtney, 6 Dec: "I said no reusing images, no
+    clipping them down ... source better images". Refuses the build with the list of what to replace."""
+    used = [("background", cfg["background"]["file"])]
+    for i, p in enumerate(cfg["panels"], 1):
+        used.append((f"panel {i}", p["file"]))
+        if p.get("file2"):
+            used.append((f"panel {i} shot two", p["file2"]))
+    bad, seen = [], {}
+    for who, f in used:
+        if f in seen:
+            bad.append(f"{who}: {f} is already used by {seen[f]} (no picture twice)"); continue
+        seen[f] = who
+        img = Image.open(os.path.join(src, f)).convert("RGB")
+        if min(img.size) < MIN_SIDE:
+            bad.append(f"{who}: {f} is {img.size[0]}x{img.size[1]}; short side must be {MIN_SIDE}+ (find the full-size official picture)")
+        if _padded(img):
+            bad.append(f"{who}: {f} sits on a flat border (boxed or letterboxed); use the picture itself, full size")
+    hashes = [(who, f, _dhash(Image.open(os.path.join(src, f)))) for f, who in seen.items()]
+    for a in range(len(hashes)):
+        for b in range(a + 1, len(hashes)):
+            d = sum(x != y for x, y in zip(hashes[a][2], hashes[b][2]))
+            if d < 40:
+                bad.append(f"{hashes[b][0]}: {hashes[b][1]} is the same picture as {hashes[a][0]} ({hashes[a][1]}), "
+                           f"re-cropped or resaved (no picture twice)")
+    if bad:
+        sys.exit("SOURCE GATE FAILED:\n- " + "\n- ".join(bad))
+
+
+def detail(frame, y0, y1):
+    """How much of the picture lives in rows y0..y1 (edges and contrast): faces and characters score high, sky,
+    walls and flat colour score low."""
+    band = frame.crop((SAFE, max(0, y0), W - SAFE, min(H, y1))).convert("L")
+    e = ImageStat.Stat(band.filter(ImageFilter.FIND_EDGES)).mean[0]
+    return e + ImageStat.Stat(band).stddev[0] * 0.25
+
+
+def pick_band(frames, rows, face_y=None):
+    """Courtney, 6 Dec: "if the subtitles cover the image ... move the subtitles up or down ... We can't be blocking
+    the images." Slides the block of words down the frame from TOP_Y to BOT_Y and takes the spot whose busiest strip
+    is emptiest on every frame the line sits over, so the words land on sky, wall or shadow, never on the character.
+    Returns the y of the first row."""
+    h = max(rows, 1); best, by = None, TOP_Y
+    for y in range(TOP_Y, BOT_Y - h + 1, 40):
+        if face_y is not None and y - 260 < face_y < y + h + 260:
+            continue                                     # never on the face, whatever the picture around it looks like
+        worst = 0
+        for f in frames:
+            for x in range(SAFE, W - SAFE - ICONS, 120):     # strips across the line: a face in one strip counts
+                band = f.crop((x, y, x + 120, y + h)).convert("L")
+                e = ImageStat.Stat(band.filter(ImageFilter.FIND_EDGES)).mean[0] + ImageStat.Stat(band).stddev[0] * 0.25
+                worst = max(worst, e)
+        if best is None or worst < best:
+            best, by = worst, y
+    if best is None:                                     # the face fills the frame: words go to the end furthest from it
+        by = TOP_Y if face_y > H / 2 else BOT_Y - h
+    return by
+
+
+def halftone(img, acc):
+    """Two-tone comic print on the picture itself (Standard 4; Courtney, 6 Dec: "the two-tone with the dots"):
+    the shadows become ink dots sized by how dark they are, the highlights take a light wash of the set's colour.
+    Done once per plate, so the dots move with the picture."""
+    step = 15
+    g = img.convert("L"); w, h = g.size
+    small = g.resize((max(1, w // step), max(1, h // step)), Image.BILINEAR)
+    dots = Image.new("L", (w, h), 255); d = ImageDraw.Draw(dots)
+    sp = small.load()
+    for yy in range(small.size[1]):
+        for xx in range(small.size[0]):
+            v = sp[xx, yy]
+            if v < 150:
+                r = (150 - v) / 150 * step * 0.55
+                cx, cy = xx * step + step / 2 + (step / 2 if yy % 2 else 0), yy * step + step / 2
+                d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=0)
+    ink = Image.composite(Image.new("RGB", (w, h), (12, 8, 16)), img, dots.point(lambda v: 255 - v))
+    out = Image.blend(img, ink, 0.6)
+    tint = Image.new("RGB", (w, h), acc)
+    hi = g.point(lambda v: max(0, v - 170) * 2)       # only the brightest areas take the colour
+    return Image.composite(Image.blend(out, tint, 0.18), out, hi)
+
+
 class Words:
     """One line of words laid out once, drawn with the first k words showing, so nothing jumps as words arrive."""
     def __init__(self, text, font, size, accent, maxw, where, upper=False):
@@ -87,7 +191,10 @@ class Words:
             size -= 4
         self.f, self.lines, self.lh, self.acc = f, lines, round(size * 1.12), accent
         self.n = sum(len(l) for l in lines)
-        top = TOP_Y if where == "top" else BOT_Y - self.lh * len(lines)
+        if isinstance(where, int):
+            top = where
+        else:
+            top = TOP_Y if where == "top" else BOT_Y - self.lh * len(lines)
         self.pos = []                                   # (x, y, word) for every word, left aligned at SAFE
         for i, ln in enumerate(lines):
             x = SAFE
@@ -175,20 +282,27 @@ def build(cfgp):
     cfg = json.load(open(cfgp)); root = os.path.dirname(os.path.abspath(cfgp)); fact_gate(cfg)
     src = os.path.join(root, cfg.get("sources", "sources")); font = cfg.get("font")
     acc = cfg.get("accent") or ACCENTS.get(font, "#ffcc33")
-    report, plates, punch = [], [], []
+    source_gate(cfg, src)
+    for i, p in enumerate(cfg["panels"], 1):            # the cut is centred on the named character, never on a guess
+        if not p.get("focus"):
+            sys.exit(f"panel {i} ({p['file']}) has no \"focus\": give the x, y of {p['fact'].split()[0]}'s face in the picture "
+                     "(a centre cut showed the wrong character on the Haki Short)")
+        if p.get("file2") and not p.get("focus2"):
+            sys.exit(f"panel {i} shot two has no \"focus2\"")
+    report, plates, punch, faces = [], [], [], []
     for i, p in enumerate(cfg["panels"], 1):
-        big, up, focus, cut = plate(os.path.join(src, p["file"]), p)
+        big, up, focus, cut = plate(os.path.join(src, p["file"]), p); faces.append(cut.face_y)
         report.append({"panel": i, "file": p["file"], "cut": list(cut.size), "shown_at": round(up, 2)})
         if up > MAX_UP:
             sys.exit(f"panel {i} ({p['file']}) would be shown {up:.2f}x its size (limit {MAX_UP}x): find a bigger real picture")
-        plates.append(big)
+        plates.append(halftone(big, acc))
         # the punch-in shot: a tighter 9:16 cut around the focus (the face), from the same source
         if p.get("file2"):                           # shot two is the thing the punchline names
             q = {"box": p.get("box2"), "fb": p.get("fb2"), "focus": p.get("focus2")}
             b2, up2, _, _ = plate(os.path.join(src, p["file2"]), q)
             if up2 > MAX_UP:
                 sys.exit(f"panel {i} file2 ({p['file2']}) would be shown {up2:.2f}x (limit {MAX_UP}x)")
-            punch.append(b2); report[-1]["file2_at"] = round(up2, 2); continue
+            punch.append(halftone(b2, acc)); report[-1]["file2_at"] = round(up2, 2); continue
         img = Image.open(os.path.join(src, p["file"])).convert("RGB")
         fb = p.get("fb") or [0, 0, *img.size]
         tight = [max(fb[0], focus[0] - cut.size[0] * 0.42), max(fb[1], focus[1] - cut.size[1] * 0.42),
@@ -198,17 +312,29 @@ def build(cfgp):
         if tup > MAX_UP * 1.25:                      # too small to punch in sharply: reuse the wide plate, framed tighter
             punch.append(None)
         else:
-            punch.append(tc.resize((round(W * 1.15), round(H * 1.15)), Image.LANCZOS))
+            punch.append(halftone(tc.resize((round(W * 1.15), round(H * 1.15)), Image.LANCZOS), acc))
         report[-1]["punch_at"] = round(tup, 2)
     b = cfg["background"]
     bgbig, bgup, _, _ = plate(os.path.join(src, b["file"]), {"box": b["box"], "fb": b["box"]})
+    bgbig = halftone(bgbig, acc)
     report.append({"background": b["file"], "shown_at": round(bgup, 2)})
     if bgup > MAX_UP:
         sys.exit(f"background would be shown {bgup:.2f}x (limit {MAX_UP}x): find a bigger real picture")
 
     tex, ps = texture(cfg["slug"]), particles(cfg["slug"])
-    hook = Words(cfg["headline"], font, 132, acc, W - SAFE - ICONS + 60, "bottom", upper=True)
-    lines = [Words(p["fact"], font, 78, acc, W - SAFE - ICONS, p.get("text", "bottom")) for p in cfg["panels"]]
+    def placed(text, size, maxw, frames, upper=False, face_y=None):
+        """Lay the words out, then put them in whichever band leaves the picture clear, judged on every frame the
+        line sits over (the wide shot and the punch-in). Never dead centre, never over the character."""
+        probe = Words(text, font, size, acc, maxw, "bottom", upper=upper)
+        where = pick_band(frames, probe.lh * len(probe.lines), face_y)
+        return Words(text, font, size, acc, maxw, where, upper=upper), where
+    hook, hw = placed(cfg["headline"], 132, W - SAFE - ICONS + 60, [shot(bgbig, 0, 1, "wide")], upper=True)
+    report.append({"hook_text": hw})
+    lines = []
+    for i, (p, big, tight, fy) in enumerate(zip(cfg["panels"], plates, punch, faces), 1):
+        fr = [shot(big, 0, 1, "wide"), shot(tight, 0, 1, "wide") if tight else shot(big, 0, 1, "punch")]
+        ln, where = placed(p["fact"], 78, W - SAFE - ICONS, fr, face_y=fy)
+        lines.append(ln); report[i - 1]["text"] = where
 
     out = os.path.join(root, cfg["slug"] + ".mp4")
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-"]
