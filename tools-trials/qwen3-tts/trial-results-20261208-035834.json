@@ -1,0 +1,27 @@
+{
+  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-Base",
+  "timestamp": "20261208-035834",
+  "lines": [
+    {
+      "name": "line1",
+      "text": "Everyone's got Blackbeard wrong. He's already holding a third Devil Fruit.",
+      "file": "/home/hatch/workspace/goals/monetising-my-youtube-channel-nnethermind/studio/tools-trials/qwen3-tts/qwen3-tts-test-line1-20261208-035834.wav",
+      "gen_s": 117.45,
+      "duration_s": 4.32,
+      "words": 11,
+      "wpm": 152.8,
+      "sr": 24000
+    },
+    {
+      "name": "line2",
+      "text": "Oda named him after the swirl on top of ramen \u2014 narutomaki.",
+      "file": "/home/hatch/workspace/goals/monetising-my-youtube-channel-nnethermind/studio/tools-trials/qwen3-tts/qwen3-tts-test-line2-20261208-035834.wav",
+      "gen_s": 106.11,
+      "duration_s": 3.84,
+      "words": 12,
+      "wpm": 187.5,
+      "sr": 24000
+    }
+  ],
+  "model_load_s": 660.71
+}
