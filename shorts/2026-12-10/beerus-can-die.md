@@ -1,6 +1,6 @@
 # Beerus Can Die (Dragon Ball), CAN DIE series, 7am Thu 10 Dec 2026
 
-Format: stills slideshow, about 70 s (149 words at the clone's measured pace), slow zoom on every picture, each text
+Format: stills slideshow, about 70 s (150 words at the clone's measured pace), slow zoom on every picture, each text
 piece shown whole as it is spoken, his cloned voice, music under (pool track from the Drive Music bank, not the one
 used for Madara). One claim built step by step: the God of Destruction, the one who wipes planets, has a second life
 he doesn't hold, ending on the twist that one version of him died without waking up.
@@ -33,7 +33,7 @@ same picture: only y8eE is listed. A "none" in B is a gap, named in section 5.
 | 9 | Toriyama thought Beerus came from beer. It's from virus. Named Whis after whiskey anyway. | BEERUS = VIRUS. WHIS = WHISKEY. | https://image.tmdb.org/t/p/original/gXD7JHSeczYkYUPpSJWyu2JJyxi.jpg (3840x2160, official Battle of Gods key art, TMDB backdrop) | none | A: Beerus (left) fist to fist with Super Saiyan Goku, Whis floating in the light between them / B: none | A Beerus 28%,31% (Whis 49%,40%) / B none | https://en.wikipedia.org/wiki/Beerus | Toriyama, quoted in the article's note (Asahi Shimbun digital interview): "it's apparently a name that was taken from 'virus', but I mistakenly thought it came from 'beer', and gave his attendant the name 'Whis', which I took from 'whiskey'." |
 | 10 | Here's the bit. In Future Trunks' timeline, Shin gets killed helping Trunks fight Dabura. | FUTURE SHIN: KILLED | https://safebooru.org/images/2165/67e0751e64454d3c4f9d913fe9e5b7c51e5d0e89.png (1920x1356, official Toyotarou Dragon Ball Super double-page poster, Safebooru post 2257550; logo top right, Japanese text bottom left) | https://safebooru.org/images/4374/529c4eda80cba1de824b12ad812fdc561bcfb602.jpg (7052x7020, official art of Future Trunks with sword, Safebooru post 4563253) | A: Shin on a motorbike with Future Trunks, Mai, Goku and Vegeta in a ruined city (this is the later Goku Black arc, not the Dabura moment) / B: Future Trunks, side-on, sword on his back | A Shin 36%,71% (Future Trunks 78%,57%) / B 66%,36% | https://en.wikipedia.org/wiki/Beerus | "Due to the East Supreme Kai being killed in the alternate timeline, while assisting Trunks in facing Dabura" (cited there to Dragon Ball Super volume 3, chapter 16) |
 | 11 | And that timeline's Beerus? Dies in his fucking sleep. | DIED IN HIS SLEEP | https://safebooru.org/images/3074/2f38f8c50f54b8c29fdf04aefa8565958541d3a1.jpg (3840x2160, official Bandai Namco art, Safebooru post 5326009; copyright line bottom left) | none | A: Beerus asleep, big "Zzz", baby Bra in his arms. His head is turned away (ears and top of head, no face). Picked because it is the only 1080+ official picture of him asleep / B: none | A 19%,21% (his head) / B none | https://en.wikipedia.org/wiki/Beerus | "the version of Beerus that exists there dies during his sleep." |
-| 12 | So never nap while your sister's fighting demons. Set an alarm. | SET AN ALARM. | https://image.tmdb.org/t/p/original/eBuqalE7LRPkEYyV1d1ApT3a7h1.jpg (1920x1080, official Resurrection 'F' key art, TMDB backdrop) | none | A: Golden Frieza centre; Beerus top left looking bored, Whis bottom left. Beerus sits near the left edge / B: none | A Beerus 15%,17% / B none | https://en.wikipedia.org/wiki/List_of_Dragon_Ball_characters | (fake moral; "demons" points at Dabura) "Dabra, Supreme Demon King" |
+| 12 | So never nap while someone weaker's minding your life. Set an alarm. | SET AN ALARM. | https://image.tmdb.org/t/p/original/eBuqalE7LRPkEYyV1d1ApT3a7h1.jpg (1920x1080, official Resurrection 'F' key art, TMDB backdrop) | none | A: Golden Frieza centre; Beerus top left looking bored, Whis bottom left. Beerus sits near the left edge / B: none | A Beerus 15%,17% / B none | https://en.wikipedia.org/wiki/List_of_Dragon_Ball_characters | (fake moral; "demons" points at Dabura) "Dabra, Supreme Demon King" |
 | 13 | Who'd you chain Beerus to instead? Comments. | WHO WOULD YOU CHAIN HIM TO? | https://image.tmdb.org/t/p/original/y8eEjQl2Y0kvaE2arSGXvFb60IQ.jpg (3840x2160, official Battle of Gods art, TMDB backdrop) | none | A: Beerus (left) side-on beside Super Saiyan God Goku, blue sky / B: none | A 22%,39% / B none | none (CTA) | none |
 
 Text placement: TOP band (12 to 38%) where the face sits below the middle (beats 3, 6, 10); LOWER band (55 to 66%)
@@ -63,12 +63,13 @@ Toriyama based him partly on his own Cornish Rex. The vet joked it was demonic.
 Toriyama thought Beerus came from beer. It's from virus. Named Whis after whiskey anyway.
 Here's the bit. In Future Trunks' timeline, Shin gets killed helping Trunks fight Dabura.
 And that timeline's Beerus? Dies in his fucking sleep.
-So never nap while your sister's fighting demons. Set an alarm.
+So never nap while someone weaker's minding your life. Set an alarm.
 Who'd you chain Beerus to instead? Comments.
 
 Voice checks: one swear (beat 11, about 55 s in), none in the title, hook text, on-screen text or first 3 s. One
-first-person bit (beat 7, a generic childhood belief, no invented fact about him). Wink: "demons" in the moral points
-at Dabura and is left alone. Fake moral and button: "never nap while your sister's fighting demons. Set an alarm."
+first-person bit (beat 7, a generic childhood belief, no invented fact about him). Fake moral and button: "never nap
+while someone weaker's minding your life. Set an alarm." (Claude review, 9 Dec: the earlier "your sister's" draft was
+cut, Shin is not his sister.)
 No banned words, no em or en dashes, no "because" or "which makes". Australian spelling throughout.
 
 ## 4. Titles, hashtags, description, pinned comment
@@ -131,4 +132,4 @@ Picture gaps:
 
 ## 6. Length
 
-149 spoken words, 13 beats. The clone read 183 to 195 words in 86 to 103 s (VOICE.md, 9 Dec), so about 70 s.
+150 spoken words, 13 beats. The clone read 183 to 195 words in 86 to 103 s (VOICE.md, 9 Dec), so about 70 s.
