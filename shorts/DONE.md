@@ -2,10 +2,10 @@
 
 Source of truth: the channel's own upload list (vidIQ vidiq_user_videos, channel UCpE0Ce-qXmVWCwwqiW5bvxw, all privacy states), pulled 10 Dec 2026.
 A pitch whose subject is on this list is not pitched again. Repo files alone are not enough: on 10 Dec, Kaido Can Die and the blond Super Saiyan fact were pitched again because only shorts/ was checked.
-Refresh this list from the channel before writing pitches, and add any subject Courtney calls "already done" (he killed JoJo Pose = Statue on 10 Dec as done, though it is not on the YouTube list).
+Refresh this list from the channel before writing pitches, and add any subject Courtney calls "already done".
 
 ## Called done by Courtney
-- JoJo pose came from Italian statues (killed 10 Dec, "already done")
+- Super Saiyan blond hair (Blond = Less Work, killed 10 Dec as "already done"; also on the channel, unlisted, 7O7lgMD_5t0)
 
 ## On the channel (newest first, title | id | status | date)
 - 2026-12-10 The God of Destruction Can Die In His Sleep (Beerus Can Die) | ixFNQfo_Yhk | public
