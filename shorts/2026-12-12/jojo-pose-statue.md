@@ -1,0 +1,165 @@
+# The JoJo Pose Is a Statue (JoJo's Bizarre Adventure, Hirohiko Araki), single claim, 6pm Sat 12 Dec 2026
+
+Format: stills slideshow, about 70 s (150 words at the clone's measured pace), slow zoom on every picture, each text
+piece shown whole as it is spoken, his cloned voice, music under (pool track from the Drive Music bank, not the one
+used at 12pm). Font: no JoJo font is in shorts-template/fonts yet. It needs adding: a heavy, sharp display face in
+the style of the JoJo logo, licence allowing commercial use. Until it is added, Muse builds with Anton (already in the
+folder) and says so in the doc. One question everyone has, answered in Araki's own words first: the pose comes from
+Italy's statues, then the Michelangelo link as Wikipedia gives it, the twist he is after, the first JoJo built like a
+classical statue, and the turn that the man who studied statues in museums ended up in the Louvre.
+
+## 1. Hook
+
+- **On screen, first second (caps, 4 words):** JOJO POSE = STATUE
+- **Spoken (first 3 s, no swearing):** "Why does everyone in JoJo stand like that?"
+- Proof, in his own words: "As for Italy, in particular, I'm very inspired by the statues" (Araki, Lucca Comics,
+  October 2019, transcript at jojowiki.com/Interview:Lucca_Comics_(October_2019)). Second page: "The poses, known in
+  Japanese as JoJo standing (ジョジョ立ち, JoJo-dachi) ... were inspired by Araki's trip to Italy in his 20s and his
+  studies of Michelangelo's sculptures." (en.wikipedia.org/wiki/JoJo%27s_Bizarre_Adventure)
+
+## 2. Beat table
+
+Sizes: measured by downloading each file once (W x H) and opening it with PIL, except the three Wikimedia Commons
+photos (beats 3A, 5A, 5B): upload.wikimedia.org answered HTTP 429 (too many requests) to every download from here, so
+their sizes are the ones on each file's Commons page, opened in this session, and they were NOT looked at (see gaps).
+Every A and B is 1080 or more on the short side; nothing is UNDER 1080. Focus = the named character's face, x%,y% of
+the full image (for statues, the statue's face). A is the first pick; B is used only if A fails. No picture or crop of
+one appears twice across the A and B columns (TMDB JoJo backdrops 5mUYD and 8JD3z are the same drawing, as are lpTlx
+and mLKN1, and t1XJW and wZ2hh: only 5mUYD, lpTlx and t1XJW are listed). TMDB files are official key art or anime
+frames uploaded as backdrops; Safebooru files are from API listings tagged araki_hirohiko (his own art) or
+official_art. Statue photos are Wikimedia Commons files whose licence allows reuse; each licence is stated.
+
+| # | Spoken line | On-screen text piece | Picture A | Picture B | What it shows (A / B) | Focus A / B | Source URL | Proof quote |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Why does everyone in JoJo stand like that? | JOJO POSE = STATUE | https://image.tmdb.org/t/p/original/t1XJW38mDDqggEFsCUbZoVwXF2W.jpg (1920x1080, official Stardust Crusaders key art, TMDB backdrop) | https://safebooru.org/images/3639/3b59e3c066749f803b5eb0189540f83c6118b582.jpg (1896x2288, Araki colour art, Safebooru post 6663730) | A: Avdol, Kakyoin, Jotaro, Polnareff and Joseph striking poses in a row / B: Jotaro, Joseph, Johnny and Josuke leaning on each other, hips out, on white | A Jotaro 49%,25% / B Jotaro 18%,10% (Josuke 73%,13%) | https://en.wikipedia.org/wiki/JoJo%27s_Bizarre_Adventure | (the question) "The poses, known in Japanese as JoJo-dachi ... are considered iconic" |
+| 2 | It's even got a name: JoJo-dachi. JoJo standing. | JOJO-DACHI = "JOJO STANDING" | https://image.tmdb.org/t/p/original/fVT4PCzKbh9UgYNVHLilWnUTjJH.jpg (2048x1152, official Stone Ocean key art, TMDB backdrop) | https://image.tmdb.org/t/p/original/h8SNCDuTWwlobBF2jL6oeQbSvZW.jpg (1920x1080, official Golden Wind key art, TMDB backdrop) | A: Jolyne and the Stone Ocean cast, arms up, all twisted into poses / B: Giorno and Bucciarati's gang crowded together, posing | A Jolyne 66%,38% / B Giorno 53%,30% | https://en.wikipedia.org/wiki/JoJo%27s_Bizarre_Adventure | "The poses, known in Japanese as JoJo-dachi (ジョジョ立ち, lit. 'JoJo standing')" |
+| 3 | Araki's own words: as for Italy, I'm very inspired by the statues. | "VERY INSPIRED BY THE STATUES" | https://upload.wikimedia.org/wikipedia/commons/a/a5/Loggia_dei_Lanzi_te_Florence%2C_RP-F-00-3008.jpg (4152x6142 per its Commons page, NOT measured or looked at; CC0 1.0, Rijksmuseum Amsterdam, anonymous albumen print c. 1875 to 1900) | https://image.tmdb.org/t/p/original/6Y6bhE1UCizUesAFz9To91Z1Lbh.jpg (1920x1080, official Golden Wind key art, TMDB backdrop) | A (per its Commons page, not seen): albumen print of the Loggia dei Lanzi statue gallery in Florence, catalogue title "FIRENZE. Loggia de'Lanzi." / B: Giorno and his gang round a tea table, Part 5 being set in Italy | A statue faces, set at build after viewing / B Giorno 41%,47% | https://jojowiki.com/Interview:Lucca_Comics_(October_2019) (fan wiki transcript) | "As for Italy, in particular, I'm very inspired by the statues, which more classical designs to them." |
+| 4 | Trips there, museums? Great sources of inspiration. | ITALY + MUSEUMS | https://safebooru.org/images/3090/090a747cec598d2c9d1a06936097aa9876349378.jpg (2860x2024, Araki colour art, Safebooru post 5878471) | https://image.tmdb.org/t/p/original/tZVSRbtOBNmULvBbPvcDnSIQNGA.jpg (1920x1080, official Steel Ball Run key art, TMDB backdrop) | A: the Steel Ball Run cast posing under a classical stone arch, roses climbing it / B: Johnny pointing at the viewer, Gyro on horseback behind | A Gyro 55%,27% / B Johnny 55%,35% | https://jojowiki.com/Interview:Lucca_Comics_(October_2019) (fan wiki transcript) | "My trips to Italy and visits to museums, with their very classical atmospheres, were great sources of inspiration." |
+| 5 | The usual telling: his trip to Italy in his twenties, studying Michelangelo's sculptures. | ITALY, IN HIS 20s. MICHELANGELO. | https://upload.wikimedia.org/wikipedia/commons/c/c6/Michelangelo-Buonarroti-Slaves-Louvre.jpg (2560x1920 per its Commons page, NOT measured or looked at; public domain, released by the photographer Yair Haklai) | https://upload.wikimedia.org/wikipedia/commons/d/d7/Personificatie_van_de_Overwinning_van_Michelangelo._Florence%2C_Nationaal_Museum%2C_RP-F-00-4404-108-cropped.jpg (2955x3757 per its Commons page, NOT measured or looked at; CC0 1.0, Rijksmuseum Amsterdam, anonymous albumen print c. 1875 to 1900) | A (per its Commons page, not seen): Michelangelo's two marble slave figures in the Louvre / B (per its Commons page, not seen): albumen print of Michelangelo's marble Victory figure, c. 1875 to 1900 | A statue faces, set at build after viewing / B the same | https://en.wikipedia.org/wiki/JoJo%27s_Bizarre_Adventure | "were inspired by Araki's trip to Italy in his 20s and his studies of Michelangelo's sculptures." |
+| 6 | His words: the torsion of the body in all its forms. Twist the fucker till it looks expensive. | "THE TORSION OF THE BODY" | https://safebooru.org/images/3639/d06c5ad1cbc63871e6d4f413495eaff0cc42415e.png (1928x2778, Araki colour art from an art book scan, Safebooru post 6663660; Japanese caption bottom 8%) | https://safebooru.org/images/1318/8dbddbf076e19e8b0bfeffdc280f43ee90cfbce9.png (1577x2780, Araki colour art, Safebooru post 6340482) | A: Giorno in pink, body twisted, hand on hip, petals blowing / B: a pile of JoJo heroes stacked and contorted into one pose | A Giorno 22%,20% / B 42%,23% | https://jojowiki.com/Interview:Lucca_Comics_(October_2019) (fan wiki transcript) | "What impresses me, and what I like to see most, is the torsion of the body in all its forms." |
+| 7 | I tried one in the mirror. Pulled something. Marble doesn't pull a hamstring. | MARBLE DOESN'T PULL A HAMSTRING | https://image.tmdb.org/t/p/original/tegosl8Awdv3d2hsRjD2dchmycf.jpg (1920x1080, Stardust Crusaders opening frame, TMDB backdrop) | https://image.tmdb.org/t/p/original/q5ZirKXhPSAxMw8mHoxayGdzgu0.jpg (1920x1080, Stardust Crusaders opening frame, TMDB backdrop) | A: Jotaro tipping his cap, pose, stars and paint splats behind / B: Jotaro's face close up, cap low, light rays | A 52%,30% / B 50%,45% | none (his memory; a generic everyday thing, no invented fact about him) | none |
+| 8 | Jonathan, the first JoJo? A macho, sculpted man with the proportions of a classical statue. | BUILT LIKE A CLASSICAL STATUE | https://image.tmdb.org/t/p/original/5mUYDoFjDlPmDvnUWSknhYjGBBh.jpg (1920x1080, official Phantom Blood key art, TMDB backdrop) | https://image.tmdb.org/t/p/original/loLPI1lmL0TMk7aItDhY62Qz8iZ.jpg (2190x1232, official all-parts key art, TMDB backdrop) | A: Jonathan in front, Dio behind him holding the stone mask / B: every JoJo lined up, Jonathan bare-armed at the left, fist up | A Jonathan 63%,40% / B Jonathan 24%,47% | https://jojowiki.com/Interview:Lucca_Comics_(October_2019) (fan wiki transcript) | "As for his design, I just wanted to draw a "macho," sculpted man with the proportions of a classical statue." |
+| 9 | Poses and sound effects? He puts them down to heavy metal and horror films. | HEAVY METAL + HORROR FILMS | https://image.tmdb.org/t/p/original/nLD0n1yD80oy9as4zhJRPppWCNU.jpg (2048x1152, official Stone Ocean key art, TMDB backdrop) | https://image.tmdb.org/t/p/original/lpTlx17gJn8BNnipq72NfvYWe1T.jpg (1960x1102, official Stone Ocean key art, TMDB backdrop) | A: Jolyne and the Stone Ocean cast under a huge moon, dark and gothic / B: Jolyne close at the left, arm up, the cast behind her in a concrete cell | A Jolyne 67%,52% / B Jolyne 6%,25% | https://en.wikipedia.org/wiki/JoJo%27s_Bizarre_Adventure | "Araki frequently uses unique onomatopoeia and poses in the series, which he attributes to his love for heavy metal and horror films." |
+| 10 | Then the Louvre picked him. One of five artists in its 2009 comic show. | THE LOUVRE, 2009. 1 OF 5. | https://safebooru.org/images/351/845caa7143188251cab508ede79676cb329f75a9.jpg (2605x4096, Araki colour art, The JOJOLands, Safebooru post 7392186) | https://image.tmdb.org/t/p/original/wdA8hhWDGXctrQnyE8S1vC6BC0W.jpg (2074x1166, official Steel Ball Run key art, TMDB backdrop) | A: Jodio licking his fingers, the JOJOLands cast and Stands stacked around him / B: Gyro in profile, arm up, the race riders behind | A Jodio 62%,35% / B Gyro 12%,30% | https://en.wikipedia.org/wiki/JoJo%27s_Bizarre_Adventure and https://en.wikipedia.org/wiki/Hirohiko_Araki | "In 2009, Araki was one of five artists featured in the Louvre's Le Louvre invite la bande dessinée ("The Louvre Invites Comic-Strip Art") exhibition for his artwork of JoJo's Bizarre Adventure." / "selected by the Musée du Louvre to create original works set at the famous museum." |
+| 11 | Studied statues in museums, ended up in the Louvre. | STUDIED STATUES. ENDED UP IN THE LOUVRE. | https://image.tmdb.org/t/p/original/aNS97Mc3G93doITLj4Yl0PmZRWl.jpg (2095x1179, official Steel Ball Run key art, TMDB backdrop) | https://safebooru.org/images/332/209e1813f74c9c99cd96ee188682731185231aee.jpg (3000x1200, Araki colour art, Safebooru post 331740) | A: Gyro in his hat, gold teeth grin, arm thrust out, lightning behind / B: the JoJo heroes from every part riding a wagon, long panorama | A 50%,40% / B Giorno 36%,22% | (payoff, joins beats 3 to 5 and 10; no new fact) | none |
+| 12 | So stand weird. Could land you in a museum. Hold that pose. | HOLD THAT POSE. | https://safebooru.org/images/3639/71938716a27f5d6d8b4ec5186dedff97263d3e74.png (1817x2500, Araki colour art scan, Safebooru post 6663710, tagged jojo_pose and official_art) | https://image.tmdb.org/t/p/original/rqvpUXUte7BK6ERD6rPGmHSMMSP.jpg (2072x1165, Steel Ball Run anime frame, TMDB backdrop) | A: Gyro perched on one leg, knee up, chin on hand, in a purple and orange frame / B: Gyro's face close up under his hat, green lips | A 45%,33% / B 25%,45% | none (fake moral; button "Hold that pose.") | none |
+| 13 | Who stands the weirdest in JoJo? Comments. | WHO STANDS THE WEIRDEST? | https://safebooru.org/images/3639/b05a86612151e341aa5a80a19d6daf2a31302851.png (1867x2694, Araki colour art scan, Safebooru post 6663715, tagged jojo_pose and official_art) | https://image.tmdb.org/t/p/original/oMSbHE7Mez4iusCCFvIaa6V4MUe.jpg (2085x1174, Steel Ball Run anime frame, TMDB backdrop) | A: Johnny in a blue hoodie and horseshoe beanie, leaning forward, finger up, in a blue frame / B: Valentine's face close at the right, blue lips, flag behind | A Johnny 47%,30% / B Valentine 85%,45% | none (CTA; loops to the hook with "stand") | none |
+
+Text placement: TOP band (12 to 38%) where the face sits low (beats 9A, 3B); LOWER band (55 to 66%) where the face
+sits at 45% or higher up (beats 1, 2, 4, 6, 7A, 8, 9B, 10, 11B, 12A, 13A). Beats 7B, 11A, 12B and 13B are close-ups with the face at
+40 to 45%: `pick_band` places those lines or refuses the picture. Beat 6A carries a Japanese caption in the bottom 8%:
+LOWER text sits above it. The statue photos (3A, 5A, 5B) get their band once they are viewed. The renderer's
+`pick_band` has the final say.
+
+Where the pictures came from (every URL was read off a page or API listing fetched in this session; every TMDB and
+Safebooru file was downloaded once, measured with PIL and opened on a gridded preview to set the focus):
+- TMDB: themoviedb.org/tv/45790/images/backdrops?image_language=xx (JoJo's Bizarre Adventure). The posters page
+  answered 403 from here.
+- Safebooru: API listings for jojo_pose + official_art, araki_hirohiko + jojo_pose, jonathan_joestar +
+  araki_hirohiko; files at safebooru.org/images/<dir>/<file>. Pictures tagged "colorized" (fan colouring of Araki's
+  line art) were left out.
+- Wikimedia Commons: API search for Michelangelo sculpture photos and Loggia dei Lanzi photos; licence, author and
+  size read off each file's Commons page (opened in this session). The file downloads themselves were refused (HTTP
+  429) for the whole session.
+
+## 3. Full script (read aloud)
+
+Why does everyone in JoJo stand like that?
+It's even got a name: JoJo-dachi. JoJo standing.
+Araki's own words: as for Italy, I'm very inspired by the statues.
+Trips there, museums? Great sources of inspiration.
+The usual telling: his trip to Italy in his twenties, studying Michelangelo's sculptures.
+His words: the torsion of the body in all its forms. Twist the fucker till it looks expensive.
+I tried one in the mirror. Pulled something. Marble doesn't pull a hamstring.
+Jonathan, the first JoJo? A macho, sculpted man with the proportions of a classical statue.
+Poses and sound effects? He puts them down to heavy metal and horror films.
+Then the Louvre picked him. One of five artists in its 2009 comic show.
+Studied statues in museums, ended up in the Louvre.
+So stand weird. Could land you in a museum. Hold that pose.
+Who stands the weirdest in JoJo? Comments.
+
+Voice checks: one swear (beat 6, about 30 s in), none in the title, hook text, on-screen text or first 3 s. One
+first-person bit (beat 7, a generic everyday line, no invented fact about him). Fake moral and button: "So stand
+weird. Could land you in a museum. Hold that pose." The CTA says "stands" again, so the end loops to the hook in
+words. Araki's words lead (beats 3, 4, 6, 8, all from the 2019 Lucca panel); Michelangelo comes only in Wikipedia's
+words and is said as "the usual telling", never as his quote. No statue is named anywhere. No banned words, no em or
+en dashes, no "because" or "which makes". Australian spelling throughout.
+
+## 4. Titles, hashtags, description, pinned comment, swipe caption
+
+1. **Where Does the JoJo Pose Come From?** #shorts #jojo #anime
+2. **The JoJo Pose Is a Statue** #shorts #jojosbizarreadventure #anime
+3. **Why Does Everyone in JoJo Pose Like That?** #shorts #jojo #manga
+
+Description: "Why does everyone in JoJo stand like that? In Araki's own words: 'As for Italy, in particular, I'm very
+inspired by the statues.' What he's after is 'the torsion of the body in all its forms.' The man who studied statues
+in museums ended up in the Louvre in 2009."
+
+Swipe caption: "The JoJo pose has a name (JoJo-dachi) and a source: Italy's statues, in Araki's own words. Swipe to
+see where it ended up."
+
+Pinned comment: "Be honest. Who's got the most ridiculous pose in JoJo? Best answer gets pinned. Subscribe. One new
+claim every day."
+
+## 5. Fact gate, facts cut, and gaps
+
+Every line, checked word by word against a page opened in this session (10 Dec 2026):
+- Beats 1 and 2: Wikipedia, JoJo's Bizarre Adventure: "The poses, known in Japanese as JoJo-dachi (ジョジョ立ち, lit.
+  'JoJo standing')".
+- Beats 3, 4, 6 and 8: Araki's own answers at the Lucca Comics panel, October 2019, transcript on JoJo Wiki
+  (jojowiki.com, fan wiki, backup source; the page carries the Italian text beside the English, and the English was
+  checked against it for beat 6: "Ciò che mi impressiona e mi piace di più vedere in assoluto è la torsione del corpo
+  in ogni sua forma."). Beat 3: "As for Italy, in particular, I'm very inspired by the statues". Beat 4: "My trips to
+  Italy and visits to museums, with their very classical atmospheres, were great sources of inspiration." Beat 6:
+  "What impresses me, and what I like to see most, is the torsion of the body in all its forms." Beat 8: "I just
+  wanted to draw a "macho," sculpted man with the proportions of a classical statue."
+- Beat 5: Wikipedia, JoJo's Bizarre Adventure: "were inspired by Araki's trip to Italy in his 20s and his studies of
+  Michelangelo's sculptures." (cited there to Weekly Famitsu, 2 Mar 2007, and NHK Manga no Genba, 4 Jul 2006; neither
+  opened). Said as "the usual telling", "his trip", "in his twenties", as the page has it.
+- Beat 9: same page: "which he attributes to his love for heavy metal and horror films." "Sound effects" stands for
+  "onomatopoeia".
+- Beat 10: same page ("In 2009, Araki was one of five artists featured in the Louvre's Le Louvre invite la bande
+  dessinée ... exhibition") and Wikipedia, Hirohiko Araki ("selected by the Musée du Louvre to create original works
+  set at the famous museum"). "Comic show" stands for "Le Louvre invite la bande dessinée".
+
+Cut or reworded:
+- **A named statue (David or any other)**: kept out, as the pitch says. In the same Lucca answer Araki names Bernini's
+  Apollo and Daphne as something he "closely studied", answering a question about Michelangelo; not used, as the brief
+  says no named statue. No spoken line or on-screen text names a statue (the beat table names the files only so Muse can find them).
+- **Michelangelo as Araki's own word**: the Lucca transcript never has Araki say "Michelangelo" (the moderator does,
+  in the question). So Michelangelo is said only as Wikipedia's telling, never as his quote.
+- **"His first trip"**: the page says "his trip to Italy in his 20s". Line says "his trip ... in his twenties".
+- **David Bowie "Heroes"**: cut, page never opened.
+- **Stands named after bands, as a reveal**: cut (pitch rule).
+- **Gucci "Rohan Kishibe Goes to Gucci" exhibition (2011, Shinjuku)**: proven on Wikipedia, JoJo's Bizarre Adventure
+  ("the Gucci store in Shinjuku hosted the Gucci x Hirohiko Araki x Spur"). Cut for length.
+- **Jonathan was named after the Jonathan's restaurant chain**: Araki says so in the same Lucca transcript ("in
+  Japan, there's a very famous 24-hour restaurant chain called Jonathan's"). Fan-wiki transcript only; Wikipedia's
+  Jonathan Joestar page does not say it. Cut.
+- **Araki is a fan of the Roman and Renaissance eras** (Lucca): true in the transcript, cut for length.
+- **Paul Gauguin's influence** (Wikipedia, Hirohiko Araki): about colour, not poses. Not written.
+
+Fan-wiki-only lines: beats 3, 4, 6 and 8 quote Araki from the JoJo Wiki transcript of the 2019 Lucca panel, which is
+a fan wiki. No official transcript was found. Wikipedia backs the Italy link (beat 5, "trip to Italy") but not the
+words themselves. If the gate wants a second page for Araki's words, Gemini to find the panel video or an Italian
+press report of it.
+
+Picture gaps:
+- **Beats 3A, 5A and 5B (Wikimedia Commons statue photos) were not downloaded, measured or looked at.**
+  upload.wikimedia.org answered HTTP 429 to every request from here, retried for several minutes with growing waits. Sizes and licences
+  are from each file's Commons page, opened in this session: Loggia dei Lanzi (CC0 1.0, 4152x6142), Michelangelo
+  slaves in the Louvre (public domain, Yair Haklai, 2560x1920), Michelangelo's Victory (CC0 1.0, 2955x3757). Muse to
+  open each one in the build and drop any that fails the look gate (5B and 3A are 19th-century sepia prints and may
+  read flat at phone size). If 5A and 5B both fail, beat 5 has no statue picture: name the gap, never a fan or AI
+  substitute.
+- Rejected statue photo: Cellini's Perseus base (CC BY-SA 3.0, Sailko) shows Medusa's headless body. Not used.
+- Beat 13B (Valentine) is a close-up anime frame with the face at the right edge; fallback only.
+- Beat 9B: Jolyne sits at the left edge (6%); the 9:16 cut on her loses the rest of the cast.
+- Beat 10A is JOJOLands art standing in for "the Louvre": no official picture of Araki's Louvre work (Rohan at the
+  Louvre) was found at 1080+.
+- Beat 11B is a 3000x1200 panorama: the 9:16 cut keeps one or two heroes only.
+- Beats 7A, 7B, 12B and 13B are anime frames, not key art.
+
+## 6. Length
+
+150 spoken words, 13 beats. The clone read 183 to 195 words in 86 to 103 s (VOICE.md, 9 Dec), so about 70 s.
