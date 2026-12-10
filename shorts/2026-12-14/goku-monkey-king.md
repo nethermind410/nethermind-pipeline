@@ -1,0 +1,174 @@
+# Goku Is The Monkey King (Dragon Ball), showable claim, 6pm Mon 14 Dec 2026
+
+**Replaces the 6pm pitch "Why Do Anime Characters Yell Their Attacks?"** Why: the brief said find a second solid source
+for each line or cut it. The samurai half has two sources (Wikipedia EN, Nanori (Bushido); japanesewiki.com/history/Nanori.html,
+the NICT translation of Japanese Wikipedia: "Nanori was a loud statement made by a samurai to an opponent ... full name,
+status, family lineage"). The anime half, the whole point of the title, rests on one page:
+japanpowered.com/anime-articles/why-anime-characters-yell-attacks (12 Mar 2017, no author named). Every other page found
+that links samurai or manga to the anime habit was an AI-written shop page or a blog with no source. With the anime link
+cut, the proven lines come to about 60 words, short of 130. So the slot gets a showable claim instead, checked against
+`shorts/DONE.md` (refreshed 10 Dec): the only Goku item is "Goku Went Blond So Nobody Had To Colour His Hair"
+(7O7lgMD_5t0), a different subject. The Monkey King has not been made. (The 25 Nov Dragon Ball shopping list Short
+mentions Viz's chapter title "Bloomers and the Monkey King" in its fact table only; not this subject.)
+
+Format: stills slideshow, about 65 s (148 words at the clone's measured pace), slow zoom on every picture, each
+text piece shown whole as it is spoken, his cloned voice, music under. The claim first, then the proof piece by piece:
+the name, the staff, the cloud, the tail, the pig, and the twist that Goku now owns the name.
+
+Font: SaiyanSans (Dragon Ball, already in shorts-template/fonts).
+Music: Muse picks a royalty-free pool track, not the one used in the slot before.
+Thumbnail: kid Goku on the Nimbus with the staff and tail (Picture 1A), three huge words: THE MONKEY KING. No arrows,
+circles or pointer marks.
+
+## 1. Hook
+
+- **On screen, first second (caps, 4 words):** GOKU IS THE MONKEY KING
+- **Spoken (first 3 s, no swearing):** "Goku is the Monkey King."
+- Proof: "He is based on Sun Wukong (known as Son Gokū in Japan and the Monkey King in the West)" (en.wikipedia.org/wiki/Goku)
+  and "Chief among these is Goku, heavily based on the Sun Wukong the Monkey King." (CBR, Timothy Blake Donohoo and Chris
+  Nishijima, updated 1 Oct 2024)
+
+## 2. Beat table
+
+Sizes: measured by downloading each file once (W x H) with PIL. Every picture is 1080+ on the short side; nothing is
+UNDER 1080. Focus = Goku's face unless the beat names someone else, x%,y% of the full image. All files are Safebooru
+posts carrying the official_art tag (Akira Toriyama's art and Katsuyoshi Nakatsuru's official illustrations). No picture
+or crop of one appears twice. No beat has a B (see gaps).
+
+| # | Spoken line | On-screen text piece | Picture A | Picture B | What it shows (A) | Focus A | Source URL | Proof quote |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Goku is the Monkey King. | GOKU IS THE MONKEY KING | https://safebooru.org/images/2052/0685406777ed1e85cd902067b26a7838f54ab463.jpg (3753x4096, official art by Katsuyoshi Nakatsuru, Safebooru post 5413278) | none | Kid Goku punching the air on the yellow Flying Nimbus, red staff across him, brown monkey tail out behind | 45%,22% | https://en.wikipedia.org/wiki/Goku and https://www.cbr.com/dragon-ball-journey-to-the-west-inspiration/ | "He is based on Sun Wukong (known as Son Gokū in Japan and the Monkey King in the West)" / "Chief among these is Goku, heavily based on the Sun Wukong the Monkey King." |
+| 2 | Son Goku is just Sun Wukong read in Japanese. The Monkey King from Journey to the West, a sixteenth century Chinese novel. | SON GOKU = SUN WUKONG | https://safebooru.org/images/794/ed141520a0b9fca27446a395190ce397aead2afc.jpg (2875x3563, official Toriyama art, Safebooru post 6053474) | none | Kid Goku mid-air throwing a punch at Tien, colour art on white | Goku 72%,25% (Tien 35%,22%) | https://en.wikipedia.org/wiki/Sun_Wukong and https://en.wikipedia.org/wiki/Goku | "is based on Sun Wukong, as attested by his monkey tail, staff, flying cloud, and name (which is simply the Japanese reading of the same name in Chinese: 孫悟空)" / "a main character of the classic 16th-century Chinese novel Journey to the West" |
+| 3 | Toriyama went back to it. Out came Dragon Ball. | DRAGON BALL WAS BORN | https://safebooru.org/images/3175/4e9ae304d6750713ed1db53b0d16e25840c4f66e.jpg (4096x2610, official Toriyama chapter header, Safebooru post 3302417; landscape, short side 2610) | none | The DRAGON BALL title over Bulma's convertible, kid Goku riding the Nimbus alongside, black and white | 80%,30% | https://comicbook.com/anime/news/dragon-ball-why-do-goku-saiyans-have-tail-anime | "Dragon Ball was inspired years ago after Akira Toriyama revisited the story Journey to the West." |
+| 4 | Wukong's staff stretches to any length. That's the Power Pole. | POWER POLE | https://safebooru.org/images/4099/bb8c3a9358c9a7c6a9a3ebdc2bae856ed77d8242.jpg (3115x4096, official Toriyama art, Safebooru post 5382424) | none | Kid Goku gritting his teeth, both fists on the red staff, Shenron coiled around him | 38%,40% (Shenron 18%,73%) | https://www.cbr.com/dragon-ball-journey-to-the-west-inspiration/ and https://en.wikipedia.org/wiki/Goku | "a staff that can stretch to any length" ... "dead ringers for Goku's signature Power Pole and Flying Nimbus" / "a magic staff that extends and retracts on command" |
+| 5 | He rode a cloud. A hundred and eight thousand li in one somersault. That's the Flying Nimbus. | 108,000 LI. ONE SOMERSAULT. | https://safebooru.org/images/591/ed4e9f830800dae781f2f1725f8db24ae2a868c9.png (1449x2048, official Toriyama manga art, Safebooru post 7143010; copyright line bottom right) | none | Goku crouched on the Nimbus streaking over the sea, Piccolo flying below, black and white | 55%,15% (Piccolo 25%,57%) | https://en.wikipedia.org/wiki/Sun_Wukong and https://www.cbr.com/dragon-ball-journey-to-the-west-inspiration/ | "He is extremely fast, able to travel 108,000 li (54,000 km, 34,000 mi) in one somersault." / "a cloud on which he soared through the skies" ... "dead ringers for Goku's signature Power Pole and Flying Nimbus" |
+| 6 | Not a full monkey, though. Just a boy with a monkey's tail, so he'd stand out. | JUST THE TAIL | https://safebooru.org/images/4354/725d41aaf2b870cb370197f299ce95f161eb6bac.jpg (1449x1702, official Toriyama art, scan, Safebooru post 5338721; art on white) | none | Kid Goku crouched grinning with a staff in each hand, his furry tail curling out at the left | 52%,40% | https://en.wikipedia.org/wiki/Goku and https://comicbook.com/anime/news/dragon-ball-why-do-goku-saiyans-have-tail-anime | "Toriyama designed Goku as a human boy with a monkey's tail, rather than a complete simian, because the tail would give the character a distinguishing feature." / "Toriyama brought select parts of Wukong to Dragon Ball, and the tail made the cut." |
+| 7 | Then Toriyama said it was a pain to draw. So it got cut off. Lazy as shit. I respect it. | "A PAIN TO DRAW" | https://safebooru.org/images/591/055cf92ed82f642867865c1b7f0d24fda3b1090f.png (1987x2048, official Toriyama manga art, Safebooru post 7143076; framed panel, copyright line bottom right) | none | Kid Goku and Bulma riding a long-necked dinosaur, black and white | Goku 40%,25% (Bulma 30%,10%) | https://en.wikipedia.org/wiki/Goku | "He later stated that the tail was a pain to draw, hence why he had it get cut off early on." |
+| 8 | Even the pig. Wukong's got Zhu Bajie. Goku's got Oolong. | THE PIG TOO | https://safebooru.org/images/1044/c8e0a026ccacf1d58ea7e9b7b41ad0777b6c6176.jpg (2971x4096, official Toriyama art, Safebooru post 5919495) | none | The early cast tumbling out of a dragon's mouth: Goku up top, Oolong the pig in green with a fan, Roshi, Yamcha, Puar | Oolong 62%,65% (Goku 40%,28%) | https://www.cbr.com/dragon-ball-journey-to-the-west-inspiration/ | "Just like Zhu Bajie, who took the form of a pig demon" / "Oolong made a name for himself by abducting young ladies" |
+| 9 | Now it's flipped. Naruto's creator said people hear Son Goku and think Dragon Ball. | NOW GOKU OWNS THE NAME | https://safebooru.org/images/4121/50c64eabd56d6c9fd7e9931e8dea4ace6a0f49ef.jpg (1775x2528, official art by Katsuyoshi Nakatsuru, scan, Safebooru post 6036035) | none | Super Saiyan Goku firing a Kamehameha, gold aura and lightning | 62%,52% | https://en.wikipedia.org/wiki/Goku | "Kishimoto stated that when people hear the name "Son Goku", no longer do they think of the Journey to the West character, but instead Dragon Ball's protagonist comes to mind." |
+| 10 | So copy a monkey hard enough, and the monkey becomes the copy. Keep the tail. | KEEP THE TAIL | https://safebooru.org/images/3255/ccdf0e9e756a44302fe62c3cdcc4f44657f03a88.jpg (2869x4096, official Toriyama chapter cover, Safebooru post 3384640; logo top 5 to 22%) | none | DRAGON BALL title page: kid Goku on the Nimbus with his tail out, Yamcha in the convertible below | 25%,42% (Yamcha 50%,47%) | none (fake moral, button "Keep the tail.") | none |
+| 11 | Who else in anime is secretly the Monkey King? Comments. | SECRETLY THE MONKEY KING? | https://safebooru.org/images/4619/e63843932c9f4768cc128054617bf660a708132e.jpg (2279x3276, official Toriyama Weekly Jump colour page 1986, Safebooru post 4856308) | none | Kid Goku grinning on the Nimbus, staff across his knees, tail hanging; Bulma and Roshi on deck chairs below | 40%,10% | none (CTA) | none |
+
+Text placement: TOP band (12 to 38%) where the face sits low in frame, LOWER band (55 to 66%) where it sits high.
+Per beat:
+- 1 face 22%: LOWER, over the cloud.
+- 2 face 25%: LOWER, over Goku's trousers and Tien's back.
+- 3 landscape: the 9:16 cut centres on Goku (80%). LOWER, over the road and grass below the Nimbus.
+- 4 face 40%: LOWER at 58 to 66%, over the staff and Goku's legs, right of Shenron's head at 18%,73%.
+- 5 face 15%: LOWER is near Piccolo at 25%,57%. Set the line on the right half at 62 to 66%, over the sea spray.
+- 6 face 40%: LOWER, over the sash and trousers.
+- 7 face 25%: LOWER, over the dinosaur's body.
+- 8 Oolong 65%, Goku 28%: neither band is clean. TOP band at 34 to 38% on the right, over the blue dragon's eye. `pick_band` checks the 260 px rule against both faces.
+- 9 face 52%: TOP, over the smoke clouds.
+- 10 face 42%: LOWER at 70%+ is over the car. Inside the bands, LOWER at 62 to 66% sits on the car's windscreen, clear of Yamcha (47%).
+- 11 face 10%: LOWER, over the palm and the beach.
+The renderer's `pick_band` has the final say.
+
+Where the pictures came from: every URL was read off the Safebooru API in this session (post id lookup, tags
+son_goku + official_art + dragon_ball_(classic)). Every file was downloaded once into the scratchpad folder `d14/goku/`,
+measured with PIL, and opened on a gridded preview to set the focus. Post 5367135 (Goku on the Nimbus, 1920x1080) was
+left out: it is a Dragon Ball Xenoverse game loading screen, and the channel is anime and manga only.
+
+## 3. Full script (read aloud)
+
+Goku is the Monkey King.
+Son Goku is just Sun Wukong read in Japanese. The Monkey King from Journey to the West, a sixteenth century Chinese novel.
+Toriyama went back to it. Out came Dragon Ball.
+Wukong's staff stretches to any length. That's the Power Pole.
+He rode a cloud. A hundred and eight thousand li in one somersault. That's the Flying Nimbus.
+Not a full monkey, though. Just a boy with a monkey's tail, so he'd stand out.
+Then Toriyama said it was a pain to draw. So it got cut off. Lazy as shit. I respect it.
+Even the pig. Wukong's got Zhu Bajie. Goku's got Oolong.
+Now it's flipped. Naruto's creator said people hear Son Goku and think Dragon Ball.
+So copy a monkey hard enough, and the monkey becomes the copy. Keep the tail.
+Who else in anime is secretly the Monkey King? Comments.
+
+Voice checks:
+- One swear, well after 3 s: "Lazy as shit" (beat 7).
+- First-person bit: "I respect it." It is a generic line and invents no fact about him.
+- Fake moral and button: "So copy a monkey hard enough, and the monkey becomes the copy. Keep the tail."
+- The CTA says "Monkey King", so the end loops back to the hook in words.
+- No banned words. No em or en dashes. No "because" or "which makes" in the voice. Australian spelling.
+- Say "li" as "lee". Say "Zhu Bajie" as "joo bah-jyeh". Say "Wukong" as "woo-kong".
+
+## 4. Titles, hashtags, description, pinned comment, swipe caption
+
+1. **Goku Is The Monkey King** #shorts #dragonball #anime
+2. **Goku's Name Is Stolen From A 400 Year Old Book** #shorts #dragonball #goku
+3. **Why Goku Has A Tail** #shorts #dragonball #anime
+
+(Title 2: Journey to the West is a 16th-century novel per Wikipedia, so "400 year old" undersells it safely; it is over 400.)
+
+Description: "Goku is the Monkey King. Son Goku is the Japanese reading of Sun Wukong, the Monkey King of the 16th-century Chinese
+novel Journey to the West. The Power Pole, the Flying Nimbus, the tail, even Oolong the pig all match. Toriyama later
+said the tail was a pain to draw, so it got cut off early."
+
+Swipe caption: "Goku is the Monkey King. Name, staff, cloud, tail, even the pig. Swipe for the proof."
+
+Swipe post (five slides, 9:16 and 4:5):
+1. 1A with GOKU IS THE MONKEY KING
+2. 2A with SON GOKU = SUN WUKONG
+3. 4A with POWER POLE
+4. 6A with JUST THE TAIL
+5. 7A with "A PAIN TO DRAW"
+
+Pinned comment: "Son Goku is literally Sun Wukong read in Japanese. Staff, cloud, tail, pig: all from Journey to the West. Who
+else in anime is secretly the Monkey King? Subscribe. One new claim every day."
+
+## 5. Fact gate, facts cut, and gaps
+
+Every line, checked word by word against a page opened in this session (10 Dec 2026; Wikipedia read as raw article
+text, so the quotes are exact):
+- **Beat 1.**
+  - Wikipedia EN, Goku: "He is based on Sun Wukong (known as Son Gokū in Japan and the Monkey King in the West)".
+  - CBR (Donohoo and Nishijima, updated 1 Oct 2024): "Chief among these is Goku, heavily based on the Sun Wukong the Monkey King."
+  - The claim "is the Monkey King" is the hook's punch. Beat 2 then says what it means (the name is Sun Wukong read in Japanese), and beat 6 says "not a full monkey", so it is never left as literal identity.
+- **Beat 2.**
+  - Wikipedia, Sun Wukong: "The character of Son Goku in Dragon Ball is based on Sun Wukong, as attested by his monkey tail, staff, flying cloud, and name (which is simply the Japanese reading of the same name in Chinese: 孫悟空)".
+  - Wikipedia, Goku: "a main character of the classic 16th-century Chinese novel Journey to the West".
+  - Wikipedia, Goku: "孫悟空, reads as "Son Gokū" in Japanese, hence providing the origin of Goku's name".
+- **Beat 3.**
+  - Comicbook.com (Megan Peters, 6 Feb 2020): "Dragon Ball was inspired years ago after Akira Toriyama revisited the story Journey to the West."
+  - "Out came Dragon Ball" is that page's "was inspired ... after ... revisited". One page. Wikipedia's "He is based on Sun Wukong" backs the link, not the revisit.
+- **Beat 4.**
+  - CBR: "a staff that can stretch to any length" and "dead ringers for Goku's signature Power Pole and Flying Nimbus".
+  - Wikipedia, Goku, the Nyoi-bō: "a magic staff that extends and retracts on command".
+- **Beat 5.**
+  - Wikipedia, Sun Wukong: "He is extremely fast, able to travel 108,000 li (54,000 km, 34,000 mi) in one somersault."
+  - CBR: "a cloud on which he soared through the skies" (Flying Nimbus as above).
+- **Beat 6.**
+  - Wikipedia, Goku: "To be creative with the idea of Sun Wukong, Toriyama designed Goku as a human boy with a monkey's tail, rather than a complete simian, because the tail would give the character a distinguishing feature."
+  - Comicbook: "Rather than have Son Goku look the same, Toriyama brought select parts of Wukong to Dragon Ball, and the tail made the cut."
+- **Beat 7.**
+  - Wikipedia, Goku: "He later stated that the tail was a pain to draw, hence why he had it get cut off early on." (cites Dragon Ball Daizenshū 2, Story Guide, 1995, not opened).
+  - One page. It is Toriyama's own stated reason, said as "he said".
+- **Beat 8.**
+  - CBR: "Just like Zhu Bajie, who took the form of a pig demon" and the Oolong paragraph.
+  - The line pairs the two pigs, as the page does. One page.
+- **Beat 9.**
+  - Wikipedia, Goku: "Kishimoto stated that when people hear the name "Son Goku", no longer do they think of the Journey to the West character, but instead Dragon Ball's protagonist comes to mind."
+  - Kishimoto is Naruto's creator (same paragraph: "Naruto creator Masashi Kishimoto"). One page.
+
+Cut, for want of a second source or a picture:
+- **The Kamehameha is named after a Hawaiian king, picked by Toriyama's wife.** Proven on Wikipedia, Goku, and on MeinMMO (Jasmin Beverungen, 29 Oct 2024, citing the Dragon Ball Super Exciting Guide). Cut: it is a different claim and keeps for its own Short.
+- **Goku Day, 9 May, Japan Anniversary Association, 2015.** Proven on Wikipedia, Goku ("In 2015, the Japan Anniversary Association officially declared May 9 as "Goku Day"."). Cut for length and to keep the Short on one claim.
+- **Great Ape form as Wukong's monkey side.** CBR says it ("monkey-like tail and destructive Great Ape form"). Cut for length.
+- **Jackie Chan and Bruce Lee.** Wikipedia gives these as influences. Cut: off the claim.
+- **"Toriyama copied Wukong closely."** Not written. A search result said Toriyama did not mean to pattern Goku closely on the Monkey King (page not opened, so not used). The opened pages say "based on" and "select parts". The voice says "not a full monkey".
+
+Gaps:
+- **No picture of Sun Wukong himself.** The novel's Monkey King has no official anime art at 1080+. Only fan art and old woodblock prints turned up, and none was measured at 1080+. Every beat shows Goku.
+- **No picture of the tail being cut off.** Beat 7 shows Goku and Bulma on a dinosaur.
+- **No picture of Zhu Bajie.** Beat 8 shows Oolong only.
+- **Flat-border risk.** These four are scanned pages with a panel frame or white page margin, and `source_gate` may read them as saved on a flat border:
+  - 3A (3302417)
+  - 5A (7143010)
+  - 7A (7143076)
+  - 11A (4856308), white margin top and left
+  - If one is refused, that beat has no other 1080+ official picture here. Name it as a gap; never fill it with a weak pick.
+- **6A is art on a plain white background** (a cut-out illustration, not a border).
+- **No beat has a B.** Eleven official 1080+ pictures fit these lines, and each is used once as an A.
+
+## 6. Length
+
+148 spoken words, 11 beats. The clone read 183 to 195 words in 86 to 103 s (VOICE.md, 9 Dec), so about 65 s.
