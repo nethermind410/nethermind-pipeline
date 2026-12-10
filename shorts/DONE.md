@@ -8,6 +8,11 @@ Refresh this list from the channel before writing pitches, and add any subject C
 - Super Saiyan blond hair (Blond = Less Work, killed 10 Dec as "already done"; also on the channel, unlisted, 7O7lgMD_5t0)
 
 ## On the channel (newest first, title | id | status | date)
+- 2026-12-11 Netero Can Die | eAoyqeDLbKs | public
+- 2026-12-10 Luffy Asks: Who's The Toughest Captain? (Ask Nether ep 1) | zhhnGuzAujE | public
+- 2026-12-10 Why Do Anime Noses Explode? | cdzK007kMVE | public
+- 2026-12-10 Hunter x Hunter's Creator Married Sailor Moon's Creator | VKKZBri764w | public
+- 2026-12-10 Why Is It Called Bleach? | QAsLl1mxFgk | public
 - 2026-12-10 The God of Destruction Can Die In His Sleep (Beerus Can Die) | ixFNQfo_Yhk | public
 - 2026-12-09 Nobody Knows Who Made Demon Slayer | kFVHQ8K-c-8 | public
 - 2026-12-09 L's Real Name Is Never Said In Death Note | U8jSipkfjS4 | public
