@@ -1,0 +1,151 @@
+# Why Is It Called Naruto? (Naruto), single claim, 7am Sun 13 Dec 2026
+
+Format: stills slideshow, about 70 s (150 words at the clone's measured pace), slow zoom on every picture, each text
+piece shown whole as it is spoken, his cloned voice, music under. Also goes out as a swipe post (the beats as slides).
+The direct follow-up to "Why Is It Called Bleach?": the most famous name in anime, and where it really comes from.
+Naruto is a real strait in Japan with whirlpools up to 20 metres across, the swirl fishcake is named after them, and
+Uzumaki means whirlpool, so a professor reads his whole name as the same whirlpool twice.
+
+Font: NinjaNaruto (the Naruto font, already in shorts-template/fonts).
+
+Music: Muse picks a royalty-free pool track, not the one used in the slot before.
+
+## 1. Hook
+
+- **On screen, first second (caps, 5 words):** WHY IS IT CALLED NARUTO?
+- **Spoken (first 3 s, no swearing):** "Why is it called Naruto? Blame a whirlpool. Two, actually."
+- Proof: "The Naruto whirlpools (鳴門の渦潮, Naruto no Uzushio) are tidal whirlpools in the Naruto Strait" and "Franziska
+  Ehmcke, professor of Japanese studies at Cologne University, theorized that they also inspired the name of Naruto
+  Uzumaki ... "Uzumaki" (うずまき) meaning "whirlpool"." (en.wikipedia.org/wiki/Naruto_whirlpools)
+
+## 2. Beat table
+
+Sizes: measured by downloading each file once (W x H) with PIL. Every A and B listed is 1080+ on the short side;
+nothing is UNDER 1080. Focus = Naruto's face (Minato's on beat 10), x%,y% of the full image. A is the first pick; B is
+used only if A fails. No picture or crop of one appears twice across the A and B columns. All files are Safebooru posts
+carrying the official_art tag (Kishimoto's colour art, artbook and cover scans), files at safebooru.org/images/<dir>/<file>.
+
+| # | Spoken line | On-screen text piece | Picture A | Picture B | What it shows (A / B) | Focus A / B | Source URL | Proof quote |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Why is it called Naruto? Blame a whirlpool. Two, actually. | WHY IS IT CALLED NARUTO? | https://safebooru.org/images/29/820ffb79a75fff632f9a85790e2a063aff2b9b5a.jpg (1560x2200, official Naruto illustration book "NARUTO" cover, Safebooru post 28397; NARUTO title across the top 20%, book title bottom 15%) | none | A: Naruto front on, arms crossed, headband, orange background | A 48%,33% | https://en.wikipedia.org/wiki/Naruto_whirlpools | "tidal whirlpools in the Naruto Strait" / "theorized that they also inspired the name of Naruto Uzumaki" |
+| 2 | Naruto is a real place in Japan. The Naruto Strait. | NARUTO IS A REAL PLACE | https://safebooru.org/images/1888/f3ececdb905ed384eb2ef765b5b2f338f1124120.jpeg (2200x2883, Kishimoto colour art, Safebooru post 1970341) | none | A: Naruto grinning in a kimono under a red umbrella, Gamakichi beside him, swirl clouds all round | A 28%,25% | https://en.wikipedia.org/wiki/Naruto_whirlpools | "tidal whirlpools in the Naruto Strait, a channel between Naruto in Tokushima and Awaji Island in Hyōgo, Japan." |
+| 3 | Water rips through there and spins up whirlpools up to twenty metres across. Fastest fucking current in Japan. | WHIRLPOOLS UP TO 20 M | https://safebooru.org/images/411/c37c16be4f9141f97314ad6d3da0299bf4c64659.jpg (2460x3508, Kishimoto colour art, Safebooru post 411410) | none | A: young Naruto leaping out of a huge spiral, kunai in hand | A 22%,33% | https://en.wikipedia.org/wiki/Naruto_whirlpools | "During a spring tide, the speed of the water may reach 20 km/h, creating vortices up to 20 m in diameter." / "The current in the strait is the fastest in Japan" |
+| 4 | Those whirlpools gave their name to narutomaki. The swirly fishcake in his ramen. | THE FISHCAKE IS NAMED AFTER THEM | https://safebooru.org/images/1065/97a1171019af149aade38840039e330069a23dba.jpg (4643x6000, Kishimoto colour art, Safebooru post 6396771; file is large, downscale before use) | none | A: Naruto grinning on a blue cloud drawn as swirls | A 47%,13% | https://en.wikipedia.org/wiki/Naruto_whirlpools | "The whirlpools inspired the name for narutomaki surimi." |
+| 5 | And Uzumaki? Japanese for a swirl. A spiral. | UZUMAKI = SWIRL | https://safebooru.org/images/1888/76ef663566d2614b0c8234a357ba803182bc46b1.jpeg (1280x1834, official "UZUMAKI NARUTO" illustration book cover, Safebooru post 1970877; title top 8%) | none | A: adult Naruto in the Hokage cloak, young Naruto diving behind him, Rasengan in hand, UZUMAKI NARUTO across the top | A 50%,15% | https://en.wiktionary.org/wiki/%E6%B8%A6%E5%B7%BB and https://en.wikipedia.org/wiki/Naruto_whirlpools | うずまき / 渦巻: "a swirling, especially of the flow of water" / "a spiral" / "a vortex" and ""Uzumaki" (うずまき) meaning "whirlpool"" |
+| 6 | So a professor of Japanese studies in Cologne reckons his whole name is the whirlpools. Twice. | NARUTO + UZUMAKI = WHIRLPOOL x2 | https://safebooru.org/images/762/ad629750aec916f78629bf5ffb138c7f58b72488.jpg (1482x2169, official Naruto Shippuden poster, Safebooru post 767858; "Naruto Uzumaki" signature lower 35%) | none | A: Naruto leaning on his knee, chin on his fist, the Uzumaki spiral on his shoulder | A 47%,25% | https://en.wikipedia.org/wiki/Naruto_whirlpools | "Franziska Ehmcke, professor of Japanese studies at Cologne University, theorized that they also inspired the name of Naruto Uzumaki" |
+| 7 | The fishcake in his bowl? She reckons that's a joke on his name. | THE FISHCAKE IS A JOKE | https://safebooru.org/images/408/9f8536a1f8392d1863260d3705cbd520b80a41c4.jpg (1488x1900, Kishimoto colour art, Safebooru post 408083) | none | A: young Naruto pointing up, winking and grinning, a swirl drawn on his fingertip | A 72%,60% | https://en.wikipedia.org/wiki/Naruto_Uzumaki | "Franziska Ehmcke regards the inclusion of narutomaki (pictured as a garnish in a bowl of ramen) as the origin of the character's name to be a humorous addition." |
+| 8 | Why ramen and not udon? Kishimoto just likes ramen. That's the lore. | KISHIMOTO JUST LIKES RAMEN | https://safebooru.org/images/4395/f02e659ff2a282a9d79eb28fbbbc4be517b9bb37.jpg (2809x4154, Kishimoto colour art, Safebooru post 6455807) | none | A: Naruto's face filling the frame, dead serious, Pain behind him | A 60%,47% | https://en.wikipedia.org/wiki/Naruto_Uzumaki | "When asked why Naruto's favorite food was ramen instead of kitsune udon, Kishimoto said that he himself likes eating ramen." |
+| 9 | I named my goldfish after what I had for dinner. Same energy, worse career. | SAME ENERGY | https://safebooru.org/images/69/da928a817bff29ee9dae3eeffea6057fbdf6a494.jpg (3073x2200, Kishimoto colour art, Safebooru post 69095) | none | A: Naruto charging up stone shrine steps, Sakura behind, red torii and lanterns | A 31%,35% | none (his memory, generic; no invented fact about him) | none |
+| 10 | And his dad? In the first chapters, Kishimoto hadn't planned Minato as his dad. The whirlpool came first. | MINATO CAME LATER | https://safebooru.org/images/3885/edc676287a5c3d3cfda9cba19bdda666a69fcd29.jpg (3293x4670, Kishimoto colour art, Safebooru post 6483456) | https://safebooru.org/images/553/e5d1b52665189898cb6a21a1ed0b76f433182ebe.jpg (1591x1920, Kishimoto colour art, Safebooru post 6391390) | A: Minato and Kushina holding baby Naruto between them / B: Minato alone, kunai in hand | A Minato 47%,22% (baby 52%,40%) / B 50%,25% | https://en.wikipedia.org/wiki/Naruto_Uzumaki | "In the first chapters of the series, Kishimoto did not conceive the idea that Naruto would be the son of Minato Namikaze." |
+| 11 | So name your kid after your lunch. Go with the flow. | GO WITH THE FLOW | https://safebooru.org/images/4268/9a102e9ce0d97e6a9aa1c2f0c0b95a27e7915a75.jpg (2896x4096, official Naruto colour art, Safebooru post 4456753) | https://safebooru.org/images/3591/39285eefdcfe0421fdb547d8db9a6e30f95d6c00.jpg (3942x5631, official Naruto Shippuden calendar page, Safebooru post 3741559; month grid bottom 5%) | A: Naruto diving at the viewer over the village, a spinning Rasengan in front, Kakashi, Sakura and Sasuke round him / B: Sage Mode Naruto, arms out over a huge Rasengan, the cast round him | A 42%,28% / B 46%,50% | none (fake moral; button "Go with the flow.") | none |
+| 12 | Which anime name means something dumb? Comments. | WHICH NAME IS DUMBER? | https://safebooru.org/images/4393/ac0f0c8bca32cf58f31fe61d397321b029e0197d.jpg (3297x4680, Kishimoto colour art, Safebooru post 6402916) | none | A: Naruto shouting, Kurama snarling over his shoulder | A 70%,38% (Kurama 18%,30%) | none (CTA) | none |
+
+Text placement: TOP band (12 to 38%) where the face sits low in frame, LOWER band (55 to 66%) where it sits high.
+Per beat:
+- 1 face 33%: LOWER over his chest, above the book title at 85%. 2 face 25%: LOWER over the kimono.
+- 3 face 33%: LOWER over the spiral. 4 face 13%: LOWER over the cloud. 5 face 15%: LOWER over the cloak.
+- 6 face 25%: LOWER only if it clears the signature; else 55 to 60% over his arm.
+- 7 face 60%: TOP, clear of the fingertip swirl at 17%. 8 face 47%: LOWER at 62 to 66%, 260 px under the face.
+- 9 face 35%: LOWER over the steps. 10 face 22%: LOWER over the arms, clear of the baby at 40%.
+- 11 face 28%: LOWER, clear of the Rasengan at 80%. 12 face 38%: LOWER over his arm.
+The renderer's `pick_band` has the final say.
+
+
+Where the pictures came from (every URL was read off a Safebooru API listing fetched in this session, every file was
+downloaded once into the scratchpad folder `nar/full/` and measured with PIL, and every A and B was opened and looked
+at on a gridded preview to set the focus):
+- Safebooru API listings: uzumaki_naruto + official_art (pages 1 to 3), narutomaki + official_art, namikaze_minato +
+  official_art, kishimoto_masashi.
+- TMDB Naruto backdrops (themoviedb.org/tv/46260-naruto/images/backdrops, read with WebFetch) were looked at; the 1080+
+  ones are mostly flat fan-made wallpapers or group shots, so none is listed.
+
+## 3. Full script (read aloud)
+
+Why is it called Naruto? Blame a whirlpool. Two, actually.
+Naruto is a real place in Japan. The Naruto Strait.
+Water rips through there and spins up whirlpools up to twenty metres across. Fastest fucking current in Japan.
+Those whirlpools gave their name to narutomaki. The swirly fishcake in his ramen.
+And Uzumaki? Japanese for a swirl. A spiral.
+So a professor of Japanese studies in Cologne reckons his whole name is the whirlpools. Twice.
+The fishcake in his bowl? She reckons that's a joke on his name.
+Why ramen and not udon? Kishimoto just likes ramen. That's the lore.
+I named my goldfish after what I had for dinner. Same energy, worse career.
+And his dad? In the first chapters, Kishimoto hadn't planned Minato as his dad. The whirlpool came first.
+So name your kid after your lunch. Go with the flow.
+Which anime name means something dumb? Comments.
+
+Voice checks: one swear (beat 3, about 12 s in), none in the title, hook text, on-screen text or first 3 s. One
+first-person bit (beat 9, a generic goldfish, no invented fact about him). Fake moral and button: "name your kid after
+your lunch. Go with the flow." The CTA asks which name means something dumb, looping to the hook's "Why is it called".
+"Reckons" carries the page's "theorized" and "regards"; Kishimoto is never said to have named him after the whirlpools.
+No banned words, no em or en dashes, no "because" or "which makes". Australian spelling ("metres").
+
+## 4. Titles, hashtags, description, swipe caption, pinned comment, thumbnail
+
+1. **Why Is It Called Naruto?** #shorts #naruto #anime
+2. **Naruto Uzumaki Means Whirlpool Whirlpool** #shorts #naruto #anime
+3. **Naruto Is Named After A Real Place** #shorts #naruto #anime
+
+Description: "Why is it called Naruto? The Naruto Strait in Japan spins up whirlpools up to 20 metres across, the swirl
+fishcake in his ramen is named after them, and Uzumaki means swirl. A Japanese studies professor reckons his whole name
+is the same whirlpool twice. Same question as Why Is It Called Bleach, new series."
+
+Swipe caption: "Why is it called Naruto? Swipe. It's a whirlpool. Twice."
+
+Pinned comment: "Which anime name secretly means something dumb? Best one gets pinned. Subscribe. One new claim every
+day."
+
+Thumbnail: Naruto's face from beat 1A filling the frame, 2 huge words: WHIRLPOOL x2. No arrows, circles or pointer marks
+of any kind (shorts/THUMBNAILS.md).
+
+## 5. Fact gate, facts cut, and gaps
+
+Every line, checked word by word against a page opened in this session (10 Dec 2026; Wikipedia and Wiktionary read as
+raw article text, so the quotes are exact):
+- Beats 1 and 2: Wikipedia EN, Naruto whirlpools: "tidal whirlpools in the Naruto Strait, a channel between Naruto in
+  Tokushima and Awaji Island in Hyōgo, Japan."
+- Beat 3: same page: "the speed of the water may reach 20 km/h, creating vortices up to 20 m in diameter." and "The
+  current in the strait is the fastest in Japan". The line says "up to twenty metres", as the page does.
+- Beat 4: same page: "The whirlpools inspired the name for narutomaki surimi." (cited to Tsuji and Müller 2019, p. 81).
+  "The swirly fishcake in his ramen": Wikipedia EN, Naruto Uzumaki: "narutomaki (pictured as a garnish in a bowl of
+  ramen)".
+- Beat 5: Wiktionary, 渦巻 (うずまき redirects there): "a swirling, especially of the flow of water", "a spiral". Wikipedia
+  EN, Naruto whirlpools: ""Uzumaki" (うずまき) meaning "whirlpool"."
+- Beat 6: Wikipedia EN, Naruto whirlpools: "Franziska Ehmcke, professor of Japanese studies at Cologne University,
+  theorized that they also inspired the name of Naruto Uzumaki" (cited to Ehmcke, "The Traditional Naruto (Maelstrom)
+  Motif in Japanese Culture", Manga's Cultural Crossroads, 2013, pp. 216 to 217). Said as "reckons", never as
+  Kishimoto's reason. "Twice" is the add-up of Naruto (the whirlpools) plus Uzumaki (whirlpool), which is her reading.
+- Beat 7: Wikipedia EN, Naruto Uzumaki: "Franziska Ehmcke regards the inclusion of narutomaki ... as the origin of the
+  character's name to be a humorous addition."
+- Beat 8: Wikipedia EN, Naruto Uzumaki: "When asked why Naruto's favorite food was ramen instead of kitsune udon,
+  Kishimoto said that he himself likes eating ramen." (cited to Shonen Jump).
+- Beat 10: Wikipedia EN, Naruto Uzumaki: "In the first chapters of the series, Kishimoto did not conceive the idea that
+  Naruto would be the son of Minato Namikaze." "The whirlpool came first": the name Naruto Uzumaki is the series' lead
+  from chapter 1; the line claims nothing about why he carries his mother's surname.
+
+Cut or reworded from the pitch:
+- **"Naruto Uzumaki means whirlpool, whirlpool" as the spoken open**: moved off the open. The open asks the question and
+  says "Blame a whirlpool. Two, actually."; the professor's reading comes at beat 6, said as hers.
+- **"Up to 20 metres across"**: kept with "up to", as the page says. "Fastest current in Japan" added from the same page.
+- **Between Tokushima and Awaji Island**: cut for length; the strait is named on screen in the voice.
+- **Why he carries his mum's surname**: not written (no opened page).
+- **The fox, Ninku, Sanji nearly called Naruto**: not touched (already on the channel).
+
+Picture gaps:
+- **The real whirlpools (beats 2 and 3)**: not shown. The only full-size pictures are photos on Wikimedia Commons, which
+  are not anime art, so they are left out by the rule. Kishimoto's swirl art (the swirl clouds round Naruto in 2A, the spiral
+  in 3A) stands in.
+- **Narutomaki and ramen (beats 4, 7, 8)**: no 1080+ official Naruto art of him with a bowl of ramen was found. The
+  Safebooru narutomaki + official_art hits at 1080+ are other series (Hololive, NIKKE, a Sword Art Online crossover).
+  Swirl art and Naruto's face stand in. If Muse has an official 1080p episode frame at Ichiraku, it is the right
+  picture for beat 4.
+- **B is "none" on beats 1 to 9 and 12**: the strongest 1080+ official Naruto pictures each went to one A; no picture is
+  used twice. Spares not listed: the Naruto 10th anniversary group poster (1970612) and Kushina and Minato with Kurama
+  (6645375), both crowded.
+- Beat 4A is 4643x6000 and beat 11B is 3942x5631: downscale to 2160 on the short side before the renderer.
+- Rejected after viewing: Safebooru 2389576 and 6664562 (tagged narutomaki, not Naruto characters); TMDB Naruto
+  backdrops (fan-made flat wallpapers among them, none clearly official at 1080+ that beat the art above).
+
+## 6. Length
+
+150 spoken words, 12 beats. The clone read 183 to 195 words in 86 to 103 s (VOICE.md, 9 Dec), so about 70 s.
