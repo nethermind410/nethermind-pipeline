@@ -5,7 +5,7 @@ In force from the Sat 12 Dec slate. Every package is specced per platform: one b
 Why (Studio audit, 11 Dec): the 31 slideshow Shorts of 29 Nov to 6 Dec (15 to 17 s, five facts, text on slides, music) are the channel's view engine. Best: 7,593 (5 Times Haki), 5,493 (Imu And Joyboy), 3,556 (World Already Ended Twice). Their floor is about 1,000 views. The 55 to 75 s narrated Shorts run far below that.
 
 ## YouTube, per topic: two Shorts plus image posts
-1. Slideshow Short: 15 to 20 s, 5 to 7 slides, one short line each (about 0.3 s a word: shorten the line, never lengthen the slide), 2 to 3 s a slide. Text and royalty-free music only: NO voice track, no narration, ever (his words, 11 Dec, PR 79 7608475117: "Why is there any narration on this? It's just supposed to be text and music. And I said my voice, I meant as in how we write"). About 1.5 s a slide, so each line is 5 words or fewer. Thumbnail centre-safe, no arrows. Pin with the Subscribe CTA.
+1. Slideshow Short: 5 to 7 slides at about 1.5 s each (his original spec; this replaces 2 to 3 s and 15 to 20 s), one short line each (about 0.3 s a word: shorten the line, never lengthen the slide). Text and royalty-free music only: NO voice track, no narration, ever (his words, 11 Dec, PR 79 7608475117: "Why is there any narration on this? It's just supposed to be text and music. And I said my voice, I meant as in how we write"). Each line is 5 words or fewer. Thumbnail centre-safe, no arrows. Pin with the Subscribe CTA.
 2. Narrated Short: 35 to 50 s, which is 75 to 95 words at the clone's measured pace.
 3. Image posts: up to 10 images, text in the safe band.
 
