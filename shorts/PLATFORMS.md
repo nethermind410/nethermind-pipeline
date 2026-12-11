@@ -25,3 +25,4 @@ His clone reads about 114 to 128 words a minute (9 Dec: 183 to 195 words took 86
 ## Slide text in his voice (Courtney, 11 Dec, PR 79 comment 7607637713)
 His words: "Next time we need to add our way of talking to the text. Can't just be boring plain facts".
 Every slide line (YouTube slideshow, TikTok photo post, Instagram carousel) is written the way he would say it out loud: first person, a take or an opinion inside the line (shorts/VOICE.md). A neutral plain-fact slide is a fail. The fact inside the line stays exactly as checked; the take is clearly his opinion, never a new fact. No swearing on slides. Applies from the Sat 12 slate.
+Refinement (his words, 11 Dec, PR 79 comment 7607643809): "Same script style. Obscure knowledge and facts but delivered correctly". Slide lines use the same style as the narrated scripts: deep-cut facts most viewers don't know, in his voice, first person, his take in the line.
