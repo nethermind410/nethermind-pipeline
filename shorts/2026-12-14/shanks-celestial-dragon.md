@@ -172,29 +172,21 @@ nothing new was added. Picture codes (1A and so on) are the beat table's. Word c
 Seconds are at the clone's measured pace, 120 words a minute (VOICE.md, 9 Dec: 183 to 195 words in 86 to 103 s, so
 114 to 128 words a minute). Re-cut to that pace on 11 Dec.
 
-### YouTube 1: slideshow Short (15 to 20 s)
+### YouTube 1: slideshow Short (about 8 to 11 s)
 
-Seven slides, about 2.5 s each, about 17 s in all. One line a slide, shown whole. Font Rye, as the header.
+Seven slides, about 1.5 s a slide, about 8 to 11 s in all. Text and music only. One line a slide, shown whole. Font Rye, as the header.
 
 Topic: Shanks, born a Celestial Dragon. One subject the whole set, first person, his take in every line, no swearing.
 
-1. Shanks was born a Celestial Dragon. I'm serious. (8 words) on 1A
-2. His dad? Saint Figarland Garling. Proper noble, unfortunately. (8 words) on 2A
-3. Figarlands? World Noble bloodline. Celestial Dragons, sadly. (7 words) on 3A
-4. His twin Shamrock? Garling's son too. Case closed. (8 words) on 4A
-5. Some fans said clone. Wrong. Younger twin brother. (8 words) on 5A
-6. Roger's crew looted the chest he was in. Brilliant. (9 words) on 6A
-7. Pirate dad Roger, noble dad Garling. Roger wins. (8 words) on 9A
+1. Shanks? Celestial Dragon born. Wild. (5 words) on 1A
+2. Dad: Saint Figarland Garling. Yikes. (5 words) on 2A
+3. World Noble bloodline. Sadly. (4 words) on 3A
+4. Twin Shamrock? Also Garling's. Busted. (5 words) on 4A
+5. Clone theory? Nope. Younger twin. (5 words) on 5A
+6. Found in Roger's looted chest. (5 words) on 6A
+7. Roger raised him. Better dad. (5 words) on 9A
 
-VOICE (his cloned voice, over the slides):
-
-```text
-The coolest pirate in One Piece was born a Celestial Dragon. His younger twin commands the Holy Knights. And Roger's crew found him in a treasure chest they'd looted.
-```
-
-29 words, about 14 s at the clone's 120 wpm (14 to 15 s across its 114 to 128 wpm).
-
-Music: royalty-free, Muse picks, not the track used in the slot before. Thumbnail: as the header (Shanks's face, BORN
+Sound: royalty-free music only, Muse picks from the pool. No voice track. Thumbnail: as the header (Shanks's face, BORN
 ROYAL), words kept in the centre of the frame so the Shorts feed crop never cuts them, no arrows. Pin: the pinned
 comment in section 4 (it carries the Subscribe line).
 

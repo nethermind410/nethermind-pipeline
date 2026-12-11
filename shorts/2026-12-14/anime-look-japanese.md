@@ -174,29 +174,21 @@ nothing new was added. Picture codes (1A and so on) are the beat table's. Word c
 Seconds are at the clone's measured pace, 120 words a minute (VOICE.md, 9 Dec: 183 to 195 words in 86 to 103 s, so
 114 to 128 words a minute). Re-cut to that pace on 11 Dec.
 
-### YouTube 1: slideshow Short (15 to 20 s)
+### YouTube 1: slideshow Short (about 8 to 11 s)
 
-Seven slides, about 2.5 s each, about 17 s in all. One line a slide, shown whole. Font Anton-Regular, as the header.
+Seven slides, about 1.5 s a slide, about 8 to 11 s in all. Text and music only. One line a slide, shown whole. Font Anton-Regular, as the header.
 
 Topic: Why anime characters don't look Japanese: mukokuseki. One subject the whole set, first person, his take in every line, no swearing.
 
-1. Anime faces look stateless. Japan even named it. (8 words) on 1A
-2. Mukokuseki: no clear ethnicity or nationality. Love that. (8 words) on 2A
-3. Textbook cases: Hello Kitty, Mario, Light Yagami. Wild lineup. (9 words) on 3A
-4. Theory one: sell worldwide without looking Japanese. Sneaky. (8 words) on 5A
-5. Theory two: drawn bodies just aren't any race. Fair. (9 words) on 7A
-6. Look white? Then why's blond hair anime's foreigner code? (9 words) on 8A
-7. Hollywood still made Light white. Light Turner. Nope. (8 words) on 9A
+1. Anime faces? Stateless. Love it. (5 words) on 1A
+2. Japan's word: mukokuseki. Beautiful. (4 words) on 2A
+3. Textbook case: Light Yagami. Menace. (5 words) on 3A
+4. Theory one: export. Sneaky. (4 words) on 5A
+5. Theory two: just drawing. Fair. (5 words) on 7A
+6. Blond means foreigner. Noted. (4 words) on 8A
+7. Hollywood made Light white. Nope. (5 words) on 9A
 
-VOICE (his cloned voice, over the slides):
-
-```text
-Why don't anime characters look Japanese? Japan has a word: mukokuseki, statelessness. One theory: sell worldwide without looking Japanese. Others say drawn bodies aren't any race. Blond hair? Shorthand for foreigner.
-```
-
-31 words, about 16 s at the clone's 120 wpm (15 to 16 s across its 114 to 128 wpm).
-
-Music: royalty-free, Muse picks, not the track used in the slot before. Thumbnail: as the header (Light's face, NOT
+Sound: royalty-free music only, Muse picks from the pool. No voice track. Thumbnail: as the header (Light's face, NOT
 JAPANESE?), words kept in the centre of the frame so the Shorts feed crop never cuts them, no arrows. Pin: the pinned
 comment in section 4 (calm on purpose; it carries the Subscribe line).
 

@@ -173,29 +173,21 @@ nothing new was added. Picture codes (1A and so on) are the beat table's. Word c
 Seconds are at the clone's measured pace, 120 words a minute (VOICE.md, 9 Dec: 183 to 195 words in 86 to 103 s, so
 114 to 128 words a minute). Re-cut to that pace on 11 Dec.
 
-### YouTube 1: slideshow Short (15 to 20 s)
+### YouTube 1: slideshow Short (about 8 to 11 s)
 
-Seven slides, about 2.5 s each, about 17 s in all. One line a slide, shown whole. Font Anton-Regular, as the header.
+Seven slides, about 1.5 s a slide, about 8 to 11 s in all. Text and music only. One line a slide, shown whole. Font Anton-Regular, as the header.
 
 Topic: The anime sweat drop, and why it isn't sweat. One subject the whole set, first person, his take in every line, no swearing.
 
-1. The anime sweat drop isn't sweat. Trust me. (8 words) on 1A
-2. It's a visual code for feelings. Sneaky. (7 words) on 2A
-3. Embarrassment, exasperation, confusion, dismay, shock. My Mondays. (7 words) on 11A
-4. One writer: it's the "I'm in trouble" face. Accurate. (9 words) on 3A
-5. Real sweat gets drawn all over. Totally different. (8 words) on 4A
-6. One big drop? Body's fine. Dignity's dead. (7 words) on 5A
-7. Drop plus vein: confused and annoyed. My face. (8 words) on 8A
+1. That drop isn't sweat. Promise. (5 words) on 1A
+2. It's a feelings code. Sneaky. (5 words) on 2A
+3. Embarrassment, dismay, shock. My Mondays. (5 words) on 11A
+4. One writer: "I'm in trouble." (5 words) on 3A
+5. Real sweat goes everywhere. Gross. (5 words) on 4A
+6. Body fine. Dignity dead. (4 words) on 5A
+7. Drop plus vein: confused, annoyed. (5 words) on 8A
 
-VOICE (his cloned voice, over the slides):
-
-```text
-What does that giant anime sweat drop mean? It's not sweat. It's a code: embarrassment, confusion, shock. The red cross? A popping vein. Don't sweat it. Just drop it.
-```
-
-29 words, about 14 s at the clone's 120 wpm (14 to 15 s across its 114 to 128 wpm).
-
-Music: royalty-free, Muse picks, not the track used in the slot before. Thumbnail: as the header (Bocchi's face, IT'S
+Sound: royalty-free music only, Muse picks from the pool. No voice track. Thumbnail: as the header (Bocchi's face, IT'S
 NOT SWEAT), words kept in the centre of the frame so the Shorts feed crop never cuts them, no arrows. Pin: the pinned
 comment in section 4 (it carries the Subscribe line).
 

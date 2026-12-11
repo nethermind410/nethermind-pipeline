@@ -183,30 +183,21 @@ nothing new was added. Picture codes (1A and so on) are the beat table's. Word c
 Seconds are at the clone's measured pace, 120 words a minute (VOICE.md, 9 Dec: 183 to 195 words in 86 to 103 s, so
 114 to 128 words a minute). Re-cut to that pace on 11 Dec.
 
-### YouTube 1: slideshow Short (15 to 20 s)
+### YouTube 1: slideshow Short (about 8 to 11 s)
 
-Seven slides, about 2.5 s each, about 17 s in all. One line a slide, shown whole. Font SaiyanSans, as the header.
+Seven slides, about 1.5 s a slide, about 8 to 11 s in all. Text and music only. One line a slide, shown whole. Font SaiyanSans, as the header.
 
 Topic: Goku and the Monkey King. One subject the whole set, first person, his take in every line, no swearing.
 
-1. Goku is the Monkey King. Hear me out. (8 words) on 1A
-2. Son Goku is Sun Wukong, read in Japanese. Busted. (9 words) on 2A
-3. Wukong's stretchy staff? Power Pole. Toriyama, you thief. (8 words) on 4A
-4. Wukong's cloud? Flying Nimbus. I want one. (7 words) on 5A
-5. Wukong's tail made the cut. So he'd stand out. (9 words) on 6A
-6. Wukong's got Zhu Bajie. Goku's got Oolong. Perfect. (8 words) on 8A
-7. Per Kishimoto, Son Goku now means Dragon Ball. Ha. (9 words) on 9A
+1. Goku's the Monkey King. Honestly. (5 words) on 1A
+2. Son Goku = Sun Wukong. Busted. (5 words) on 2A
+3. Stretchy staff? Power Pole. Cheeky. (5 words) on 4A
+4. Wukong's cloud? Flying Nimbus. Want. (5 words) on 5A
+5. Tail? So he'd stand out. (5 words) on 6A
+6. Toriyama: "a pain to draw." (5 words) on 7A
+7. Zhu Bajie? Meet Oolong. (4 words) on 8A
 
-VOICE (his cloned voice, over the slides):
-
-```text
-Goku is the Monkey King. Son Goku is Sun Wukong read in Japanese. The stretching staff, the flying cloud, the monkey's tail. Even the pig: Zhu Bajie, meet Oolong.
-```
-
-29 words, about 14 s at the clone's 120 wpm (14 to 15 s across its 114 to 128 wpm).
-Say "Wukong" as "woo-kong" and "Zhu Bajie" as "joo bah-jyeh".
-
-Music: royalty-free, Muse picks, not the track used in the slot before. Thumbnail: as the header (kid Goku on the
+Sound: royalty-free music only, Muse picks from the pool. No voice track. Thumbnail: as the header (kid Goku on the
 Nimbus, THE MONKEY KING), words kept in the centre of the frame so the Shorts feed crop never cuts them, no arrows. Pin:
 the pinned comment in section 4 (it carries the Subscribe line).
 
