@@ -187,13 +187,15 @@ Seconds are at the clone's measured pace, 120 words a minute (VOICE.md, 9 Dec: 1
 
 Seven slides, about 2.5 s each, about 17 s in all. One line a slide, shown whole. Font SaiyanSans, as the header.
 
-1. Goku is the Monkey King. (5 words) on 1A
-2. Son Goku is Sun Wukong, read in Japanese. (8 words) on 2A
-3. Wukong's staff stretches. That's the Power Pole. (7 words) on 4A
-4. Wukong's cloud? That's the Flying Nimbus. (6 words) on 5A
-5. A boy with a monkey's tail, to stand out. (9 words) on 6A
-6. Toriyama said the tail was a pain to draw. (9 words) on 7A
-7. Wukong's got Zhu Bajie. Goku's got Oolong. (7 words) on 8A
+Topic: Goku and the Monkey King. One subject the whole set, first person, his take in every line, no swearing.
+
+1. Goku is the Monkey King. Hear me out. (8 words) on 1A
+2. Son Goku is Sun Wukong, read in Japanese. Busted. (9 words) on 2A
+3. Wukong's stretchy staff? Power Pole. Toriyama, you thief. (8 words) on 4A
+4. Wukong's cloud? Flying Nimbus. I want one. (7 words) on 5A
+5. Wukong's tail made the cut. So he'd stand out. (9 words) on 6A
+6. Wukong's got Zhu Bajie. Goku's got Oolong. Perfect. (8 words) on 8A
+7. Per Kishimoto, Son Goku now means Dragon Ball. Ha. (9 words) on 9A
 
 VOICE (his cloned voice, over the slides):
 
@@ -236,15 +238,17 @@ text piece from section 2. Text in the beat's TOP or LOWER band, nothing within 
 
 ### TikTok 1: photo post
 
-Its own cut, name first, then the kit piece by piece. Seven slides, short text.
+Its own cut of the same topic, worded and ordered apart from the YouTube set. Seven slides, short text.
 
-1. Goku's name comes from the Monkey King. (7 words) on 1A
-2. Sun Wukong, read in Japanese: Son Goku. (7 words) on 2A
-3. Stretching staff = Power Pole. (4 words) on 4A
-4. Flying cloud = Flying Nimbus. (4 words) on 5A
-5. The tail? So he'd stand out. (6 words) on 6A
-6. Cut off later: "a pain to draw." (7 words) on 7A
-7. Now say Son Goku, people think Dragon Ball. (8 words) on 9A
+Topic: Goku and the Monkey King. One subject the whole set, first person, his take in every line, no swearing.
+
+1. Goku's the Monkey King. I can prove it. (8 words) on 1A
+2. Sun Wukong in Japanese reads Son Goku. Busted. (8 words) on 2A
+3. Same stretching staff: the Power Pole. Not subtle. (8 words) on 4A
+4. Same flying cloud: the Flying Nimbus. Still want one. (9 words) on 5A
+5. Same tail. Cut later, "a pain to draw." Relatable. (9 words) on 7A
+6. Even the pig: Zhu Bajie, meet Oolong. Love it. (9 words) on 8A
+7. Big difference: Goku's not a full monkey. Shame. (8 words) on 6A
 
 Caption: "Name, staff, cloud, tail. #dragonball #goku"
 
@@ -264,17 +268,21 @@ Goku is the Monkey King. Son Goku is Sun Wukong read in Japanese. Stretching sta
 
 Eleven slides, text in the centre column, each picture cut to 4:5 on its focus point. No picture twice.
 
-1. Goku is the Monkey King. (5 words) on 1A
-2. "Son Goku" is just "Sun Wukong" read in Japanese. (9 words) on 2A. **Slide 2, the strong one**: the name reveal works cold for a non-follower who lands here first.
-3. Toriyama went back to Journey to the West. Out came Dragon Ball. (12 words) on 3A
-4. Wukong's staff stretches to any length. The Power Pole. (9 words) on 4A
-5. He rode a cloud: 108,000 li in one somersault. The Flying Nimbus. (12 words) on 5A
-6. Not a full monkey. Just the tail, so he'd stand out. (11 words) on 6A
-7. Toriyama later said the tail was a pain to draw. So it got cut off. (15 words) on 7A
-8. Wukong's got Zhu Bajie. Goku's got Oolong. (7 words) on 8A
-9. Naruto's creator: say "Son Goku" now and people think Dragon Ball. (11 words) on 9A
-10. Copy a monkey hard enough, the monkey becomes the copy. (10 words) on 10A
-11. Who else in anime is secretly the Monkey King? (9 words) on 11A
+Topic: Goku and the Monkey King. One subject the whole set, first person, his take in every line, no swearing.
+
+1. Goku is the Monkey King. Took me years to clock it. (11 words) on 1A
+2. "Son Goku" is just "Sun Wukong" read in Japanese. Cheekiest name in anime. (13 words) on 2A. **Slide 2, the strong one**: the name reveal, the deepest cut in the set, works cold for a non-follower who lands here first.
+3. Toriyama went back to Journey to the West. Out came Dragon Ball. Good call. (14 words) on 3A
+4. Wukong's staff stretches to any length. The Power Pole. Not even subtle. (12 words) on 4A
+5. Wukong's cloud: 108,000 li in one somersault. The Flying Nimbus. I want one. (13 words) on 5A
+6. Wukong's monkey tail made the cut, so Goku would stand out. It worked. (13 words) on 6A
+7. Toriyama later said the tail was a pain to draw, so it got cut off. Honest king. (17 words) on 7A
+8. Wukong's got Zhu Bajie the pig. Goku's got Oolong. Every crew needs a pig. (14 words) on 8A
+9. The difference? Goku's a boy with a tail, not a full monkey. Select parts only. Smart. (16 words) on 10A
+10. The twist: Naruto's creator says people hear Son Goku and think Dragon Ball now. Ha. (15 words) on 9A
+11. Name, staff, cloud, tail, pig. Who else is secretly the Monkey King? (12 words) on 11A
+
+Comparisons kept (checked in section 5, and they fit the topic): against the original Monkey King himself (Goku is a boy with a tail, not a full monkey; Toriyama took select parts) and against who owns the name now (Kishimoto: people hear Son Goku and think Dragon Ball).
 
 Caption: "Goku is the Monkey King. Name, staff, cloud, tail, even the pig. Swipe for the proof."
 

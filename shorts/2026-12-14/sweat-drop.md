@@ -177,13 +177,15 @@ Seconds are at the clone's measured pace, 120 words a minute (VOICE.md, 9 Dec: 1
 
 Seven slides, about 2.5 s each, about 17 s in all. One line a slide, shown whole. Font Anton-Regular, as the header.
 
-1. What does the anime sweat drop mean? (7 words) on 1A
-2. It's not sweat. It's a code. (6 words) on 3A
-3. Embarrassment, exasperation, confusion, dismay or shock. (6 words) on 2A
-4. Real sweat? Drops all over the body. (7 words) on 4A
-5. The red cross is a popping vein. Anger. (8 words) on 6A
-6. In Unicode as an emoji since 2010. (7 words) on 9A
-7. Who sweats the most in anime? Comments. (7 words) on 11A
+Topic: The anime sweat drop, and why it isn't sweat. One subject the whole set, first person, his take in every line, no swearing.
+
+1. The anime sweat drop isn't sweat. Trust me. (8 words) on 1A
+2. It's a visual code for feelings. Sneaky. (7 words) on 2A
+3. Embarrassment, exasperation, confusion, dismay, shock. My Mondays. (7 words) on 11A
+4. One writer: it's the "I'm in trouble" face. Accurate. (9 words) on 3A
+5. Real sweat gets drawn all over. Totally different. (8 words) on 4A
+6. One big drop? Body's fine. Dignity's dead. (7 words) on 5A
+7. Drop plus vein: confused and annoyed. My face. (8 words) on 8A
 
 VOICE (his cloned voice, over the slides):
 
@@ -226,15 +228,17 @@ text piece from section 2. Text in the beat's TOP or LOWER band, nothing within 
 
 ### TikTok 1: photo post
 
-Its own cut, opening on the answer instead of the question. Seven slides, short text.
+Its own cut of the same topic, worded and ordered apart from the YouTube set. Seven slides, short text.
 
-1. That giant anime drop? Not sweat. (6 words) on 1A
-2. Usually means: I'm in trouble. (5 words) on 3A
-3. Or embarrassed, confused, exasperated, shocked. (5 words) on 2A
-4. Real sweat gets drawn all over. (6 words) on 4A
-5. Red cross on the head? Popping vein. (7 words) on 6A
-6. Back turned? It goes on the hair. (7 words) on 7A
-7. The anger emoji? Unicode since 2010. (6 words) on 9A
+Topic: The anime sweat drop, and why it isn't sweat. One subject the whole set, first person, his take in every line, no swearing.
+
+1. You think that's sweat? It's not. I checked. (8 words) on 1A
+2. Usually it means "I'm in trouble". Big mood. (8 words) on 3A
+3. Or embarrassed, confused, shocked. Not hot at all. (8 words) on 2A
+4. Real sweat goes everywhere, even clothes. Gross. (7 words) on 4A
+5. So a lone drop? Pure feelings, zero sweat. (8 words) on 5A
+6. Add a vein: confused and annoyed. Classic me. (8 words) on 8A
+7. It's a code, not perspiration. Changed my life. (8 words) on 11A
 
 Caption: "The drop isn't sweat. #anime #manga"
 
@@ -254,17 +258,24 @@ What does that giant anime sweat drop mean? It's not sweat. It's a code. Real sw
 
 Eleven slides, text in the centre column, each picture cut to 4:5 on its focus point. No picture twice.
 
-1. What does the anime sweat drop mean? (7 words) on 1A
-2. That giant drop isn't sweat. It's a code. (8 words) on 2A. **Slide 2, the strong one**: it answers the question cold for a non-follower who lands here first.
-3. One writer calls it the "I'm in trouble" reaction. (9 words) on 3A
-4. Embarrassment, exasperation, confusion, dismay or shock. (6 words) on 5A
-5. Real sweat is drawn all over the body, even on clothes. (11 words) on 4A
-6. The red cross on the forehead? A popping vein. Anger. (10 words) on 6A
-7. More throbs, more anger. Back turned? It goes on the hair. (11 words) on 7A
-8. Drop plus vein: confused and annoyed at what someone said. (10 words) on 8A
-9. The red anger emoji? An anime and manga symbol. Unicode, 2010. (11 words) on 9A
-10. So don't sweat it. Just drop it. (7 words) on 10A
-11. Which anime character sweats the most? Comments. (7 words) on 11A
+Topic: The anime sweat drop, and why it isn't sweat. One subject the whole set, first person, his take in every line, no swearing.
+
+1. That giant anime sweat drop isn't sweat. I'll prove it. (10 words) on 1A
+2. The anime sweat drop is a visual code for feelings, not sweat. Mind blown. (14 words) on 2A. **Slide 2, the strong one**: the answer in one line, works cold for a non-follower who lands here first.
+3. Embarrassment, exasperation, confusion, dismay, shock. All of it. My week. (10 words) on 11A
+4. One writer calls it the "I'm in trouble" reaction. Spot on. (11 words) on 3A
+5. Not all of those feelings even make you sweat. That's the giveaway. (12 words) on 5A
+6. Real sweat? Drawn evenly over the body, even on clothes. Totally different. (12 words) on 4A
+7. Anger isn't the drop's job. That's the red cross vein. Different symbol. (12 words) on 6A
+8. Put both on one face: confused and annoyed. Still not sweaty. (11 words) on 8A
+9. Proper fury gets the cross vein. The drop's for dismay. (10 words) on 9A
+10. The vein even sits on the hair from behind. The drop's the softer code. (14 words) on 7A
+11. Not sweat, a code. So don't sweat it. Just drop it. (11 words) on 10A
+
+Comparisons kept (checked in section 5, and they fit the topic): against what most people believe it is (sweat), using how real sweat is drawn, and against the red cross vein, the symbol that does carry anger.
+Pictures: slides 9 (9A) and 10 (7A) show the vein, not a drop, and slide 11 (10A) shows neither; each line there
+is about the vein or the moral, so the picture matches the line. An official 1080+ picture of the giant drop (the
+section 5 gap) would take slide 1's place first.
 
 Caption: "The anime sweat drop isn't sweat, and the red cross is a vein. Swipe for what each one means."
 

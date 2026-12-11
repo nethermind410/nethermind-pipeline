@@ -178,13 +178,15 @@ Seconds are at the clone's measured pace, 120 words a minute (VOICE.md, 9 Dec: 1
 
 Seven slides, about 2.5 s each, about 17 s in all. One line a slide, shown whole. Font Anton-Regular, as the header.
 
-1. Why don't anime characters look Japanese? (6 words) on 1A
-2. Japan has a word: mukokuseki. Statelessness. (6 words) on 2A
-3. Textbook examples: Hello Kitty, Mario, Light Yagami. (7 words) on 3A
-4. One theory: sell worldwide without looking Japanese. (7 words) on 5A
-5. Others say drawn bodies read as no race. (8 words) on 7A
-6. Blond hair is anime shorthand for foreigner. (7 words) on 8A
-7. 2017: Hollywood made him Light Turner. White American. (8 words) on 9A
+Topic: Why anime characters don't look Japanese: mukokuseki. One subject the whole set, first person, his take in every line, no swearing.
+
+1. Anime faces look stateless. Japan even named it. (8 words) on 1A
+2. Mukokuseki: no clear ethnicity or nationality. Love that. (8 words) on 2A
+3. Textbook cases: Hello Kitty, Mario, Light Yagami. Wild lineup. (9 words) on 3A
+4. Theory one: sell worldwide without looking Japanese. Sneaky. (8 words) on 5A
+5. Theory two: drawn bodies just aren't any race. Fair. (9 words) on 7A
+6. Look white? Then why's blond hair anime's foreigner code? (9 words) on 8A
+7. Hollywood still made Light white. Light Turner. Nope. (8 words) on 9A
 
 VOICE (his cloned voice, over the slides):
 
@@ -227,15 +229,17 @@ text piece from section 2. Text in the beat's TOP or LOWER band, nothing within 
 
 ### TikTok 1: photo post
 
-Its own cut, theory one and theory two as a pair. Seven slides, short text.
+Its own cut of the same topic, worded and ordered apart from the YouTube set. Seven slides, short text.
 
-1. Ever noticed anime characters don't look Japanese? (7 words) on 1A
-2. Japan's word for it: mukokuseki. "Stateless." (6 words) on 2A
-3. Light Yagami is a textbook case. (6 words) on 3A
-4. Theory one: export without looking Japanese. (6 words) on 5A
-5. Theory two: drawn faces aren't any race. (7 words) on 7A
-6. Blond hair = foreigner. Most often, American. (6 words) on 8A
-7. Hollywood, 2017: Light Turner. White American. (6 words) on 9A
+Topic: Why anime characters don't look Japanese: mukokuseki. One subject the whole set, first person, his take in every line, no swearing.
+
+1. Stateless anime faces? Japan's word is mukokuseki. Love it. (9 words) on 2A
+2. Light Yagami's the textbook case. Also a menace. (8 words) on 3A
+3. One writer reckons Light reads Caucasian. Hmm, maybe. (8 words) on 4A
+4. Export theory: sell worldwide, don't look Japanese. Clever. (8 words) on 5A
+5. Art theory: drawn faces aren't any race. Fair point. (9 words) on 7A
+6. Blond = foreigner in anime. Not white, I reckon. (8 words) on 8A
+7. Hollywood missed that. Light Turner, white American. Baffling. (8 words) on 9A
 
 Caption: "Japan has a word for this. #anime #deathnote"
 
@@ -255,17 +259,21 @@ Why don't anime characters look Japanese? Japan has a word for it: mukokuseki. S
 
 Eleven slides, text in the centre column, each picture cut to 4:5 on its focus point. No picture twice.
 
-1. Why don't anime characters look Japanese? (6 words) on 1A
-2. Japan has a word for it: mukokuseki. Statelessness. (8 words) on 2A. **Slide 2, the strong one**: a word most viewers have never heard, which works cold for a non-follower who lands here first.
-3. Textbook examples: Hello Kitty, Mario and Light Yagami. (8 words) on 3A
-4. One writer: Light looks more like a Caucasian character. (9 words) on 4A
-5. One theory: sell it worldwide without it looking Japanese. (9 words) on 5A
-6. The worry: anti-Japanese feeling left from World War Two. (9 words) on 6A
-7. Others say abstracted, drawn bodies read as no race. (9 words) on 7A
-8. Blond hair? Anime shorthand for foreigner. Most often, American. (9 words) on 8A
-9. 2017: Hollywood made him Light Turner, a white American. (9 words) on 9A
-10. No nationality on paper. Hollywood hands them one. (8 words) on 10A
-11. Which anime character looks the least Japanese? Comments. (8 words) on 11A
+Topic: Why anime characters don't look Japanese: mukokuseki. One subject the whole set, first person, his take in every line, no swearing.
+
+1. Anime faces look stateless, and Japan has a word for it. I love that. (14 words) on 1A
+2. Mukokuseki: characters drawn with no clear ethnicity or nationality. Best word I learnt all year. (15 words) on 2A. **Slide 2, the strong one**: a word most viewers have never heard, with its meaning, works cold for a non-follower who lands here first.
+3. Textbook examples: Hello Kitty, Mario and Light Yagami. Wild lineup. (10 words) on 3A
+4. One writer reckons Light looks more like a Caucasian character. I see why. (13 words) on 4A
+5. Theory one: sell it worldwide without it looking Japanese. Sneaky business. (11 words) on 5A
+6. The worry behind that: anti-Japanese feeling left from World War Two. Heavy. (12 words) on 6A
+7. Theory two: abstracted, drawn bodies read as no race at all. I buy that one. (15 words) on 7A
+8. Then why is blond anime's shorthand for foreigner? Not white by default, I reckon. (14 words) on 8A
+9. Most stereotyped foreigners? Americans. Not even surprised. (7 words) on 11A
+10. 2017: Hollywood made him Light Turner, a white American. Missed the point, in my book. (15 words) on 9A
+11. Mukokuseki means no nationality. Hollywood hands them one anyway. Classic. (10 words) on 10A
+
+Comparisons kept (checked in section 5, and they fit the topic): the two explanations against each other (export theory, drawing theory), and against the read that they are drawn white (one writer's Light Yagami line, set against blond hair being anime's own code for foreigner, and Hollywood's Light Turner). The "so not drawn white" step is his take, said as "I reckon".
 
 Caption: "Japan has a word for why anime characters don't look Japanese: mukokuseki. Swipe for the theories."
 

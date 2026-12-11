@@ -176,13 +176,15 @@ Seconds are at the clone's measured pace, 120 words a minute (VOICE.md, 9 Dec: 1
 
 Seven slides, about 2.5 s each, about 17 s in all. One line a slide, shown whole. Font Rye, as the header.
 
-1. Shanks was born a Celestial Dragon. (6 words) on 1A
-2. His dad: Saint Figarland Garling. (5 words) on 2A
-3. World Noble bloodline. The lot with the slaves. (8 words) on 3A
-4. His younger twin Shamrock commands the Holy Knights. (8 words) on 4A
-5. Roger's crew found him in a looted treasure chest. (9 words) on 6A
-6. He grew up Roger's apprentice, next to Buggy. (8 words) on 9A
-7. Still a Celestial Dragon deep down? Comments. (7 words) on 10A
+Topic: Shanks, born a Celestial Dragon. One subject the whole set, first person, his take in every line, no swearing.
+
+1. Shanks was born a Celestial Dragon. I'm serious. (8 words) on 1A
+2. His dad? Saint Figarland Garling. Proper noble, unfortunately. (8 words) on 2A
+3. Figarlands? World Noble bloodline. Celestial Dragons, sadly. (7 words) on 3A
+4. His twin Shamrock? Garling's son too. Case closed. (8 words) on 4A
+5. Some fans said clone. Wrong. Younger twin brother. (8 words) on 5A
+6. Roger's crew looted the chest he was in. Brilliant. (9 words) on 6A
+7. Pirate dad Roger, noble dad Garling. Roger wins. (8 words) on 9A
 
 VOICE (his cloned voice, over the slides):
 
@@ -224,15 +226,17 @@ in the beat's TOP or LOWER band, nothing within 120 px of an edge. Ten pictures,
 
 ### TikTok 1: photo post
 
-Its own cut, reordered to lead with the chest. Seven slides, short text.
+Its own cut of the same topic, worded and ordered apart from the YouTube set. Seven slides, short text.
 
-1. Red Hair Shanks? World Noble blood. (6 words) on 1A
-2. Roger's pirates looted a treasure chest. Baby inside. (8 words) on 6A
-3. That baby: son of Saint Figarland Garling. (7 words) on 2A
-4. Raised as Roger's apprentice, beside Buggy. (6 words) on 9A
-5. Plot twist: a twin. Shamrock. (5 words) on 4A
-6. Holy Knights commander. Not a clone. (6 words) on 5A
-7. Pirate or Celestial Dragon at heart? (6 words) on 10A
+Topic: Shanks, born a Celestial Dragon. One subject the whole set, first person, his take in every line, no swearing.
+
+1. Shanks? Born a Celestial Dragon. Not a theory. (8 words) on 1A
+2. Son of Saint Figarland Garling. Noble as it gets. (9 words) on 2A
+3. Figarland is a World Noble bloodline. Yikes. (7 words) on 3A
+4. Twin brother Shamrock: also Garling's son. Proof enough. (8 words) on 4A
+5. Clone theory? Dead. Shanks is the younger twin. (8 words) on 5A
+6. Royal baby in a looted chest. Roger's crew, legends. (9 words) on 6A
+7. Noble blood, pirate raising. Which one wins? (7 words) on 10A
 
 Caption: "The Red Hair's family tree is wild. #onepiece #shanks"
 
@@ -252,22 +256,26 @@ The coolest pirate in One Piece was born a Celestial Dragon. World Noble blood. 
 
 Eleven slides, text in the centre column, each picture cut to 4:5 on its focus point. No picture twice.
 
-1. Shanks was born a Celestial Dragon. (6 words) on 1A
-2. Roger's crew found baby Shanks in a looted treasure chest. (10 words) on 6A. **Slide 2, the strong one**: it works cold for a non-follower who lands here first.
-3. His dad: Saint Figarland Garling. (5 words) on 2A
-4. The Figarlands: one of the World Noble bloodlines. (8 words) on 3A
-5. World Nobles are Celestial Dragons. The lot with the slaves. (10 words) on GAP (see below)
-6. And Shanks has a twin: Shamrock. (6 words) on 4A
-7. Shamrock commands the Holy Knights. Not a clone. His twin. (10 words) on 5A
-8. The chest? Roger's crew had looted it. (7 words) on 7A
-9. He grew up Roger's apprentice, right next to Buggy. (9 words) on 9A
-10. That baby became one of the Four Emperors. (8 words) on 8A
-11. Is he still a Celestial Dragon deep down? Comments. (9 words) on 10A
+Topic: Shanks, born a Celestial Dragon. One subject the whole set, first person, his take in every line, no swearing.
 
-Gap: the set has ten official 1080+ Shanks pictures and the carousel needs eleven. Slide 5 needs one more picture:
+1. Shanks was born a Celestial Dragon. I'm not making this up. (11 words) on 1A
+2. His dad is Saint Figarland Garling, a World Noble. My jaw dropped. (12 words) on 2A. **Slide 2, the strong one**: his father named, the deepest cut in the set, works cold for a non-follower who lands here first.
+3. The Figarlands are a royal World Noble bloodline. Celestial Dragons, in other words. (13 words) on 3A
+4. The lot with the slaves. Not the family I'd pick. (10 words) on GAP (see below)
+5. His twin Shamrock commands the Holy Knights. Also Garling's son. Same blood. (12 words) on 4A
+6. Shamrock says Shanks is his younger twin. Fans called him a clone. Wrong. (13 words) on 5A
+7. So how does a noble end up a pirate? Roger's crew found him in a treasure chest. (17 words) on 6A
+8. A chest they'd looted, at God Valley. Pirates being pirates. (10 words) on 7A
+9. Raised as Roger's apprentice, right next to Buggy. I'd have lost it. (12 words) on 9A
+10. Roger was his father figure. Garling was his father. Big difference, I reckon. (13 words) on 8A
+11. Celestial Dragon by birth, pirate by Roger. Which one wins? Your take. (12 words) on 10A
+
+Comparisons kept (checked in section 5, and they fit the topic): against what fans believed (the lookalike was a clone: wrong, his younger twin) and against Roger, his father figure, beside Garling, his father.
+
+Gap: the set has ten official 1080+ Shanks pictures and the carousel needs eleven. Slide 4 needs one more picture:
 an official 1080+ Celestial Dragon or Figarland Garling picture (the beat 2 and beat 3 gaps in section 5), for Gemini
-to source. Until it comes, the carousel runs ten slides with slides 4 and 5 joined on 3A ("The Figarlands: World
-Nobles. Celestial Dragons. The lot with the slaves."), which is one under the 11 minimum.
+to source. Until it comes, the carousel runs ten slides with slides 3 and 4 joined on 3A ("The Figarlands: a royal
+World Noble bloodline. Celestial Dragons. The lot with the slaves. Not my crowd."), which is one under the 11 minimum.
 
 Caption: "Shanks: Celestial Dragon dad, a twin who runs the Holy Knights, and a looted treasure chest. Swipe to the end."
 
