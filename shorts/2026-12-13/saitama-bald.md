@@ -151,7 +151,7 @@ Picture gaps:
 
 150 spoken words, 14 beats. The clone read 183 to 195 words in 86 to 103 s (VOICE.md, 9 Dec), so about 70 s.
 
-YouTube narrated version (spec of 11 Dec): the cut in section 7, 124 spoken words, about 44 s at 170 a minute. The full script in section 3 is the long version, kept for reference and as the source of every cut.
+YouTube narrated version (spec of 11 Dec): the cut in section 7, 94 spoken words, about 47 s at 120 a minute (the clone reads 114 to 128). The full script in section 3 is the long version, kept for reference and as the source of every cut.
 
 ## 7. PER PLATFORM (spec of 11 Dec)
 
@@ -168,34 +168,29 @@ Spec: shorts/PLATFORMS.md (his order of 11 Dec). Condensed from sections 1 to 5 
 5. Verdict: alopecia is very possible (5 words)
 6. Real reason: ONE made him the opposite (7 words)
 
-VOICE (his cloned voice, over the slides; 45 words, about 16 s):
+VOICE (his cloned voice, over the slides; 32 words, about 16 s):
 
-> Why is the strongest man in anime bald? His story: he trained so hard his hair fell out. So a university journal in Leicester checked. Verdict? Alopecia is very possible. Maybe stress, maybe hormones. Real reason? ONE made him the opposite of every cool-looking hero.
+> Why is Saitama bald? He says he trained his hair off. A Leicester university journal checked. Verdict: alopecia is very possible. Real reason? ONE made him the opposite of every cool-looking hero.
 
 No swearing in the slides or the VOICE. Music: a royalty-free bank track, Muse picks, not the one used in the slot before. Thumbnail: as section 4, the words in the centre third (centre-safe), no arrows, circles or pointer marks. Pin: the section 4 pinned comment (carries the Subscribe CTA).
 
 Proof: Slides and VOICE: beats 1 to 7 and 10 (the paper: "claims he worked out so hard that he lost all his hair", the routine, "School of Biological Sciences, University of Leicester", "It is very possible that Saitama has alopecia", "stress ... or ... a hormonal imbalance"; Wikipedia: "the world is full of cool looking heroes", "the complete opposite").
 
-### YouTube 2: narrated Short (35 to 50 s)
+### YouTube 2: narrated Short (35 to 50 s at the clone pace)
 
-124 spoken words, about 44 s at 170 a minute. Hook in the first second; ends on the fake moral, the button and the comment CTA. Pictures and text bands: section 2, same beats.
+94 spoken words, about 47 s at 120 a minute (the clone reads 114 to 128). Hook in the first second; ends on the fake moral, the button and the comment CTA. Pictures and text bands: section 2, same beats.
 
 ```
 Why is the strongest man in anime bald?
-His story: he trained so hard his hair fell out.
-A hundred push-ups, a hundred sit-ups, a hundred squats and a ten K run. Every day.
-Year and a half in, he notices. Bald.
-So a real university journal checked. Leicester.
-Verdict? It's very possible he's got alopecia.
-Not the push-ups. Maybe stress, maybe hormones from training.
+His story: he trained so hard his hair fell out. A hundred push-ups, sit-ups and squats, and a ten K run. Every day.
+So a real university journal checked. Verdict? It's very possible he's got alopecia. Maybe stress, maybe hormones.
 I tried his routine for a week. Lost nothing but my fucking will to live.
-Real reason? His creator ONE saw a world full of cool-looking heroes and made the opposite.
-And that blank face? On purpose. For the laughs.
+Real reason? ONE saw a world full of cool-looking heroes and made the opposite.
 Want to be the strongest? Buy a hat. Bald is earned.
-Who's the strongest bald man in anime? Comments.
+Strongest bald man in anime? Comments.
 ```
 
-Cut from the full script: "No aircon in summer, no heater in winter", beat 8 (eyebrows) and beat 11 (Murata's handsome draft). One swear, about 27 s in (beat 9), none in the first 3 s.
+Condensed from section 3 to the clone's pace (114 to 128 a minute). Cut: no aircon or heater, the year and a half, "Leicester", "Not the push-ups", the eyebrows, Murata's handsome draft, the blank face. "Very possible" and "maybe" stay as the paper's hedges. One swear, about 30 s in (beat 9), none in the first 3 s.
 
 ### YouTube 3: image posts
 
@@ -221,14 +216,14 @@ Proof: Beats 2 to 8 and their quotes ("After a year and a half of doing this rou
 
 ### TikTok 2: video (15 to 30 s)
 
-63 spoken words, about 22 s at 170 a minute. Hook in the first second, no Subscribe and no YouTube CTA. No swearing.
+44 spoken words, about 22 s at 120 a minute (the clone reads 114 to 128). Hook in the first second, no Subscribe and no YouTube CTA. No swearing.
 
 ```
 Why is the strongest man in anime bald?
-He says he trained so hard his hair fell out. A hundred push-ups, a hundred sit-ups, a hundred squats, ten K run. Every day.
+He says he trained so hard his hair fell out.
 So a Leicester university journal checked. Verdict? Very possible alopecia. Maybe stress, maybe hormones.
-And his creator ONE wanted the opposite of every cool-looking hero.
-Buy a hat. Bald is earned.
+And ONE wanted the opposite of every cool-looking hero.
+Bald is earned.
 ```
 
 ### Instagram 1: carousel (1080 x 1350, 4:5)
@@ -260,4 +255,4 @@ Proof: Slides 3 to 13 are beats 2 to 8 and 10 to 12 and their quotes (slide 7: t
 
 ### Instagram 2: Reel
 
-The YouTube narrated cut above (124 words, about 44 s), 9:16, goes up as the Reel. Text stays out of the top 14%, the bottom 35% and 6% each side: so the section 2 LOWER band (55 to 66%) is pulled up to 55 to 64% for the Reel, and TOP stays 14 to 38%.
+The YouTube narrated cut above (94 words, about 47 s), 9:16, goes up as the Reel. Text stays out of the top 14%, the bottom 35% and 6% each side: so the section 2 LOWER band (55 to 66%) is pulled up to 55 to 64% for the Reel, and TOP stays 14 to 38%.

@@ -150,7 +150,7 @@ Picture gaps:
 
 150 spoken words, 12 beats. The clone read 183 to 195 words in 86 to 103 s (VOICE.md, 9 Dec), so about 70 s.
 
-YouTube narrated version (spec of 11 Dec): the cut in section 7, 116 spoken words, about 41 s at 170 a minute. The full script in section 3 is the long version, kept for reference and as the source of every cut.
+YouTube narrated version (spec of 11 Dec): the cut in section 7, 88 spoken words, about 44 s at 120 a minute (the clone reads 114 to 128). The full script in section 3 is the long version, kept for reference and as the source of every cut.
 
 ## 7. PER PLATFORM (spec of 11 Dec)
 
@@ -167,32 +167,30 @@ Spec: shorts/PLATFORMS.md (his order of 11 Dec). Condensed from sections 1 to 5 
 5. Uzumaki means swirl (3 words)
 6. A professor reckons: whirlpool, twice (5 words)
 
-VOICE (his cloned voice, over the slides; 45 words, about 16 s):
+VOICE (his cloned voice, over the slides; 32 words, about 16 s):
 
-> Why is it called Naruto? Naruto is a real strait in Japan, with whirlpools up to twenty metres across. The swirly fishcake in his ramen is named after them. Uzumaki means swirl. So a professor in Cologne reckons his whole name is the whirlpools. Twice.
+> Why is it called Naruto? It's a real strait in Japan, with whirlpools up to twenty metres across. The ramen fishcake's named after them. Uzumaki means swirl. A professor reckons: whirlpool, twice.
 
 No swearing in the slides or the VOICE. Music: a royalty-free bank track, Muse picks, not the one used in the slot before. Thumbnail: as section 4, the words in the centre third (centre-safe), no arrows, circles or pointer marks. Pin: the section 4 pinned comment (carries the Subscribe CTA).
 
 Proof: Slides and VOICE: beats 1 to 6 (Naruto whirlpools page: the strait, "vortices up to 20 m in diameter", "inspired the name for narutomaki", ""Uzumaki" (うずまき) meaning "whirlpool"", Ehmcke "theorized"; Wiktionary "a swirling").
 
-### YouTube 2: narrated Short (35 to 50 s)
+### YouTube 2: narrated Short (35 to 50 s at the clone pace)
 
-116 spoken words, about 41 s at 170 a minute. Hook in the first second; ends on the fake moral, the button and the comment CTA. Pictures and text bands: section 2, same beats.
+88 spoken words, about 44 s at 120 a minute (the clone reads 114 to 128). Hook in the first second; ends on the fake moral, the button and the comment CTA. Pictures and text bands: section 2, same beats.
 
 ```
 Why is it called Naruto? Blame a whirlpool. Two, actually.
-Naruto is a real place in Japan. The Naruto Strait.
-Water rips through there and spins up whirlpools up to twenty metres across. Fastest fucking current in Japan.
-Those whirlpools gave their name to narutomaki. The swirly fishcake in his ramen.
-And Uzumaki? Japanese for a swirl. A spiral.
-So a professor of Japanese studies in Cologne reckons his whole name is the whirlpools. Twice.
-Why ramen and not udon? Kishimoto just likes ramen.
+Naruto is a real strait in Japan. Whirlpools up to twenty metres across. Fastest fucking current in Japan.
+The swirly fishcake in his ramen is named after them.
+And Uzumaki? Japanese for swirl.
+So a professor in Cologne reckons his whole name is the whirlpools. Twice.
 I named my goldfish after what I had for dinner. Same energy, worse career.
 So name your kid after your lunch. Go with the flow.
 Which anime name means something dumb? Comments.
 ```
 
-Cut from the full script: beat 7 (the fishcake as a joke), beat 10 (Minato) and "That's the lore." One swear, about 12 s in (beat 3), none in the first 3 s.
+Condensed from section 3 to the clone's pace (114 to 128 a minute). Cut: beat 7 (the fishcake as a joke), beat 8 (ramen over udon), beat 10 (Minato), "That's the lore." "Reckons" stays for the professor's "theorized". One swear, about 12 s in (beat 3), none in the first 3 s.
 
 ### YouTube 3: image posts
 
@@ -218,16 +216,14 @@ Proof: Beats 2 to 6 and 8 (same quotes; "The current in the strait is the fastes
 
 ### TikTok 2: video (15 to 30 s)
 
-72 spoken words, about 25 s at 170 a minute. Hook in the first second, no Subscribe and no YouTube CTA. No swearing.
+51 spoken words, about 26 s at 120 a minute (the clone reads 114 to 128). Hook in the first second, no Subscribe and no YouTube CTA. No swearing.
 
 ```
 Why is it called Naruto? Blame a whirlpool. Two, actually.
-Naruto is a real strait in Japan. Fastest current in the country, whirlpools up to twenty metres across.
-The swirly fishcake in his ramen is named after them.
-And Uzumaki? Japanese for swirl.
-So a professor in Cologne reckons his whole name is the whirlpools. Twice.
-Name your kid after your lunch. Go with the flow.
-Which anime name means something dumb?
+Naruto is a real strait in Japan, whirlpools up to twenty metres across.
+The swirly fishcake in his ramen is named after them. Uzumaki? Japanese for swirl.
+A professor reckons his whole name is the whirlpools. Twice.
+Go with the flow.
 ```
 
 ### Instagram 1: carousel (1080 x 1350, 4:5)
@@ -258,4 +254,4 @@ Proof: Slides 3 to 11 are beats 2 to 8 and 10 and their quotes (slide 3: "a chan
 
 ### Instagram 2: Reel
 
-The YouTube narrated cut above (116 words, about 41 s), 9:16, goes up as the Reel. Text stays out of the top 14%, the bottom 35% and 6% each side: so the section 2 LOWER band (55 to 66%) is pulled up to 55 to 64% for the Reel, and TOP stays 14 to 38%.
+The YouTube narrated cut above (88 words, about 44 s), 9:16, goes up as the Reel. Text stays out of the top 14%, the bottom 35% and 6% each side: so the section 2 LOWER band (55 to 66%) is pulled up to 55 to 64% for the Reel, and TOP stays 14 to 38%.

@@ -139,7 +139,7 @@ Picture gaps (named, not filled with weak pictures):
 197 spoken words, 13 beats (speaker tags not counted). At 160 to 180 words a minute that is 66 to 74 s; Muse trims
 "Make of that what you will" (6 words) if it runs over 75 s.
 
-YouTube narrated version (spec of 11 Dec): the cut in section 7, 139 spoken words, about 49 s at 170 a minute. The full script in section 3 is the long version, kept for reference and as the source of every cut.
+YouTube narrated version (spec of 11 Dec): the cut in section 7, 93 spoken words, about 46 s at 120 a minute (the clone reads 114 to 128). The full script in section 3 is the long version, kept for reference and as the source of every cut.
 
 ## 7. PER PLATFORM (spec of 11 Dec)
 
@@ -157,33 +157,30 @@ Spec: shorts/PLATFORMS.md (his order of 11 Dec). Condensed from sections 1 to 5 
 6. Switched off Sabo's fire. Completely. (5 words)
 7. Name: Saint Nerona Imu, King of the World (8 words)
 
-VOICE (his cloned voice, over the slides; 45 words, about 16 s):
+VOICE (his cloned voice, over the slides; 32 words, about 16 s):
 
-> Who's Imu? The secret ruler over the Five Elders. First seen in 2018, walking up to a giant copy of Luffy's hat. Imu shredded Luffy's and Blackbeard's wanted posters, killed Cobra for knowing Imu exists, and switched off Sabo's fire. The name? Saint Nerona Imu.
+> Who's Imu? The secret ruler over the Five Elders. Imu shredded Luffy's and Blackbeard's wanted posters, killed Cobra for knowing Imu exists, and switched off Sabo's fire. The name? Saint Nerona Imu.
 
 No swearing in the slides or the VOICE. Music: a royalty-free bank track, Muse picks, not the one used in the slot before. Thumbnail: as section 4, the words in the centre third (centre-safe), no arrows, circles or pointer marks. Pin: the section 4 pinned comment (carries the Subscribe CTA).
 
 Proof: Slides and VOICE: beats 2, 4, 6, 7, 8 and 10 (Looper: "a sole ruler with sovereignty over the Five Elders", "Chapter 906 ... an enlarged replica of protagonist Luffy's signature straw hat", "Imu shreds wanted posters for Luffy and major villain Blackbeard", "For learning of their existence, Imu killed Cobra", "nullifying Sabo's fire powers wholesale"; Slashfilm: "published in 2018", "Saint Nerona Imu, the King of the World").
 
-### YouTube 2: narrated Short (35 to 50 s)
+### YouTube 2: narrated Short (35 to 50 s at the clone pace)
 
-139 spoken words (speaker tags not spoken or counted), about 49 s at 170 a minute. Hook in the first second; ends on the fake moral, the button and the comment CTA. Pictures and text bands: section 2, same beats.
+93 spoken words (speaker tags not spoken or counted), about 46 s at 120 a minute (the clone reads 114 to 128). Hook in the first second; ends on the fake moral, the button and the comment CTA. Pictures and text bands: section 2, same beats.
 
 ```
 LUFFY: Oi Nether. Who's Imu?
-NETHER: The secret boss. Imu rules over the Five Elders. Most of the world doesn't know Imu exists. Imu first showed up in chapter nine-oh-six, in 2018. Walking up to a giant copy of your hat.
+NETHER: The secret boss over the Five Elders. First seen in 2018, walking up to a giant copy of your hat.
 LUFFY: My hat?!
-NETHER: Imu shreds two wanted posters. Yours and Blackbeard's. You both carry the D. Make of that what you will.
-LUFFY: What if you find out?
-NETHER: Ask Cobra. He found out, so Imu and the Five Elders killed him. Then they framed Sabo.
-LUFFY: Sabo'll burn 'em!
-NETHER: Imu switched his fire off. Completely. Eight years, all we got was a dark shape with red eyes. Eight fucking years. Now the name: Saint Nerona Imu. King of the World.
+NETHER: Imu shredded your wanted poster. And Blackbeard's. You both carry the D. Make of that what you will.
+NETHER: Cobra found out Imu exists. Imu and the Five Elders killed him. Sabo's fire? Switched off.
+NETHER: Eight fucking years of red eyes. Now a name: Saint Nerona Imu, King of the World.
 LUFFY: I'm gonna be King of the Pirates!
-NETHER: Different king. Moral: never leave your hat lying around. Guard the hat.
-NETHER: Luffy or Imu? Comments.
+NETHER: Different king. Moral: guard the hat. Luffy or Imu? Comments.
 ```
 
-Down from 197. Cut: "The Five Elders run the World Government", "Never heard of 'em. Exactly.", "Why's it got my hat?", "Good question.", "Later", "So what's the name?" (folded into "Now the name:"), "the king of Arabasta", "Imu showed themselves to him at the Reverie", "He tried.", "Yours is still pending.", "Someone builds a bigger one." "Make of that what you will" stays: it is the line that keeps the D from reading as Imu targeting D's. Speaker tags not spoken or counted. One swear, about 37 s in (beat 9), none in the first 3 s. Imu is "Imu" or "they", never "he" or "she".
+Down from 197, condensed from section 3 to the clone's pace (114 to 128 a minute). Cut: the World Government line, "most of the world doesn't know", "Never heard of 'em", "Why's it got my hat?", chapter 906 said aloud, the Reverie, "king of Arabasta", Sabo framed, "Sabo'll burn 'em", "Yours is still pending", "never leave your hat lying around". "Make of that what you will" stays: it keeps the D from reading as Imu targeting D's. Speaker tags not spoken or counted. One swear, about 30 s in (beat 9), none in the first 3 s. Imu is "Imu", never "he" or "she".
 
 ### YouTube 3: image posts
 
@@ -209,15 +206,11 @@ Proof: Beats 2 and 6 to 10 and their quotes (Wikipedia: "Cobra is murdered by th
 
 ### TikTok 2: video (15 to 30 s)
 
-83 spoken words (speaker tags not spoken or counted), about 29 s at 170 a minute. Hook in the first second, no Subscribe and no YouTube CTA. No swearing.
+51 spoken words (speaker tags not spoken or counted), about 26 s at 120 a minute (the clone reads 114 to 128). Hook in the first second, no Subscribe and no YouTube CTA. No swearing.
 
 ```
 LUFFY: Oi Nether. Who's Imu?
-NETHER: The secret boss over the Five Elders. Most of the world doesn't know Imu exists.
-LUFFY: What if you find out?
-NETHER: Ask Cobra. He found out, so Imu and the Five Elders killed him. Then they framed Sabo.
-LUFFY: Sabo'll burn 'em!
-NETHER: Imu switched his fire off. Completely. Eight years, all we got was red eyes in the dark. Now a name: Saint Nerona Imu, King of the World.
+NETHER: The secret boss over the Five Elders. Cobra found out Imu exists, so Imu and the Five Elders killed him. Sabo's fire? Switched off. Eight years of red eyes. Now a name: Saint Nerona Imu.
 LUFFY: I'm gonna be King of the Pirates!
 NETHER: Different king. Luffy or Imu?
 ```
@@ -251,4 +244,4 @@ Proof: Slides 3 to 13 are beats 2, 4 and 6 to 10 and their quotes (slide 7: Loop
 
 ### Instagram 2: Reel
 
-The YouTube narrated cut above (139 words, about 49 s), 9:16, goes up as the Reel. Text stays out of the top 14%, the bottom 35% and 6% each side: so the section 2 LOWER band (55 to 66%) is pulled up to 55 to 64% for the Reel, and TOP stays 14 to 38%.
+The YouTube narrated cut above (93 words, about 46 s), 9:16, goes up as the Reel. Text stays out of the top 14%, the bottom 35% and 6% each side: so the section 2 LOWER band (55 to 66%) is pulled up to 55 to 64% for the Reel, and TOP stays 14 to 38%.

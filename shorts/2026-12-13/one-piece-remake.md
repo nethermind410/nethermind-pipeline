@@ -132,7 +132,7 @@ Picture gaps:
 
 142 spoken words, 13 beats. The clone read 183 to 195 words in 86 to 103 s (VOICE.md, 9 Dec), so about 65 s.
 
-YouTube narrated version (spec of 11 Dec): the cut in section 7, 131 spoken words, about 46 s at 170 a minute. The full script in section 3 is the long version, kept for reference and as the source of every cut.
+YouTube narrated version (spec of 11 Dec): the cut in section 7, 84 spoken words, about 42 s at 120 a minute (the clone reads 114 to 128). The full script in section 3 is the long version, kept for reference and as the source of every cut.
 
 ## 7. PER PLATFORM (spec of 11 Dec)
 
@@ -150,33 +150,29 @@ Spec: shorts/PLATFORMS.md (his order of 11 Dec). Condensed from sections 1 to 5 
 6. All 7 at once. 4 February. (6 words)
 7. The original keeps going: 26 a year, max (8 words)
 
-VOICE (his cloned voice, over the slides; 43 words, about 16 s):
+VOICE (his cloned voice, over the slides; 32 words, about 16 s):
 
-> One Piece is starting again from episode one. Netflix's The One Piece, made by WIT Studio. Seven episodes, the first fifty chapters, roughly up to Sanji at the Baratie. Mayumi Tanaka is back as Luffy. All seven drop at once, February the fourth.
+> One Piece is starting again from episode one. Netflix and WIT Studio. Seven episodes, the first fifty chapters. Mayumi Tanaka is back as Luffy. All seven drop at once, February the fourth.
 
 No swearing in the slides or the VOICE. Music: a royalty-free bank track, Muse picks, not the one used in the slot before. Thumbnail: as section 4, the words in the centre third (centre-safe), no arrows, circles or pointer marks. Pin: the section 4 pinned comment (carries the Subscribe CTA).
 
 Proof: Slides and VOICE: beats 1, 3 and 6 to 10 (Tudum: "seven episodes and cover the first 50 chapters", "produced by the renowned WIT Studio"; Anime Corner: "until Luffy's meeting with Sanji at the Baratie", "Mayumi Tanaka will reprise the role of Luffy", "Premieres February 4 on Netflix", "release all 7 episodes at once"; Wikipedia: "a maximum of 26 episodes annually").
 
-### YouTube 2: narrated Short (35 to 50 s)
+### YouTube 2: narrated Short (35 to 50 s at the clone pace)
 
-131 spoken words, about 46 s at 170 a minute. Hook in the first second; ends on the fake moral, the button and the comment CTA. Pictures and text bands: section 2, same beats.
+84 spoken words, about 42 s at 120 a minute (the clone reads 114 to 128). Hook in the first second; ends on the fake moral, the button and the comment CTA. Pictures and text bands: section 2, same beats.
 
 ```
 One Piece is starting again from episode one.
-The original's been on since October 1999. Eleven hundred and eighty episodes.
-Now Netflix is making it again. It's called The One Piece. Made by WIT Studio, with Fuji TV and Toei.
-The director worked on Attack on Titan.
-Seven episodes. The first fifty chapters. Roughly up to Luffy meeting Sanji at the Baratie.
-And Luffy keeps his voice. Mayumi Tanaka is back.
-All seven drop at once. February the fourth.
-The original isn't stopping either. Twenty-six episodes a year, max.
-I started the original at fourteen. I'm still on Water Seven. I'll be fucking dead before I catch up.
-So if you never started One Piece? Wait. Being lazy finally paid off. Lazy wins.
-Old One Piece or new One Piece? Comments.
+The original's been on since 1999. Eleven hundred and eighty episodes.
+Now Netflix and WIT Studio are making it again. Seven episodes, the first fifty chapters. Roughly up to Sanji at the Baratie.
+Mayumi Tanaka is back as Luffy. All seven drop February the fourth.
+I'm still on Water Seven. I'll be fucking dead before I catch up.
+Never started One Piece? Wait. Being lazy finally paid off. Lazy wins.
+Old One Piece or new? Comments.
 ```
 
-Cut from the full script: "who make the original", "That's", "It just dropped to". Episode count is 1,180 as of the build day (Wikipedia infobox, "As of September 27, 2026"): if the infobox has moved by the post date, Muse says the number on the day. One swear, about 36 s in (beat 11), none in the first 3 s. The WIT president's "why" line stays held out.
+Condensed from section 3 to the clone's pace (114 to 128 a minute). Cut: "October", "It's called The One Piece", Fuji TV and Toei, the director, "keeps his voice", "at once", the original's 26 a year, "I started the original at fourteen". Episode count is 1,180 as of the build day (Wikipedia infobox, "As of September 27, 2026"): if the infobox has moved by the post date, Muse says the number on the day. "Roughly" up to the Baratie stays. One swear, about 30 s in (beat 11), none in the first 3 s. The WIT president's "why" line stays held out.
 
 ### YouTube 3: image posts
 
@@ -202,14 +198,13 @@ Proof: Beats 2, 3 and 5 to 9 and their quotes (Tudum: "director Masashi Koizuka 
 
 ### TikTok 2: video (15 to 30 s)
 
-66 spoken words, about 23 s at 170 a minute. Hook in the first second, no Subscribe and no YouTube CTA. One swear, past the first 3 s, spoken only.
+44 spoken words, about 22 s at 120 a minute (the clone reads 114 to 128). Hook in the first second, no Subscribe and no YouTube CTA. No swearing.
 
 ```
 One Piece is starting again from episode one.
-Netflix's The One Piece, made by WIT Studio. Seven episodes, the first fifty chapters, roughly up to Sanji at the Baratie.
-Mayumi Tanaka is back as Luffy. All seven drop at once, February the fourth.
-I'm still on Water Seven. I'll be fucking dead before I catch up.
-Never started? Being lazy finally paid off. Old or new?
+Netflix and WIT Studio. Seven episodes, the first fifty chapters, roughly up to Sanji at the Baratie.
+Mayumi Tanaka is back as Luffy. All seven drop February the fourth.
+Never started? Being lazy finally paid off.
 ```
 
 ### Instagram 1: carousel (1080 x 1350, 4:5)
@@ -242,4 +237,4 @@ Proof: Slides 3 to 13 are beats 2 to 10 and their quotes (slide 2: Anime Corner 
 
 ### Instagram 2: Reel
 
-The YouTube narrated cut above (131 words, about 46 s), 9:16, goes up as the Reel. Text stays out of the top 14%, the bottom 35% and 6% each side: so the section 2 LOWER band (55 to 66%) is pulled up to 55 to 64% for the Reel, and TOP stays 14 to 38%.
+The YouTube narrated cut above (84 words, about 42 s), 9:16, goes up as the Reel. Text stays out of the top 14%, the bottom 35% and 6% each side: so the section 2 LOWER band (55 to 66%) is pulled up to 55 to 64% for the Reel, and TOP stays 14 to 38%.
