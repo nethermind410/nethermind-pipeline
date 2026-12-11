@@ -147,15 +147,19 @@ Spec: shorts/PLATFORMS.md (his order of 11 Dec). Condensed from sections 1 to 5 
 
 ### YouTube 1: slideshow Short (15 to 20 s)
 
+**Claim (every slideshow set argues this one claim, shorts/PLATFORMS.md):** Imu is the real ruler of One Piece's world.
+
+Comparison: Rivals: the Five Elders, who lead the World Government on paper (Imu rules over them), and Luffy's own king title (Imu's title is King of the World). Both comparisons are in the fact gate; no other rival was added. No comparison fact outside the fact gate was added (no new page opened), so none is on a slide.
+
 7 slides at about 2.5 to 3 s each. One line per slide, shown whole; at 0.3 s a word every line fits its slot.
 
-1. Who's Imu? The boss most people don't know. (8 words)
-2. Imu rules over the Five Elders. Secret boss. (8 words)
-3. First seen 2018, at a giant straw hat. Creepy. (9 words)
-4. Shredded Luffy's and Blackbeard's posters. Petty, honestly. (7 words)
-5. Killed Cobra for knowing Imu exists. Cold. (7 words)
-6. Switched off Sabo's fire. Completely. Rude. (6 words)
-7. The name: Saint Nerona Imu. Took long enough. (8 words)
+1. Imu is the real ruler of One Piece's world (9 words)
+2. The Five Elders run the government. Imu runs them. (9 words)
+3. Most of the world doesn't even know. Scary. (8 words)
+4. Cobra found out Imu exists. Imu killed him. (8 words)
+5. Sabo's fire? Imu switched it off. Completely. (7 words)
+6. Official name: Saint Nerona Imu, King of the World (9 words)
+7. Luffy wants King of the Pirates. Different league. (8 words)
 
 VOICE (his cloned voice, over the slides; 32 words, about 16 s):
 
@@ -163,7 +167,7 @@ VOICE (his cloned voice, over the slides; 32 words, about 16 s):
 
 No swearing in the slides or the VOICE. Music: a royalty-free bank track, Muse picks, not the one used in the slot before. Thumbnail: as section 4, the words in the centre third (centre-safe), no arrows, circles or pointer marks. Pin: the section 4 pinned comment (carries the Subscribe CTA).
 
-Proof: Slides and VOICE: beats 2, 4, 6, 7, 8 and 10 (Looper: "a sole ruler with sovereignty over the Five Elders", "Chapter 906 ... an enlarged replica of protagonist Luffy's signature straw hat", "Imu shreds wanted posters for Luffy and major villain Blackbeard", "For learning of their existence, Imu killed Cobra", "nullifying Sabo's fire powers wholesale"; Slashfilm: "published in 2018", "Saint Nerona Imu, the King of the World").
+Proof: Beats 2, 7, 8, 10 and 11 (Looper: "a sole ruler with sovereignty over the Five Elders", "led by a committee of five Elders", "hidden from most inhabitants", "For learning of their existence, Imu killed Cobra", "nullifying Sabo's fire powers wholesale"; Slashfilm: "formally known as Saint Nerona Imu, the King of the World"; Wikipedia: "to succeed Gold Roger as the King of the Pirates").
 
 ### YouTube 2: narrated Short (35 to 50 s at the clone pace)
 
@@ -190,19 +194,19 @@ Up to 10 images: the YouTube slideshow slides above, plus beats from section 2 i
 
 7 slides, reworded and reordered from the YouTube set, short text per slide:
 
-1. The World Government has a secret boss. Obviously. (8 words)
-2. Most people don't know Imu exists. Lucky them. (8 words)
-3. Cobra found out. Imu killed him. Savage. (7 words)
-4. Then Sabo got framed for it. Classic. (7 words)
-5. Sabo's fire? Imu switched it off. Disrespectful. (7 words)
-6. Imu shredded Luffy's poster. And Blackbeard's. Bold. (7 words)
-7. 8 years. Finally a name: Saint Nerona Imu. (8 words)
+1. One Piece's real boss isn't a pirate. It's Imu. (9 words)
+2. Five Elders lead the government. Imu outranks them. (8 words)
+3. Hidden from most of the world. Clever. (7 words)
+4. Cobra learned Imu exists. Killed for it. (7 words)
+5. Then Sabo got framed for it. Classic. (7 words)
+6. Sabo's fire? Imu switched it off. Disrespectful. (7 words)
+7. Title: King of the World. Pirate King, who? (8 words)
 
 Caption: "8 years of red eyes. Now a name. (Manga spoilers.) #onepiece #anime"
 
 Sound: a sound already winning in the anime niche, Muse picks, nothing that gets tagged or removed.
 
-Proof: Beats 2 and 6 to 10 and their quotes (Wikipedia: "Cobra is murdered by the Five Elders and Imu, with Sabo being framed"; Slashfilm: "After 8 Years", "dark figure with piercing red eyes"). "Secret boss" is the package's own beat 2 line for "hidden from most inhabitants ... a sole ruler with sovereignty over the Five Elders".
+Proof: Beats 2 and 7 to 11 and their quotes (Wikipedia: "Cobra is murdered by the Five Elders and Imu, with Sabo being framed").
 
 ### TikTok 2: video (15 to 30 s)
 
@@ -219,28 +223,28 @@ NETHER: Different king. Luffy or Imu?
 
 14 slides. Text in the centre column (the grid crops to 3:4), never over a face. Pictures from section 2, none twice. Music attached: a royalty-free bank track, Muse picks.
 
-1. LUFFY ASKS: WHO IS IMU? THE ELDERS' BOSS. (8 words)
-2. THE SECRET RULER OVER THE FIVE ELDERS. YES, THEIR BOSS. (10 words) **(STRONG: Instagram re-serves non-followers from slide 2)**
-3. Most of the world doesn't know Imu exists. Bliss. (9 words)
-4. First seen at the end of chapter 906, in 2018. Chills. (11 words)
+1. IMU IS THE REAL RULER OF ONE PIECE'S WORLD (9 words)
+2. THE FIVE ELDERS LEAD THE GOVERNMENT. IMU RULES OVER THEM. (10 words) **(STRONG: Instagram re-serves non-followers from slide 2)**
+3. Most of the world doesn't know Imu exists. That's power. (10 words)
+4. First seen at the end of chapter 906, in 2018. (10 words)
 5. Walking up to a giant copy of Luffy's straw hat. Creepy as. (12 words)
-6. Later, Imu shreds two wanted posters: Luffy's and Blackbeard's. Petty. (10 words)
-7. Both carry the D. Why that matters: not explained yet. I have theories. (13 words)
-8. Imu showed themselves to Cobra, king of Arabasta, at the Reverie. Bad move for Cobra. (15 words)
-9. For knowing, Cobra was killed by Imu and the Five Elders. Cold. (12 words)
+6. Imu shreds two wanted posters: Luffy's and Blackbeard's. Petty, but powerful. (11 words)
+7. Both carry the D. Why that matters: not explained yet. (10 words)
+8. Imu showed themselves to Cobra, king of Arabasta, at the Reverie. (11 words)
+9. For knowing, Cobra was killed by Imu and the Five Elders. A king, gone. (14 words)
 10. Sabo was framed for it. Of course he was. (9 words)
-11. Sabo's fire? Imu switched it off. Completely. Rude. (8 words)
-12. For 8 years: a dark shape with red eyes. We waited. (11 words)
-13. Now a name: Saint Nerona Imu, King of the World. Bit much. (12 words)
-14. Imu outranks the Five Elders. Luffy or Imu? Comments. (9 words)
+11. Sabo's fire? Imu switched it off. Completely. (7 words)
+12. For 8 years: a dark shape with red eyes. No face. (11 words)
+13. Now the name: Saint Nerona Imu, King of the World. (10 words)
+14. Luffy wants King of the Pirates. Imu's title is King of the World. Who wins? (15 words)
 
-Slide 2 is the strong one: one line that says who Imu is, the answer the cover slide asks for.
+Slide 2 is the strong one: the claim's core comparison, Imu above the Five Elders.
 
 Caption: "Ask Nether, episode 2. Imu: the secret ruler over the Five Elders, first seen in chapter 906 in 2018 walking up to a giant copy of Luffy's hat. Shredded Luffy's and Blackbeard's posters, killed Cobra for knowing, switched off Sabo's fire. Manga spoilers: the name. Luffy or Imu?"
 
 Hashtags (5): #onepiece #imu #luffy #anime #manga
 
-Proof: Slides 3 to 13 are beats 2, 4 and 6 to 10 and their quotes (slide 7: Looper "the importance of which still has yet to be fully explained"; slide 8: "Imu revealed themselves to Arabasta's king Nefertari Cobra during the Reverie").
+Proof: Slides 2 to 14 are beats 2, 4 and 6 to 11 and their quotes (slide 7: Looper "yet to be fully explained").
 
 ### Instagram 2: Reel
 

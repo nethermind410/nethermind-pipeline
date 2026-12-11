@@ -158,13 +158,17 @@ Spec: shorts/PLATFORMS.md (his order of 11 Dec). Condensed from sections 1 to 5 
 
 ### YouTube 1: slideshow Short (15 to 20 s)
 
+**Claim (every slideshow set argues this one claim, shorts/PLATFORMS.md):** Naruto shares his name with Japan's wildest whirlpools.
+
+Comparison: A "why" claim with no rivals, so the comparison is against the explanation people usually reach for (the ramen fishcake): the fishcake is itself named after the whirlpools, and the professor calls the fishcake-as-origin a humorous addition. No comparison fact outside the fact gate was added (no new page opened), so none is on a slide.
+
 6 slides at about 2.5 to 3 s each. One line per slide, shown whole; at 0.3 s a word every line fits its slot.
 
-1. Why's it called Naruto? Blame a whirlpool. Two. (8 words)
-2. Turns out Naruto's a real place in Japan (8 words)
-3. Whirlpools up to 20 metres. I'd drown instantly. (8 words)
-4. They named his ramen fishcake after them. Love it. (9 words)
-5. Uzumaki means swirl too. Proper double swirl. (7 words)
+1. Naruto shares his name with Japan's wildest whirlpools (8 words)
+2. Naruto Strait: fastest current in Japan. No joke. (8 words)
+3. Whirlpools up to 20 metres across. I'd drown. (8 words)
+4. Think it's the fishcake? That's named after them. (8 words)
+5. Uzumaki means swirl. Even his surname spins. (7 words)
 6. A professor reckons: whirlpool, twice. I'm sold. (7 words)
 
 VOICE (his cloned voice, over the slides; 32 words, about 16 s):
@@ -173,7 +177,7 @@ VOICE (his cloned voice, over the slides; 32 words, about 16 s):
 
 No swearing in the slides or the VOICE. Music: a royalty-free bank track, Muse picks, not the one used in the slot before. Thumbnail: as section 4, the words in the centre third (centre-safe), no arrows, circles or pointer marks. Pin: the section 4 pinned comment (carries the Subscribe CTA).
 
-Proof: Slides and VOICE: beats 1 to 6 (Naruto whirlpools page: the strait, "vortices up to 20 m in diameter", "inspired the name for narutomaki", ""Uzumaki" (うずまき) meaning "whirlpool"", Ehmcke "theorized"; Wiktionary "a swirling").
+Proof: Beats 2 to 6 (Naruto whirlpools page: the strait, "The current in the strait is the fastest in Japan", "vortices up to 20 m in diameter", "inspired the name for narutomaki", Ehmcke "theorized"; Wiktionary "a swirling", "a spiral").
 
 ### YouTube 2: narrated Short (35 to 50 s at the clone pace)
 
@@ -200,19 +204,19 @@ Up to 10 images: the YouTube slideshow slides above, plus beats from section 2 i
 
 7 slides, reworded and reordered from the YouTube set, short text per slide:
 
-1. Naruto's a real strait in Japan. Who knew? (8 words)
-2. Fastest current in Japan. Count me out. (7 words)
+1. Naruto's name belongs to a real Japanese strait (8 words)
+2. Spring tides push it to 20 km/h. Terrifying. (8 words)
 3. Whirlpools up to 20 metres across. Hard pass. (8 words)
-4. His ramen swirl is named after them. Genius. (8 words)
-5. Uzumaki? Japanese for swirl. Of course it is. (8 words)
+4. Thought it was the ramen swirl? Named after them. (9 words)
+5. Uzumaki? Japanese for swirl. Double whirlpool, then. (7 words)
 6. A Cologne professor reckons his name's whirlpool, twice. (8 words)
-7. Ramen over udon? Kishimoto just likes ramen. Fair. (8 words)
+7. Fishcake as the origin? She calls it a joke. (9 words)
 
 Caption: "A professor reckons his whole name is one whirlpool, twice. #naruto #anime"
 
 Sound: a sound already winning in the anime niche, Muse picks, nothing that gets tagged or removed.
 
-Proof: Beats 2 to 6 and 8 (same quotes; "The current in the strait is the fastest in Japan"; "Kishimoto said that he himself likes eating ramen"). Slide 6: beat 6, Ehmcke "theorized" (said as "reckons").
+Proof: Beats 2 to 7 ("may reach 20 km/h" in a spring tide; Ehmcke "theorized", said as "reckons"; Ehmcke "regards the inclusion of narutomaki ... as the origin of the character's name to be a humorous addition").
 
 ### TikTok 2: video (15 to 30 s)
 
@@ -230,27 +234,27 @@ Go with the flow.
 
 13 slides. Text in the centre column (the grid crops to 3:4), never over a face. Pictures from section 2, none twice. Music attached: a royalty-free bank track, Muse picks.
 
-1. WHY IS IT CALLED NARUTO? BLAME A WHIRLPOOL. (8 words)
-2. NARUTO IS A REAL PLACE. I LOST IT. (8 words) **(STRONG: Instagram re-serves non-followers from slide 2)**
-3. The Naruto Strait, between Naruto and Awaji Island. Look it up. (11 words)
+1. NARUTO SHARES HIS NAME WITH JAPAN'S WILDEST WHIRLPOOLS (8 words)
+2. NARUTO IS A REAL STRAIT IN JAPAN. LOOK IT UP. (10 words) **(STRONG: Instagram re-serves non-followers from slide 2)**
+3. Between Naruto in Tokushima and Awaji Island. Real map, real water. (11 words)
 4. Fastest current in Japan. I'm not swimming that. (8 words)
-5. Whirlpools up to 20 metres across. Absolutely not. (8 words)
-6. They named the swirl fishcake, narutomaki, after them. Iconic. (9 words)
-7. Uzumaki means a swirl, a spiral. Double swirl, then. (9 words)
-8. A Cologne professor of Japanese studies reckons his name is the whirlpools, twice. I'm sold. (15 words)
-9. She reads the fishcake in his ramen as a joke on his name. I respect it. (16 words)
-10. Ramen, not udon? Kishimoto just likes ramen. Same, honestly. (9 words)
-11. In the first chapters, Minato as his dad wasn't planned. Wild. (11 words)
-12. In a spring tide the water can hit 20 km/h. Terrifying. (11 words)
-13. His name: a whirlpool strait and a swirl. Beat that in the comments. (13 words)
+5. Spring tides push the water to 20 km/h. Terrifying. (9 words)
+6. Whirlpools up to 20 metres across. Absolutely not. (8 words)
+7. You probably thought it was the ramen swirl. Fair. (9 words)
+8. But narutomaki is named after those whirlpools. The fishcake copied the sea. (12 words)
+9. And Uzumaki means a swirl, a spiral. His surname spins too. (11 words)
+10. A Cologne professor of Japanese studies reckons his whole name is the whirlpools, twice. (14 words)
+11. The fishcake as the origin of his name? She calls that a humorous addition. (14 words)
+12. So by her read: whirlpools first, ramen second. I'm sold. (10 words)
+13. Whirlpool, twice. Beat that name in the comments. (8 words)
 
-Slide 2 is the strong one: the surprise (a real place) said flat, before any explaining.
+Slide 2 is the strong one: the claim's first proof (a real strait) said flat.
 
 Caption: "Naruto is a real strait in Japan, its whirlpools named the fishcake in his ramen, and Uzumaki means swirl. A Japanese studies professor reckons his whole name is the same whirlpool twice. Which anime name means something dumb?"
 
 Hashtags (5): #naruto #narutouzumaki #anime #manga #animefacts
 
-Proof: Slides 3 to 11 are beats 2 to 8 and 10 and their quotes (slide 3: "a channel between Naruto in Tokushima and Awaji Island"; slide 9: Ehmcke "regards ... as ... a humorous addition"; slide 11: "Kishimoto did not conceive the idea that Naruto would be the son of Minato Namikaze"). Slide 12: beat 3, "During a spring tide, the speed of the water may reach 20 km/h". Slide 13: beats 2 and 5.
+Proof: Slides 2 to 12 are beats 2 to 7 and their quotes (slide 3: "a channel between Naruto in Tokushima and Awaji Island"; slide 5: "During a spring tide, the speed of the water may reach 20 km/h"; slide 12 is her reading, said as "by her read"). Cut as off the claim: ramen over udon, Minato.
 
 ### Instagram 2: Reel
 

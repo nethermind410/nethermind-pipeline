@@ -140,15 +140,19 @@ Spec: shorts/PLATFORMS.md (his order of 11 Dec). Condensed from sections 1 to 5 
 
 ### YouTube 1: slideshow Short (15 to 20 s)
 
+**Claim (every slideshow set argues this one claim, shorts/PLATFORMS.md):** The One Piece remake is the easiest way in.
+
+Comparison: Rival: the original series (1,180 episodes as of the build day, since 1999, still going at up to 26 a year) against the remake's 7 episodes. Both sides are in the fact gate; no other show was compared. No comparison fact outside the fact gate was added (no new page opened), so none is on a slide.
+
 7 slides at about 2.5 to 3 s each. One line per slide, shown whole; at 0.3 s a word every line fits its slot.
 
-1. One Piece is starting over. I'm not okay. (8 words)
-2. Netflix's The One Piece, by WIT Studio. Yes please. (9 words)
-3. 7 episodes. The first 50 chapters. Ambitious. (7 words)
-4. Roughly up to Sanji at the Baratie. Perfect stop. (9 words)
-5. Mayumi Tanaka is back as Luffy. Thank god. (8 words)
+1. The One Piece remake is the easiest way in (9 words)
+2. Original: 1,180 episodes since 1999. Nobody's catching up. (8 words)
+3. Remake: 7 episodes, the first 50 chapters. (7 words)
+4. Made by WIT Studio, with Fuji TV and Toei. (9 words)
+5. Same Luffy voice: Mayumi Tanaka is back. (7 words)
 6. All 7 at once, 4 February. Clear your weekend. (9 words)
-7. The original keeps going, 26 a year max. Phew. (9 words)
+7. Original keeps going, 26 a year max. Phew. (8 words)
 
 VOICE (his cloned voice, over the slides; 32 words, about 16 s):
 
@@ -156,7 +160,7 @@ VOICE (his cloned voice, over the slides; 32 words, about 16 s):
 
 No swearing in the slides or the VOICE. Music: a royalty-free bank track, Muse picks, not the one used in the slot before. Thumbnail: as section 4, the words in the centre third (centre-safe), no arrows, circles or pointer marks. Pin: the section 4 pinned comment (carries the Subscribe CTA).
 
-Proof: Slides and VOICE: beats 1, 3 and 6 to 10 (Tudum: "seven episodes and cover the first 50 chapters", "produced by the renowned WIT Studio"; Anime Corner: "until Luffy's meeting with Sanji at the Baratie", "Mayumi Tanaka will reprise the role of Luffy", "Premieres February 4 on Netflix", "release all 7 episodes at once"; Wikipedia: "a maximum of 26 episodes annually").
+Proof: Beats 2, 3, 4, 6, 8, 9 and 10 (Wikipedia infobox 1,180 as of 27 Sep 2026, first aired 1999, "a maximum of 26 episodes annually"; Tudum: WIT Studio "in collaboration with ... Fuji Television Network, and Toei Animation", "seven episodes and cover the first 50 chapters"; Anime Corner: Tanaka "will reprise the role", "all 7 episodes at once", "February 4").
 
 ### YouTube 2: narrated Short (35 to 50 s at the clone pace)
 
@@ -182,19 +186,19 @@ Up to 10 images: the YouTube slideshow slides above, plus beats from section 2 i
 
 7 slides, reworded and reordered from the YouTube set, short text per slide:
 
-1. 1,180 episodes. Too many? Yeah, honestly. (6 words)
-2. Netflix and WIT Studio are starting it over. Finally. (9 words)
-3. Its director worked on Attack on Titan. Promising. (8 words)
-4. 7 episodes cover the first 50 chapters. Tight. (8 words)
-5. Story runs roughly to Sanji at the Baratie. Good. (9 words)
+1. Never started One Piece? This is your door. (8 words)
+2. 1,180 episodes versus 7. Easy maths. (6 words)
+3. Those 7 cover the first 50 chapters. (7 words)
+4. Roughly up to Sanji at the Baratie. Good stop. (9 words)
+5. Its director worked on Attack on Titan. Promising. (8 words)
 6. Luffy's voice, Mayumi Tanaka, returns. Non-negotiable. (6 words)
-7. All 7 drop on Netflix, 4 Feb. Sorted. (8 words)
+7. All 7 land on Netflix together, 4 Feb. (8 words)
 
 Caption: "Your excuse to finally start One Piece. #onepiece #anime"
 
 Sound: a sound already winning in the anime niche, Muse picks, nothing that gets tagged or removed.
 
-Proof: Beats 2, 3 and 5 to 9 and their quotes (Tudum: "director Masashi Koizuka ( Attack on Titan , Moonrise )"; Wikipedia infobox 1,180 as of 27 Sep 2026).
+Proof: Beats 2 and 5 to 9 and their quotes.
 
 ### TikTok 2: video (15 to 30 s)
 
@@ -211,29 +215,29 @@ Never started? Being lazy finally paid off.
 
 15 slides. Text in the centre column (the grid crops to 3:4), never over a face. Pictures from section 2, none twice. Music attached: a royalty-free bank track, Muse picks.
 
-1. ONE PIECE IS STARTING OVER. I'M NOT OKAY. (8 words)
-2. NETFLIX IS REMAKING IT FROM THE START. FINALLY. (8 words) **(STRONG: Instagram re-serves non-followers from slide 2)**
+1. THE ONE PIECE REMAKE IS THE EASIEST WAY IN (9 words)
+2. 1,180 EPISODES OR 7. NETFLIX JUST MADE IT EASY. (9 words) **(STRONG: Instagram re-serves non-followers from slide 2)**
 3. The original: on since October 1999. Longer than some marriages. (10 words)
 4. 1,180 episodes and counting. Nobody has time. (7 words)
-5. The new one: THE ONE PIECE, by WIT Studio. Good hands. (11 words)
-6. With Shueisha, Fuji TV and Toei Animation. The whole family. (10 words)
+5. The new one: THE ONE PIECE, by WIT Studio. (9 words)
+6. With Shueisha, Fuji TV and Toei Animation. The original's own people in the room. (14 words)
 7. Director Masashi Koizuka worked on Attack on Titan. Promising. (9 words)
-8. Season 1: 7 episodes. Short and sweet. (7 words)
-9. The first 50 chapters of the East Blue Saga. The good stuff. (12 words)
-10. Roughly up to Luffy meeting Sanji at the Baratie. Perfect place to stop. (13 words)
-11. Mayumi Tanaka is back as Luffy. Thank god. (8 words)
-12. All 7 episodes at once: 4 February 2027. Clear your weekend. (11 words)
-13. The original keeps going: max 26 episodes a year. Phew. (10 words)
-14. Never started? Episode 1 again in February. Lazy wins. (9 words)
+8. Season 1: 7 episodes. That's it. (6 words)
+9. The first 50 chapters of the East Blue Saga. (9 words)
+10. Roughly up to Luffy meeting Sanji at the Baratie. (9 words)
+11. Mayumi Tanaka is back as Luffy. Same voice, fresh start. (10 words)
+12. All 7 episodes at once: 4 February 2027. One weekend. (10 words)
+13. Meanwhile the original: max 26 episodes a year. Still going. (10 words)
+14. Never started? Being lazy finally paid off. (7 words)
 15. 1999 One Piece or 2027 One Piece? Pick a side. (10 words)
 
-Slide 2 is the strong one: who is doing it, said as the headline, so a non-follower served slide 2 gets the claim at once.
+Slide 2 is the strong one: the claim's comparison in one line, 1,180 against 7.
 
 Caption: "One Piece is starting over. THE ONE PIECE by WIT Studio does the first 50 chapters in 7 episodes, roughly up to Sanji at the Baratie. Mayumi Tanaka is back as Luffy. All 7 on Netflix from 4 February 2027. Old or new?"
 
 Hashtags (5): #onepiece #theonepiece #netflix #anime #luffy
 
-Proof: Slides 3 to 13 are beats 2 to 10 and their quotes (slide 2: Anime Corner "recreation of the ONE PIECE manga, starting from the East Blue arc"; slide 6: Tudum "in collaboration with Shueisha, Fuji Television Network, and Toei Animation"; slide 9: "the introductory East Blue Saga").
+Proof: Slides 2 to 13 are beats 2 to 10 and their quotes.
 
 ### Instagram 2: Reel
 
