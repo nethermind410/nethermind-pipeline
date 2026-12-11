@@ -144,16 +144,18 @@ YouTube narrated version (spec of 11 Dec): the narrated cut in section 7, 88 wor
 
 Spec: shorts/PLATFORMS.md (Courtney, 11 Dec, relayed by Muse in PR 79 comment 7606870888). Every line below is cut from the beats and proof quotes in sections 1 to 5; nothing new is claimed, and the hedges stay. Word counts: every space-separated word, numbers as one word. Seconds at 120 wpm, his clone's measured pace (VOICE.md, Length, 9 Dec: 114 to 128 wpm). Sized to the clone's pace: slideshow VOICE 28 to 32 words, narrated cut 75 to 95, TikTok video 30 to 58. Pictures: each slide or beat names the section 2 picture it uses (A or B); no picture appears twice inside one build.
 
+Topic of every slide set (YouTube slideshow, TikTok photo post, Instagram carousel): who put the earrings on Tanjiro (his editor), set beside the story's own answer (his dad's, then Yoriichi's). Every slide stays on it; every slide line carries a checked fact in his voice, first person, his take in the line; no slide swears. Comparisons used are only ones already in the fact gate (no new page opened).
+
 ### YouTube 1: slideshow Short (15 to 20 s)
 
 6 slides, about 2.5 s each, one line per slide (at 0.3 s a word every line fits its slide).
 
-1. Tanjiro's earrings? Blame his editor. Seriously, blame him. (8 words; picture 1A)
-2. First draft Tanjiro: no scar, no earrings. Plain. (8 words; picture 2A)
+1. Tanjiro's earrings were his editor's call. I'm serious. (8 words; picture 1A)
+2. First draft Tanjiro: no scar, no earrings. Bare. (8 words; picture 2A)
 3. Editor said no impact. Wanted Kenshin's scar energy. (8 words; picture 3A)
-4. Gotouge's whole reply: "Got it." Legend. (6 words; picture 4A)
-5. Then he called them "a little feminine". Your idea! (9 words; picture 6A)
-6. China's biggest anime stream altered them anyway. Poor Tanjiro. (9 words; picture 10A)
+4. Gotouge's whole reply: "Got it." Then drew them. (8 words; picture 4A)
+5. Everyone credits Yoriichi. The editor got there first. (8 words; picture 7A)
+6. Even he first thought them "a little feminine". Ha. (9 words; picture 6A)
 
 VOICE (his cloned voice, over the slides): "Why does Tanjiro wear earrings? Blame his editor. First draft: no scar, no earrings. The editor wanted him to pop, like Kenshin's scar. Gotouge said got it. Editor's verdict? A little feminine." (32 words, about 16 s at 120 wpm)
 
@@ -184,13 +186,13 @@ Up to 10 images: beats 1, 2, 3, 4, 5, 6, 7, 8, 10 and 12 (beat 9 has no picture,
 
 7 slides, its own cut (reworded and reordered, not the YouTube lines).
 
-1. Tanjiro's earrings were his editor's call. I'm shook. (8 words; picture 1A)
-2. His first design had no scar, no earrings. Nothing. (9 words; picture 2A)
-3. The editor said his look had "no impact". Rude. (9 words; picture 5A)
-4. Wanted him to pop like Kenshin's scar. Fair enough. (9 words; picture 3A)
+1. Tanjiro's earrings came from his editor, not the lore. (9 words; picture 1A)
+2. Gotouge's first design: no scar, no earrings. (7 words; picture 2A)
+3. Editor's note: his look had "no impact". Harsh. (8 words; picture 5A)
+4. He wanted a Kenshin scar moment. Fair, honestly. (8 words; picture 3A)
 5. Gotouge said "got it" and drew them. Icon. (8 words; picture 4A)
-6. Then the editor's verdict: "a little feminine". Come on. (9 words; picture 6A)
-7. China's top stream altered them later. Can't win. (8 words; picture 10A)
+6. The lore says Yoriichi's. The real answer: an editor. (9 words; picture 7A)
+7. His first thought on them? "A little feminine." (8 words; picture 6A)
 
 Caption: "Blame the editor. #demonslayer #tanjiro"
 Sound: a sound already winning in the anime niche, Muse picks, nothing that gets tagged or removed.
@@ -205,21 +207,21 @@ Count: 54 words, about 27 s at 120 wpm. Hook in the first second; no Subscribe, 
 
 15 slides. Text in the centre column (the grid crops to 3:4), 120 px in from each side, never over a face. Royalty-free music attached, Muse picks from the Drive Music bank.
 
-1. Why does Tanjiro wear those earrings? Blame his editor. I do. (picture 1A)
-2. His first design had no scar and no earrings. I can't picture it either. (picture 2A) **STRONG SLIDE 2: Instagram re-serves non-followers from this slide.**
-3. Editor Katayama said there was "no impact in his appearance". Brutal. (picture 3A)
+1. Tanjiro's earrings were his editor's call. Hear me out. (picture 1A)
+2. His first design had no scar and no earrings. The editor had Gotouge add them. (picture 2A) **STRONG SLIDE 2: Instagram re-serves non-followers from this slide.**
+3. Editor Katayama's note: "no impact in his appearance". Brutal. (picture 3A)
 4. He wanted something to make him pop, like Kenshin's scar. Big ask. (picture 3B)
-5. Gotouge's whole reply: "Got it." I want that energy. (picture 4A)
-6. So the earrings were the editor's call. Gotouge just drew them. Teamwork. (picture 5A)
-7. His first thought on them: "a little feminine". You asked for them! (picture 6A)
-8. In the story they're his dad's. Hand-me-downs, my favourite. (picture 1B)
-9. Before that, Yoriichi's: the man who created Sun Breathing. Some pedigree. (picture 7A)
-10. Muzan sees them on Tanjiro in Asakusa and vows to kill him. Over earrings. (picture 8A)
-11. Same editor called Urokodaki's face "too plain". Gotouge covered it. Problem solved. (picture none: the beat 9 gap; drop this slide if Gemini's Urokodaki frame does not come (set becomes 14))
-12. Then on China's biggest anime stream, the earrings got altered. Unreal. (picture 10A)
-13. It was feared the design would offend. Earrings. Offending people. Okay. (picture 2B)
-14. No impact? Earrings. Too plain? Cover the face. Gotouge's fixes, my life advice. (picture 11A)
-15. The editor had Gotouge add the scar and earrings. What would you have added? Me: a hat. (picture 12A)
+5. Gotouge's whole reply: "Got it." Then made Tanjiro as he is now. (picture 4A)
+6. So the earrings were the editor's call. Gotouge just drew them. (picture 5A)
+7. Now the version everyone knows: in the story they're his dad's. (picture 1B)
+8. Before that, Yoriichi's, the man who created Sun Breathing. Great lore. (picture 7A)
+9. Muzan sees them in Asakusa and vows to kill Tanjiro. That's how much they matter. (picture 8A)
+10. Lore aside, on paper they started as an editor's note at the draft stage. (picture 2B)
+11. Same editor, same move: called Urokodaki's face "too plain". Gotouge covered it. (picture none: the beat 9 gap; drop this slide if Gemini's Urokodaki frame does not come (set becomes 14))
+12. Even the editor's first thought on the earrings: "a little feminine". (picture 6A)
+13. And he still says "they really accentuate his character." Agreed. (picture 10A)
+14. Lore says Yoriichi. Real life says one editor. I'm with real life. (picture 11A)
+15. What would you have had Gotouge add instead? I'd have gone a hat. (picture 12A)
 
 Caption: "Tanjiro's first design had no scar and no earrings. His editor said he had no impact and asked for something to make him pop, like Kenshin's scar. Gotouge said got it. Then the editor thought they looked a little feminine."
 Hashtags (5): #demonslayer #kimetsunoyaiba #tanjiro #anime #manga
