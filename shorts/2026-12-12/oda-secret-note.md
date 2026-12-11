@@ -165,7 +165,7 @@ Topic of every slide set (YouTube slideshow, TikTok photo post, Instagram carous
 
 ### YouTube 1: slideshow Short (text and music only)
 
-7 slides, about 1.5 s a slide, about 8 to 11 s in all. One line per slide, 5 words or fewer.
+7 slides, about 2.4 s a slide, about 14 to 17 s in all. One line per slide, 8 words or fewer.
 
 1. Oda hid a goodbye. (4 words; picture 1A)
 2. Chapter 766, Naruto's final issue. (5 words; picture 2A)
@@ -173,7 +173,7 @@ Topic of every slide set (YouTube slideshow, TikTok photo post, Instagram carous
 4. Menu signs' first characters spell: (5 words; picture 5A)
 5. "Naruto, good job." I'm crying. (5 words; picture 5B)
 6. Kishimoto replied: Luffy's Jolly Roger. (5 words; picture 7A)
-7. "My rival is Eiichiro Oda." (5 words; picture 8A)
+7. Kishimoto: "My rival is Eiichiro Oda." Respect. (7 words; picture 8A)
 
 Sound: royalty-free music only, Muse picks from the pool. No voice track.
 

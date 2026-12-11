@@ -157,13 +157,13 @@ YouTube narrated version (spec of 11 Dec): the cut in section 7, 94 spoken words
 
 Spec: shorts/PLATFORMS.md (his order of 11 Dec). Condensed from sections 1 to 5 only; nothing here is new fact. "Very possible" and "maybe" are the paper's own hedges; the author is never called a professor or a medical team (a Natural Sciences student). The training story is Saitama's own claim ("His story", "says").
 
-### YouTube 1: slideshow Short (about 8 to 11 s)
+### YouTube 1: slideshow Short (about 14 to 17 s)
 
 **Topic (every set stays on it, shorts/PLATFORMS.md):** Why Saitama is bald. Slide 1 frames it: "Push-ups didn't bald Saitama"
 
 Comparison kept (checked, fits): his training story against the journal's reading (secondary effects, maybe stress or hormones, not the routine itself) and ONE's design reason; the cause stays "maybe" on every slide. No fact outside the fact gate is on any slide.
 
-6 slides, about 1.5 s a slide, about 8 to 11 s in all. Text and music only. One line per slide, 5 words or fewer, shown whole.
+6 slides, about 2.4 s a slide, about 14 to 17 s in all. Text and music only. One line per slide, 8 words or fewer, shown whole.
 
 1. Push-ups didn't bald Saitama (4 words)
 2. His story: 100 push-ups daily (5 words)

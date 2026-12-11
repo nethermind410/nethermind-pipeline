@@ -183,9 +183,9 @@ nothing new was added. Picture codes (1A and so on) are the beat table's. Word c
 Seconds are at the clone's measured pace, 120 words a minute (VOICE.md, 9 Dec: 183 to 195 words in 86 to 103 s, so
 114 to 128 words a minute). Re-cut to that pace on 11 Dec.
 
-### YouTube 1: slideshow Short (about 8 to 11 s)
+### YouTube 1: slideshow Short (about 14 to 17 s)
 
-Seven slides, about 1.5 s a slide, about 8 to 11 s in all. Text and music only. One line a slide, shown whole. Font SaiyanSans, as the header.
+Seven slides, about 2.4 s a slide, about 14 to 17 s in all. Text and music only. One line a slide, shown whole. Font SaiyanSans, as the header.
 
 Topic: Goku and the Monkey King. One subject the whole set, first person, his take in every line, no swearing.
 
@@ -194,7 +194,7 @@ Topic: Goku and the Monkey King. One subject the whole set, first person, his ta
 3. Stretchy staff? Power Pole. Cheeky. (5 words) on 4A
 4. Wukong's cloud? Flying Nimbus. Want. (5 words) on 5A
 5. Tail? So he'd stand out. (5 words) on 6A
-6. Toriyama: "a pain to draw." (5 words) on 7A
+6. Toriyama: tail was "a pain to draw." Relatable. (8 words) on 7A
 7. Zhu Bajie? Meet Oolong. (4 words) on 8A
 
 Sound: royalty-free music only, Muse picks from the pool. No voice track. Thumbnail: as the header (kid Goku on the

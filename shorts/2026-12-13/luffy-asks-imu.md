@@ -145,13 +145,13 @@ YouTube narrated version (spec of 11 Dec): the cut in section 7, 93 spoken words
 
 Spec: shorts/PLATFORMS.md (his order of 11 Dec). Condensed from sections 1 to 5 only; nothing here is new fact. Why the D matters is never answered (slide 7 says it is not explained; the narrated cut keeps "Make of that what you will"). Why Imu has the hat copy is not answered. No chapter number is given for the name (the fact gate quote does not carry one).
 
-### YouTube 1: slideshow Short (about 8 to 11 s)
+### YouTube 1: slideshow Short (about 14 to 17 s)
 
 **Topic (every set stays on it, shorts/PLATFORMS.md):** Imu. Slide 1 frames it: "Imu secretly rules One Piece"
 
 Comparison kept (checked, fits): Imu against the Five Elders (Imu rules over them); the TikTok and carousel sets also set Imu's King of the World title against Luffy's King of the Pirates goal. No fact outside the fact gate is on any slide.
 
-7 slides, about 1.5 s a slide, about 8 to 11 s in all. Text and music only. One line per slide, 5 words or fewer, shown whole. Imu is never "he" or "she".
+7 slides, about 2.4 s a slide, about 14 to 17 s in all. Text and music only. One line per slide, 8 words or fewer, shown whole. Imu is never "he" or "she".
 
 1. Imu secretly rules One Piece (5 words)
 2. Five Elders? Imu runs them. (5 words)
