@@ -166,7 +166,7 @@ Comparison kept (checked, fits): his training story against the journal's readin
 6 slides at about 2.5 to 3 s each. One line per slide, shown whole; at 0.3 s a word every line fits its slot.
 
 1. Saitama's push-ups didn't make him bald. Here's why. (8 words)
-2. His story: 100 push-ups, sit-ups, squats, daily. (7 words)
+2. His story: 100 push-ups, sit-ups, squats daily. Sure. (8 words)
 3. A Leicester university journal checked. Verdict: very possible alopecia. (9 words)
 4. Not the routine itself. Maybe stress, maybe hormones. (8 words)
 5. Even his eyebrows thinned. That's not cardio. (7 words)

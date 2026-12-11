@@ -148,9 +148,9 @@ Comparison kept (checked, fits): the remake's 7 episodes against the original's 
 
 1. The One Piece remake is the easiest way in (9 words)
 2. Original: 1,180 episodes since 1999. Nobody's catching up. (8 words)
-3. Remake: 7 episodes, the first 50 chapters. (7 words)
-4. Made by WIT Studio, with Fuji TV and Toei. (9 words)
-5. Same Luffy voice: Mayumi Tanaka is back. (7 words)
+3. Remake: just 7 episodes for 50 chapters. I'm in. (9 words)
+4. WIT Studio's on it, with Fuji TV, Toei. Good. (9 words)
+5. Mayumi Tanaka's still Luffy. Nobody else could, honestly. (8 words)
 6. All 7 at once, 4 February. Clear your weekend. (9 words)
 7. Original keeps going, 26 a year max. Phew. (8 words)
 

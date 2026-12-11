@@ -147,18 +147,18 @@ Spec: shorts/PLATFORMS.md (his order of 11 Dec). Condensed from sections 1 to 5 
 
 ### YouTube 1: slideshow Short (15 to 20 s)
 
-**Topic (every set stays on it, shorts/PLATFORMS.md):** Imu. Slide 1 frames it: "Imu is the real ruler of One Piece's world."
+**Topic (every set stays on it, shorts/PLATFORMS.md):** Imu. Slide 1 frames it: "Imu is One Piece's real ruler."
 
 Comparison kept (checked, fits): Imu against the Five Elders (Imu rules over them) and Imu's King of the World title against Luffy's King of the Pirates goal. No fact outside the fact gate is on any slide.
 
 7 slides at about 2.5 to 3 s each. One line per slide, shown whole; at 0.3 s a word every line fits its slot.
 
-1. Imu is the real ruler of One Piece's world (9 words)
+1. Imu is One Piece's real ruler. Bet you didn't know. (9 words)
 2. The Five Elders run the government. Imu runs them. (9 words)
 3. Most of the world doesn't even know. Scary. (8 words)
 4. Cobra found out Imu exists. Imu killed him. (8 words)
 5. Sabo's fire? Imu switched it off. Completely. (7 words)
-6. Official name: Saint Nerona Imu, King of the World (9 words)
+6. Saint Nerona Imu, King of the World. Humble, right? (9 words)
 7. Luffy wants King of the Pirates. Different league. (8 words)
 
 VOICE (his cloned voice, over the slides; 32 words, about 16 s):
