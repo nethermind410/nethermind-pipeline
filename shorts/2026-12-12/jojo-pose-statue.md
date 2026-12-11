@@ -174,13 +174,13 @@ Spec: shorts/PLATFORMS.md (Courtney, 11 Dec, relayed by Muse in PR 79 comment 76
 
 7 slides, about 2.5 s each, one line per slide (at 0.3 s a word every line fits its slide).
 
-1. Why does everyone in JoJo stand like that? (8 words; picture 1A)
-2. It has a name: JoJo-dachi. "JoJo standing." (7 words; picture 2A)
-3. Araki: "I'm very inspired by the statues." (7 words; picture 3A if it passes the look gate, else 3B (3A was never seen, section 5))
-4. Trips to Italy and museums: great sources of inspiration. (9 words; picture 4A)
-5. What he likes most: the torsion of the body. (9 words; picture 6A)
-6. 2009: the Louvre picked him. One of five. (8 words; picture 10A)
-7. Studied statues. Ended up in the Louvre. (7 words; picture 11A)
+1. Why does everyone in JoJo stand like that? Statues. (9 words; picture 1A)
+2. It's even got a name: JoJo-dachi. Of course. (8 words; picture 2A)
+3. Araki: "very inspired by the statues". Explains everything. (8 words; picture 3A if it passes the look gate, else 3B (3A was never seen, section 5))
+4. Italy trips and museums inspired him. Best homework ever. (9 words; picture 4A)
+5. He loves "the torsion of the body". Clearly. (8 words; picture 6A)
+6. 2009: the Louvre picked him, one of five. Unreal. (9 words; picture 10A)
+7. Studied statues, ended up in the Louvre. Big flex. (9 words; picture 11A)
 
 VOICE (his cloned voice, over the slides): "Why does everyone in JoJo stand like that? It's called JoJo-dachi. Araki: I'm very inspired by the statues. In 2009 the Louvre picked him. Studied statues, ended up in the Louvre." (31 words, about 16 s at 120 wpm)
 
@@ -212,13 +212,13 @@ Up to 10 images: beats 1, 2, 3, 4, 5, 6, 8, 9, 10 and 11 (beat 7 is the mirror j
 
 7 slides, its own cut (reworded and reordered, not the YouTube lines).
 
-1. The JoJo pose has a real source. (7 words; picture 1B)
-2. It's called JoJo-dachi. "JoJo standing." (5 words; picture 2B)
-3. Araki on Italy: "very inspired by the statues". (8 words; picture 4A)
-4. The usual telling: Michelangelo's sculptures. (5 words; picture 5A, else 5B; if both fail the look gate, drop this slide (6 slides))
-5. What he likes most: "the torsion of the body". (9 words; picture 6B)
-6. Jonathan got a classical statue's proportions. (6 words; picture 8A)
-7. 2009: the Louvre picked him. One of five artists. (9 words; picture 10B)
+1. The JoJo pose? Statue-inspired. Araki's own words. (7 words; picture 1B)
+2. It's called JoJo-dachi. "JoJo standing." Love that. (7 words; picture 2B)
+3. Araki: Italy's statues inspired him. Makes total sense. (8 words; picture 4A)
+4. The usual telling: Michelangelo's sculptures. I'd believe it. (8 words; picture 5A, else 5B; if both fail the look gate, drop this slide (6 slides))
+5. He likes "the torsion of the body" most. Obviously. (9 words; picture 6B)
+6. Jonathan got classical statue proportions. Jealous, honestly. (7 words; picture 8A)
+7. JoJo art got him in the Louvre. 2009. Mad. (9 words; picture 10B)
 
 Caption: "Stand weird. #jojo #anime"
 Sound: a sound already winning in the anime niche, Muse picks, nothing that gets tagged or removed.
@@ -233,23 +233,23 @@ Count: 55 words, about 28 s at 120 wpm. Hook in the first second; no Subscribe, 
 
 17 slides. Text in the centre column (the grid crops to 3:4), 120 px in from each side, never over a face. Royalty-free music attached, Muse picks from the Drive Music bank.
 
-1. Why does everyone in JoJo stand like that? (picture 1A)
-2. Araki's own words: "As for Italy, I'm very inspired by the statues." (picture 12A) **STRONG SLIDE 2: Instagram re-serves non-followers from this slide.**
-3. It even has a name: JoJo-dachi. "JoJo standing." (picture 2A)
-4. "My trips to Italy and visits to museums..." (picture 4A)
-5. "...were great sources of inspiration." (picture 4B)
-6. The usual telling: his trip to Italy in his twenties... (picture 3B)
-7. ...and his studies of Michelangelo's sculptures. (picture 5A, else 5B; if both fail the look gate, drop this slide (set becomes 16))
-8. What does he like to see most? (picture 6A)
-9. "The torsion of the body in all its forms." (picture 6B)
-10. Jonathan, the first JoJo: (picture 8A)
-11. "a macho, sculpted man with the proportions of a classical statue." (picture 8B)
-12. Poses and sound effects? He puts them down to heavy metal and horror films. (picture 9A)
-13. 2009: the Louvre's comic show picked five artists. (picture 10A)
-14. Araki was one of them. (picture 10B)
-15. Studied statues. Ended up in the Louvre. (picture 11A)
-16. Hold that pose. (picture 12B)
-17. Who stands the weirdest in JoJo? (picture 13A)
+1. Why does everyone in JoJo stand like that? Araki's answer: statues. (picture 1A)
+2. Araki's own words: "As for Italy, I'm very inspired by the statues." Mystery solved. (picture 12A) **STRONG SLIDE 2: Instagram re-serves non-followers from this slide.**
+3. It even has a name: JoJo-dachi. "JoJo standing." Of course it does. (picture 2A)
+4. "My trips to Italy and visits to museums..." Sign me up. (picture 4A)
+5. "...were great sources of inspiration." Clearly paid off. (picture 4B)
+6. The usual telling: his trip to Italy in his twenties... Jealous. (picture 3B)
+7. ...and his studies of Michelangelo's sculptures. Homework, Araki style. (picture 5A, else 5B; if both fail the look gate, drop this slide (set becomes 16))
+8. Gucci's Shinjuku store even hosted Gucci x Hirohiko Araki x Spur. Of course it did. (picture 6A)
+9. What he likes to see most: "the torsion of the body in all its forms." My back hurts. (picture 6B)
+10. Jonathan, the first JoJo, was meant to look like a statue. Built different. (picture 8A)
+11. "a macho, sculpted man with the proportions of a classical statue." Not me. (picture 8B)
+12. Poses and sound effects? He puts them down to heavy metal and horror films. Great combo. (picture 9A)
+13. 2009: the Louvre's comic show picked five artists. Big deal. (picture 10A)
+14. Araki was one of them. Unreal. (picture 10B)
+15. Studied statues. Ended up in the Louvre. Massive flex. (picture 11A)
+16. His JoJo art got him into the Louvre. Hold that pose. I can't, I tried. (picture 12B)
+17. Statue-inspired, in Araki's own words. Who stands the weirdest in JoJo? (picture 13A)
 
 Caption: "Why does everyone in JoJo stand like that? In Araki's own words: "As for Italy, in particular, I'm very inspired by the statues." What he likes to see most is "the torsion of the body in all its forms." The man who studied statues ended up in the Louvre in 2009."
 Hashtags (5): #jojo #jojosbizarreadventure #araki #anime #manga

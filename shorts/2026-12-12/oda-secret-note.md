@@ -165,13 +165,13 @@ Spec: shorts/PLATFORMS.md (Courtney, 11 Dec, relayed by Muse in PR 79 comment 76
 
 7 slides, about 2.5 s each, one line per slide (at 0.3 s a word every line fits its slide).
 
-1. Oda hid a secret note to Naruto. (7 words; picture 1A)
-2. Chapter 766 ran beside Naruto's last two chapters. (8 words; picture 2A)
-3. Luffy eating Ichiraku ramen. Konoha emblem on Nami. (8 words; picture 3A)
-4. Each menu sign's first character spells a message. (8 words; picture 5A)
-5. "Naruto, good job after working so long." (7 words; picture 5B)
-6. Naruto's last page: Luffy's Jolly Roger on a mountain. (9 words; picture 7A)
-7. Kishimoto: "My rival is Eiichiro Oda." (6 words; picture 8A)
+1. Oda hid a secret note to Naruto. Sneaky. (8 words; picture 1A)
+2. Chapter 766 dropped beside Naruto's last two chapters. Timing. (9 words; picture 2A)
+3. Luffy eating Ichiraku ramen. Konoha on Nami. Cute. (8 words; picture 3A)
+4. Each menu sign's first character spells a message. Genius. (9 words; picture 5A)
+5. "Naruto, good job after working so long." I'm crying. (9 words; picture 5B)
+6. Naruto's last page? Luffy's Jolly Roger. Massive respect. (8 words; picture 7A)
+7. Kishimoto: "My rival is Eiichiro Oda." Love it. (8 words; picture 8A)
 
 VOICE (his cloned voice, over the slides): "Oda hid a secret note to Naruto in One Piece. The menu signs' first characters spell: Naruto, good job after working so long. Kishimoto answered: Luffy's Jolly Roger on Naruto's last page." (32 words, about 16 s at 120 wpm)
 
@@ -201,13 +201,13 @@ Up to 10 images: beats 1, 2, 3, 4, 5, 7, 8, 9, 10 and 12 (beat 6 is the menu jok
 
 7 slides, its own cut (reworded and reordered, not the YouTube lines).
 
-1. One Piece chapter 766 hides a goodbye. (7 words; picture 1B)
-2. Read the menu signs in the background. (7 words; picture 5A)
-3. First characters: "Naruto otsukaresan deshita". (5 words; picture 6A)
-4. "Naruto, good job after working so long." (7 words; picture 5B)
-5. Same Jump issue as Naruto's last two chapters. (8 words; picture 2A)
-6. Kishimoto answered on Naruto's last page. (6 words; picture 4B)
-7. Luffy's Jolly Roger, drawn on a mountain by Boruto. (9 words; picture 7A)
+1. One Piece chapter 766 hides a goodbye. Sneaky Oda. (9 words; picture 1B)
+2. Read the menu signs in the background. Go on. (9 words; picture 5A)
+3. First characters: "Naruto otsukaresan deshita". Chills, honestly. (7 words; picture 6A)
+4. "Naruto, good job after working so long." Wholesome. (8 words; picture 5B)
+5. Same Jump issue as Naruto's last two chapters. Perfect. (9 words; picture 2A)
+6. Kishimoto answered on Naruto's last page. Of course. (8 words; picture 4B)
+7. Boruto drew Luffy's Jolly Roger on a mountain. Vandal. (9 words; picture 7A)
 
 Caption: "Read the menu. #onepiece #naruto"
 Sound: a sound already winning in the anime niche, Muse picks, nothing that gets tagged or removed.
@@ -222,23 +222,23 @@ Count: 52 words, about 26 s at 120 wpm. Hook in the first second; no Subscribe, 
 
 17 slides. Text in the centre column (the grid crops to 3:4), 120 px in from each side, never over a face. Royalty-free music attached, Muse picks from the Drive Music bank.
 
-1. Oda hid a secret note to Naruto inside One Piece. (picture 1A)
-2. The first character of each menu sign spells: "Naruto, good job after working so long." (picture 5A) **STRONG SLIDE 2: Instagram re-serves non-followers from this slide.**
-3. One Piece chapter 766. Weekly Shōnen Jump, issue 50 of 2014. (picture 1B)
-4. Same issue as Naruto's final two chapters. (picture 2A)
-5. On the title page, Luffy eats Ichiraku ramen. (picture 3A)
-6. The Konoha emblem is on Nami's dress. (picture 3B)
-7. The One Piece logo: a Konoha symbol, a shuriken and Naruto himself. (picture 4A)
-8. In Japanese: "Naruto otsukaresan deshita". (picture 5B)
-9. Kishimoto answered on Naruto's very last page. (picture 4B)
-10. Luffy's Jolly Roger, drawn on a mountain by Boruto. (picture 7A)
-11. Kishimoto: "My rival is Eiichiro Oda." (picture 8A)
-12. Oda wrote it back, in print. (picture 8B)
-13. They'd meet up and wonder how long their manga would go. (picture 9A)
-14. Naruto ended in November 2014. (picture 10B)
-15. One Piece: in Jump since July 1997. Still going. (picture 10A)
-16. Order the ramen. (picture 11A)
-17. Who would you leave a secret note for? (picture 12A)
+1. Oda hid a secret note to Naruto inside One Piece. I love these two. (picture 1A)
+2. The first character of each menu sign spells: "Naruto, good job after working so long." I'm not crying, you are. (picture 5A) **STRONG SLIDE 2: Instagram re-serves non-followers from this slide.**
+3. One Piece chapter 766. Weekly Shōnen Jump, issue 50 of 2014. Mark it. (picture 1B)
+4. Same issue as Naruto's final two chapters. Perfect timing. (picture 2A)
+5. On the title page, Luffy eats Ichiraku ramen. Good choice. (picture 3A)
+6. The Konoha emblem is on Nami's dress. Stylish. (picture 3B)
+7. The One Piece logo: a Konoha symbol, a shuriken and Naruto himself. Showing off. (picture 4A)
+8. In Japanese: "Naruto otsukaresan deshita". Proper send-off. (picture 5B)
+9. Kishimoto answered on Naruto's very last page. Of course he did. (picture 4B)
+10. Boruto drew Luffy's Jolly Roger on a mountain. Little vandal. (picture 7A)
+11. Kishimoto: "My rival is Eiichiro Oda." Best rivalry going. (picture 8A)
+12. Oda wrote it back, in print. Both ways, love it. (picture 8B)
+13. They'd meet up and wonder how long their manga would go. Imagine that chat. (picture 9A)
+14. Naruto ended in November 2014. Still not over it. (picture 10B)
+15. One Piece: in Jump since July 1997. Still going. Of course. (picture 10A)
+16. Ichiraku ramen was part of Oda's tribute. Order the ramen. (picture 11A)
+17. Oda hid his in a menu. Who would you leave a secret note for? (picture 12A)
 
 Caption: "When Naruto ended in 2014, One Piece chapter 766 ran in the same Jump issue with a hidden goodbye: Luffy eating Ichiraku ramen, the Konoha emblem on Nami's dress, and menu signs whose first characters spell "Naruto, good job after working so long." Naruto's last page answered with Luffy's Jolly Roger on the mountain."
 Hashtags (5): #onepiece #naruto #eiichirooda #anime #manga
