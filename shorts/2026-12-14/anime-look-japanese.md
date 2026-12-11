@@ -280,3 +280,91 @@ Music: royalty-free, attached to the post, Muse picks.
 The YouTube narrated Short above goes up as the Reel, nothing added. Text sits clear of the top 14%, the bottom 35%
 and 6% at each side: the TOP band runs 14 to 38% down and the LOWER band 55 to 65% down. Any line `pick_band` puts
 lower than 65% moves up to 65%. Beat 1's line (LOWER, above the logo) and beat 5's (58 to 66%) end at 65% in the Reel.
+
+## 8. CRAFT (copy spec of 11 Dec)
+
+From Muse's copy spec (PR 79 7610555827). No new facts: every word below is a checked line already in this file.
+
+### Text and emphasis
+
+Text treatment: ALL CAPS, white fill, black stroke 5 to 10% of letter height, hard drop shadow, font Bangers, on every caption and slide line in every build.
+
+Emphasis system: white only. No colours, no boxes: the subject is race, and the captions stay calm, as the pinned comment does.
+
+### Narrated captions
+
+The narrated cut in section 7, in 18 phrase chunks of 4 to 6 words, in order. Captions sit 50 to 60% down, except where the beat table below names another band (a face there).
+
+1. WHY DON'T ANIME CHARACTERS LOOK JAPANESE? (6)
+2. JAPAN HAS A WORD (4)
+3. FOR IT. MUKOKUSEKI. STATELESSNESS. (4)
+4. THE TEXTBOOK EXAMPLES? HELLO KITTY, (5)
+5. MARIO, AND LIGHT YAGAMI. (4)
+6. ONE THEORY: SELL IT WORLDWIDE (5)
+7. WITHOUT MAKING IT OBVIOUS IT'S JAPANESE. (6)
+8. OTHERS SAY: ABSTRACTED BODIES, (4)
+9. SO NOBODY READS AS ANY RACE. (6)
+10. BLOND HAIR? ANIME SHORTHAND FOR FOREIGNER. (6)
+11. THEN HOLLYWOOD MADE DEATH NOTE (5)
+12. IN TWENTY SEVENTEEN. LIGHT YAGAMI (5)
+13. BECAME LIGHT TURNER. WHITE AMERICAN. (5)
+14. I WATCHED IT ONCE. ONCE. (5)
+15. SO DRAW EVERYONE WITH NO NATIONALITY, (6)
+16. AND HOLLYWOOD HANDS THEM ONE. (5)
+17. PASSPORT PENDING. WHICH ANIME CHARACTER (5)
+18. LOOKS THE LEAST JAPANESE? COMMENTS. (5)
+
+No swear in this cut.
+
+### First frame
+
+No intro cards. Each build opens on a face filling at least 80% of the frame width from frame 1.
+
+- Slideshow: 2A, crop "face fills 80%+ width" centred on Light's face at 54%,14%. 1A's face is too small (about 15% of the frame width), so slide 1's line goes on 2A and slide 2's line on 1A (the two pictures swap; lines and order stay)
+- Narrated: 2A, same crop: the hook line goes on 2A and the mukokuseki line on 1A (swap, as below)
+- TikTok video: 2A, same crop
+
+Face check (measured on a gridded preview, 11 Dec): Light's face is about 34% of the 3270 px width, about 1,100 px, so an 80% crop is about 1,375 px wide: no upscale. Passes. 2A is already the thumbnail picture.
+
+### Movement (narrated build; the TikTok video uses the same beats for its lines)
+
+Hard cuts only, no shake anywhere. Seconds are at the clone's 120 wpm. Stills hold 3 to 5 s; a beat outside that is marked. Image = the exact noun spoken; NOUN marks a beat where it is not. Caption position: 50 to 60% down unless that covers a face, then the beat's band as given.
+
+| # | Line | Picture | Dwell | Move | Caption | Noun check |
+|---|---|---|---|---|---|---|
+| 1 | Why don't anime characters look Japanese? | 2A | 3.0 s | slow zoom-in from the face crop | 50 to 60% | ok: Light, the textbook case |
+| 2 | Japan has a word for it. Mukokuseki. Statelessness. | 1A | 4.0 s | vertical pan down Sailor Moon | 50 to 60% | part: a word can't be pictured; Sailor Moon as a stateless face |
+| 3 | The textbook examples? Hello Kitty, Mario, and Light Yagami. | 3A | 4.5 s | slow zoom-in on Light | beat band, LOWER (Rem's face at 60%) | NOUN: Hello Kitty and Mario are not shown, by the pitch rule; Light only |
+| 4 | One theory: sell it worldwide without making it obvious it's Japanese. | 5A | 5.5 s, 0.5 s OVER | slow zoom-in on Light | beat band, LOWER 58 to 66% (Misora at 45%) | NOUN: an idea, not a thing; Light stands in |
+| 5 | Others say: abstracted bodies, so nobody reads as any race. | 7A | 5.0 s | slow zoom-in on the pencil sketch of Light | 50 to 60% | ok: a drawn, abstracted body |
+| 6 | Blond hair? Anime shorthand for foreigner. (open loop) | 8A | 3.0 s | slow zoom-in on America's hair | 50 to 60% | ok: blond, foreign |
+| 7 | Then Hollywood made Death Note in twenty seventeen. | 9A | 4.0 s | slow zoom-in | 50 to 60% | part: Death Note art; no film image by rule |
+| 8 | Light Yagami became Light Turner. White American. | 6A | 3.5 s | slow zoom-in on Light | TOP band (faces at 55%) | NOUN: no film image (real actors are never shown); Light stands in |
+| 9 | I watched it once. Once. So draw everyone with no nationality, | 4A | 5.5 s, 0.5 s OVER | slow zoom-in on Light | TOP band 25 to 38% (L's face at 70%) | NOUN: no thing to show; Light and L |
+| 10 | and Hollywood hands them one. Passport pending. | 10A | 3.5 s | slow zoom-in on Sailor Moon | beat band, 55 to 62% | part: no passport |
+| 11 | Which anime character looks the least Japanese? Comments. | 11A | 4.0 s | slow zoom-in, anchored left on America | 50 to 60% | ok |
+
+This order uses all eleven A pictures once; 4A and 6A come back from the slideshow-only set so the Hollywood line and the moral can split. It replaces the Pictures line in section 7 for the narrated build. Beats 4 and 9 run 0.5 s over.
+
+Split-stack: none, and none needed: the proof here is written (Wikipedia, CBR), not a detail in a panel.
+
+### Narrated structure
+
+- Hook shape: title-claim restated (title: Why Don't Anime Characters Look Japanese?, asked as the question). Finishes on word 6, about 3.0 s at 120 wpm (2.8 to 3.2 s): lands at the 3 s mark.
+- Open loop: "Blond hair?", words 45 to 46 of 91, so 48 to 51%: it opens inside the window, on its top edge. Moving lines does not do better: putting the textbook line after it would open the loop at 38%. Left where it is. It is paid off by "Anime shorthand for foreigner" and then the Hollywood turn.
+- Ending: payoff + spoken comment question ("Passport pending." then "Which anime character looks the least Japanese? Comments."), which loops to the hook in words.
+- Spoken subscribe ask: none in the narrated cut or the TikTok video (checked). The Subscribe line stays only in the pinned comment.
+
+### Slideshow
+
+Slideshow dwell stays 2.8 s (format lock); copy spec 5 to 7 s not applied.
+
+### Poll (YouTube community post)
+
+Question: Why don't anime characters look Japanese? Which theory do you buy?
+
+- Made to sell worldwide
+- Drawn faces just aren't any race
+- Bit of both
+
+Facts: Wikipedia, Mukokuseki (beats 5 and 7): both are given there as theories, and the options say so.

@@ -162,8 +162,8 @@ Gaps:
 
 ## 6. Length
 
-YouTube narrated version (spec of 11 Dec): the narrated cut in section 7, 85 words, about 42 s at the
-clone's 120 wpm (40 to 45 s across 114 to 128 wpm). The full script in section 3 is the source it was cut from.
+YouTube narrated version (spec of 11 Dec): the narrated cut in section 7, 95 words, about 48 s at the
+clone's 120 wpm (45 to 50 s across 114 to 128 wpm). The full script in section 3 is the source it was cut from.
 
 146 spoken words, 10 beats. The clone read 183 to 195 words in 86 to 103 s (VOICE.md, 9 Dec), so about 65 s.
 
@@ -202,6 +202,7 @@ The coolest pirate in One Piece was born a Celestial Dragon.
 His dad? Saint Figarland Garling.
 World Noble bloodline. The lot with the slaves.
 And Shanks has a twin. Shamrock, commander of the Holy Knights.
+So how does a noble baby end up a pirate?
 Roger's crew found him in a treasure chest they'd looted.
 Nicked a box of treasure, got a fucking baby.
 Best thing I've ever found in a box is a spare charger.
@@ -209,9 +210,11 @@ So check every chest before you nick it. Finders keepers.
 Is Shanks still a Celestial Dragon deep down? Comments.
 ```
 
-85 words, about 42 s at the clone's 120 wpm (40 to 45 s across its 114 to 128 wpm).
+95 words, about 48 s at the clone's 120 wpm (45 to 50 s across its 114 to 128 wpm). The open loop line "So how does a
+noble baby end up a pirate?" was moved in from the full script in section 3 on 11 Dec so the cut has an open loop at
+37 to 47% (copy spec; see section 8).
 
-Pictures: 1A, 2A, 3A, 4A, 6A, 7A, 8A, 10A in that order (5A and 9A drop with the clone and apprentice lines). Text pieces as section 2.
+Pictures: the per-beat order in section 8 (all ten A pictures, each once). Text pieces as section 2.
 
 ### YouTube 3: image post
 
@@ -282,3 +285,91 @@ Music: royalty-free, attached to the post, Muse picks.
 The YouTube narrated Short above goes up as the Reel, nothing added. Text sits clear of the top 14%, the bottom 35%
 and 6% at each side: the TOP band runs 14 to 38% down and the LOWER band 55 to 65% down. Any line `pick_band` puts
 lower than 65% moves up to 65%.
+
+## 8. CRAFT (copy spec of 11 Dec)
+
+From Muse's copy spec (PR 79 7610555827). No new facts: every word below is a checked line already in this file.
+
+### Text and emphasis
+
+Text treatment: ALL CAPS, white fill, black stroke 5 to 10% of letter height, hard drop shadow, font Bangers, on every caption and slide line in every build.
+
+Emphasis system: neon word colour, one colour only (yellow #FFE600), on these words in the narrated captions: CELESTIAL DRAGON (both times), FIGARLAND GARLING, TWIN, HOLY KNIGHTS, PIRATE, TREASURE CHEST, LOOTED. Everything else white. No boxes.
+
+### Narrated captions
+
+The narrated cut in section 7, in 19 phrase chunks of 4 to 6 words, in order. Captions sit 50 to 60% down, except where the beat table below names another band (a face there).
+
+1. THE COOLEST PIRATE IN ONE PIECE (6)
+2. WAS BORN A CELESTIAL DRAGON. (5)
+3. HIS DAD? SAINT FIGARLAND GARLING. (5)
+4. WORLD NOBLE BLOODLINE. THE LOT (5)
+5. WITH THE SLAVES. AND SHANKS (5)
+6. HAS A TWIN. SHAMROCK, (4)
+7. COMMANDER OF THE HOLY KNIGHTS. (5)
+8. SO HOW DOES A NOBLE (5)
+9. BABY END UP A PIRATE? (5)
+10. ROGER'S CREW FOUND HIM (4)
+11. IN A TREASURE CHEST THEY'D LOOTED. (6)
+12. NICKED A BOX OF TREASURE, (5)
+13. GOT A F***ING BABY. (4)
+14. BEST THING I'VE EVER FOUND IN (6)
+15. A BOX IS A SPARE CHARGER. (6)
+16. SO CHECK EVERY CHEST (4)
+17. BEFORE YOU NICK IT. FINDERS KEEPERS. (6)
+18. IS SHANKS STILL A (4)
+19. CELESTIAL DRAGON DEEP DOWN? COMMENTS. (5)
+
+Captions censor the one swear (F***ING, chunk 13, about 24 s in), as VOICE.md keeps swearing out of on-screen text; the voice says it in full.
+
+### First frame
+
+No intro cards. Each build opens on a face filling at least 80% of the frame width from frame 1.
+
+- Slideshow: 1A (slide 1), crop "face fills 80%+ width" centred on the face at 58%,16%
+- Narrated: 1A, same crop, then the beat holds on it
+- TikTok video: 1A, same crop
+
+Face check (measured on a gridded preview of the file, 11 Dec): Shanks's face is about 24% of the 2480 px width, about 600 px, so an 80% crop is about 750 px wide and is scaled up about 1.45x. Line art holds up better than a photo, but the look gate must check it at phone size; if it reads soft, this is a GAP for Gemini (a larger official Shanks face, 1080+ across the face). No other Shanks picture in the package has a bigger face (8A measured smaller).
+
+### Movement (narrated build; the TikTok video uses the same beats for its lines)
+
+Hard cuts only, no shake anywhere. Seconds are at the clone's 120 wpm. Stills hold 3 to 5 s; a beat outside that is marked. Image = the exact noun spoken; NOUN marks a beat where it is not. Caption position: 50 to 60% down unless that covers a face, then the beat's band as given.
+
+| # | Line | Picture | Dwell | Move | Caption | Noun check |
+|---|---|---|---|---|---|---|
+| 1 | The coolest pirate in One Piece was born a Celestial Dragon. | 1A | 5.5 s, 0.5 s OVER | slow zoom-in from the face crop | 50 to 60% | ok |
+| 2 | His dad? Saint Figarland Garling. | 2A | 2.5 s, 0.5 s UNDER | slow zoom-in | 50 to 60% | NOUN: Garling is not pictured (section 5 gap); Shanks stands in |
+| 3 | World Noble bloodline. The lot with the slaves. | 3A | 4.0 s | slow zoom-in | TOP band (face at 53%) | NOUN: no Celestial Dragon or slave picture (section 5 gap) |
+| 4 | And Shanks has a twin. Shamrock, commander of the Holy Knights. | 4A | 5.5 s, 0.5 s OVER | slow zoom-in on Shanks in the spread | 50 to 60% | NOUN: Shamrock is not pictured (section 5 gap) |
+| 5 | So how does a noble baby end up a pirate? (open loop) | 9A | 5.0 s | vertical pan down from young Shanks to Roger | TOP band (Buggy's face at 55%) | ok: young Shanks with Roger's crew |
+| 6 | Roger's crew found him in a treasure chest they'd looted. | 6A | 5.0 s | vertical pan down to the chest at 88% | beat band, LOWER at 55% | part: the chest is shown, the baby is not |
+| 7 | Nicked a box of treasure, got a fucking baby. | 7A | 4.5 s | slow zoom-in on young Shanks | TOP band (young Shanks at 57%) | part: Roger's crew, no box |
+| 8 | Best thing I've ever found in a box is a spare charger. | 8A | 6.0 s, 1.0 s OVER | slow zoom-in | 50 to 60% | NOUN: no box or charger (a joke line); Shanks hugging Luffy |
+| 9 | So check every chest before you nick it. Finders keepers. | 5A | 5.0 s | slow zoom-in, anchored right on Shanks | beat band, LOWER over his coat | NOUN: no chest; Roger, Luffy and Shanks |
+| 10 | Is Shanks still a Celestial Dragon deep down? Comments. | 10A | 4.5 s | vertical pan down from Shanks at 14% | TOP band 30 to 38% | ok |
+
+Every A picture is used once, so a long beat has no spare picture to split onto: beats 1, 4 and 8 run over and beat 2 under, as marked. The hook trim below would bring beat 1 to 3 s.
+
+Split-stack: none. No beat has an anime still and a manga panel of the same proof in this package. Where it would go, for Gemini: beat 4 (the chapter 1138 panel where Shamrock calls Shanks his younger twin, under an anime still of Shanks) and beat 6 (the God Valley panel of the baby in the chest), yellow ellipse on Shamrock's face and on the baby.
+
+### Narrated structure
+
+- Hook shape: title-claim restated (title: Shanks Was Born A Celestial Dragon). The claim finishes on word 11, about 5.5 s at 120 wpm (5.2 to 5.8 s across 114 to 128 wpm): it does NOT land within 3 s. The on-screen hook text BORN A CELESTIAL DRAGON is up from frame 1, so the eye gets the claim at once, but the ear is late. Fix ready, not applied (this brief allows section 7 changes only for a subscribe ask or the open loop): trim the line to "Coolest pirate? Born a Celestial Dragon." (6 words, 3.0 s). It drops "in One Piece" and changes no fact.
+- Open loop: "So how does a noble baby end up a pirate?", words 36 to 45 of 95, so 37 to 47%; it closes inside the window and opens 3 points early. It was not in the cut: it is the full script's own line (section 3), moved in on 11 Dec because the cut had no open loop. That took the cut from 85 to 95 words, the top of the 75 to 95 band. Paid off by the next line (the treasure chest).
+- Ending: payoff + spoken comment question ("Finders keepers." then "Is Shanks still a Celestial Dragon deep down? Comments."), which also loops to the hook in words (Celestial Dragon).
+- Spoken subscribe ask: none in the narrated cut or the TikTok video (checked). The Subscribe line stays only in the pinned comment.
+
+### Slideshow
+
+Slideshow dwell stays 2.8 s (format lock); copy spec 5 to 7 s not applied.
+
+### Poll (YouTube community post)
+
+Question: Shanks was born a Celestial Dragon and raised on Roger's ship. What is he deep down?
+
+- Pirate, through and through
+- Still a Celestial Dragon
+- Bit of both
+
+Facts: born the son of Saint Figarland Garling (Wikipedia, beat 1 and 2); Roger his father figure (Comicbook.com, beat 9).

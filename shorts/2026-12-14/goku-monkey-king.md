@@ -288,3 +288,92 @@ Music: royalty-free, attached to the post, Muse picks.
 The YouTube narrated Short above goes up as the Reel, nothing added. Text sits clear of the top 14%, the bottom 35%
 and 6% at each side: the TOP band runs 14 to 38% down and the LOWER band 55 to 65% down. Any line `pick_band` puts
 lower than 65% moves up to 65%: beat 4 (58 to 66%), beat 5 (62 to 66%) and beat 10 (62 to 66%) end at 65% in the Reel.
+
+## 8. CRAFT (copy spec of 11 Dec)
+
+From Muse's copy spec (PR 79 7610555827). No new facts: every word below is a checked line already in this file.
+
+### Text and emphasis
+
+Text treatment: ALL CAPS, white fill, black stroke 5 to 10% of letter height, hard drop shadow, font Bangers, on every caption and slide line in every build.
+
+Emphasis system: neon word colour, one colour only (yellow #FFE600), on these words in the narrated captions: MONKEY KING (both times), SUN WUKONG, POWER POLE, FLYING NIMBUS, MONKEY'S TAIL, A PAIN TO DRAW, DRAGON BALL. Everything else white. No boxes.
+
+### Narrated captions
+
+The narrated cut in section 7, in 19 phrase chunks of 4 to 6 words, in order. Captions sit 50 to 60% down, except where the beat table below names another band (a face there).
+
+1. GOKU IS THE MONKEY KING. (5)
+2. SON GOKU IS JUST (4)
+3. SUN WUKONG READ IN JAPANESE. (5)
+4. STAFF THAT STRETCHES? POWER POLE. (5)
+5. CLOUD HE RIDES? FLYING NIMBUS. (5)
+6. GOKU'S JUST A BOY (4)
+7. WITH A MONKEY'S TAIL, (4)
+8. SO HE'D STAND OUT. (4)
+9. THEN TORIYAMA SAID IT WAS (5)
+10. A PAIN TO DRAW. (4)
+11. SO IT GOT CUT OFF. (5)
+12. LAZY AS SH*T. I RESPECT IT. (6)
+13. NARUTO'S CREATOR SAID PEOPLE HEAR (5)
+14. SON GOKU AND THINK DRAGON BALL. (6)
+15. SO COPY A MONKEY HARD ENOUGH, (6)
+16. AND THE MONKEY BECOMES (4)
+17. THE COPY. KEEP THE TAIL. (5)
+18. WHO ELSE IN ANIME IS (5)
+19. SECRETLY THE MONKEY KING? COMMENTS. (5)
+
+Captions censor the one swear (SH*T, chunk 12, about 28 s in), as VOICE.md keeps swearing out of on-screen text; the voice says it in full.
+
+### First frame
+
+No intro cards. Each build opens on a face filling at least 80% of the frame width from frame 1.
+
+- Slideshow: 1A (slide 1), crop "face fills 80%+ width" centred on kid Goku's face at 45%,20%
+- Narrated: 1A, same crop
+- TikTok video: 1A, same crop
+
+Face check (measured on a gridded preview, 11 Dec): Goku's face is about 20% of the 3753 px width, about 750 px, so an 80% crop is about 940 px wide, scaled up about 1.15x. Clean line art; passes, look gate to confirm at phone size.
+
+### Movement (narrated build; the TikTok video uses the same beats for its lines)
+
+Hard cuts only, no shake anywhere. Seconds are at the clone's 120 wpm. Stills hold 3 to 5 s; a beat outside that is marked. Image = the exact noun spoken; NOUN marks a beat where it is not. Caption position: 50 to 60% down unless that covers a face, then the beat's band as given.
+
+| # | Line | Picture | Dwell | Move | Caption | Noun check |
+|---|---|---|---|---|---|---|
+| 1 | Goku is the Monkey King. | 1A | 2.5 s, 0.5 s UNDER | slow zoom-in from the face crop | 50 to 60% | ok: Goku with staff, cloud and tail |
+| 2 | Son Goku is just Sun Wukong read in Japanese. | 2A | 4.5 s | slow zoom-in on Goku | 50 to 60% | part: Goku shown, Sun Wukong not (section 5 gap) |
+| 3 | Staff that stretches? Power Pole. | 4A | 2.5 s, 0.5 s UNDER | vertical pan along the staff | beat band, LOWER 58 to 66% | ok: the staff |
+| 4 | Cloud he rides? Flying Nimbus. | 5A | 2.5 s, 0.5 s UNDER | slow zoom-in on the Nimbus | beat band, right half 62 to 66% (Piccolo at 57%) | ok: the Nimbus |
+| 5 | Goku's just a boy with a monkey's tail, so he'd stand out. | 6A | 6.0 s, 1.0 s OVER | slow zoom-in on the tail | 50 to 60% | ok: the tail |
+| 6 | Then Toriyama said it was a pain to draw. (open loop) | 7A | 4.5 s | slow zoom-in on Goku | 50 to 60% | part: a manga page, not the tail |
+| 7 | So it got cut off. Lazy as shit. I respect it. | 3A | 5.0 s | slow zoom-in on Goku on the Nimbus | 50 to 60% | NOUN: no picture of the tail cut off (section 5 gap) |
+| 8 | Naruto's creator said people hear Son Goku and think Dragon Ball. | 9A | 5.5 s, 0.5 s OVER | slow zoom-in | TOP band (face at 52%) | ok: Dragon Ball's Goku |
+| 9 | So copy a monkey hard enough, | 8A | 3.0 s | slow zoom-in on Goku at the top | beat band, TOP 34 to 38% on the right | NOUN: the cast, no monkey |
+| 10 | and the monkey becomes the copy. Keep the tail. | 10A | 4.5 s | slow zoom-in on Goku's tail | beat band, LOWER 62 to 66% (Yamcha at 47%) | ok: the tail |
+| 11 | Who else in anime is secretly the Monkey King? Comments. | 11A | 5.0 s | slow zoom-in on Goku | 50 to 60% | ok |
+
+This order uses all eleven A pictures once; 3A, 5A and 8A come back from the slideshow-only set so the staff and cloud get their own nouns and the long lines split. It replaces the Pictures line in section 7 for the narrated build. Beats 1, 3 and 4 run 0.5 s under (a noun each, so kept); beats 5 and 8 run over.
+
+Split-stack: none. The package has official art and Toriyama manga pages, no anime still paired with a panel of the same proof. Where it would go, for Gemini: beat 5 or 7 (an anime still of kid Goku's tail over the manga panel where it is cut off), yellow ellipse on the tail. That is the section 5 gap.
+
+### Narrated structure
+
+- Hook shape: title-claim restated (title: Goku Is The Monkey King). Finishes on word 5, about 2.5 s at 120 wpm (2.3 to 2.6 s): lands within 3 s.
+- Open loop: "Then Toriyama said it was a pain to draw.", words 37 to 45 of 92, so 39 to 49%: inside the window. Paid off by "So it got cut off." No move needed.
+- Ending: payoff + spoken comment question ("Keep the tail." then "Who else in anime is secretly the Monkey King? Comments."), which loops to the hook in words.
+- Spoken subscribe ask: none in the narrated cut or the TikTok video (checked). The Subscribe line stays only in the pinned comment.
+
+### Slideshow
+
+Slideshow dwell stays 2.8 s (format lock); copy spec 5 to 7 s not applied.
+
+### Poll (YouTube community post)
+
+Question: Goku's name comes from which character?
+
+- Sun Wukong, the Monkey King
+- Zhu Bajie
+- Oolong
+
+Facts: Wikipedia, Goku and Sun Wukong (beats 1, 2 and 8): Son Goku is the Japanese reading of Sun Wukong; Zhu Bajie and Oolong are the pigs.

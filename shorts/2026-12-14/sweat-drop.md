@@ -283,3 +283,93 @@ The YouTube narrated Short above goes up as the Reel, nothing added. Text sits c
 and 6% at each side: the TOP band runs 14 to 38% down and the LOWER band 55 to 65% down. Any line `pick_band` puts
 lower than 65% moves up to 65%. Beat 1's line (LOWER, above the Japanese text at 70%) and beat 9's (55 to 60%) already
 fit.
+
+## 8. CRAFT (copy spec of 11 Dec)
+
+From Muse's copy spec (PR 79 7610555827). No new facts: every word below is a checked line already in this file.
+
+### Text and emphasis
+
+Text treatment: ALL CAPS, white fill, black stroke 5 to 10% of letter height, hard drop shadow, font Bangers, on every caption and slide line in every build.
+
+Emphasis system: highlight boxes, one style only (yellow box, black text), on these words in the narrated captions: NOT SWEAT, CODE, REAL SWEAT, POPPING VEIN, ANGER, DROP IT. Everything else white. No neon colours.
+
+### Narrated captions
+
+The narrated cut in section 7, in 20 phrase chunks of 4 to 6 words, in order. Captions sit 50 to 60% down, except where the beat table below names another band (a face there).
+
+1. WHAT DOES THAT GIANT (4)
+2. ANIME SWEAT DROP MEAN? (4)
+3. IT'S NOT SWEAT. IT'S A CODE. (6)
+4. EMBARRASSMENT, EXASPERATION, CONFUSION, DISMAY, SHOCK. (5)
+5. ONE WRITER CALLS IT THE (5)
+6. OH SH*T, I'M IN TROUBLE REACTION. (6)
+7. REAL SWEAT GETS DRAWN (4)
+8. ALL OVER THE BODY. (4)
+9. SO ONE BIG DROP (4)
+10. ON THE HEAD? BODY'S FINE. (5)
+11. DIGNITY'S DEAD. THE RED CROSS? (5)
+12. A POPPING VEIN. ANGER. (4)
+13. THAT RED EMOJI YOU SEND (5)
+14. WHEN YOU'RE FUMING? STRAIGHT OUT (5)
+15. OF ANIME AND MANGA. (4)
+16. I'VE WORN THE BIG (4)
+17. DROP AT FAMILY DINNERS. (4)
+18. SO DON'T SWEAT IT. (4)
+19. JUST DROP IT. WHICH ANIME (5)
+20. CHARACTER SWEATS THE MOST? COMMENTS. (5)
+
+Captions censor the one swear (SH*T, chunk 6, about 12 s in), as VOICE.md keeps swearing out of on-screen text; the voice says it in full.
+
+### First frame
+
+No intro cards. Each build opens on a face filling at least 80% of the frame width from frame 1.
+
+- Slideshow: 1A (slide 1), crop "face fills 80%+ width" centred on Bocchi's face at 50%,22%, the drop on her cheek in frame
+- Narrated: 1A, same crop
+- TikTok video: 1A, same crop
+
+Face check (measured on a gridded preview, 11 Dec): Bocchi's face is about 33% of the 3335 px width, about 1,100 px, so an 80% crop is about 1,375 px wide: no upscale. Passes.
+
+### Movement (narrated build; the TikTok video uses the same beats for its lines)
+
+Hard cuts only, no shake anywhere. Seconds are at the clone's 120 wpm. Stills hold 3 to 5 s; a beat outside that is marked. Image = the exact noun spoken; NOUN marks a beat where it is not. Caption position: 50 to 60% down unless that covers a face, then the beat's band as given.
+
+| # | Line | Picture | Dwell | Move | Caption | Noun check |
+|---|---|---|---|---|---|---|
+| 1 | What does that giant anime sweat drop mean? | 1A | 4.0 s | slow zoom-in from the face crop | 50 to 60% | ok |
+| 2 | It's not sweat. It's a code. Embarrassment, exasperation, confusion, dismay, shock. | 2A | 5.5 s, 0.5 s OVER | slow zoom-in on the drop | 50 to 60% | ok |
+| 3 | One writer calls it the oh shit, I'm in trouble reaction. | 3A | 5.5 s, 0.5 s OVER | slow zoom-in on Kazuma | 50 to 60% | ok: Kazuma side-eye with a drop |
+| 4 | Real sweat gets drawn all over the body. | 4A | 4.0 s | vertical pan down Kita's face and neck | 50 to 60% | ok: real sweat |
+| 5 | So one big drop on the head? Body's fine. Dignity's dead. (open loop) | 5A | 5.5 s, 0.5 s OVER | slow zoom-in on Kazuma | 50 to 60% | NOUN: Kazuma straining, no big drop (section 5 gap) |
+| 6 | The red cross? A popping vein. Anger. | 6A | 3.5 s | slow zoom-in on the chibi's vein | beat band, LOWER 60 to 66% (chibi face at 45%) | ok |
+| 7 | That red emoji you send when you're fuming? | 9A | 4.0 s | vertical pan down from the cat's vein | beat band, 55 to 60% | ok: the red vein symbol, yelling |
+| 8 | Straight out of anime and manga. | 7A | 3.0 s | slow zoom-in on the vein in the hair | 50 to 60% | ok: the vein in the art |
+| 9 | I've worn the big drop at family dinners. | 10A | 4.0 s | slow zoom-in | TOP band (faces at 62%) | NOUN: no drop, no dinner; the band laughing |
+| 10 | So don't sweat it. Just drop it. | 8A | 3.5 s | slow zoom-in on the chibi's drop and vein | TOP band 30 to 38% (chibi face at 70%) | ok: a drop |
+| 11 | Which anime character sweats the most? Comments. | 11A | 3.5 s | slow zoom-in on Bocchi | 50 to 60% | ok |
+
+This order uses all eleven A pictures once; 7A and 8A come back from the slideshow-only set so the emoji line can split and no still runs past 5.5 s. It replaces the Pictures line in section 7 for the narrated build. Beats 2, 3 and 5 run 0.5 s over; no spare picture is left to split onto.
+
+Split-stack: none. The package has official art only, no anime still and manga panel of the same proof. Where it would go, for Gemini: beat 1 or 5 (an anime still of the classic giant drop over a manga panel of the same gag), yellow ellipse on the drop. That is the section 5 gap.
+
+### Narrated structure
+
+- Hook shape: title-claim restated (title: What Does The Anime Sweat Drop Mean?, asked as the question). The question finishes on word 8, about 4.0 s at 120 wpm (3.8 to 4.2 s): it does NOT land within 3 s. The on-screen hook text WHAT DOES THIS DROP MEAN? is up from frame 1. Fix ready, not applied (this brief allows section 7 changes only for a subscribe ask or the open loop): trim to "What does that sweat drop mean?" (6 words, 3.0 s); the picture shows the anime drop, so "giant anime" is carried by the frame.
+- Open loop: "So one big drop on the head?", words 39 to 45 of 92, so 41 to 49%: inside the window. Paid off by "Body's fine. Dignity's dead." No move needed.
+- Ending: payoff + spoken comment question ("So don't sweat it. Just drop it." then "Which anime character sweats the most? Comments.").
+- Spoken subscribe ask: none in the narrated cut or the TikTok video (checked). The Subscribe line stays only in the pinned comment.
+
+### Slideshow
+
+Slideshow dwell stays 2.8 s (format lock); copy spec 5 to 7 s not applied.
+
+### Poll (YouTube community post)
+
+Question: What does the giant anime sweat drop actually show?
+
+- Real sweat
+- Embarrassment, dismay or shock
+- Anger
+
+Facts: Wikipedia, Manga iconography (beats 1, 2, 4, 6): the drop is a convention for emotions; real sweat is drawn all over the body; anger is the cross vein.
