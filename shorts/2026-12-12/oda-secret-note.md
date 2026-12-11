@@ -155,11 +155,11 @@ Picture gaps:
 
 147 spoken words, 12 beats. The clone read 183 to 195 words in 86 to 103 s (VOICE.md, 9 Dec), so about 70 s.
 
-YouTube narrated version (spec of 11 Dec): the narrated cut in section 7, 126 words, about 44 s at 170 wpm. The full script in section 3 is the long telling the cuts come from; it is not the YouTube narrated build.
+YouTube narrated version (spec of 11 Dec): the narrated cut in section 7, 93 words, about 46 s at 120 wpm (the clone reads 114 to 128 wpm). The full script in section 3 is the long telling the cuts come from; it is not the YouTube narrated build.
 
 ## 7. PER PLATFORM (spec of 11 Dec)
 
-Spec: shorts/PLATFORMS.md (Courtney, 11 Dec, relayed by Muse in PR 79 comment 7606870888). Every line below is cut from the beats and proof quotes in sections 1 to 5; nothing new is claimed, and the hedges stay. Word counts: every space-separated word, numbers as one word. Seconds at 170 wpm. The clone has read slower than 170 wpm (VOICE.md, 9 Dec: 183 to 195 words in 86 to 103 s, about 115 wpm); at that pace each cut runs about 1.5 times the seconds given, so Muse times the first render and cuts lines, never speeds the voice. "766" and "2014" count as one word each but are spoken as two or three. Pictures: each slide or beat names the section 2 picture it uses (A or B); no picture appears twice inside one build.
+Spec: shorts/PLATFORMS.md (Courtney, 11 Dec, relayed by Muse in PR 79 comment 7606870888). Every line below is cut from the beats and proof quotes in sections 1 to 5; nothing new is claimed, and the hedges stay. Word counts: every space-separated word, numbers as one word. Seconds at 120 wpm, his clone's measured pace (VOICE.md, Length, 9 Dec: 114 to 128 wpm). Sized to the clone's pace: slideshow VOICE 28 to 32 words, narrated cut 75 to 95, TikTok video 30 to 58. "766" and "2014" count as one word each but are spoken as two or three. Pictures: each slide or beat names the section 2 picture it uses (A or B); no picture appears twice inside one build.
 
 ### YouTube 1: slideshow Short (15 to 20 s)
 
@@ -173,7 +173,7 @@ Spec: shorts/PLATFORMS.md (Courtney, 11 Dec, relayed by Muse in PR 79 comment 76
 6. Naruto's last page: Luffy's Jolly Roger on a mountain. (9 words; picture 7A)
 7. Kishimoto: "My rival is Eiichiro Oda." (6 words; picture 8A)
 
-VOICE (his cloned voice, over the slides): "Oda hid a secret note to Naruto inside One Piece. Chapter 766, same Jump issue as Naruto's last chapters. Luffy eats Ichiraku ramen. The menu signs' first characters spell: Naruto, good job after working so long. Kishimoto answered. Naruto's last page? Luffy's Jolly Roger." (44 words, about 16 s at 170 wpm)
+VOICE (his cloned voice, over the slides): "Oda hid a secret note to Naruto in One Piece. The menu signs' first characters spell: Naruto, good job after working so long. Kishimoto answered: Luffy's Jolly Roger on Naruto's last page." (32 words, about 16 s at 120 wpm)
 
 Music: royalty-free, from the Drive Music bank, Muse picks (no track named here; never MONTAGEM GLORIA, ZORA or NEON BLADE).
 Thumbnail: Luffy's face from beat 1A dead centre (centre-safe: nothing that matters outside the middle 1080 x 1080), 3 words: ODA'S SECRET NOTE. No arrows, circles or pointer marks.
@@ -181,20 +181,17 @@ Title: section 4, option 1. Pinned comment: the one in section 4 (it ends with t
 
 ### YouTube 2: narrated Short (35 to 50 s)
 
-Cut from the full script in section 3: beat 4 (the logo) and beat 9 (meeting up) are dropped. Hook, the one swear (beat 7, about 25 s in), the first-person bit, the fake moral, button and comment CTA all kept, word for word.
+Cut from the full script in section 3, whole sentences only: beats 2 (2014, chapter 766), 4 (the logo), 8 (the rival line), 9 (meeting up) and 10 (Naruto's done) dropped. Hook, the one swear (about 26 s in), the first-person bit, the fake moral, button and comment CTA kept.
 
 Oda hid a secret note to Naruto inside One Piece.
-2014. Naruto's last two chapters, same Jump issue as One Piece chapter 766.
 Title page: Luffy eating Ichiraku ramen, the Leaf symbol on Nami's dress.
 And the menu signs? First character of each one spells: Naruto, good job after working so long.
 I can't read a menu without ordering wrong. Oda hides thank-yous in his.
 Kishimoto answered. Naruto's last page: Luffy's Jolly Roger graffitied on the mountain, by Boruto. Little shit tagged a mountain.
-His words: my rival is Eiichiro Oda. Oda wrote it back in print.
-Naruto's done. One Piece is still going.
 So when you quit, hide a goodbye in the menu. Order the ramen.
 Who would you leave a secret note for? Comments.
 
-Count: 126 words, about 44 s at 170 wpm. Pictures: 1A, 2A, 3A, 5A, 6A, 7A, 8A, 10A, 11A, 12A. Title, description and pinned comment: section 4.
+Count: 93 words, about 46 s at 120 wpm. Pictures: 1A, 3A, 5A, 6A, 7A, 11A, 12A. Title, description and pinned comment: section 4.
 
 ### YouTube 3: image posts
 
@@ -217,9 +214,9 @@ Sound: a sound already winning in the anime niche, Muse picks, nothing that gets
 
 ### TikTok 2: video (15 to 30 s)
 
-"Oda hid a secret note to Naruto inside One Piece. Chapter 766 ran in the same Jump issue as Naruto's last two chapters. Luffy's eating Ichiraku ramen, and the first character of each menu sign spells: Naruto, good job after working so long. Kishimoto answered. Naruto's last page: Luffy's Jolly Roger on the mountain, drawn by Boruto. Who would you leave a secret note for?"
+"Oda hid a secret note to Naruto inside One Piece. Luffy's eating Ichiraku ramen, and the first character of each menu sign spells: Naruto, good job after working so long. Kishimoto answered. Naruto's last page: Luffy's Jolly Roger on the mountain, drawn by Boruto. Who would you leave a secret note for?"
 
-Count: 65 words, about 23 s at 170 wpm. Hook in the first second; no Subscribe, no YouTube CTA. No swearing in this cut. Pictures: 1A, 2A, 3A, 5A, 7A, 12A.
+Count: 52 words, about 26 s at 120 wpm. Hook in the first second; no Subscribe, no YouTube CTA. No swearing in this cut. Pictures: 1A, 3A, 5A, 7A, 12A.
 
 ### Instagram 1: carousel (1080 x 1350, 4:5)
 

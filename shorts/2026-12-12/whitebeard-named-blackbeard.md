@@ -154,11 +154,11 @@ Picture gaps:
 149 spoken words (the year written as spoken), 11 beats. The clone read 183 to 195 words in 86 to 103 s (VOICE.md,
 9 Dec), so about 70 s.
 
-YouTube narrated version (spec of 11 Dec): the narrated cut in section 7, 119 words, about 42 s at 170 wpm. The full script in section 3 is the long telling the cuts come from; it is not the YouTube narrated build.
+YouTube narrated version (spec of 11 Dec): the narrated cut in section 7, 94 words, about 47 s at 120 wpm (the clone reads 114 to 128 wpm). The full script in section 3 is the long telling the cuts come from; it is not the YouTube narrated build.
 
 ## 7. PER PLATFORM (spec of 11 Dec)
 
-Spec: shorts/PLATFORMS.md (Courtney, 11 Dec, relayed by Muse in PR 79 comment 7606870888). Every line below is cut from the beats and proof quotes in sections 1 to 5; nothing new is claimed, and the hedges stay. Word counts: every space-separated word, numbers as one word. Seconds at 170 wpm. The clone has read slower than 170 wpm (VOICE.md, 9 Dec: 183 to 195 words in 86 to 103 s, about 115 wpm); at that pace each cut runs about 1.5 times the seconds given, so Muse times the first render and cuts lines, never speeds the voice. Pictures: each slide or beat names the section 2 picture it uses (A or B); no picture appears twice inside one build.
+Spec: shorts/PLATFORMS.md (Courtney, 11 Dec, relayed by Muse in PR 79 comment 7606870888). Every line below is cut from the beats and proof quotes in sections 1 to 5; nothing new is claimed, and the hedges stay. Word counts: every space-separated word, numbers as one word. Seconds at 120 wpm, his clone's measured pace (VOICE.md, Length, 9 Dec: 114 to 128 wpm). Sized to the clone's pace: slideshow VOICE 28 to 32 words, narrated cut 75 to 95, TikTok video 30 to 58. Pictures: each slide or beat names the section 2 picture it uses (A or B); no picture appears twice inside one build.
 
 ### YouTube 1: slideshow Short (15 to 20 s)
 
@@ -172,7 +172,7 @@ Spec: shorts/PLATFORMS.md (Courtney, 11 Dec, relayed by Muse in PR 79 comment 76
 6. Thatch: the commander Blackbeard killed for his fruit. (8 words; picture 9A (no Thatch picture exists: gap in section 5))
 7. One pirate. Three names. Planned? Your call. (7 words; picture 6A)
 
-VOICE (his cloned voice, over the slides): "Whitebeard is named after Blackbeard. The real one. Edward Teach, English pirate. Whitebeard's real name? Edward Newgate. That Edward comes off Teach. Oda's own Blackbeard? Marshall D. Teach. Old records also write Teach as Thatch. And Thatch is the commander Blackbeard killed. Planned? Your call." (45 words, about 16 s at 170 wpm)
+VOICE (his cloned voice, over the slides): "Whitebeard is named after Blackbeard. The real one, Edward Teach. Whitebeard's real name? Edward Newgate. Oda's Blackbeard? Marshall D. Teach. Old records say Thatch. Thatch is who Blackbeard killed. Planned? Your call." (32 words, about 16 s at 120 wpm)
 
 Music: royalty-free, from the Drive Music bank, Muse picks (no track named here; never MONTAGEM GLORIA, ZORA or NEON BLADE).
 Thumbnail: Whitebeard's face from beat 1A dead centre (centre-safe: nothing that matters outside the middle 1080 x 1080), 3 words: NAMED AFTER BLACKBEARD. No arrows, circles or pointer marks.
@@ -180,19 +180,19 @@ Title: section 4, option 1. Pinned comment: the one in section 4 (it ends with t
 
 ### YouTube 2: narrated Short (35 to 50 s)
 
-Cut from the full script in section 3: beat 7 (Shirohige) and beat 9 (the wounds) are dropped. Hook, the one swear (beat 5, about 15 s in), the first-person bit, the fake moral, button and comment CTA all kept, word for word.
+Cut from the full script in section 3, whole sentences only: beats 7 (Shirohige) and 9 (the wounds) dropped, plus "English pirate, killed in seventeen eighteen.", "Edward, Teach, Thatch. Captain, killer and victim, all wearing one dead pirate's names." and "Pick the beard colour first." "Then" dropped from beat 4. Hook, the one swear (about 17 s in), the first-person bit, the fake moral, button and comment CTA kept.
 
 Whitebeard is named after Blackbeard. The real one.
-Real Blackbeard was Edward Teach. English pirate, killed in seventeen eighteen.
+Real Blackbeard was Edward Teach.
 Whitebeard's real name? Edward Newgate. That Edward is lifted straight off Teach.
-Then Oda named his actual Blackbeard Marshall D. Teach.
+Oda named his actual Blackbeard Marshall D. Teach.
 But the old records also write Teach as Thatch. And Thatch is the Whitebeard commander Blackbeard fucking murdered for his Devil Fruit.
-Edward, Teach, Thatch. Captain, killer and victim, all wearing one dead pirate's names. Planned? Your call.
+Planned? Your call.
 I grew a moustache in year eleven. Nobody named an emperor after it.
-So name your kid after a pirate. Pick the beard colour first. Facial hair is destiny.
+So name your kid after a pirate. Facial hair is destiny.
 Who else in One Piece is named after a real pirate? Comments.
 
-Count: 119 words, about 42 s at 170 wpm. Pictures: 1A, 2A, 3A, 4A, 5A, 6A, 8A, 10A, 11A. Title, description and pinned comment: section 4.
+Count: 94 words, about 47 s at 120 wpm. Pictures: 1A, 2A, 3A, 4A, 5A, 6A, 8A, 10A, 11A. Title, description and pinned comment: section 4.
 
 ### YouTube 3: image posts
 
@@ -215,9 +215,9 @@ Sound: a sound already winning in the anime niche, Muse picks, nothing that gets
 
 ### TikTok 2: video (15 to 30 s)
 
-"Whitebeard is named after Blackbeard. The real one. Real Blackbeard was Edward Teach, English pirate. Whitebeard's real name? Edward Newgate. That Edward is lifted straight off Teach. Oda named his own Blackbeard Marshall D. Teach. Old records also write Teach as Thatch. Thatch is the commander Blackbeard murdered for his Devil Fruit. Captain, killer, victim. Planned? Your call. Who else in One Piece is named after a real pirate?"
+"Whitebeard is named after Blackbeard. The real one. Real Blackbeard was Edward Teach. Whitebeard's real name? Edward Newgate. That Edward is lifted straight off Teach. Oda named his own Blackbeard Marshall D. Teach. Old records also write Teach as Thatch. Thatch is the commander Blackbeard murdered for his Devil Fruit. Planned? Your call."
 
-Count: 69 words, about 24 s at 170 wpm. Hook in the first second; no Subscribe, no YouTube CTA. No swearing in this cut. Pictures: 1A, 2A, 3A, 4A, 5A, 6A, 11A.
+Count: 53 words, about 26 s at 120 wpm. Hook in the first second; no Subscribe, no YouTube CTA. No swearing in this cut. Pictures: 1A, 2A, 3A, 4A, 5A, 6A.
 
 ### Instagram 1: carousel (1080 x 1350, 4:5)
 

@@ -164,11 +164,11 @@ Picture gaps:
 
 150 spoken words, 13 beats. The clone read 183 to 195 words in 86 to 103 s (VOICE.md, 9 Dec), so about 70 s.
 
-YouTube narrated version (spec of 11 Dec): the narrated cut in section 7, 129 words, about 46 s at 170 wpm. The full script in section 3 is the long telling the cuts come from; it is not the YouTube narrated build.
+YouTube narrated version (spec of 11 Dec): the narrated cut in section 7, 95 words, about 48 s at 120 wpm (the clone reads 114 to 128 wpm). The full script in section 3 is the long telling the cuts come from; it is not the YouTube narrated build.
 
 ## 7. PER PLATFORM (spec of 11 Dec)
 
-Spec: shorts/PLATFORMS.md (Courtney, 11 Dec, relayed by Muse in PR 79 comment 7606870888). Every line below is cut from the beats and proof quotes in sections 1 to 5; nothing new is claimed, and the hedges stay. Word counts: every space-separated word, numbers as one word. Seconds at 170 wpm. The clone has read slower than 170 wpm (VOICE.md, 9 Dec: 183 to 195 words in 86 to 103 s, about 115 wpm); at that pace each cut runs about 1.5 times the seconds given, so Muse times the first render and cuts lines, never speeds the voice. Araki's quoted words in every cut come from the fan-wiki Lucca transcript (section 5 flags it); Michelangelo is only ever "the usual telling", never his quote. Pictures: each slide or beat names the section 2 picture it uses (A or B); no picture appears twice inside one build.
+Spec: shorts/PLATFORMS.md (Courtney, 11 Dec, relayed by Muse in PR 79 comment 7606870888). Every line below is cut from the beats and proof quotes in sections 1 to 5; nothing new is claimed, and the hedges stay. Word counts: every space-separated word, numbers as one word. Seconds at 120 wpm, his clone's measured pace (VOICE.md, Length, 9 Dec: 114 to 128 wpm). Sized to the clone's pace: slideshow VOICE 28 to 32 words, narrated cut 75 to 95, TikTok video 30 to 58. Araki's quoted words in every cut come from the fan-wiki Lucca transcript (section 5 flags it). Pictures: each slide or beat names the section 2 picture it uses (A or B); no picture appears twice inside one build.
 
 ### YouTube 1: slideshow Short (15 to 20 s)
 
@@ -182,7 +182,7 @@ Spec: shorts/PLATFORMS.md (Courtney, 11 Dec, relayed by Muse in PR 79 comment 76
 6. 2009: the Louvre picked him. One of five. (8 words; picture 10A)
 7. Studied statues. Ended up in the Louvre. (7 words; picture 11A)
 
-VOICE (his cloned voice, over the slides): "Why does everyone in JoJo stand like that? It's got a name: JoJo-dachi. Araki's words: as for Italy, I'm very inspired by the statues. Most of all, the torsion of the body. In 2009 the Louvre picked him. Studied statues, ended up in the Louvre." (45 words, about 16 s at 170 wpm)
+VOICE (his cloned voice, over the slides): "Why does everyone in JoJo stand like that? It's called JoJo-dachi. Araki: I'm very inspired by the statues. In 2009 the Louvre picked him. Studied statues, ended up in the Louvre." (31 words, about 16 s at 120 wpm)
 
 Music: royalty-free, from the Drive Music bank, Muse picks (no track named here; never MONTAGEM GLORIA, ZORA or NEON BLADE).
 Thumbnail: Gyro's pose from beat 12A dead centre (centre-safe: nothing that matters outside the middle 1080 x 1080), 3 words: JOJO POSE = STATUE. No arrows, circles or pointer marks.
@@ -190,21 +190,19 @@ Title: section 4, option 1. Pinned comment: the one in section 4 (it ends with t
 
 ### YouTube 2: narrated Short (35 to 50 s)
 
-Cut from the full script in section 3: beat 4 (trips and museums) and beat 9 (heavy metal and horror) are dropped. Hook, the one swear (the fifth line here, about 15 s in), the first-person bit, the fake moral, button and comment CTA all kept, word for word.
+Cut from the full script in section 3, whole sentences only: beats 4 (museums), 5 (Michelangelo), 8 (Jonathan) and 9 (heavy metal) dropped, and "Could land you in a museum." from the moral. Hook, the one swear (about 15 s in), the first-person bit, the fake moral, button and comment CTA kept.
 
 Why does everyone in JoJo stand like that?
 It's even got a name: JoJo-dachi. JoJo standing.
 Araki's own words: as for Italy, I'm very inspired by the statues.
-The usual telling: his trip to Italy in his twenties, studying Michelangelo's sculptures.
 His words: the torsion of the body in all its forms. Twist the fucker till it looks expensive.
 I tried one in the mirror. Pulled something. Marble doesn't pull a hamstring.
-Jonathan, the first JoJo? A macho, sculpted man with the proportions of a classical statue.
 Then the Louvre picked him. One of five artists in its 2009 comic show.
 Studied statues in museums, ended up in the Louvre.
-So stand weird. Could land you in a museum. Hold that pose.
+So stand weird. Hold that pose.
 Who stands the weirdest in JoJo? Comments.
 
-Count: 129 words, about 46 s at 170 wpm. Pictures: 1A, 2A, 3A (else 3B), 5A (else 5B; if both fail the look gate, 4A carries the line), 6A, 7A, 8A, 10A, 11A, 12A, 13A. Title, description and pinned comment: section 4.
+Count: 95 words, about 48 s at 120 wpm. Pictures: 1A, 2A, 3A (else 3B; 3A was never seen, section 5), 6A, 7A, 10A, 11A, 12A, 13A. Title, description and pinned comment: section 4.
 
 ### YouTube 3: image posts
 
@@ -227,9 +225,9 @@ Sound: a sound already winning in the anime niche, Muse picks, nothing that gets
 
 ### TikTok 2: video (15 to 30 s)
 
-"Why does everyone in JoJo stand like that? It's even got a name: JoJo-dachi. Araki's own words: as for Italy, I'm very inspired by the statues. What he likes to see most? The torsion of the body in all its forms. Jonathan, the first JoJo, got the proportions of a classical statue. Then in 2009 the Louvre picked him. Studied statues, ended up in the Louvre. Who stands the weirdest?"
+"Why does everyone in JoJo stand like that? It's even got a name: JoJo-dachi. Araki's own words: as for Italy, I'm very inspired by the statues. What he likes to see most? The torsion of the body. Then in 2009 the Louvre picked him. Studied statues, ended up in the Louvre. Who stands the weirdest?"
 
-Count: 70 words, about 25 s at 170 wpm. Hook in the first second; no Subscribe, no YouTube CTA. No swearing in this cut. Pictures: 1A, 2A, 3A (else 3B), 6A, 8A, 10A, 11A, 13A.
+Count: 55 words, about 28 s at 120 wpm. Hook in the first second; no Subscribe, no YouTube CTA. No swearing in this cut. Pictures: 1A, 2A, 3A (else 3B), 6A, 10A, 11A, 13A.
 
 ### Instagram 1: carousel (1080 x 1350, 4:5)
 

@@ -138,11 +138,11 @@ Picture gaps:
 
 148 spoken words, 12 beats. The clone read 183 to 195 words in 86 to 103 s (VOICE.md, 9 Dec), so about 70 s.
 
-YouTube narrated version (spec of 11 Dec): the narrated cut in section 7, 116 words, about 41 s at 170 wpm. The full script in section 3 is the long telling the cuts come from; it is not the YouTube narrated build.
+YouTube narrated version (spec of 11 Dec): the narrated cut in section 7, 88 words, about 44 s at 120 wpm (the clone reads 114 to 128 wpm). The full script in section 3 is the long telling the cuts come from; it is not the YouTube narrated build.
 
 ## 7. PER PLATFORM (spec of 11 Dec)
 
-Spec: shorts/PLATFORMS.md (Courtney, 11 Dec, relayed by Muse in PR 79 comment 7606870888). Every line below is cut from the beats and proof quotes in sections 1 to 5; nothing new is claimed, and the hedges stay. Word counts: every space-separated word, numbers as one word. Seconds at 170 wpm. The clone has read slower than 170 wpm (VOICE.md, 9 Dec: 183 to 195 words in 86 to 103 s, about 115 wpm); at that pace each cut runs about 1.5 times the seconds given, so Muse times the first render and cuts lines, never speeds the voice. Pictures: each slide or beat names the section 2 picture it uses (A or B); no picture appears twice inside one build.
+Spec: shorts/PLATFORMS.md (Courtney, 11 Dec, relayed by Muse in PR 79 comment 7606870888). Every line below is cut from the beats and proof quotes in sections 1 to 5; nothing new is claimed, and the hedges stay. Word counts: every space-separated word, numbers as one word. Seconds at 120 wpm, his clone's measured pace (VOICE.md, Length, 9 Dec: 114 to 128 wpm). Sized to the clone's pace: slideshow VOICE 28 to 32 words, narrated cut 75 to 95, TikTok video 30 to 58. Pictures: each slide or beat names the section 2 picture it uses (A or B); no picture appears twice inside one build.
 
 ### YouTube 1: slideshow Short (15 to 20 s)
 
@@ -155,7 +155,7 @@ Spec: shorts/PLATFORMS.md (Courtney, 11 Dec, relayed by Muse in PR 79 comment 76
 5. The editor's first thought on them: a little feminine. (9 words; picture 6A)
 6. China's biggest anime stream later altered them. (7 words; picture 10A)
 
-VOICE (his cloned voice, over the slides): "Why does Tanjiro wear those earrings? Blame his editor. First draft: no scar, no earrings. Editor Katayama said his look had no impact. Wanted him to pop, like Kenshin's scar. Gotouge's whole reply? Got it. The editor's first thought on them? A little feminine." (44 words, about 16 s at 170 wpm)
+VOICE (his cloned voice, over the slides): "Why does Tanjiro wear earrings? Blame his editor. First draft: no scar, no earrings. The editor wanted him to pop, like Kenshin's scar. Gotouge said got it. Editor's verdict? A little feminine." (32 words, about 16 s at 120 wpm)
 
 Music: royalty-free, from the Drive Music bank, Muse picks (no track named here; never MONTAGEM GLORIA, ZORA or NEON BLADE).
 Thumbnail: Tanjiro's face from beat 1A dead centre, both earrings in frame (centre-safe: nothing that matters outside the middle 1080 x 1080), 3 words: EARRINGS = EDITOR. No arrows, circles or pointer marks.
@@ -163,20 +163,18 @@ Title: section 4, option 1. Pinned comment: the one in section 4 (it ends with t
 
 ### YouTube 2: narrated Short (35 to 50 s)
 
-Cut from the full script in section 3: beat 7 (Yoriichi) and beat 8 (Muzan, and with it the swear) are dropped, so this cut is clean. Hook, the first-person bit, the fake moral, button and comment CTA all kept, word for word. Beat 9 (Urokodaki) stays because the fake moral's "cover your face" needs it; its picture is still the gap named in section 5 (Gemini to source an official 1080p Urokodaki frame). If no frame comes, drop beat 9 and the moral's second sentence ("Or just cover your face."): 99 words, about 35 s.
+Cut from the full script in section 3, whole sentences only: beats 5 (the editor's call), 7 (Yoriichi), 8 (Muzan, and with it the swear) and 9 (Urokodaki, the picture gap) dropped, and the moral's "Or just cover your face." with it. So this cut is clean and has no picture gap. Hook, the first-person bit, the fake moral, button and comment CTA kept.
 
 Why does Tanjiro wear those earrings? Blame his editor.
 First draft Tanjiro: no scar, no earrings.
 Editor Katayama said there was no impact in his look. Wanted something to make him pop, like Kenshin's scar.
 Gotouge's whole reply? Got it. I can't get that out of anyone.
-So the earrings were the editor's call. Gotouge just drew them.
 And the editor's first thought on them? A little feminine.
-Same editor called Urokodaki's face too plain. Gotouge's fix? Covered it up.
 Then on China's biggest anime stream, the earrings got altered. They feared the design would offend.
-So if someone calls you plain, accessorise. Or just cover your face.
+So if someone calls you plain, accessorise.
 What should the editor have added instead? Comments.
 
-Count: 116 words, about 41 s at 170 wpm. Pictures: 1A, 2A, 3A, 4A, 5A, 6A, the beat 9 gap, 10A, 11A, 12A. Title, description and pinned comment: section 4.
+Count: 88 words, about 44 s at 120 wpm. Pictures: 1A, 2A, 3A, 4A, 6A, 10A, 11A, 12A. Title, description and pinned comment: section 4.
 
 ### YouTube 3: image posts
 
@@ -199,9 +197,9 @@ Sound: a sound already winning in the anime niche, Muse picks, nothing that gets
 
 ### TikTok 2: video (15 to 30 s)
 
-"Tanjiro's earrings? Blame his editor. First draft Tanjiro: no scar, no earrings. Editor Katayama said there was no impact in his look. Wanted something to make him pop, like Kenshin's scar. Gotouge's whole reply? Got it. And the editor's first thought on them? A little feminine. Then China's biggest anime stream altered them. What should the editor have added instead?"
+"Tanjiro's earrings? Blame his editor. First draft Tanjiro: no scar, no earrings. Editor Katayama said there was no impact in his look. Wanted something to make him pop, like Kenshin's scar. The editor's first thought on them? A little feminine. Then China's biggest anime stream altered them. What should the editor have added instead?"
 
-Count: 60 words, about 21 s at 170 wpm. Hook in the first second; no Subscribe, no YouTube CTA. No swearing in this cut. Pictures: 1A, 2A, 3A, 4A, 6A, 10A, 12A.
+Count: 54 words, about 27 s at 120 wpm. Hook in the first second; no Subscribe, no YouTube CTA. No swearing in this cut. Pictures: 1A, 2A, 3A, 6A, 10A, 12A.
 
 ### Instagram 1: carousel (1080 x 1350, 4:5)
 
