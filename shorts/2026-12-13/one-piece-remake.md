@@ -131,3 +131,115 @@ Picture gaps:
 ## 6. Length
 
 142 spoken words, 13 beats. The clone read 183 to 195 words in 86 to 103 s (VOICE.md, 9 Dec), so about 65 s.
+
+YouTube narrated version (spec of 11 Dec): the cut in section 7, 131 spoken words, about 46 s at 170 a minute. The full script in section 3 is the long version, kept for reference and as the source of every cut.
+
+## 7. PER PLATFORM (spec of 11 Dec)
+
+Spec: shorts/PLATFORMS.md (his order of 11 Dec). Condensed from sections 1 to 5 only; nothing here is new fact. 1,180 is "as of the build day": Muse uses the infobox number on the post day (slide 1 of the TikTok set and slide 4 of the carousel too). "Worked on" Attack on Titan, never "directed". "Roughly" up to the Baratie. Why it was made (the WIT president's 4:3 line) stays held out.
+
+### YouTube 1: slideshow Short (15 to 20 s)
+
+7 slides at about 2.5 to 3 s each. One line per slide, shown whole; at 0.3 s a word every line fits its slot.
+
+1. ONE PIECE IS STARTING OVER (5 words)
+2. Netflix's The One Piece, by WIT Studio (7 words)
+3. 7 episodes. The first 50 chapters. (6 words)
+4. Roughly up to Sanji at the Baratie (7 words)
+5. Mayumi Tanaka is back as Luffy (6 words)
+6. All 7 at once. 4 February. (6 words)
+7. The original keeps going: 26 a year, max (8 words)
+
+VOICE (his cloned voice, over the slides; 43 words, about 16 s):
+
+> One Piece is starting again from episode one. Netflix's The One Piece, made by WIT Studio. Seven episodes, the first fifty chapters, roughly up to Sanji at the Baratie. Mayumi Tanaka is back as Luffy. All seven drop at once, February the fourth.
+
+No swearing in the slides or the VOICE. Music: a royalty-free bank track, Muse picks, not the one used in the slot before. Thumbnail: as section 4, the words in the centre third (centre-safe), no arrows, circles or pointer marks. Pin: the section 4 pinned comment (carries the Subscribe CTA).
+
+Proof: Slides and VOICE: beats 1, 3 and 6 to 10 (Tudum: "seven episodes and cover the first 50 chapters", "produced by the renowned WIT Studio"; Anime Corner: "until Luffy's meeting with Sanji at the Baratie", "Mayumi Tanaka will reprise the role of Luffy", "Premieres February 4 on Netflix", "release all 7 episodes at once"; Wikipedia: "a maximum of 26 episodes annually").
+
+### YouTube 2: narrated Short (35 to 50 s)
+
+131 spoken words, about 46 s at 170 a minute. Hook in the first second; ends on the fake moral, the button and the comment CTA. Pictures and text bands: section 2, same beats.
+
+```
+One Piece is starting again from episode one.
+The original's been on since October 1999. Eleven hundred and eighty episodes.
+Now Netflix is making it again. It's called The One Piece. Made by WIT Studio, with Fuji TV and Toei.
+The director worked on Attack on Titan.
+Seven episodes. The first fifty chapters. Roughly up to Luffy meeting Sanji at the Baratie.
+And Luffy keeps his voice. Mayumi Tanaka is back.
+All seven drop at once. February the fourth.
+The original isn't stopping either. Twenty-six episodes a year, max.
+I started the original at fourteen. I'm still on Water Seven. I'll be fucking dead before I catch up.
+So if you never started One Piece? Wait. Being lazy finally paid off. Lazy wins.
+Old One Piece or new One Piece? Comments.
+```
+
+Cut from the full script: "who make the original", "That's", "It just dropped to". Episode count is 1,180 as of the build day (Wikipedia infobox, "As of September 27, 2026"): if the infobox has moved by the post date, Muse says the number on the day. One swear, about 36 s in (beat 11), none in the first 3 s. The WIT president's "why" line stays held out.
+
+### YouTube 3: image posts
+
+Up to 10 images: the YouTube slideshow slides above, plus beats from section 2 if room, each picture full-bleed with its on-screen text piece in its section 2 band (TOP 12 to 38% or LOWER 55 to 66%), never over a face. No picture twice.
+
+### TikTok 1: photo post (its own cut)
+
+7 slides, reworded and reordered from the YouTube set, short text per slide:
+
+1. 1,180 episodes. Too many? (4 words)
+2. Netflix and WIT Studio are starting it over (8 words)
+3. Its director worked on Attack on Titan (7 words)
+4. 7 episodes cover the first 50 chapters (7 words)
+5. The story runs roughly to Sanji at the Baratie (9 words)
+6. Luffy's voice, Mayumi Tanaka, returns (5 words)
+7. All 7 drop on Netflix, 4 Feb (7 words)
+
+Caption: "Your excuse to finally start One Piece. #onepiece #anime"
+
+Sound: a sound already winning in the anime niche, Muse picks, nothing that gets tagged or removed.
+
+Proof: Beats 2, 3 and 5 to 9 and their quotes (Tudum: "director Masashi Koizuka ( Attack on Titan , Moonrise )"; Wikipedia infobox 1,180 as of 27 Sep 2026).
+
+### TikTok 2: video (15 to 30 s)
+
+66 spoken words, about 23 s at 170 a minute. Hook in the first second, no Subscribe and no YouTube CTA. One swear, past the first 3 s, spoken only.
+
+```
+One Piece is starting again from episode one.
+Netflix's The One Piece, made by WIT Studio. Seven episodes, the first fifty chapters, roughly up to Sanji at the Baratie.
+Mayumi Tanaka is back as Luffy. All seven drop at once, February the fourth.
+I'm still on Water Seven. I'll be fucking dead before I catch up.
+Never started? Being lazy finally paid off. Old or new?
+```
+
+### Instagram 1: carousel (1080 x 1350, 4:5)
+
+15 slides. Text in the centre column (the grid crops to 3:4), never over a face. Pictures from section 2, none twice. Music attached: a royalty-free bank track, Muse picks.
+
+1. ONE PIECE IS STARTING OVER (5 words)
+2. NETFLIX IS REMAKING IT FROM THE START (7 words) **(STRONG: Instagram re-serves non-followers from slide 2)**
+3. The original: on since October 1999 (6 words)
+4. 1,180 episodes and counting (4 words)
+5. The new one: THE ONE PIECE, by WIT Studio (9 words)
+6. With Shueisha, Fuji TV and Toei Animation (7 words)
+7. Director Masashi Koizuka worked on Attack on Titan (8 words)
+8. Season 1: 7 episodes (4 words)
+9. The first 50 chapters of the East Blue Saga (9 words)
+10. Roughly up to Luffy meeting Sanji at the Baratie (9 words)
+11. Mayumi Tanaka is back as Luffy (6 words)
+12. All 7 episodes at once: 4 February 2027 (8 words)
+13. The original keeps going: max 26 episodes a year (9 words)
+14. Never started? Being lazy finally paid off. (7 words)
+15. Old One Piece or new? Comment. (6 words)
+
+Slide 2 is the strong one: who is doing it, said as the headline, so a non-follower served slide 2 gets the claim at once.
+
+Caption: "One Piece is starting over. THE ONE PIECE by WIT Studio does the first 50 chapters in 7 episodes, roughly up to Sanji at the Baratie. Mayumi Tanaka is back as Luffy. All 7 on Netflix from 4 February 2027. Old or new?"
+
+Hashtags (5): #onepiece #theonepiece #netflix #anime #luffy
+
+Proof: Slides 3 to 13 are beats 2 to 10 and their quotes (slide 2: Anime Corner "recreation of the ONE PIECE manga, starting from the East Blue arc"; slide 6: Tudum "in collaboration with Shueisha, Fuji Television Network, and Toei Animation"; slide 9: "the introductory East Blue Saga").
+
+### Instagram 2: Reel
+
+The YouTube narrated cut above (131 words, about 46 s), 9:16, goes up as the Reel. Text stays out of the top 14%, the bottom 35% and 6% each side: so the section 2 LOWER band (55 to 66%) is pulled up to 55 to 64% for the Reel, and TOP stays 14 to 38%.

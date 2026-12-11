@@ -149,3 +149,113 @@ Picture gaps:
 ## 6. Length
 
 150 spoken words, 12 beats. The clone read 183 to 195 words in 86 to 103 s (VOICE.md, 9 Dec), so about 70 s.
+
+YouTube narrated version (spec of 11 Dec): the cut in section 7, 116 spoken words, about 41 s at 170 a minute. The full script in section 3 is the long version, kept for reference and as the source of every cut.
+
+## 7. PER PLATFORM (spec of 11 Dec)
+
+Spec: shorts/PLATFORMS.md (his order of 11 Dec). Condensed from sections 1 to 5 only; nothing here is new fact. "Reckons" and "one professor's read" carry the page's "theorized"; Kishimoto is never said to have named him after the whirlpools.
+
+### YouTube 1: slideshow Short (15 to 20 s)
+
+6 slides at about 2.5 to 3 s each. One line per slide, shown whole; at 0.3 s a word every line fits its slot.
+
+1. WHY IS IT CALLED NARUTO? (5 words)
+2. Naruto is a real strait in Japan (7 words)
+3. Its whirlpools spin up to 20 metres across (8 words)
+4. The swirl fishcake is named after them (7 words)
+5. Uzumaki means swirl (3 words)
+6. A professor reckons: whirlpool, twice (5 words)
+
+VOICE (his cloned voice, over the slides; 45 words, about 16 s):
+
+> Why is it called Naruto? Naruto is a real strait in Japan, with whirlpools up to twenty metres across. The swirly fishcake in his ramen is named after them. Uzumaki means swirl. So a professor in Cologne reckons his whole name is the whirlpools. Twice.
+
+No swearing in the slides or the VOICE. Music: a royalty-free bank track, Muse picks, not the one used in the slot before. Thumbnail: as section 4, the words in the centre third (centre-safe), no arrows, circles or pointer marks. Pin: the section 4 pinned comment (carries the Subscribe CTA).
+
+Proof: Slides and VOICE: beats 1 to 6 (Naruto whirlpools page: the strait, "vortices up to 20 m in diameter", "inspired the name for narutomaki", ""Uzumaki" (うずまき) meaning "whirlpool"", Ehmcke "theorized"; Wiktionary "a swirling").
+
+### YouTube 2: narrated Short (35 to 50 s)
+
+116 spoken words, about 41 s at 170 a minute. Hook in the first second; ends on the fake moral, the button and the comment CTA. Pictures and text bands: section 2, same beats.
+
+```
+Why is it called Naruto? Blame a whirlpool. Two, actually.
+Naruto is a real place in Japan. The Naruto Strait.
+Water rips through there and spins up whirlpools up to twenty metres across. Fastest fucking current in Japan.
+Those whirlpools gave their name to narutomaki. The swirly fishcake in his ramen.
+And Uzumaki? Japanese for a swirl. A spiral.
+So a professor of Japanese studies in Cologne reckons his whole name is the whirlpools. Twice.
+Why ramen and not udon? Kishimoto just likes ramen.
+I named my goldfish after what I had for dinner. Same energy, worse career.
+So name your kid after your lunch. Go with the flow.
+Which anime name means something dumb? Comments.
+```
+
+Cut from the full script: beat 7 (the fishcake as a joke), beat 10 (Minato) and "That's the lore." One swear, about 12 s in (beat 3), none in the first 3 s.
+
+### YouTube 3: image posts
+
+Up to 10 images: the YouTube slideshow slides above, plus beats from section 2 if room, each picture full-bleed with its on-screen text piece in its section 2 band (TOP 12 to 38% or LOWER 55 to 66%), never over a face. No picture twice.
+
+### TikTok 1: photo post (its own cut)
+
+7 slides, reworded and reordered from the YouTube set, short text per slide:
+
+1. Naruto is a real place in Japan (7 words)
+2. The Naruto Strait: fastest current in Japan (7 words)
+3. Whirlpools up to 20 metres across (6 words)
+4. The ramen swirl, narutomaki, is named after them (8 words)
+5. Uzumaki? Japanese for swirl (4 words)
+6. One professor's read: his name is whirlpool, twice (8 words)
+7. Ramen over udon? Kishimoto just likes ramen (7 words)
+
+Caption: "A professor reckons his whole name is one whirlpool, twice. #naruto #anime"
+
+Sound: a sound already winning in the anime niche, Muse picks, nothing that gets tagged or removed.
+
+Proof: Beats 2 to 6 and 8 (same quotes; "The current in the strait is the fastest in Japan"; "Kishimoto said that he himself likes eating ramen").
+
+### TikTok 2: video (15 to 30 s)
+
+72 spoken words, about 25 s at 170 a minute. Hook in the first second, no Subscribe and no YouTube CTA. No swearing.
+
+```
+Why is it called Naruto? Blame a whirlpool. Two, actually.
+Naruto is a real strait in Japan. Fastest current in the country, whirlpools up to twenty metres across.
+The swirly fishcake in his ramen is named after them.
+And Uzumaki? Japanese for swirl.
+So a professor in Cologne reckons his whole name is the whirlpools. Twice.
+Name your kid after your lunch. Go with the flow.
+Which anime name means something dumb?
+```
+
+### Instagram 1: carousel (1080 x 1350, 4:5)
+
+13 slides. Text in the centre column (the grid crops to 3:4), never over a face. Pictures from section 2, none twice. Music attached: a royalty-free bank track, Muse picks.
+
+1. WHY IS IT CALLED NARUTO? (5 words)
+2. NARUTO IS A REAL PLACE IN JAPAN (7 words) **(STRONG: Instagram re-serves non-followers from slide 2)**
+3. The Naruto Strait, between Naruto and Awaji Island (8 words)
+4. The fastest current in Japan (5 words)
+5. Whirlpools up to 20 metres across (6 words)
+6. The swirl fishcake, narutomaki, is named after them (8 words)
+7. Uzumaki: a swirl, a spiral (5 words)
+8. A Cologne professor of Japanese studies reckons his name is the whirlpools, twice (13 words)
+9. She reads the fishcake in his ramen as a joke on his name (13 words)
+10. Ramen, not udon? Kishimoto just likes ramen (7 words)
+11. In the first chapters, Minato as his dad wasn't planned (10 words)
+12. Name your kid after your lunch. Go with the flow. (10 words)
+13. Which anime name means something dumb? Comment. (7 words)
+
+Slide 2 is the strong one: the surprise (a real place) said flat, before any explaining.
+
+Caption: "Naruto is a real strait in Japan, its whirlpools named the fishcake in his ramen, and Uzumaki means swirl. A Japanese studies professor reckons his whole name is the same whirlpool twice. Which anime name means something dumb?"
+
+Hashtags (5): #naruto #narutouzumaki #anime #manga #animefacts
+
+Proof: Slides 3 to 11 are beats 2 to 8 and 10 and their quotes (slide 3: "a channel between Naruto in Tokushima and Awaji Island"; slide 9: Ehmcke "regards ... as ... a humorous addition"; slide 11: "Kishimoto did not conceive the idea that Naruto would be the son of Minato Namikaze").
+
+### Instagram 2: Reel
+
+The YouTube narrated cut above (116 words, about 41 s), 9:16, goes up as the Reel. Text stays out of the top 14%, the bottom 35% and 6% each side: so the section 2 LOWER band (55 to 66%) is pulled up to 55 to 64% for the Reel, and TOP stays 14 to 38%.

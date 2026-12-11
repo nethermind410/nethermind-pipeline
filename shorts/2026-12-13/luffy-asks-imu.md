@@ -138,3 +138,117 @@ Picture gaps (named, not filled with weak pictures):
 
 197 spoken words, 13 beats (speaker tags not counted). At 160 to 180 words a minute that is 66 to 74 s; Muse trims
 "Make of that what you will" (6 words) if it runs over 75 s.
+
+YouTube narrated version (spec of 11 Dec): the cut in section 7, 139 spoken words, about 49 s at 170 a minute. The full script in section 3 is the long version, kept for reference and as the source of every cut.
+
+## 7. PER PLATFORM (spec of 11 Dec)
+
+Spec: shorts/PLATFORMS.md (his order of 11 Dec). Condensed from sections 1 to 5 only; nothing here is new fact. Why the D matters is never answered (slide 7 says it is not explained; the narrated cut keeps "Make of that what you will"). Why Imu has the hat copy is not answered. No chapter number is given for the name (the fact gate quote does not carry one).
+
+### YouTube 1: slideshow Short (15 to 20 s)
+
+7 slides at about 2.5 to 3 s each. One line per slide, shown whole; at 0.3 s a word every line fits its slot.
+
+1. LUFFY ASKS: WHO IS IMU? (5 words)
+2. The secret ruler over the Five Elders (7 words)
+3. First seen in 2018, at a giant straw hat (9 words)
+4. Shredded Luffy's and Blackbeard's wanted posters (6 words)
+5. Killed Cobra for knowing Imu exists (6 words)
+6. Switched off Sabo's fire. Completely. (5 words)
+7. Name: Saint Nerona Imu, King of the World (8 words)
+
+VOICE (his cloned voice, over the slides; 45 words, about 16 s):
+
+> Who's Imu? The secret ruler over the Five Elders. First seen in 2018, walking up to a giant copy of Luffy's hat. Imu shredded Luffy's and Blackbeard's wanted posters, killed Cobra for knowing Imu exists, and switched off Sabo's fire. The name? Saint Nerona Imu.
+
+No swearing in the slides or the VOICE. Music: a royalty-free bank track, Muse picks, not the one used in the slot before. Thumbnail: as section 4, the words in the centre third (centre-safe), no arrows, circles or pointer marks. Pin: the section 4 pinned comment (carries the Subscribe CTA).
+
+Proof: Slides and VOICE: beats 2, 4, 6, 7, 8 and 10 (Looper: "a sole ruler with sovereignty over the Five Elders", "Chapter 906 ... an enlarged replica of protagonist Luffy's signature straw hat", "Imu shreds wanted posters for Luffy and major villain Blackbeard", "For learning of their existence, Imu killed Cobra", "nullifying Sabo's fire powers wholesale"; Slashfilm: "published in 2018", "Saint Nerona Imu, the King of the World").
+
+### YouTube 2: narrated Short (35 to 50 s)
+
+139 spoken words (speaker tags not spoken or counted), about 49 s at 170 a minute. Hook in the first second; ends on the fake moral, the button and the comment CTA. Pictures and text bands: section 2, same beats.
+
+```
+LUFFY: Oi Nether. Who's Imu?
+NETHER: The secret boss. Imu rules over the Five Elders. Most of the world doesn't know Imu exists. Imu first showed up in chapter nine-oh-six, in 2018. Walking up to a giant copy of your hat.
+LUFFY: My hat?!
+NETHER: Imu shreds two wanted posters. Yours and Blackbeard's. You both carry the D. Make of that what you will.
+LUFFY: What if you find out?
+NETHER: Ask Cobra. He found out, so Imu and the Five Elders killed him. Then they framed Sabo.
+LUFFY: Sabo'll burn 'em!
+NETHER: Imu switched his fire off. Completely. Eight years, all we got was a dark shape with red eyes. Eight fucking years. Now the name: Saint Nerona Imu. King of the World.
+LUFFY: I'm gonna be King of the Pirates!
+NETHER: Different king. Moral: never leave your hat lying around. Guard the hat.
+NETHER: Luffy or Imu? Comments.
+```
+
+Down from 197. Cut: "The Five Elders run the World Government", "Never heard of 'em. Exactly.", "Why's it got my hat?", "Good question.", "Later", "So what's the name?" (folded into "Now the name:"), "the king of Arabasta", "Imu showed themselves to him at the Reverie", "He tried.", "Yours is still pending.", "Someone builds a bigger one." "Make of that what you will" stays: it is the line that keeps the D from reading as Imu targeting D's. Speaker tags not spoken or counted. One swear, about 37 s in (beat 9), none in the first 3 s. Imu is "Imu" or "they", never "he" or "she".
+
+### YouTube 3: image posts
+
+Up to 10 images: the YouTube slideshow slides above, plus beats from section 2 if room, each picture full-bleed with its on-screen text piece in its section 2 band (TOP 12 to 38% or LOWER 55 to 66%), never over a face. No picture twice.
+
+### TikTok 1: photo post (its own cut)
+
+7 slides, reworded and reordered from the YouTube set, short text per slide:
+
+1. The World Government has a secret boss (7 words)
+2. Most of the world doesn't know Imu exists (8 words)
+3. Cobra found out. Imu killed him. (6 words)
+4. Then Sabo got framed for it (6 words)
+5. Sabo's fire? Imu switched it off (6 words)
+6. Imu shredded Luffy's poster. And Blackbeard's. (6 words)
+7. 8 years of red eyes. Now: Saint Nerona Imu (9 words)
+
+Caption: "8 years of red eyes. Now a name. (Manga spoilers.) #onepiece #anime"
+
+Sound: a sound already winning in the anime niche, Muse picks, nothing that gets tagged or removed.
+
+Proof: Beats 2 and 6 to 10 and their quotes (Wikipedia: "Cobra is murdered by the Five Elders and Imu, with Sabo being framed"; Slashfilm: "After 8 Years", "dark figure with piercing red eyes"). "Secret boss" is the package's own beat 2 line for "hidden from most inhabitants ... a sole ruler with sovereignty over the Five Elders".
+
+### TikTok 2: video (15 to 30 s)
+
+83 spoken words (speaker tags not spoken or counted), about 29 s at 170 a minute. Hook in the first second, no Subscribe and no YouTube CTA. No swearing.
+
+```
+LUFFY: Oi Nether. Who's Imu?
+NETHER: The secret boss over the Five Elders. Most of the world doesn't know Imu exists.
+LUFFY: What if you find out?
+NETHER: Ask Cobra. He found out, so Imu and the Five Elders killed him. Then they framed Sabo.
+LUFFY: Sabo'll burn 'em!
+NETHER: Imu switched his fire off. Completely. Eight years, all we got was red eyes in the dark. Now a name: Saint Nerona Imu, King of the World.
+LUFFY: I'm gonna be King of the Pirates!
+NETHER: Different king. Luffy or Imu?
+```
+
+### Instagram 1: carousel (1080 x 1350, 4:5)
+
+14 slides. Text in the centre column (the grid crops to 3:4), never over a face. Pictures from section 2, none twice. Music attached: a royalty-free bank track, Muse picks.
+
+1. LUFFY ASKS: WHO IS IMU? (5 words)
+2. THE SECRET RULER OVER THE FIVE ELDERS (7 words) **(STRONG: Instagram re-serves non-followers from slide 2)**
+3. Most of the world doesn't know Imu exists (8 words)
+4. First seen at the end of chapter 906, in 2018 (10 words)
+5. Walking up to a giant copy of Luffy's straw hat (10 words)
+6. Later, Imu shreds two wanted posters: Luffy's and Blackbeard's (9 words)
+7. Both carry the D. Why that matters: not explained yet (10 words)
+8. Imu showed themselves to Cobra, king of Arabasta, at the Reverie (11 words)
+9. For knowing, Cobra was killed by Imu and the Five Elders (11 words)
+10. Sabo was framed for it (5 words)
+11. Sabo's fire? Imu switched it off. Completely. (7 words)
+12. For 8 years: a dark shape with red eyes (9 words)
+13. Now a name: Saint Nerona Imu, King of the World (10 words)
+14. Luffy or Imu? Comment. (4 words)
+
+Slide 2 is the strong one: one line that says who Imu is, the answer the cover slide asks for.
+
+Caption: "Ask Nether, episode 2. Imu: the secret ruler over the Five Elders, first seen in chapter 906 in 2018 walking up to a giant copy of Luffy's hat. Shredded Luffy's and Blackbeard's posters, killed Cobra for knowing, switched off Sabo's fire. Manga spoilers: the name. Luffy or Imu?"
+
+Hashtags (5): #onepiece #imu #luffy #anime #manga
+
+Proof: Slides 3 to 13 are beats 2, 4 and 6 to 10 and their quotes (slide 7: Looper "the importance of which still has yet to be fully explained"; slide 8: "Imu revealed themselves to Arabasta's king Nefertari Cobra during the Reverie").
+
+### Instagram 2: Reel
+
+The YouTube narrated cut above (139 words, about 49 s), 9:16, goes up as the Reel. Text stays out of the top 14%, the bottom 35% and 6% each side: so the section 2 LOWER band (55 to 66%) is pulled up to 55 to 64% for the Reel, and TOP stays 14 to 38%.

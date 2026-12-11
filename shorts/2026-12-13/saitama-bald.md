@@ -150,3 +150,114 @@ Picture gaps:
 ## 6. Length
 
 150 spoken words, 14 beats. The clone read 183 to 195 words in 86 to 103 s (VOICE.md, 9 Dec), so about 70 s.
+
+YouTube narrated version (spec of 11 Dec): the cut in section 7, 124 spoken words, about 44 s at 170 a minute. The full script in section 3 is the long version, kept for reference and as the source of every cut.
+
+## 7. PER PLATFORM (spec of 11 Dec)
+
+Spec: shorts/PLATFORMS.md (his order of 11 Dec). Condensed from sections 1 to 5 only; nothing here is new fact. "Very possible" and "maybe" are the paper's own hedges; the author is never called a professor or a medical team (a Natural Sciences student). The training story is Saitama's own claim ("His story", "says").
+
+### YouTube 1: slideshow Short (15 to 20 s)
+
+6 slides at about 2.5 to 3 s each. One line per slide, shown whole; at 0.3 s a word every line fits its slot.
+
+1. WHY IS SAITAMA BALD? (4 words)
+2. His story: he trained his hair off (7 words)
+3. 100 push-ups, 100 sit-ups, 100 squats, 10 km (8 words)
+4. A real university journal checked (5 words)
+5. Verdict: alopecia is very possible (5 words)
+6. Real reason: ONE made him the opposite (7 words)
+
+VOICE (his cloned voice, over the slides; 45 words, about 16 s):
+
+> Why is the strongest man in anime bald? His story: he trained so hard his hair fell out. So a university journal in Leicester checked. Verdict? Alopecia is very possible. Maybe stress, maybe hormones. Real reason? ONE made him the opposite of every cool-looking hero.
+
+No swearing in the slides or the VOICE. Music: a royalty-free bank track, Muse picks, not the one used in the slot before. Thumbnail: as section 4, the words in the centre third (centre-safe), no arrows, circles or pointer marks. Pin: the section 4 pinned comment (carries the Subscribe CTA).
+
+Proof: Slides and VOICE: beats 1 to 7 and 10 (the paper: "claims he worked out so hard that he lost all his hair", the routine, "School of Biological Sciences, University of Leicester", "It is very possible that Saitama has alopecia", "stress ... or ... a hormonal imbalance"; Wikipedia: "the world is full of cool looking heroes", "the complete opposite").
+
+### YouTube 2: narrated Short (35 to 50 s)
+
+124 spoken words, about 44 s at 170 a minute. Hook in the first second; ends on the fake moral, the button and the comment CTA. Pictures and text bands: section 2, same beats.
+
+```
+Why is the strongest man in anime bald?
+His story: he trained so hard his hair fell out.
+A hundred push-ups, a hundred sit-ups, a hundred squats and a ten K run. Every day.
+Year and a half in, he notices. Bald.
+So a real university journal checked. Leicester.
+Verdict? It's very possible he's got alopecia.
+Not the push-ups. Maybe stress, maybe hormones from training.
+I tried his routine for a week. Lost nothing but my fucking will to live.
+Real reason? His creator ONE saw a world full of cool-looking heroes and made the opposite.
+And that blank face? On purpose. For the laughs.
+Want to be the strongest? Buy a hat. Bald is earned.
+Who's the strongest bald man in anime? Comments.
+```
+
+Cut from the full script: "No aircon in summer, no heater in winter", beat 8 (eyebrows) and beat 11 (Murata's handsome draft). One swear, about 27 s in (beat 9), none in the first 3 s.
+
+### YouTube 3: image posts
+
+Up to 10 images: the YouTube slideshow slides above, plus beats from section 2 if room, each picture full-bleed with its on-screen text piece in its section 2 band (TOP 12 to 38% or LOWER 55 to 66%), never over a face. No picture twice.
+
+### TikTok 1: photo post (its own cut)
+
+7 slides, reworded and reordered from the YouTube set, short text per slide:
+
+1. Saitama says training took his hair (6 words)
+2. 100 push-ups, 100 sit-ups, 100 squats, 10 km. Daily. (9 words)
+3. 18 months in: bald (4 words)
+4. So a Leicester university journal looked into it (8 words)
+5. Verdict: very possible alopecia (4 words)
+6. Maybe stress. Maybe hormones. Not the push-ups. (7 words)
+7. Even his eyebrows got thinner (5 words)
+
+Caption: "A university journal actually checked his head. #onepunchman #anime"
+
+Sound: a sound already winning in the anime niche, Muse picks, nothing that gets tagged or removed.
+
+Proof: Beats 2 to 8 and their quotes ("After a year and a half of doing this routine Saitama realises he's bald"; "secondary consequences of the exercise as opposed to the regime itself"; "eyebrows ... somewhat thinner").
+
+### TikTok 2: video (15 to 30 s)
+
+63 spoken words, about 22 s at 170 a minute. Hook in the first second, no Subscribe and no YouTube CTA. No swearing.
+
+```
+Why is the strongest man in anime bald?
+He says he trained so hard his hair fell out. A hundred push-ups, a hundred sit-ups, a hundred squats, ten K run. Every day.
+So a Leicester university journal checked. Verdict? Very possible alopecia. Maybe stress, maybe hormones.
+And his creator ONE wanted the opposite of every cool-looking hero.
+Buy a hat. Bald is earned.
+```
+
+### Instagram 1: carousel (1080 x 1350, 4:5)
+
+14 slides. Text in the centre column (the grid crops to 3:4), never over a face. Pictures from section 2, none twice. Music attached: a royalty-free bank track, Muse picks.
+
+1. WHY IS SAITAMA BALD? (4 words)
+2. A REAL UNIVERSITY JOURNAL CHECKED HIS HEAD (7 words) **(STRONG: Instagram re-serves non-followers from slide 2)**
+3. His story: he trained so hard his hair fell out (10 words)
+4. 100 push-ups, 100 sit-ups, 100 squats and a 10 km run, every day (13 words)
+5. No aircon in summer. No heater in winter. (8 words)
+6. A year and a half in: bald (7 words)
+7. University of Leicester, Journal of Interdisciplinary Science Topics, 2023 (9 words)
+8. Verdict: it's very possible he has alopecia (7 words)
+9. Maybe stress. Maybe hormones from training. (6 words)
+10. His eyebrows got thinner too (5 words)
+11. ONE saw a world full of cool-looking heroes and made the opposite (12 words)
+12. Murata drew him handsome first, stars in his eyes. Scrapped. (10 words)
+13. The blank face is on purpose. For laughs. (8 words)
+14. Strongest bald man in anime? Comment. (6 words)
+
+Slide 2 is the strong one: a real journal checking a cartoon head is the surprise, given before the story.
+
+Caption: "Saitama says he trained his hair off. A University of Leicester student journal checked and called alopecia very possible. The real reason: ONE made him the opposite of every cool-looking hero. Strongest bald man in anime?"
+
+Hashtags (5): #onepunchman #saitama #anime #manga #animefacts
+
+Proof: Slides 3 to 13 are beats 2 to 8 and 10 to 12 and their quotes (slide 7: the paper's header, dated 24/04/2023; slide 12: "added stars in his eyes, but all of these ideas were scrapped"; slide 13: "done intentionally for comedic effect").
+
+### Instagram 2: Reel
+
+The YouTube narrated cut above (124 words, about 44 s), 9:16, goes up as the Reel. Text stays out of the top 14%, the bottom 35% and 6% each side: so the section 2 LOWER band (55 to 66%) is pulled up to 55 to 64% for the Reel, and TOP stays 14 to 38%.
