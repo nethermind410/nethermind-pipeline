@@ -230,3 +230,73 @@ Hashtags (5): #demonslayer #kimetsunoyaiba #tanjiro #anime #manga
 ### Instagram 2: Reel
 
 The YouTube narrated cut above goes up as the Reel (same 9:16 mp4). Text sits out of the top 14% (the first 269 px of 1920), the bottom 35% (the last 672 px, so nothing below 65% down) and 6% each side (65 px; the 120 px margin already clears it). So on the Reel the LOWER band runs 55 to 64%, not 55 to 66%, and the TOP band starts at 14%. Caption and hashtags: the carousel ones above.
+
+## 8. CRAFT (copy spec of 11 Dec)
+
+Spec: Muse's copy spec from the 22-creator teardown (PR 79 comment 7610555827). Facts, hedges and words are unchanged; section 7's narrated cut is only reordered where named below. Seconds at 120 wpm (his clone's pace).
+
+### Text treatment
+
+ALL CAPS, white fill, black stroke 5 to 10% of letter height, hard drop shadow, font Bangers (every slide line and caption).
+Emphasis system for this video: neon word colours (one neon yellow), captions only. Words that get it in the narrated captions: EARRINGS, EDITOR, NO SCAR, NO EARRINGS, NO IMPACT, KENSHIN'S SCAR, GOT IT, A LITTLE FEMININE, ALTERED. Nothing else is coloured; no boxes.
+
+### Narrated captions
+
+The narrated cut from section 7, 88 words, in phrase chunks of 4 to 6 words, in order. Captions sit 50 to 60% down, except on the beats listed under Movement where that covers a face; there the beat's band. Swear words are starred in the captions (VOICE.md: keep swearing out of on-screen text); the voice says them in full, never in the first 3 s.
+
+1. WHY DOES TANJIRO WEAR THOSE (5)
+2. EARRINGS? BLAME HIS EDITOR. (4)
+3. FIRST DRAFT TANJIRO: NO SCAR, (5)
+4. NO EARRINGS. EDITOR KATAYAMA SAID THERE (6)
+5. WAS NO IMPACT IN HIS LOOK. (6)
+6. WANTED SOMETHING TO MAKE HIM (5)
+7. POP, LIKE KENSHIN'S SCAR. (4)
+8. GOTOUGE'S WHOLE REPLY? GOT IT. I (6)
+9. CAN'T GET THAT OUT OF ANYONE. (6)
+10. AND THE EDITOR'S FIRST THOUGHT (5)
+11. ON THEM? A LITTLE FEMININE. (5)
+12. THEN ON CHINA'S BIGGEST ANIME STREAM, (6)
+13. THE EARRINGS GOT ALTERED. (4)
+14. THEY FEARED THE DESIGN WOULD OFFEND. (6)
+15. SO IF SOMEONE CALLS YOU PLAIN, (6)
+16. ACCESSORISE. WHAT SHOULD THE EDITOR (5)
+17. HAVE ADDED INSTEAD? COMMENTS. (4)
+
+### First frame
+
+- slideshow, narrated and TikTok video: 1A (anime still, 3838x2158): crop "face fills 80%+ width": the full-height 9:16 crop (about 1214 x 2158 px) centred on Tanjiro's face at 49%,40%. His face spans about 33 to 65% of the file width (about 1230 px), so it fills the frame width with both earrings in. Measured on a gridded preview; no upscale.
+- No intro cards in any build.
+
+### Movement
+
+Hard cuts only, no shake anywhere. Stills dwell 3 to 5 s (there are no clips in this package). Where a line runs past 5 s it is split over two or three pictures with a hard cut; every added picture is one section 7's narrated cut does not already use, so nothing shows twice.
+
+| # | Line | Seconds | Picture(s) | Move | Image = spoken noun? | Captions |
+|---|---|---|---|---|---|---|
+| 1 | Why does Tanjiro wear those earrings? Blame his editor. | 4.5 s | 1A | slow zoom-in from the face-fill crop | Tanjiro's earrings (matches) | LOWER band 55 to 66% (face 40%, section 2) |
+| 2 | First draft Tanjiro: no scar, no earrings. | 3.5 s | 2A | slow zoom-in on the face (47%,40%) | FLAG: says first draft with no scar or earrings, shows today's Tanjiro (no draft picture exists, section 5) | LOWER band 55 to 66% |
+| 3 | Editor Katayama said there was no impact in his look. Wanted something to make him pop, like Kenshin's scar. | 9.5 s FLAG: over the 5 s still maximum, no unused picture of this noun in the package | 1B for the first sentence, 3A for "Wanted something ... Kenshin's scar." | hard cut between them; slow zoom-in on each | 1B Tanjiro ("his look") (matches); 3A Kenshin's scar (matches). FLAG: no picture of editor Katayama | LOWER band 55 to 66% (3A: bottom of the band, clear of the scar to 55%) |
+| 4 | Gotouge's whole reply? Got it. I can't get that out of anyone. | 6.0 s (2 pictures, about 3.0 s each) | 4A for "Gotouge's whole reply? Got it.", 4B for "I can't get that out of anyone." | hard cut; slow zoom-in on each | Tanjiro (matches) (no picture of Gotouge exists; the line is about Tanjiro's design) | LOWER band 55 to 66% |
+| 5 | And the editor's first thought on them? A little feminine. | 5.0 s | 6A | slow zoom-in on Tanjiro's face (72%,45%) | earrings (matches) | LOWER band 55 to 66% |
+| 6 | Then on China's biggest anime stream, the earrings got altered. They feared the design would offend. | 8.0 s FLAG: over the 5 s still maximum, no unused picture of this noun in the package | 10A for the first sentence, 5A for "They feared the design would offend." | hard cut; slow zoom-in on each | FLAG on purpose: no altered version and no flag shown (section 5); 5A shows the earring hanging | LOWER band 55 to 66% |
+| 7 | So if someone calls you plain, accessorise. | 3.5 s | 11A | slow zoom-in on the face filling the frame | earring (matches) | LOWER band 55 to 66% |
+| 8 | What should the editor have added instead? Comments. | 4.0 s | 12A | slow zoom-in on Tanjiro (45%,18%) | Tanjiro (matches) | 50 to 60% (face 18%) |
+
+No split-stack: every fact here is from the editor's interview, not a panel, so there is no proof panel to put under a still.
+
+### Narrated structure
+
+- Hook shape: title-claim restated. "Why does Tanjiro wear those earrings?" is title option 1 said back, 6 words, about 3 s at 120 wpm; the hook text EARRINGS = EDITOR is on screen from frame 1. Lands within 3 s.
+- Open loop: "Gotouge's whole reply?" It opens on word 36 of 88: 40% in (the low edge of 40 to 50%). No line moved.
+- Ending: payoff + spoken comment question (fake moral "So if someone calls you plain, accessorise.", then "What should the editor have added instead? Comments."; "the editor" loops back to "Blame his editor.").
+- Spoken subscribe ask: none in the narrated cut or the TikTok video (checked); the Subscribe line stays only in the pinned comment.
+- No line moved.
+
+### Slideshow
+
+Slideshow dwell stays 2.8 s (format lock); copy spec 5 to 7 s not applied.
+
+### Poll (YouTube community post)
+
+Question: "Tanjiro's earrings were his editor's idea. Keep them?"
+Options: "Keep the earrings" / "Scar only" / "First draft: neither"

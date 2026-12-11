@@ -199,13 +199,13 @@ Why does everyone in JoJo stand like that?
 It's even got a name: JoJo-dachi. JoJo standing.
 Araki's own words: as for Italy, I'm very inspired by the statues.
 His words: the torsion of the body in all its forms. Twist the fucker till it looks expensive.
-I tried one in the mirror. Pulled something. Marble doesn't pull a hamstring.
 Then the Louvre picked him. One of five artists in its 2009 comic show.
+I tried one in the mirror. Pulled something. Marble doesn't pull a hamstring.
 Studied statues in museums, ended up in the Louvre.
 So stand weird. Hold that pose.
 Who stands the weirdest in JoJo? Comments.
 
-Count: 95 words, about 48 s at 120 wpm. Pictures: 1A, 2A, 3A (else 3B; 3A was never seen, section 5), 6A, 7A, 10A, 11A, 12A, 13A. Title, description and pinned comment: section 4.
+Count: 95 words, about 48 s at 120 wpm. Pictures: 1A, 2A, 3A (else 3B; 3A was never seen, section 5), 6A, 7A, 10A, 11A, 12A, 13A. Title, description and pinned comment: section 4. Line order changed 11 Dec for the copy spec's open loop (section 8): "Then the Louvre picked him. One of five artists in its 2009 comic show." swaps places with the mirror line. No word changed; still 95 words.
 
 ### YouTube 3: image posts
 
@@ -260,3 +260,77 @@ Hashtags (5): #jojo #jojosbizarreadventure #araki #anime #manga
 ### Instagram 2: Reel
 
 The YouTube narrated cut above goes up as the Reel (same 9:16 mp4). Text sits out of the top 14% (the first 269 px of 1920), the bottom 35% (the last 672 px, so nothing below 65% down) and 6% each side (65 px; the 120 px margin already clears it). So on the Reel the LOWER band runs 55 to 64%, not 55 to 66%, and the TOP band starts at 14%. Caption and hashtags: the carousel ones above.
+
+## 8. CRAFT (copy spec of 11 Dec)
+
+Spec: Muse's copy spec from the 22-creator teardown (PR 79 comment 7610555827). Facts, hedges and words are unchanged; section 7's narrated cut is only reordered where named below. Seconds at 120 wpm (his clone's pace).
+
+### Text treatment
+
+ALL CAPS, white fill, black stroke 5 to 10% of letter height, hard drop shadow, font Bangers (every slide line and caption).
+Emphasis system for this video: neon word colours (one neon yellow), captions only. Words that get it in the narrated captions: JOJO-DACHI, JOJO STANDING, ITALY, STATUES, TORSION, LOUVRE, FIVE ARTISTS, 2009, MARBLE. Nothing else is coloured; no boxes.
+
+### Narrated captions
+
+The narrated cut from section 7, 95 words, in phrase chunks of 4 to 6 words, in order. Captions sit 50 to 60% down, except on the beats listed under Movement where that covers a face; there the beat's band. Swear words are starred in the captions (VOICE.md: keep swearing out of on-screen text); the voice says them in full, never in the first 3 s.
+
+1. WHY DOES EVERYONE IN (4)
+2. JOJO STAND LIKE THAT? (4)
+3. IT'S EVEN GOT A (4)
+4. NAME: JOJO-DACHI. JOJO STANDING. (4)
+5. ARAKI'S OWN WORDS: AS FOR ITALY, (6)
+6. I'M VERY INSPIRED BY THE STATUES. (6)
+7. HIS WORDS: THE TORSION OF THE (6)
+8. BODY IN ALL ITS FORMS. TWIST (6)
+9. THE F**KER TILL IT LOOKS EXPENSIVE. (6)
+10. THEN THE LOUVRE PICKED HIM. (5)
+11. ONE OF FIVE ARTISTS (4)
+12. IN ITS 2009 COMIC SHOW. (5)
+13. I TRIED ONE IN (4)
+14. THE MIRROR. PULLED SOMETHING. (4)
+15. MARBLE DOESN'T PULL A HAMSTRING. (5)
+16. STUDIED STATUES IN MUSEUMS, (4)
+17. ENDED UP IN THE LOUVRE. (5)
+18. SO STAND WEIRD. HOLD (4)
+19. THAT POSE. WHO STANDS (4)
+20. THE WEIRDEST IN JOJO? COMMENTS. (5)
+
+### First frame
+
+- slideshow, narrated and TikTok video: GAP on 1A (official key art, 1920x1080): Jotaro's face is about 6% of the frame width, far too small. The package does hold one picture that carries it: 7B (Stardust Crusaders opening frame, 1920x1080, Jotaro's face spans about 33 to 70% of the width, measured on a gridded preview). So every build opens on 7B instead of 1A: crop "face fills 80%+ width", the full-height 9:16 crop centred on his face at 50%,45%; the face fills the width. 7B is used nowhere else in the slideshow, narrated cut or TikTok video, so nothing appears twice; 1A drops out of those builds. The narrated cut and TikTok video put their first line on 7B; the slideshow puts slide 1 on 7B.
+- No intro cards in any build.
+
+### Movement
+
+Hard cuts only, no shake anywhere. Stills dwell 3 to 5 s (there are no clips in this package). Where a line runs past 5 s it is split over two or three pictures with a hard cut; every added picture is one section 7's narrated cut does not already use, so nothing shows twice.
+
+| # | Line | Seconds | Picture(s) | Move | Image = spoken noun? | Captions |
+|---|---|---|---|---|---|---|
+| 1 | Why does everyone in JoJo stand like that? | 4.0 s | 7B (first frame, see above) | slow zoom-in from the face-fill crop | FLAG: says everyone in JoJo, shows Jotaro alone | beat band: face at 45%, captions go LOWER 55 to 66% only if 260 px clear, else pick_band decides |
+| 2 | It's even got a name: JoJo-dachi. JoJo standing. | 4.0 s | 2A | slow zoom-in on Jolyne (66%,38%) | the poses (matches) | LOWER band 55 to 66% |
+| 3 | Araki's own words: as for Italy, I'm very inspired by the statues. | 6.0 s (2 pictures, about 3.0 s each) | 3B for "Araki's own words: as for Italy,", 3A for "I'm very inspired by the statues." | hard cut; 3A is a tall print: vertical pan down the statues | 3B Italy (Golden Wind) (matches); 3A statues (matches) (3A never seen: if it fails the look gate, 3B holds the whole line) | 3B 50 to 60% (Giorno 47%: LOWER band if it sits on him); 3A band set once viewed |
+| 4 | His words: the torsion of the body in all its forms. Twist the fucker till it looks expensive. | 9.0 s FLAG: over the 5 s still maximum, no unused picture of this noun in the package | 6A for the first sentence, 6B for "Twist the fucker till it looks expensive." | hard cut; both are tall scans: vertical pan down each | the twist (matches) on both | LOWER band 55 to 66% (faces 20 and 23%) |
+| 5 | Then the Louvre picked him. One of five artists in its 2009 comic show. | 7.0 s (2 pictures, about 3.5 s each) | 10A for "Then the Louvre picked him.", 10B for "One of five artists in its 2009 comic show." | hard cut; 10A tall: vertical pan; 10B slow zoom-in on Gyro | FLAG: no Louvre and no exhibition on screen (no official picture of it at 1080+, section 5) | 50 to 60% (faces 35 and 30%) |
+| 6 | I tried one in the mirror. Pulled something. Marble doesn't pull a hamstring. | 6.5 s (2 pictures, about 3.2 s each) | 7A for "I tried one in the mirror. Pulled something.", 5A for "Marble doesn't pull a hamstring." | hard cut; slow zoom-in on each | 7A the pose (matches); 5A marble statues (matches) (5A never seen: else 5B; if both fail, 7A holds the line) | 7A 50 to 60% (face 30%); 5A band set once viewed |
+| 7 | Studied statues in museums, ended up in the Louvre. | 4.5 s | 11A | slow zoom-in on Gyro | FLAG: no statues and no Louvre on screen | beat band: face at 40%, pick_band decides |
+| 8 | So stand weird. Hold that pose. | 3.0 s | 12A | tall scan: vertical pan down Gyro's pose | the pose (matches) | LOWER band 55 to 66% (face 33%) |
+| 9 | Who stands the weirdest in JoJo? Comments. | 3.5 s | 13A | tall scan: vertical pan down Johnny | the pose (matches) | LOWER band 55 to 66% (face 30%) |
+
+No split-stack: Araki's words are from an interview, not a panel, and the Louvre show is not in the manga. No proof panel exists to put under a still.
+
+### Narrated structure
+
+- Hook shape: title-claim restated. "Why does everyone in JoJo stand like that?" restates title option 1 ("Where Does the JoJo Pose Come From?") as the question everyone has, 8 words, about 4 s at 120 wpm. The hook text JOJO POSE = STATUE is on screen from frame 1, so the claim reads at 0 s; the spoken question runs about 1 s past 3 s. Not trimmed: no shorter wording of it is in the package.
+- Open loop: "Then the Louvre picked him." It opens on word 46 of 95: 48% in. It opens the statues-to-Louvre turn that "Studied statues in museums, ended up in the Louvre." closes.
+- Ending: payoff + spoken comment question (fake moral "So stand weird. Hold that pose.", then "Who stands the weirdest in JoJo? Comments."; "stands" loops back to the hook).
+- Spoken subscribe ask: none in the narrated cut or the TikTok video (checked); the Subscribe line stays only in the pinned comment.
+- Moved in section 7 (the open loop rule): "Then the Louvre picked him. One of five artists in its 2009 comic show." swaps places with the mirror line. No word changed; still 95 words.
+
+### Slideshow
+
+Slideshow dwell stays 2.8 s (format lock); copy spec 5 to 7 s not applied.
+
+### Poll (YouTube community post)
+
+Question: "Where does the JoJo pose come from?"
+Options: "Italy's statues (Araki's words)" / "Michelangelo (the usual telling)" / "Heavy metal and horror films"

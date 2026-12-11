@@ -189,13 +189,13 @@ Whitebeard is named after Blackbeard. The real one.
 Real Blackbeard was Edward Teach.
 Whitebeard's real name? Edward Newgate. That Edward is lifted straight off Teach.
 Oda named his actual Blackbeard Marshall D. Teach.
+I grew a moustache in year eleven. Nobody named an emperor after it.
 But the old records also write Teach as Thatch. And Thatch is the Whitebeard commander Blackbeard fucking murdered for his Devil Fruit.
 Planned? Your call.
-I grew a moustache in year eleven. Nobody named an emperor after it.
 So name your kid after a pirate. Facial hair is destiny.
 Who else in One Piece is named after a real pirate? Comments.
 
-Count: 94 words, about 47 s at 120 wpm. Pictures: 1A, 2A, 3A, 4A, 5A, 6A, 8A, 10A, 11A. Title, description and pinned comment: section 4.
+Count: 94 words, about 47 s at 120 wpm. Pictures: 1A, 2A, 3A, 4A, 5A, 6A, 8A, 10A, 11A. Title, description and pinned comment: section 4. Line order changed 11 Dec for the copy spec's open loop (section 8): "I grew a moustache in year eleven. Nobody named an emperor after it." now comes before the Thatch line instead of after "Planned? Your call.". No word changed; still 94 words.
 
 ### YouTube 3: image posts
 
@@ -244,3 +244,79 @@ Hashtags (5): #onepiece #whitebeard #blackbeard #anime #manga
 ### Instagram 2: Reel
 
 The YouTube narrated cut above goes up as the Reel (same 9:16 mp4). Text sits out of the top 14% (the first 269 px of 1920), the bottom 35% (the last 672 px, so nothing below 65% down) and 6% each side (65 px; the 120 px margin already clears it). So on the Reel the LOWER band runs 55 to 64%, not 55 to 66%, and the TOP band starts at 14%. Caption and hashtags: the carousel ones above.
+
+## 8. CRAFT (copy spec of 11 Dec)
+
+Spec: Muse's copy spec from the 22-creator teardown (PR 79 comment 7610555827). Facts, hedges and words are unchanged; section 7's narrated cut is only reordered where named below. Seconds at 120 wpm (his clone's pace).
+
+### Text treatment
+
+ALL CAPS, white fill, black stroke 5 to 10% of letter height, hard drop shadow, font Bangers (every slide line and caption).
+Emphasis system for this video: neon word colours (one neon yellow), captions only. Words that get it in the narrated captions: WHITEBEARD, BLACKBEARD, EDWARD TEACH, EDWARD NEWGATE, MARSHALL D. TEACH, THATCH. Nothing else is coloured; no boxes.
+
+### Narrated captions
+
+The narrated cut from section 7, 94 words, in phrase chunks of 4 to 6 words, in order. Captions sit 50 to 60% down, except on the beats listed under Movement where that covers a face; there the beat's band. Swear words are starred in the captions (VOICE.md: keep swearing out of on-screen text); the voice says them in full, never in the first 3 s.
+
+1. WHITEBEARD IS NAMED AFTER (4)
+2. BLACKBEARD. THE REAL ONE. (4)
+3. REAL BLACKBEARD WAS EDWARD TEACH. (5)
+4. WHITEBEARD'S REAL NAME? EDWARD NEWGATE. THAT (6)
+5. EDWARD IS LIFTED STRAIGHT OFF TEACH. (6)
+6. ODA NAMED HIS ACTUAL (4)
+7. BLACKBEARD MARSHALL D. TEACH. (4)
+8. I GREW A MOUSTACHE (4)
+9. IN YEAR ELEVEN. NOBODY NAMED (5)
+10. AN EMPEROR AFTER IT. (4)
+11. BUT THE OLD RECORDS ALSO (5)
+12. WRITE TEACH AS THATCH. (4)
+13. AND THATCH IS THE WHITEBEARD (5)
+14. COMMANDER BLACKBEARD F**KING MURDERED (4)
+15. FOR HIS DEVIL FRUIT. (4)
+16. PLANNED? YOUR CALL. SO NAME (5)
+17. YOUR KID AFTER A PIRATE. (5)
+18. FACIAL HAIR IS DESTINY. (4)
+19. WHO ELSE IN ONE PIECE IS (6)
+20. NAMED AFTER A REAL PIRATE? COMMENTS. (6)
+
+### First frame
+
+- slideshow, narrated and TikTok video: 1A (official calendar page, 2607x3559): crop "face fills 80%+ width" round Whitebeard's face at 47%,24%. His face with the moustache tips spans about 37 to 63% of the file width (about 650 px), so the 9:16 crop is about 780 x 1390 px and is scaled up about 1.4 times. Muse checks it is sharp at phone size; if it is soft: GAP for Gemini (an official 1080p close-up of Whitebeard's face). No other package picture carries his face bigger (10A, measured: face about 10% of the frame width).
+- No intro cards in any build.
+
+### Movement
+
+Hard cuts only, no shake anywhere. Stills dwell 3 to 5 s (there are no clips in this package). Where a line runs past 5 s it is split over two or three pictures with a hard cut; every added picture is one section 7's narrated cut does not already use, so nothing shows twice.
+
+| # | Line | Seconds | Picture(s) | Move | Image = spoken noun? | Captions |
+|---|---|---|---|---|---|---|
+| 1 | Whitebeard is named after Blackbeard. The real one. | 4.0 s | 1A | slow zoom-in from the face-fill crop | Whitebeard (matches) | 50 to 60% (face 24%) |
+| 2 | Real Blackbeard was Edward Teach. | 2.5 s FLAG: under 3 s, hold the picture to 3 s | 2A | slow zoom-in on Blackbeard (66%,35%) | FLAG: says Edward Teach, shows One Piece's Blackbeard (no picture of the real Teach, by the rule) | 50 to 60% if clear of the F4UR EMPERORS title (bottom 30%), else TOP band |
+| 3 | Whitebeard's real name? Edward Newgate. That Edward is lifted straight off Teach. | 6.0 s FLAG: over the 5 s still maximum, no unused picture of this noun in the package | 3A | vertical pan down the tall calendar page, Whitebeard to Ace | Edward Newgate (matches) | 50 to 60% (face 7%), clear of the date band |
+| 4 | Oda named his actual Blackbeard Marshall D. Teach. | 4.0 s | 4A | vertical pan down the tall Warlords page to Blackbeard | Marshall D. Teach (matches) | beat band: LOWER 60 to 66% (face at 51%, section 2) |
+| 5 | I grew a moustache in year eleven. Nobody named an emperor after it. | 6.5 s FLAG: over the 5 s still maximum, no unused picture of this noun in the package | 8A | slow zoom-in on Whitebeard's moustache (52%,8%) | moustache (matches) | 50 to 60% (face 8%) |
+| 6 | But the old records also write Teach as Thatch. And Thatch is the Whitebeard commander Blackbeard fucking murdered for his Devil Fruit. | 11.0 s FLAG: over the 5 s still maximum, no unused picture of this noun in the package | 5A | slow zoom-in on Blackbeard (93%,75%) | FLAG: says Thatch, shows Blackbeard (no Thatch picture exists, section 5) | TOP band (face at 75%, section 2) |
+| 7 | Planned? Your call. | 1.5 s FLAG: under 3 s, hold the picture to 3 s | 6A | vertical pan down the tall season poster, Whitebeard to Blackbeard | Whitebeard and Blackbeard (matches) | 50 to 60% (faces 8% and 28%), above the logo |
+| 8 | So name your kid after a pirate. Facial hair is destiny. | 5.5 s FLAG: over the 5 s still maximum, no unused picture of this noun in the package | 10A | slow zoom-in on Whitebeard (50%,33%) | facial hair (matches) | 50 to 60% (face 33%) |
+| 9 | Who else in One Piece is named after a real pirate? Comments. | 6.0 s FLAG: over the 5 s still maximum, no unused picture of this noun in the package | 11A | slow zoom-in on Luffy (61%,36%) | One Piece cast (matches) | beat band: TOP if 50 to 60% would sit on Law's face (47%), section 2 |
+
+Split-stack (anime still on top, manga panel below, yellow hand-drawn ellipse on the detail):
+- Line 4: SPLIT-STACK WANTED: the chapter 474 panel naming Marshall D. Teach under 4A, yellow ellipse on the name. GAP: no manga panel in the package; Gemini to source from the manga subscription.
+- Line 6: SPLIT-STACK WANTED: Thatch's death panel. GAP: Gemini to source.
+
+### Narrated structure
+
+- Hook shape: title-claim restated. "Whitebeard is named after Blackbeard" is the title said back, 5 words, about 2.5 s at 120 wpm; the hook text WHITEBEARD = BLACKBEARD is on screen from frame 1. Lands within 3 s.
+- Open loop: "But the old records also write Teach as Thatch." It opens on word 47 of 94: 49% in. The question it opens (who is Thatch?) closes in the next sentence, and "Planned? Your call." leaves the bigger one open for the comments.
+- Ending: payoff + spoken comment question (fake moral "Facial hair is destiny.", then "Who else in One Piece is named after a real pirate? Comments."; the question's "named after" also loops back to the hook).
+- Spoken subscribe ask: none in the narrated cut or the TikTok video (checked); the Subscribe line stays only in the pinned comment.
+- Moved in section 7 (the open loop rule): "I grew a moustache in year eleven. Nobody named an emperor after it." now comes before the Thatch line instead of after "Planned? Your call.". No word changed; still 94 words.
+
+### Slideshow
+
+Slideshow dwell stays 2.8 s (format lock); copy spec 5 to 7 s not applied.
+
+### Poll (YouTube community post)
+
+Question: "Whitebeard, Blackbeard and Thatch all carry one real pirate's names. Planned by Oda?"
+Options: "Planned" / "Coincidence" / "Only the Edward"

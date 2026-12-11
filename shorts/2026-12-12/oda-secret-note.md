@@ -189,12 +189,12 @@ Cut from the full script in section 3, whole sentences only: beats 2 (2014, chap
 Oda hid a secret note to Naruto inside One Piece.
 Title page: Luffy eating Ichiraku ramen, the Leaf symbol on Nami's dress.
 And the menu signs? First character of each one spells: Naruto, good job after working so long.
-I can't read a menu without ordering wrong. Oda hides thank-yous in his.
 Kishimoto answered. Naruto's last page: Luffy's Jolly Roger graffitied on the mountain, by Boruto. Little shit tagged a mountain.
+I can't read a menu without ordering wrong. Oda hides thank-yous in his.
 So when you quit, hide a goodbye in the menu. Order the ramen.
 Who would you leave a secret note for? Comments.
 
-Count: 93 words, about 46 s at 120 wpm. Pictures: 1A, 3A, 5A, 6A, 7A, 11A, 12A. Title, description and pinned comment: section 4.
+Count: 93 words, about 46 s at 120 wpm. Pictures: 1A, 3A, 5A, 6A, 7A, 11A, 12A. Title, description and pinned comment: section 4. Line order changed 11 Dec for the copy spec's open loop (section 8): the Kishimoto line now comes before "I can't read a menu without ordering wrong. Oda hides thank-yous in his.", so the menu joke sits next to the menu moral. No word changed; still 93 words.
 
 ### YouTube 3: image posts
 
@@ -249,3 +249,77 @@ Hashtags (5): #onepiece #naruto #eiichirooda #anime #manga
 ### Instagram 2: Reel
 
 The YouTube narrated cut above goes up as the Reel (same 9:16 mp4). Text sits out of the top 14% (the first 269 px of 1920), the bottom 35% (the last 672 px, so nothing below 65% down) and 6% each side (65 px; the 120 px margin already clears it). So on the Reel the LOWER band runs 55 to 64%, not 55 to 66%, and the TOP band starts at 14%. Caption and hashtags: the carousel ones above.
+
+## 8. CRAFT (copy spec of 11 Dec)
+
+Spec: Muse's copy spec from the 22-creator teardown (PR 79 comment 7610555827). Facts, hedges and words are unchanged; section 7's narrated cut is only reordered where named below. Seconds at 120 wpm (his clone's pace).
+
+### Text treatment
+
+ALL CAPS, white fill, black stroke 5 to 10% of letter height, hard drop shadow, font Bangers (every slide line and caption).
+Emphasis system for this video: neon word colours (one neon yellow), captions only. Words that get it in the narrated captions: SECRET NOTE, ICHIRAKU RAMEN, LEAF SYMBOL, MENU SIGNS, NARUTO, GOOD JOB AFTER WORKING SO LONG, KISHIMOTO, JOLLY ROGER, BORUTO. Nothing else is coloured; no boxes.
+
+### Narrated captions
+
+The narrated cut from section 7, 93 words, in phrase chunks of 4 to 6 words, in order. Captions sit 50 to 60% down, except on the beats listed under Movement where that covers a face; there the beat's band. Swear words are starred in the captions (VOICE.md: keep swearing out of on-screen text); the voice says them in full, never in the first 3 s.
+
+1. ODA HID A SECRET NOTE (5)
+2. TO NARUTO INSIDE ONE PIECE. (5)
+3. TITLE PAGE: LUFFY EATING ICHIRAKU RAMEN, (6)
+4. THE LEAF SYMBOL ON NAMI'S DRESS. (6)
+5. AND THE MENU SIGNS? FIRST CHARACTER (6)
+6. OF EACH ONE SPELLS: NARUTO, (5)
+7. GOOD JOB AFTER WORKING SO LONG. (6)
+8. KISHIMOTO ANSWERED. NARUTO'S LAST PAGE: (5)
+9. LUFFY'S JOLLY ROGER GRAFFITIED (4)
+10. ON THE MOUNTAIN, BY BORUTO. (5)
+11. LITTLE SH*T TAGGED A MOUNTAIN. (5)
+12. I CAN'T READ A (4)
+13. MENU WITHOUT ORDERING WRONG. (4)
+14. ODA HIDES THANK-YOUS IN HIS. (5)
+15. SO WHEN YOU QUIT, (4)
+16. HIDE A GOODBYE IN THE (5)
+17. MENU. ORDER THE RAMEN. (4)
+18. WHO WOULD YOU LEAVE (4)
+19. A SECRET NOTE FOR? COMMENTS. (5)
+
+### First frame
+
+- slideshow, narrated and TikTok video: 1A (official key art, 3840x2160): crop "face fills 80%+ width" round Luffy's face (about 70%,35% on the measured preview). His face spans about 13% of the file width (about 500 px), so the 9:16 crop is about 625 x 1110 px, scaled up about 1.7 times. Muse checks it is sharp at phone size. If soft: the slideshow and TikTok video open on 11A instead (Luffy's grin filling the frame: face spans about 55% of the width, so the full-height crop is filled; 11A is unused in those two builds); for the narrated cut (11A is its moral beat) it is a GAP for Gemini (an official 1080p close-up of Luffy).
+- No intro cards in any build.
+
+### Movement
+
+Hard cuts only, no shake anywhere. Stills dwell 3 to 5 s (there are no clips in this package). Where a line runs past 5 s it is split over two or three pictures with a hard cut; every added picture is one section 7's narrated cut does not already use, so nothing shows twice.
+
+| # | Line | Seconds | Picture(s) | Move | Image = spoken noun? | Captions |
+|---|---|---|---|---|---|---|
+| 1 | Oda hid a secret note to Naruto inside One Piece. | 5.0 s | 1A | slow zoom-in from the face-fill crop | FLAG: says Oda and Naruto, shows Luffy standing in for One Piece (no picture of Oda; Naruto not in frame) | 50 to 60% (face 32%) |
+| 2 | Title page: Luffy eating Ichiraku ramen, the Leaf symbol on Nami's dress. | 6.0 s (2 pictures, about 3.0 s each) | 3A for "Title page: Luffy eating Ichiraku ramen,", 3B for "the Leaf symbol on Nami's dress." | hard cut; slow zoom-in on Luffy, then on Nami | Luffy (matches) and Nami (matches). FLAG: no ramen and no Leaf symbol on screen (the title page itself is not sourced) | 3A TOP band (Nami's face at 63%); 3B 50 to 60% (Nami 17%) |
+| 3 | And the menu signs? First character of each one spells: Naruto, good job after working so long. | 8.5 s (2 pictures, about 4.2 s each) | 5A for "And the menu signs? First character of each one spells:", 2A for "Naruto, good job after working so long." | hard cut; slow zoom-in on each | FLAG: no menu signs on screen; 2A shows Naruto (matches) on his name | 5A beat band LOWER 55 to 66% (Nami 45%); 2A 50 to 60% (Naruto 25%) |
+| 4 | Kishimoto answered. Naruto's last page: Luffy's Jolly Roger graffitied on the mountain, by Boruto. Little shit tagged a mountain. | 9.5 s (3 pictures, about 3.2 s each) | 7B for "Kishimoto answered. Naruto's last page:", 7A for "Luffy's Jolly Roger graffitied on the mountain, by Boruto.", 9B for "Little shit tagged a mountain." | hard cuts; slow zoom-in on each (9B is a tall poster: vertical pan down to Boruto) | 7B the mountain (matches); 7A Boruto (matches); 9B Boruto (matches). FLAG: no Jolly Roger graffiti on screen, no Kishimoto | 7B 50 to 60% (Naruto 25%; the carved faces sit at 60%, keep the caption above them); 7A LOWER 55 to 66% (Boruto 35%); 9B 50 to 60% unless it sits on Boruto (42%), then TOP |
+| 5 | I can't read a menu without ordering wrong. Oda hides thank-yous in his. | 6.5 s (2 pictures, about 3.2 s each) | 6A for "I can't read a menu without ordering wrong.", 6B for "Oda hides thank-yous in his." | hard cut; slow zoom-in on each | FLAG: no menu on screen (6A and 6B are crew art) | LOWER band 55 to 66% (faces 42 and 47%) |
+| 6 | So when you quit, hide a goodbye in the menu. Order the ramen. | 6.5 s FLAG: over the 5 s still maximum, no unused picture of this noun in the package | 11A | slow zoom-in on the grin | FLAG: no ramen on screen | beat band: neither 50 to 60% nor the bands clear a face at 45% by 260 px; pick_band places it or refuses (section 2) |
+| 7 | Who would you leave a secret note for? Comments. | 4.5 s | 12A | slow zoom-in on the Wano crew | Luffy (matches) | TOP band (face 62%) |
+
+Split-stack (anime still on top, manga panel below, yellow hand-drawn ellipse on the detail):
+- Line 2: SPLIT-STACK WANTED: chapter 766 title page under 3A, yellow ellipse on the ramen bowl and on Nami's dress. GAP: Gemini to source the page from the manga subscription.
+- Line 3: SPLIT-STACK WANTED: the menu signs on the chapter 766 title page, yellow ellipse on the first character of each sign. GAP: same page.
+- Line 4: SPLIT-STACK WANTED: Naruto's final page, yellow ellipse on the Jolly Roger graffiti. GAP: Gemini to source.
+
+### Narrated structure
+
+- Hook shape: title-claim restated. "Oda hid a secret note to Naruto" restates title option 1 ("One Piece Hid a Goodbye to Naruto"), 7 words, about 3.5 s at 120 wpm (3.3 s at 128). The hook text ODA'S SECRET NOTE is on screen from frame 1, so the claim reads at 0 s; the spoken claim lands just after 3 s. Not trimmed: "secret note" is what the ending loops back to.
+- Open loop: "Kishimoto answered." It opens on word 40 of 93: 42% in. It opens the answer back from the rival, paid off in the same line and in the comment question.
+- Ending: payoff + spoken comment question (fake moral "So when you quit, hide a goodbye in the menu. Order the ramen.", then "Who would you leave a secret note for? Comments."; "secret note" loops back to the hook).
+- Spoken subscribe ask: none in the narrated cut or the TikTok video (checked); the Subscribe line stays only in the pinned comment.
+- Moved in section 7 (the open loop rule): the Kishimoto line now comes before "I can't read a menu without ordering wrong. Oda hides thank-yous in his.", so the menu joke sits next to the menu moral. No word changed; still 93 words.
+
+### Slideshow
+
+Slideshow dwell stays 2.8 s (format lock); copy spec 5 to 7 s not applied.
+
+### Poll (YouTube community post)
+
+Question: "Oda hid a goodbye to Naruto in the menu signs of One Piece chapter 766. Did you know?"
+Options: "Knew it" / "Never noticed" / "Only saw the ramen"
