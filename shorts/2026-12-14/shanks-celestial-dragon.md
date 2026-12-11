@@ -184,7 +184,7 @@ Topic: Shanks, born a Celestial Dragon. One subject the whole set, first person,
 4. Twin Shamrock? Also Garling's. Busted. (5 words) on 4A
 5. Clone theory? Nope. Younger twin. (5 words) on 5A
 6. Found in Roger's looted chest. (5 words) on 6A
-7. Roger raised him. Better dad. (5 words) on 9A
+7. Roger: his father figure. Better. (5 words) on 9A
 
 Sound: royalty-free music only, Muse picks from the pool. No voice track. Thumbnail: as the header (Shanks's face, BORN
 ROYAL), words kept in the centre of the frame so the Shorts feed crop never cuts them, no arrows. Pin: the pinned
