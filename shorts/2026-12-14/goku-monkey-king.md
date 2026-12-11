@@ -1,5 +1,7 @@
 # Goku Is The Monkey King (Dragon Ball), showable claim, 6pm Mon 14 Dec 2026
 
+**FONT (his pick, 11 Dec, PR 79 7610246929): Bangers for every slide line and burned-in caption in every build of this package. It overrides any franchise font named below. Thumbnails stay Anton.**
+
 **Replaces the 6pm pitch "Why Do Anime Characters Yell Their Attacks?"** Why: the brief said find a second solid source
 for each line or cut it. The samurai half has two sources (Wikipedia EN, Nanori (Bushido); japanesewiki.com/history/Nanori.html,
 the NICT translation of Japanese Wikipedia: "Nanori was a loud statement made by a samurai to an opponent ... full name,
@@ -185,7 +187,7 @@ Seconds are at the clone's measured pace, 120 words a minute (VOICE.md, 9 Dec: 1
 
 ### YouTube 1: slideshow Short (about 17 to 20 s)
 
-Seven slides, about 2.8 s a slide, about 17 to 20 s in all. Text and music only. One line a slide, shown whole. Font SaiyanSans, as the header.
+Seven slides, about 2.8 s a slide, about 17 to 20 s in all. Text and music only. One line a slide, shown whole. Font Bangers.
 
 Topic: Goku and the Monkey King. One subject the whole set, first person, his take in every line, no swearing.
 

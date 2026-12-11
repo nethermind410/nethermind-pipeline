@@ -1,5 +1,7 @@
 # The JoJo Pose Is a Statue (JoJo's Bizarre Adventure, Hirohiko Araki), single claim, 6pm Sat 12 Dec 2026
 
+**FONT (his pick, 11 Dec, PR 79 7610246929): Bangers for every slide line and burned-in caption in every build of this package. It overrides any franchise font named below. Thumbnails stay Anton.**
+
 Format: stills slideshow, about 70 s (150 words at the clone's measured pace), slow zoom on every picture, each text
 piece shown whole as it is spoken, his cloned voice, music under (pool track from the Drive Music bank, not the one
 used at 12pm). Font: no JoJo font is in shorts-template/fonts yet. It needs adding: a heavy, sharp display face in

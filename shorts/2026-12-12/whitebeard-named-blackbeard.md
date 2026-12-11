@@ -1,5 +1,7 @@
 # Whitebeard Is Named After Blackbeard (One Piece), single claim, 7am Sat 12 Dec 2026
 
+**FONT (his pick, 11 Dec, PR 79 7610246929): Bangers for every slide line and burned-in caption in every build of this package. It overrides any franchise font named below. Thumbnails stay Anton.**
+
 Replaces "Whitebeard Can Die" in this slot (that file is left as it was). Format: stills slideshow, about 70 s (149
 words at the clone's measured pace), slow zoom on every picture, each text piece shown whole as it is spoken, his cloned
 voice, music under. Also goes out as a swipe post (the beats as slides). One name everyone knows, and where it really

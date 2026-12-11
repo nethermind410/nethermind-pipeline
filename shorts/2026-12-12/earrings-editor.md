@@ -1,5 +1,7 @@
 # Earrings = Editor (Demon Slayer), single claim, 8am Sat 12 Dec 2026
 
+**FONT (his pick, 11 Dec, PR 79 7610246929): Bangers for every slide line and burned-in caption in every build of this package. It overrides any franchise font named below. Thumbnails stay Anton.**
+
 Format: stills slideshow, about 70 s (148 words at the clone's measured pace), slow zoom on every picture, each text
 piece shown whole as it is spoken, his cloned voice. Font: ShipporiMinchoB1 (the Demon Slayer font). Music:
 pool-passo-bem-solto.mp3 from the Drive Music bank (a different track from the 7am Whitebeard Short; that the file is

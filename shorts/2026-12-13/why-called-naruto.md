@@ -1,5 +1,7 @@
 # Why Is It Called Naruto? (Naruto), single claim, 7am Sun 13 Dec 2026
 
+**FONT (his pick, 11 Dec, PR 79 7610246929): Bangers for every slide line and burned-in caption in every build of this package. It overrides any franchise font named below. Thumbnails stay Anton.**
+
 Format: stills slideshow, about 70 s (150 words at the clone's measured pace), slow zoom on every picture, each text
 piece shown whole as it is spoken, his cloned voice, music under. Also goes out as a swipe post (the beats as slides).
 The direct follow-up to "Why Is It Called Bleach?": the most famous name in anime, and where it really comes from.

@@ -1,5 +1,7 @@
 # Why Don't Anime Characters Look Japanese? (anime and manga), visual question, 12pm Mon 14 Dec 2026
 
+**FONT (his pick, 11 Dec, PR 79 7610246929): Bangers for every slide line and burned-in caption in every build of this package. It overrides any franchise font named below. Thumbnails stay Anton.**
+
 Format: stills slideshow, about 65 s (149 words at the clone's measured pace), slow zoom on every picture, each
 text piece shown whole as it is spoken, his cloned voice, music under. The question everyone has noticed, answered
 with the word Japan has for it: mukokuseki, statelessness. Light Yagami is the textbook case; one theory is selling
@@ -176,7 +178,7 @@ Seconds are at the clone's measured pace, 120 words a minute (VOICE.md, 9 Dec: 1
 
 ### YouTube 1: slideshow Short (about 17 to 20 s)
 
-Seven slides, about 2.8 s a slide, about 17 to 20 s in all. Text and music only. One line a slide, shown whole. Font Anton-Regular, as the header.
+Seven slides, about 2.8 s a slide, about 17 to 20 s in all. Text and music only. One line a slide, shown whole. Font Bangers.
 
 Topic: Why anime characters don't look Japanese: mukokuseki. One subject the whole set, first person, his take in every line, no swearing.
 

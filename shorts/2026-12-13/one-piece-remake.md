@@ -1,5 +1,7 @@
 # One Piece Is Starting Again From Episode 1 (One Piece), showable claim, 6pm Sun 13 Dec 2026
 
+**FONT (his pick, 11 Dec, PR 79 7610246929): Bangers for every slide line and burned-in caption in every build of this package. It overrides any franchise font named below. Thumbnails stay Anton.**
+
 Format: stills slideshow, about 65 s (142 words at the clone's measured pace), slow zoom on every picture, each text
 piece shown whole as it is spoken, his cloned voice, music under. Also goes out as a swipe post (the beats as slides).
 The "showable claim" shape: the new show's own frames and Netflix poster are the proof on screen, cut against frames

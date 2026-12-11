@@ -1,5 +1,7 @@
 # Shanks Was Born A Celestial Dragon (One Piece), showable claim, 7am Mon 14 Dec 2026
 
+**FONT (his pick, 11 Dec, PR 79 7610246929): Bangers for every slide line and burned-in caption in every build of this package. It overrides any franchise font named below. Thumbnails stay Anton.**
+
 Format: stills slideshow, about 65 s (146 words at the clone's measured pace), slow zoom on every picture, each
 text piece shown whole as it is spoken, his cloned voice, music under. One claim most anime-only fans have never heard:
 the cool uncle who gave Luffy the hat is the son of a Celestial Dragon, has a twin running the Holy Knights, and was
@@ -174,7 +176,7 @@ Seconds are at the clone's measured pace, 120 words a minute (VOICE.md, 9 Dec: 1
 
 ### YouTube 1: slideshow Short (about 17 to 20 s)
 
-Seven slides, about 2.8 s a slide, about 17 to 20 s in all. Text and music only. One line a slide, shown whole. Font Rye, as the header.
+Seven slides, about 2.8 s a slide, about 17 to 20 s in all. Text and music only. One line a slide, shown whole. Font Bangers.
 
 Topic: Shanks, born a Celestial Dragon. One subject the whole set, first person, his take in every line, no swearing.
 

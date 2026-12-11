@@ -1,5 +1,7 @@
 # Oda's Secret Note (One Piece x Naruto, Eiichiro Oda and Masashi Kishimoto), single claim, 12pm Sat 12 Dec 2026
 
+**FONT (his pick, 11 Dec, PR 79 7610246929): Bangers for every slide line and burned-in caption in every build of this package. It overrides any franchise font named below. Thumbnails stay Anton.**
+
 Format: stills slideshow, about 70 s (147 words at the clone's measured pace), slow zoom on every picture, each text
 piece shown whole as it is spoken, his cloned voice, music under (pool track from the Drive Music bank, not the one
 used at 7am or 8am). Font: Rye (the One Piece font in shorts-template/fonts; the Short is told from Oda's page).

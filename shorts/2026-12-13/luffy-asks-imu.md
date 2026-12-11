@@ -1,5 +1,7 @@
 # Luffy Asks: Who Is Imu? (One Piece), Ask Nether episode 2, 12pm Sun 13 Dec 2026
 
+**FONT (his pick, 11 Dec, PR 79 7610246929): Bangers for every slide line and burned-in caption in every build of this package. It overrides any franchise font named below. Thumbnails stay Anton.**
+
 Format: "Ask Nether" conversation, about 70 s (197 spoken words at 160 to 180 a minute, the 60 to 75 s cut Muse asked
 for). Two voices: LUFFY asks and reacts, NETHER answers in reveals (his cloned voice). Each speaker's line shows as a
 text piece with a small speaker tag (LUFFY / NETHER) while it is spoken. Stills with a slow zoom on every picture. Also

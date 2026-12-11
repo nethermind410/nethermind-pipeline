@@ -1,5 +1,7 @@
 # Why Is Saitama Bald? (One-Punch Man), visual question, 8am Sun 13 Dec 2026
 
+**FONT (his pick, 11 Dec, PR 79 7610246929): Bangers for every slide line and burned-in caption in every build of this package. It overrides any franchise font named below. Thumbnails stay Anton.**
+
 Format: stills slideshow, about 70 s (150 words at the clone's measured pace), slow zoom on every picture, each text
 piece shown whole as it is spoken, his cloned voice, music under. Also goes out as a swipe post (the beats as slides).
 The "Why Do Anime Noses Explode?" shape: the thing on screen is his head. Saitama says he trained his hair off; a
