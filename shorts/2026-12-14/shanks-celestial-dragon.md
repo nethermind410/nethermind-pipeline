@@ -162,8 +162,8 @@ Gaps:
 
 ## 6. Length
 
-YouTube narrated version (spec of 11 Dec): the narrated cut in section 7, 95 words, about 48 s at the
-clone's 120 wpm (45 to 50 s across 114 to 128 wpm). The full script in section 3 is the source it was cut from.
+YouTube narrated version (spec of 11 Dec): the narrated cut in section 7, 90 words, about 45 s at the
+clone's 120 wpm (42 to 47 s across 114 to 128 wpm). The full script in section 3 is the source it was cut from.
 
 146 spoken words, 10 beats. The clone read 183 to 195 words in 86 to 103 s (VOICE.md, 9 Dec), so about 65 s.
 
@@ -198,21 +198,22 @@ Cut down from the full script in section 3. Hook in the first second, swear well
 comment CTA kept.
 
 ```text
-The coolest pirate in One Piece was born a Celestial Dragon.
+Coolest pirate? Born a Celestial Dragon.
 His dad? Saint Figarland Garling.
 World Noble bloodline. The lot with the slaves.
 And Shanks has a twin. Shamrock, commander of the Holy Knights.
-So how does a noble baby end up a pirate?
 Roger's crew found him in a treasure chest they'd looted.
+So how does a noble baby end up a pirate?
 Nicked a box of treasure, got a fucking baby.
 Best thing I've ever found in a box is a spare charger.
 So check every chest before you nick it. Finders keepers.
 Is Shanks still a Celestial Dragon deep down? Comments.
 ```
 
-95 words, about 48 s at the clone's 120 wpm (45 to 50 s across its 114 to 128 wpm). The open loop line "So how does a
-noble baby end up a pirate?" was moved in from the full script in section 3 on 11 Dec so the cut has an open loop at
-37 to 47% (copy spec; see section 8).
+90 words, about 45 s at the clone's 120 wpm (42 to 47 s across its 114 to 128 wpm). The open loop line "So how does a
+noble baby end up a pirate?" was moved in from the full script in section 3 on 11 Dec, and the hook was trimmed to
+"Coolest pirate? Born a Celestial Dragon." so it lands inside 3 s; the loop line then moved one line down, after the
+chest line, so it starts at 44% (copy spec; see section 8).
 
 Pictures: the per-beat order in section 8 (all ten A pictures, each once). Text pieces as section 2.
 
@@ -244,10 +245,10 @@ Sound: a sound already winning in the anime niche, Muse picks, nothing that gets
 Hook in the first second, no Subscribe, no YouTube CTA.
 
 ```text
-The coolest pirate in One Piece was born a Celestial Dragon. World Noble blood. The lot with the slaves. His younger twin runs the Holy Knights. And Roger's crew found him in a treasure chest they'd looted. Nicked a box of treasure, got a fucking baby.
+Coolest pirate? Born a Celestial Dragon. World Noble blood. The lot with the slaves. His younger twin runs the Holy Knights. And Roger's crew found him in a treasure chest they'd looted. Nicked a box of treasure, got a fucking baby.
 ```
 
-46 words, about 23 s at the clone's 120 wpm (22 to 24 s across its 114 to 128 wpm).
+41 words, about 20 s at the clone's 120 wpm (19 to 22 s across its 114 to 128 wpm).
 
 ### Instagram 1: carousel (1080 x 1350, 4:5)
 
@@ -298,29 +299,28 @@ Emphasis system: neon word colour, one colour only (yellow #FFE600), on these wo
 
 ### Narrated captions
 
-The narrated cut in section 7, in 19 phrase chunks of 4 to 6 words, in order. Captions sit 50 to 60% down, except where the beat table below names another band (a face there).
+The narrated cut in section 7, in 18 phrase chunks of 4 to 6 words, in order. Captions sit 50 to 60% down, except where the beat table below names another band (a face there).
 
-1. THE COOLEST PIRATE IN ONE PIECE (6)
-2. WAS BORN A CELESTIAL DRAGON. (5)
-3. HIS DAD? SAINT FIGARLAND GARLING. (5)
-4. WORLD NOBLE BLOODLINE. THE LOT (5)
-5. WITH THE SLAVES. AND SHANKS (5)
-6. HAS A TWIN. SHAMROCK, (4)
-7. COMMANDER OF THE HOLY KNIGHTS. (5)
-8. SO HOW DOES A NOBLE (5)
-9. BABY END UP A PIRATE? (5)
-10. ROGER'S CREW FOUND HIM (4)
-11. IN A TREASURE CHEST THEY'D LOOTED. (6)
-12. NICKED A BOX OF TREASURE, (5)
-13. GOT A F***ING BABY. (4)
-14. BEST THING I'VE EVER FOUND IN (6)
-15. A BOX IS A SPARE CHARGER. (6)
-16. SO CHECK EVERY CHEST (4)
-17. BEFORE YOU NICK IT. FINDERS KEEPERS. (6)
-18. IS SHANKS STILL A (4)
-19. CELESTIAL DRAGON DEEP DOWN? COMMENTS. (5)
+1. COOLEST PIRATE? BORN A CELESTIAL DRAGON. (6)
+2. HIS DAD? SAINT FIGARLAND GARLING. (5)
+3. WORLD NOBLE BLOODLINE. THE LOT (5)
+4. WITH THE SLAVES. AND SHANKS (5)
+5. HAS A TWIN. SHAMROCK, (4)
+6. COMMANDER OF THE HOLY KNIGHTS. (5)
+7. ROGER'S CREW FOUND HIM (4)
+8. IN A TREASURE CHEST THEY'D LOOTED. (6)
+9. SO HOW DOES A NOBLE (5)
+10. BABY END UP A PIRATE? (5)
+11. NICKED A BOX OF TREASURE, (5)
+12. GOT A F***ING BABY. (4)
+13. BEST THING I'VE EVER FOUND IN (6)
+14. A BOX IS A SPARE CHARGER. (6)
+15. SO CHECK EVERY CHEST (4)
+16. BEFORE YOU NICK IT. FINDERS KEEPERS. (6)
+17. IS SHANKS STILL A (4)
+18. CELESTIAL DRAGON DEEP DOWN? COMMENTS. (5)
 
-Captions censor the one swear (F***ING, chunk 13, about 24 s in), as VOICE.md keeps swearing out of on-screen text; the voice says it in full.
+Captions censor the one swear (F***ING, chunk 12, about 26 s in), as VOICE.md keeps swearing out of on-screen text; the voice says it in full.
 
 ### First frame
 
@@ -338,25 +338,25 @@ Hard cuts only, no shake anywhere. Seconds are at the clone's 120 wpm. Stills ho
 
 | # | Line | Picture | Dwell | Move | Caption | Noun check |
 |---|---|---|---|---|---|---|
-| 1 | The coolest pirate in One Piece was born a Celestial Dragon. | 1A | 5.5 s, 0.5 s OVER | slow zoom-in from the face crop | 50 to 60% | ok |
+| 1 | Coolest pirate? Born a Celestial Dragon. | 1A | 3.0 s | slow zoom-in from the face crop | 50 to 60% | ok |
 | 2 | His dad? Saint Figarland Garling. | 2A | 2.5 s, 0.5 s UNDER | slow zoom-in | 50 to 60% | NOUN: Garling is not pictured (section 5 gap); Shanks stands in |
 | 3 | World Noble bloodline. The lot with the slaves. | 3A | 4.0 s | slow zoom-in | TOP band (face at 53%) | NOUN: no Celestial Dragon or slave picture (section 5 gap) |
 | 4 | And Shanks has a twin. Shamrock, commander of the Holy Knights. | 4A | 5.5 s, 0.5 s OVER | slow zoom-in on Shanks in the spread | 50 to 60% | NOUN: Shamrock is not pictured (section 5 gap) |
-| 5 | So how does a noble baby end up a pirate? (open loop) | 9A | 5.0 s | vertical pan down from young Shanks to Roger | TOP band (Buggy's face at 55%) | ok: young Shanks with Roger's crew |
-| 6 | Roger's crew found him in a treasure chest they'd looted. | 6A | 5.0 s | vertical pan down to the chest at 88% | beat band, LOWER at 55% | part: the chest is shown, the baby is not |
+| 5 | Roger's crew found him in a treasure chest they'd looted. | 6A | 5.0 s | vertical pan down to the chest at 88% | beat band, LOWER at 55% | part: the chest is shown, the baby is not |
+| 6 | So how does a noble baby end up a pirate? (open loop) | 9A | 5.0 s | vertical pan down from young Shanks to Roger | TOP band (Buggy's face at 55%) | ok: young Shanks with Roger's crew |
 | 7 | Nicked a box of treasure, got a fucking baby. | 7A | 4.5 s | slow zoom-in on young Shanks | TOP band (young Shanks at 57%) | part: Roger's crew, no box |
 | 8 | Best thing I've ever found in a box is a spare charger. | 8A | 6.0 s, 1.0 s OVER | slow zoom-in | 50 to 60% | NOUN: no box or charger (a joke line); Shanks hugging Luffy |
 | 9 | So check every chest before you nick it. Finders keepers. | 5A | 5.0 s | slow zoom-in, anchored right on Shanks | beat band, LOWER over his coat | NOUN: no chest; Roger, Luffy and Shanks |
 | 10 | Is Shanks still a Celestial Dragon deep down? Comments. | 10A | 4.5 s | vertical pan down from Shanks at 14% | TOP band 30 to 38% | ok |
 
-Every A picture is used once, so a long beat has no spare picture to split onto: beats 1, 4 and 8 run over and beat 2 under, as marked. The hook trim below would bring beat 1 to 3 s.
+Every A picture is used once, so a long beat has no spare picture to split onto: beats 4 and 8 run over and beat 2 under, as marked.
 
 Split-stack: none. No beat has an anime still and a manga panel of the same proof in this package. Where it would go, for Gemini: beat 4 (the chapter 1138 panel where Shamrock calls Shanks his younger twin, under an anime still of Shanks) and beat 6 (the God Valley panel of the baby in the chest), yellow ellipse on Shamrock's face and on the baby.
 
 ### Narrated structure
 
-- Hook shape: title-claim restated (title: Shanks Was Born A Celestial Dragon). The claim finishes on word 11, about 5.5 s at 120 wpm (5.2 to 5.8 s across 114 to 128 wpm): it does NOT land within 3 s. The on-screen hook text BORN A CELESTIAL DRAGON is up from frame 1, so the eye gets the claim at once, but the ear is late. Fix ready, not applied (this brief allows section 7 changes only for a subscribe ask or the open loop): trim the line to "Coolest pirate? Born a Celestial Dragon." (6 words, 3.0 s). It drops "in One Piece" and changes no fact.
-- Open loop: "So how does a noble baby end up a pirate?", words 36 to 45 of 95, so 37 to 47%; it closes inside the window and opens 3 points early. It was not in the cut: it is the full script's own line (section 3), moved in on 11 Dec because the cut had no open loop. That took the cut from 85 to 95 words, the top of the 75 to 95 band. Paid off by the next line (the treasure chest).
+- Hook shape: title-claim restated (title: Shanks Was Born A Celestial Dragon). "Coolest pirate? Born a Celestial Dragon." finishes on word 6, about 3.0 s at 120 wpm (2.8 to 3.2 s across 114 to 128 wpm): lands at the 3 s mark. Trimmed on 11 Dec from "The coolest pirate in One Piece was born a Celestial Dragon." (11 words, 5.5 s); "in One Piece" went, no fact changed. The TikTok video, which opens on the same line, has the same trim.
+- Open loop: "So how does a noble baby end up a pirate?", words 41 to 50 of 90: it starts at 44%, inside the 40 to 50% window, and ends at 56%. It is the full script's own line (section 3), moved into the cut on 11 Dec; after the hook trim it moved one line down, after the chest line, so it starts inside 40 to 50%. Paid off by the next line ("Nicked a box of treasure, got a fucking baby.").
 - Ending: payoff + spoken comment question ("Finders keepers." then "Is Shanks still a Celestial Dragon deep down? Comments."), which also loops to the hook in words (Celestial Dragon).
 - Spoken subscribe ask: none in the narrated cut or the TikTok video (checked). The Subscribe line stays only in the pinned comment.
 

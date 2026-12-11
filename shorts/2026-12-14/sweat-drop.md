@@ -163,8 +163,8 @@ Gaps:
 
 ## 6. Length
 
-YouTube narrated version (spec of 11 Dec): the narrated cut in section 7, 92 words, about 46 s at the
-clone's 120 wpm (43 to 48 s across 114 to 128 wpm). The full script in section 3 is the source it was cut from.
+YouTube narrated version (spec of 11 Dec): the narrated cut in section 7, 90 words, about 45 s at the
+clone's 120 wpm (42 to 47 s across 114 to 128 wpm). The full script in section 3 is the source it was cut from.
 
 147 spoken words, 11 beats. The clone read 183 to 195 words in 86 to 103 s (VOICE.md, 9 Dec), so about 65 s.
 
@@ -199,7 +199,7 @@ Cut down from the full script in section 3. Hook in the first second, the one sw
 moral, button and comment CTA kept.
 
 ```text
-What does that giant anime sweat drop mean?
+What does that sweat drop mean?
 It's not sweat. It's a code. Embarrassment, exasperation, confusion, dismay, shock.
 One writer calls it the oh shit, I'm in trouble reaction.
 Real sweat gets drawn all over the body.
@@ -211,7 +211,7 @@ So don't sweat it. Just drop it.
 Which anime character sweats the most? Comments.
 ```
 
-92 words, about 46 s at the clone's 120 wpm (43 to 48 s across its 114 to 128 wpm).
+90 words, about 45 s at the clone's 120 wpm (42 to 47 s across its 114 to 128 wpm). Hook trimmed on 11 Dec from "What does that giant anime sweat drop mean?" so it lands inside 3 s (copy spec; see section 8).
 
 Pictures: 1A, 2A, 3A, 4A, 5A, 6A, 9A, 10A, 11A in that order (7A and 8A drop with their lines). Text pieces as section 2.
 
@@ -243,10 +243,10 @@ Sound: a sound already winning in the anime niche, Muse picks, nothing that gets
 Hook in the first second, no Subscribe, no YouTube CTA.
 
 ```text
-What does that giant anime sweat drop mean? It's not sweat. It's a code. Real sweat gets drawn all over the body. The red cross? A popping vein. Back turned? They slap it on the hair anyway. Don't sweat it. Just drop it.
+What does that sweat drop mean? It's not sweat. It's a code. Real sweat gets drawn all over the body. The red cross? A popping vein. Back turned? They slap it on the hair anyway. Don't sweat it. Just drop it.
 ```
 
-43 words, about 22 s at the clone's 120 wpm (20 to 23 s across its 114 to 128 wpm).
+41 words, about 20 s at the clone's 120 wpm (19 to 22 s across its 114 to 128 wpm).
 
 ### Instagram 1: carousel (1080 x 1350, 4:5)
 
@@ -296,30 +296,29 @@ Emphasis system: highlight boxes, one style only (yellow box, black text), on th
 
 ### Narrated captions
 
-The narrated cut in section 7, in 20 phrase chunks of 4 to 6 words, in order. Captions sit 50 to 60% down, except where the beat table below names another band (a face there).
+The narrated cut in section 7, in 19 phrase chunks of 4 to 6 words, in order. Captions sit 50 to 60% down, except where the beat table below names another band (a face there).
 
-1. WHAT DOES THAT GIANT (4)
-2. ANIME SWEAT DROP MEAN? (4)
-3. IT'S NOT SWEAT. IT'S A CODE. (6)
-4. EMBARRASSMENT, EXASPERATION, CONFUSION, DISMAY, SHOCK. (5)
-5. ONE WRITER CALLS IT THE (5)
-6. OH SH*T, I'M IN TROUBLE REACTION. (6)
-7. REAL SWEAT GETS DRAWN (4)
-8. ALL OVER THE BODY. (4)
-9. SO ONE BIG DROP (4)
-10. ON THE HEAD? BODY'S FINE. (5)
-11. DIGNITY'S DEAD. THE RED CROSS? (5)
-12. A POPPING VEIN. ANGER. (4)
-13. THAT RED EMOJI YOU SEND (5)
-14. WHEN YOU'RE FUMING? STRAIGHT OUT (5)
-15. OF ANIME AND MANGA. (4)
-16. I'VE WORN THE BIG (4)
-17. DROP AT FAMILY DINNERS. (4)
-18. SO DON'T SWEAT IT. (4)
-19. JUST DROP IT. WHICH ANIME (5)
-20. CHARACTER SWEATS THE MOST? COMMENTS. (5)
+1. WHAT DOES THAT SWEAT DROP MEAN? (6)
+2. IT'S NOT SWEAT. IT'S A CODE. (6)
+3. EMBARRASSMENT, EXASPERATION, CONFUSION, DISMAY, SHOCK. (5)
+4. ONE WRITER CALLS IT THE (5)
+5. OH SH*T, I'M IN TROUBLE REACTION. (6)
+6. REAL SWEAT GETS DRAWN (4)
+7. ALL OVER THE BODY. (4)
+8. SO ONE BIG DROP (4)
+9. ON THE HEAD? BODY'S FINE. (5)
+10. DIGNITY'S DEAD. THE RED CROSS? (5)
+11. A POPPING VEIN. ANGER. (4)
+12. THAT RED EMOJI YOU SEND (5)
+13. WHEN YOU'RE FUMING? STRAIGHT OUT (5)
+14. OF ANIME AND MANGA. (4)
+15. I'VE WORN THE BIG (4)
+16. DROP AT FAMILY DINNERS. (4)
+17. SO DON'T SWEAT IT. (4)
+18. JUST DROP IT. WHICH ANIME (5)
+19. CHARACTER SWEATS THE MOST? COMMENTS. (5)
 
-Captions censor the one swear (SH*T, chunk 6, about 12 s in), as VOICE.md keeps swearing out of on-screen text; the voice says it in full.
+Captions censor the one swear (SH*T, chunk 5, about 11 s in), as VOICE.md keeps swearing out of on-screen text; the voice says it in full.
 
 ### First frame
 
@@ -337,7 +336,7 @@ Hard cuts only, no shake anywhere. Seconds are at the clone's 120 wpm. Stills ho
 
 | # | Line | Picture | Dwell | Move | Caption | Noun check |
 |---|---|---|---|---|---|---|
-| 1 | What does that giant anime sweat drop mean? | 1A | 4.0 s | slow zoom-in from the face crop | 50 to 60% | ok |
+| 1 | What does that sweat drop mean? | 1A | 3.0 s | slow zoom-in from the face crop | 50 to 60% | ok |
 | 2 | It's not sweat. It's a code. Embarrassment, exasperation, confusion, dismay, shock. | 2A | 5.5 s, 0.5 s OVER | slow zoom-in on the drop | 50 to 60% | ok |
 | 3 | One writer calls it the oh shit, I'm in trouble reaction. | 3A | 5.5 s, 0.5 s OVER | slow zoom-in on Kazuma | 50 to 60% | ok: Kazuma side-eye with a drop |
 | 4 | Real sweat gets drawn all over the body. | 4A | 4.0 s | vertical pan down Kita's face and neck | 50 to 60% | ok: real sweat |
@@ -355,8 +354,8 @@ Split-stack: none. The package has official art only, no anime still and manga p
 
 ### Narrated structure
 
-- Hook shape: title-claim restated (title: What Does The Anime Sweat Drop Mean?, asked as the question). The question finishes on word 8, about 4.0 s at 120 wpm (3.8 to 4.2 s): it does NOT land within 3 s. The on-screen hook text WHAT DOES THIS DROP MEAN? is up from frame 1. Fix ready, not applied (this brief allows section 7 changes only for a subscribe ask or the open loop): trim to "What does that sweat drop mean?" (6 words, 3.0 s); the picture shows the anime drop, so "giant anime" is carried by the frame.
-- Open loop: "So one big drop on the head?", words 39 to 45 of 92, so 41 to 49%: inside the window. Paid off by "Body's fine. Dignity's dead." No move needed.
+- Hook shape: title-claim restated (title: What Does The Anime Sweat Drop Mean?, asked as the question). "What does that sweat drop mean?" finishes on word 6, about 3.0 s at 120 wpm (2.8 to 3.2 s): lands at the 3 s mark. Trimmed on 11 Dec from "What does that giant anime sweat drop mean?" (8 words, 4.0 s); the picture shows the anime drop, so "giant anime" is carried by the frame. The TikTok video, which opens on the same line, has the same trim.
+- Open loop: "So one big drop on the head?", words 37 to 43 of 90, so 40 to 48%: inside the window (it starts on the 40% line after the hook trim). Paid off by "Body's fine. Dignity's dead." No move needed.
 - Ending: payoff + spoken comment question ("So don't sweat it. Just drop it." then "Which anime character sweats the most? Comments.").
 - Spoken subscribe ask: none in the narrated cut or the TikTok video (checked). The Subscribe line stays only in the pinned comment.
 
