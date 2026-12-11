@@ -1,0 +1,20 @@
+# Per platform builds (Courtney, 11 Dec 2026, relayed by Muse in PR 79 comment 7606870888)
+
+In force from the Sat 12 Dec slate. Every package is specced per platform: one build per platform per topic, never one file posted everywhere.
+
+Why (Studio audit, 11 Dec): the 31 slideshow Shorts of 29 Nov to 6 Dec (15 to 17 s, five facts, text on slides, music) are the channel's view engine. Best: 7,593 (5 Times Haki), 5,493 (Imu And Joyboy), 3,556 (World Already Ended Twice). Their floor is about 1,000 views. The 55 to 75 s narrated Shorts run far below that.
+
+## YouTube, per topic: two Shorts plus image posts
+1. Slideshow Short: 15 to 20 s, 5 to 7 slides, one short line each (about 0.3 s a word: shorten the line, never lengthen the slide), 2 to 3 s a slide. His cloned voice tells the claim as a tight storyline over the slides (about 15 s, 40 to 45 words, condensed from the package lines, never invented). Royalty-free music. Thumbnail centre-safe, no arrows. Pin with the Subscribe CTA.
+2. Narrated Short: 35 to 50 s (about 100 to 140 words).
+3. Image posts: up to 10 images, text in the safe band.
+
+## TikTok, its own builds
+1. Photo post: 5 to 7 slides, a TikTok cut (not the YouTube set copied), short caption with 1 or 2 hashtags only (overrides the top-3 rule on TikTok). A sound already winning in the anime niche.
+2. Video: narrated cut at 15 to 30 s, hook in the first second, no YouTube furniture. Slides are never uploaded to TikTok as rendered video.
+
+## Instagram, its own builds
+1. Carousel: 1080 x 1350 (4:5), not 9:16. Text in the centre column (the grid crops to 3:4). 11 to 20 slides. Slide 2 must be strong (Instagram re-serves non-followers from slide 2). Music attached. Up to 5 hashtags.
+2. Reel: the narrated video, 9:16, text out of the top 14%, bottom 35% and sides 6%.
+
+Music: royalty-free bank only. MONTAGEM GLORIA, ZORA and NEON BLADE stay banned (no-tag rule).
