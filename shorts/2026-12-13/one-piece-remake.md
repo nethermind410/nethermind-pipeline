@@ -138,27 +138,23 @@ YouTube narrated version (spec of 11 Dec): the cut in section 7, 84 spoken words
 
 Spec: shorts/PLATFORMS.md (his order of 11 Dec). Condensed from sections 1 to 5 only; nothing here is new fact. 1,180 is "as of the build day": Muse uses the infobox number on the post day (slide 1 of the TikTok set and slide 4 of the carousel too). "Worked on" Attack on Titan, never "directed". "Roughly" up to the Baratie. Why it was made (the WIT president's 4:3 line) stays held out.
 
-### YouTube 1: slideshow Short (15 to 20 s)
+### YouTube 1: slideshow Short (about 8 to 11 s)
 
-**Topic (every set stays on it, shorts/PLATFORMS.md):** THE ONE PIECE remake. Slide 1 frames it: "The One Piece remake is the easiest way in."
+**Topic (every set stays on it, shorts/PLATFORMS.md):** THE ONE PIECE remake. Slide 1 frames it: "Remake: the easiest way in"
 
-Comparison kept (checked, fits): the remake's 7 episodes against the original's 1,180 (as of the build day) and up to 26 a year. No fact outside the fact gate is on any slide.
+Comparison kept (checked, fits): the remake's 7 episodes against the original's 1,180 (as of the build day). No fact outside the fact gate is on any slide.
 
-7 slides at about 2.5 to 3 s each. One line per slide, shown whole; at 0.3 s a word every line fits its slot.
+7 slides, about 1.5 s a slide, about 8 to 11 s in all. Text and music only. One line per slide, 5 words or fewer, shown whole. 1,180 is as of the build day: Muse uses the Wikipedia infobox number on the post day.
 
-1. The One Piece remake is the easiest way in (9 words)
-2. Original: 1,180 episodes since 1999. Nobody's catching up. (8 words)
-3. Remake: just 7 episodes for 50 chapters. I'm in. (9 words)
-4. WIT Studio's on it, with Fuji TV, Toei. Good. (9 words)
-5. Mayumi Tanaka's still Luffy. Nobody else could, honestly. (8 words)
-6. All 7 at once, 4 February. Clear your weekend. (9 words)
-7. Original keeps going, 26 a year max. Phew. (8 words)
+1. Remake: the easiest way in (5 words)
+2. Original: 1,180 episodes. Nope. (4 words)
+3. Remake: just 7 episodes (4 words)
+4. First 50 chapters. I'm in. (5 words)
+5. By WIT Studio. Good hands. (5 words)
+6. Same Luffy: Mayumi Tanaka (4 words)
+7. All 7 drop 4 February (5 words)
 
-VOICE (his cloned voice, over the slides; 32 words, about 16 s):
-
-> One Piece is starting again from episode one. Netflix and WIT Studio. Seven episodes, the first fifty chapters. Mayumi Tanaka is back as Luffy. All seven drop at once, February the fourth.
-
-No swearing in the slides or the VOICE. Music: a royalty-free bank track, Muse picks, not the one used in the slot before. Thumbnail: as section 4, the words in the centre third (centre-safe), no arrows, circles or pointer marks. Pin: the section 4 pinned comment (carries the Subscribe CTA).
+Sound: royalty-free music only, Muse picks from the pool. No voice track. No swearing on any slide. Thumbnail: as section 4, the words in the centre third (centre-safe), no arrows, circles or pointer marks. Pin: the section 4 pinned comment (carries the Subscribe CTA).
 
 Proof: Beats 2, 3, 4, 6, 8, 9 and 10 (Wikipedia infobox 1,180 as of 27 Sep 2026, first aired 1999, "a maximum of 26 episodes annually"; Tudum: WIT Studio "in collaboration with ... Fuji Television Network, and Toei Animation", "seven episodes and cover the first 50 chapters"; Anime Corner: Tanaka "will reprise the role", "all 7 episodes at once", "February 4").
 

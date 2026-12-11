@@ -157,26 +157,22 @@ YouTube narrated version (spec of 11 Dec): the cut in section 7, 94 spoken words
 
 Spec: shorts/PLATFORMS.md (his order of 11 Dec). Condensed from sections 1 to 5 only; nothing here is new fact. "Very possible" and "maybe" are the paper's own hedges; the author is never called a professor or a medical team (a Natural Sciences student). The training story is Saitama's own claim ("His story", "says").
 
-### YouTube 1: slideshow Short (15 to 20 s)
+### YouTube 1: slideshow Short (about 8 to 11 s)
 
-**Topic (every set stays on it, shorts/PLATFORMS.md):** Why Saitama is bald. Slide 1 frames it: "Saitama's push-ups didn't make him bald."
+**Topic (every set stays on it, shorts/PLATFORMS.md):** Why Saitama is bald. Slide 1 frames it: "Push-ups didn't bald Saitama"
 
 Comparison kept (checked, fits): his training story against the journal's reading (secondary effects, maybe stress or hormones, not the routine itself) and ONE's design reason; the cause stays "maybe" on every slide. No fact outside the fact gate is on any slide.
 
-6 slides at about 2.5 to 3 s each. One line per slide, shown whole; at 0.3 s a word every line fits its slot.
+6 slides, about 1.5 s a slide, about 8 to 11 s in all. Text and music only. One line per slide, 5 words or fewer, shown whole.
 
-1. Saitama's push-ups didn't make him bald. Here's why. (8 words)
-2. His story: 100 push-ups, sit-ups, squats daily. Sure. (8 words)
-3. A Leicester university journal checked. Verdict: very possible alopecia. (9 words)
-4. Not the routine itself. Maybe stress, maybe hormones. (8 words)
-5. Even his eyebrows thinned. That's not cardio. (7 words)
-6. Real reason: ONE wanted the opposite of cool heroes. (9 words)
+1. Push-ups didn't bald Saitama (4 words)
+2. His story: 100 push-ups daily (5 words)
+3. A uni journal checked. Legends. (5 words)
+4. Verdict: very possible alopecia (4 words)
+5. Maybe stress, maybe hormones (4 words)
+6. ONE made him the opposite (5 words)
 
-VOICE (his cloned voice, over the slides; 32 words, about 16 s):
-
-> Why is Saitama bald? He says he trained his hair off. A Leicester university journal checked. Verdict: alopecia is very possible. Real reason? ONE made him the opposite of every cool-looking hero.
-
-No swearing in the slides or the VOICE. Music: a royalty-free bank track, Muse picks, not the one used in the slot before. Thumbnail: as section 4, the words in the centre third (centre-safe), no arrows, circles or pointer marks. Pin: the section 4 pinned comment (carries the Subscribe CTA).
+Sound: royalty-free music only, Muse picks from the pool. No voice track. No swearing on any slide. Thumbnail: as section 4, the words in the centre third (centre-safe), no arrows, circles or pointer marks. Pin: the section 4 pinned comment (carries the Subscribe CTA).
 
 Proof: Beats 2, 3, 5 to 8 and 10 (the paper: the claim, the routine, "University of Leicester", "It is very possible that Saitama has alopecia", "secondary consequences of the exercise as opposed to the regime itself", "eyebrows ... somewhat thinner"; Wikipedia: "the world is full of cool looking heroes", "the complete opposite").
 

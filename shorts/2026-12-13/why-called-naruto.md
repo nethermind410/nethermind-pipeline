@@ -156,26 +156,22 @@ YouTube narrated version (spec of 11 Dec): the cut in section 7, 88 spoken words
 
 Spec: shorts/PLATFORMS.md (his order of 11 Dec). Condensed from sections 1 to 5 only; nothing here is new fact. "Reckons" and "one professor's read" carry the page's "theorized"; Kishimoto is never said to have named him after the whirlpools.
 
-### YouTube 1: slideshow Short (15 to 20 s)
+### YouTube 1: slideshow Short (about 8 to 11 s)
 
-**Topic (every set stays on it, shorts/PLATFORMS.md):** Where Naruto's name comes from. Slide 1 frames it: "Naruto shares his name with Japan's wildest whirlpools."
+**Topic (every set stays on it, shorts/PLATFORMS.md):** Where Naruto's name comes from. Slide 1 frames it: "Naruto's a real whirlpool strait"
 
 Comparison kept (checked, fits): against the ramen fishcake explanation: the fishcake is itself named after the whirlpools, and the professor calls fishcake-as-origin a humorous addition. No fact outside the fact gate is on any slide.
 
-6 slides at about 2.5 to 3 s each. One line per slide, shown whole; at 0.3 s a word every line fits its slot.
+6 slides, about 1.5 s a slide, about 8 to 11 s in all. Text and music only. One line per slide, 5 words or fewer, shown whole.
 
-1. Naruto shares his name with Japan's wildest whirlpools (8 words)
-2. Naruto Strait: fastest current in Japan. No joke. (8 words)
-3. Whirlpools up to 20 metres across. I'd drown. (8 words)
-4. Think it's the fishcake? That's named after them. (8 words)
-5. Uzumaki means swirl. Even his surname spins. (7 words)
-6. A professor reckons: whirlpool, twice. I'm sold. (7 words)
+1. Naruto's a real whirlpool strait (5 words)
+2. Fastest current in Japan. Yikes. (5 words)
+3. Whirlpools up to 20 metres (5 words)
+4. The fishcake's named after them (5 words)
+5. Uzumaki means swirl. Classic. (4 words)
+6. Professor reckons: whirlpool, twice (4 words)
 
-VOICE (his cloned voice, over the slides; 32 words, about 16 s):
-
-> Why is it called Naruto? It's a real strait in Japan, with whirlpools up to twenty metres across. The ramen fishcake's named after them. Uzumaki means swirl. A professor reckons: whirlpool, twice.
-
-No swearing in the slides or the VOICE. Music: a royalty-free bank track, Muse picks, not the one used in the slot before. Thumbnail: as section 4, the words in the centre third (centre-safe), no arrows, circles or pointer marks. Pin: the section 4 pinned comment (carries the Subscribe CTA).
+Sound: royalty-free music only, Muse picks from the pool. No voice track. No swearing on any slide. Thumbnail: as section 4, the words in the centre third (centre-safe), no arrows, circles or pointer marks. Pin: the section 4 pinned comment (carries the Subscribe CTA).
 
 Proof: Beats 2 to 6 (Naruto whirlpools page: the strait, "The current in the strait is the fastest in Japan", "vortices up to 20 m in diameter", "inspired the name for narutomaki", Ehmcke "theorized"; Wiktionary "a swirling", "a spiral").
 

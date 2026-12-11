@@ -145,27 +145,23 @@ YouTube narrated version (spec of 11 Dec): the cut in section 7, 93 spoken words
 
 Spec: shorts/PLATFORMS.md (his order of 11 Dec). Condensed from sections 1 to 5 only; nothing here is new fact. Why the D matters is never answered (slide 7 says it is not explained; the narrated cut keeps "Make of that what you will"). Why Imu has the hat copy is not answered. No chapter number is given for the name (the fact gate quote does not carry one).
 
-### YouTube 1: slideshow Short (15 to 20 s)
+### YouTube 1: slideshow Short (about 8 to 11 s)
 
-**Topic (every set stays on it, shorts/PLATFORMS.md):** Imu. Slide 1 frames it: "Imu is One Piece's real ruler."
+**Topic (every set stays on it, shorts/PLATFORMS.md):** Imu. Slide 1 frames it: "Imu secretly rules One Piece"
 
-Comparison kept (checked, fits): Imu against the Five Elders (Imu rules over them) and Imu's King of the World title against Luffy's King of the Pirates goal. No fact outside the fact gate is on any slide.
+Comparison kept (checked, fits): Imu against the Five Elders (Imu rules over them); the TikTok and carousel sets also set Imu's King of the World title against Luffy's King of the Pirates goal. No fact outside the fact gate is on any slide.
 
-7 slides at about 2.5 to 3 s each. One line per slide, shown whole; at 0.3 s a word every line fits its slot.
+7 slides, about 1.5 s a slide, about 8 to 11 s in all. Text and music only. One line per slide, 5 words or fewer, shown whole. Imu is never "he" or "she".
 
-1. Imu is One Piece's real ruler. Bet you didn't know. (9 words)
-2. The Five Elders run the government. Imu runs them. (9 words)
-3. Most of the world doesn't even know. Scary. (8 words)
-4. Cobra found out Imu exists. Imu killed him. (8 words)
-5. Sabo's fire? Imu switched it off. Completely. (7 words)
-6. Saint Nerona Imu, King of the World. Humble, right? (9 words)
-7. Luffy wants King of the Pirates. Different league. (8 words)
+1. Imu secretly rules One Piece (5 words)
+2. Five Elders? Imu runs them. (5 words)
+3. Most people don't know. Scary. (5 words)
+4. Cobra knew. Imu killed him. (5 words)
+5. Sabo's fire? Switched off. (4 words)
+6. Name: Saint Nerona Imu (4 words)
+7. King of the World. Humble. (5 words)
 
-VOICE (his cloned voice, over the slides; 32 words, about 16 s):
-
-> Who's Imu? The secret ruler over the Five Elders. Imu shredded Luffy's and Blackbeard's wanted posters, killed Cobra for knowing Imu exists, and switched off Sabo's fire. The name? Saint Nerona Imu.
-
-No swearing in the slides or the VOICE. Music: a royalty-free bank track, Muse picks, not the one used in the slot before. Thumbnail: as section 4, the words in the centre third (centre-safe), no arrows, circles or pointer marks. Pin: the section 4 pinned comment (carries the Subscribe CTA).
+Sound: royalty-free music only, Muse picks from the pool. No voice track. No swearing on any slide. Thumbnail: as section 4, the words in the centre third (centre-safe), no arrows, circles or pointer marks. Pin: the section 4 pinned comment (carries the Subscribe CTA).
 
 Proof: Beats 2, 7, 8, 10 and 11 (Looper: "a sole ruler with sovereignty over the Five Elders", "led by a committee of five Elders", "hidden from most inhabitants", "For learning of their existence, Imu killed Cobra", "nullifying Sabo's fire powers wholesale"; Slashfilm: "formally known as Saint Nerona Imu, the King of the World"; Wikipedia: "to succeed Gold Roger as the King of the Pirates").
 
