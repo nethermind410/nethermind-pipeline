@@ -161,8 +161,8 @@ Gaps:
 
 ## 6. Length
 
-YouTube narrated version (spec of 11 Dec): the narrated cut in section 7, 106 words, about 37 s at 170 wpm
-(about 50 to 56 s at the clone's measured pace). The full script in section 3 is the source it was cut from.
+YouTube narrated version (spec of 11 Dec): the narrated cut in section 7, 91 words, about 46 s at the
+clone's 120 wpm (43 to 48 s across 114 to 128 wpm). The full script in section 3 is the source it was cut from.
 
 149 spoken words, 11 beats (12 script lines; beat 9 carries two). The clone read 183 to 195 words in 86 to 103 s
 (VOICE.md, 9 Dec), so about 65 s.
@@ -171,8 +171,8 @@ YouTube narrated version (spec of 11 Dec): the narrated cut in section 7, 106 wo
 
 Condensed from sections 1 to 5 only. Every line below rests on a beat and quote already in the fact gate (section 5);
 nothing new was added. Picture codes (1A and so on) are the beat table's. Word counts are spoken or on-screen words.
-Seconds are at 170 words a minute, as the spec sets; the clone's measured pace (VOICE.md, 9 Dec: 183 to 195 words in
-86 to 103 s, so about 114 to 128 words a minute) is given beside it, as it reads slower.
+Seconds are at the clone's measured pace, 120 words a minute (VOICE.md, 9 Dec: 183 to 195 words in 86 to 103 s, so
+114 to 128 words a minute). Re-cut to that pace on 11 Dec.
 
 ### YouTube 1: slideshow Short (15 to 20 s)
 
@@ -189,10 +189,10 @@ Seven slides, about 2.5 s each, about 17 s in all. One line a slide, shown whole
 VOICE (his cloned voice, over the slides):
 
 ```text
-Why don't anime characters look Japanese? Japan has a word for it: mukokuseki, statelessness. One theory: sell it worldwide without making it obvious it's Japanese. Others say drawn bodies just aren't any race. Blond hair? Shorthand for foreigner. Then Hollywood made Light Yagami a white American.
+Why don't anime characters look Japanese? Japan has a word: mukokuseki, statelessness. One theory: sell worldwide without looking Japanese. Others say drawn bodies aren't any race. Blond hair? Shorthand for foreigner.
 ```
 
-46 words, about 16 s at 170 wpm (about 22 to 24 s at the clone's pace).
+31 words, about 16 s at the clone's 120 wpm (15 to 16 s across its 114 to 128 wpm).
 
 Music: royalty-free, Muse picks, not the track used in the slot before. Thumbnail: as the header (Light's face, NOT
 JAPANESE?), words kept in the centre of the frame so the Shorts feed crop never cuts them, no arrows. Pin: the pinned
@@ -206,20 +206,19 @@ comment CTA kept. Every reason still said as a theory.
 ```text
 Why don't anime characters look Japanese?
 Japan has a word for it. Mukokuseki. Statelessness.
-The textbook examples? Hello Kitty, Mario, and Light Yagami. Only one of them kills people with a notebook.
-Why? One theory: sell it worldwide without making it obvious it's Japanese.
-Others say it's just drawing. Abstracted bodies, so nobody reads as any race.
-Blond hair, though? That's anime shorthand for foreigner.
+The textbook examples? Hello Kitty, Mario, and Light Yagami.
+One theory: sell it worldwide without making it obvious it's Japanese.
+Others say: abstracted bodies, so nobody reads as any race.
+Blond hair? Anime shorthand for foreigner.
 Then Hollywood made Death Note in twenty seventeen. Light Yagami became Light Turner. White American.
 I watched it once. Once.
 So draw everyone with no nationality, and Hollywood hands them one. Passport pending.
 Which anime character looks the least Japanese? Comments.
 ```
 
-106 words, about 37 s at 170 wpm (about 50 to 56 s at the clone's pace).
+91 words, about 46 s at the clone's 120 wpm (43 to 48 s across its 114 to 128 wpm).
 
-Pictures: the beat table's, in order, minus 4A (the "more Caucasian" line is cut) and 6A (the World War Two line is
-cut). Text pieces as section 2.
+Pictures: 1A, 2A, 3A, 5A, 7A, 8A, 9A, 10A, 11A in that order (4A and 6A drop with their lines). Text pieces as section 2.
 
 ### YouTube 3: image post
 
@@ -247,10 +246,10 @@ Sound: a sound already winning in the anime niche, Muse picks, nothing that gets
 Hook in the first second, no Subscribe, no YouTube CTA.
 
 ```text
-Why don't anime characters look Japanese? Japan has a word for it: mukokuseki. Statelessness. One theory: sell it worldwide without making it obvious it's Japanese. Others say drawn bodies just aren't any race. Blond hair, though? Anime shorthand for foreigner. And when Hollywood made Death Note, Light Yagami became Light Turner. White American. Passport pending.
+Why don't anime characters look Japanese? Japan has a word for it: mukokuseki. Statelessness. One theory: sell it worldwide without making it obvious it's Japanese. Others say drawn bodies just aren't any race. Then Hollywood made Light Yagami into Light Turner. White American. Passport pending.
 ```
 
-55 words, about 19 s at 170 wpm (about 26 to 29 s at the clone's pace).
+45 words, about 22 s at the clone's 120 wpm (21 to 24 s across its 114 to 128 wpm).
 
 ### Instagram 1: carousel (1080 x 1350, 4:5)
 

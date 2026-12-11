@@ -171,8 +171,8 @@ Gaps:
 
 ## 6. Length
 
-YouTube narrated version (spec of 11 Dec): the narrated cut in section 7, 110 words, about 39 s at 170 wpm
-(about 52 to 58 s at the clone's measured pace). The full script in section 3 is the source it was cut from.
+YouTube narrated version (spec of 11 Dec): the narrated cut in section 7, 92 words, about 46 s at the
+clone's 120 wpm (43 to 48 s across 114 to 128 wpm). The full script in section 3 is the source it was cut from.
 
 148 spoken words, 11 beats. The clone read 183 to 195 words in 86 to 103 s (VOICE.md, 9 Dec), so about 65 s.
 
@@ -180,8 +180,8 @@ YouTube narrated version (spec of 11 Dec): the narrated cut in section 7, 110 wo
 
 Condensed from sections 1 to 5 only. Every line below rests on a beat and quote already in the fact gate (section 5);
 nothing new was added. Picture codes (1A and so on) are the beat table's. Word counts are spoken or on-screen words.
-Seconds are at 170 words a minute, as the spec sets; the clone's measured pace (VOICE.md, 9 Dec: 183 to 195 words in
-86 to 103 s, so about 114 to 128 words a minute) is given beside it, as it reads slower.
+Seconds are at the clone's measured pace, 120 words a minute (VOICE.md, 9 Dec: 183 to 195 words in 86 to 103 s, so
+114 to 128 words a minute). Re-cut to that pace on 11 Dec.
 
 ### YouTube 1: slideshow Short (15 to 20 s)
 
@@ -198,10 +198,10 @@ Seven slides, about 2.5 s each, about 17 s in all. One line a slide, shown whole
 VOICE (his cloned voice, over the slides):
 
 ```text
-Goku is the Monkey King. Son Goku is Sun Wukong read in Japanese. Wukong's stretching staff: the Power Pole. He rode a cloud: the Flying Nimbus. Goku got the monkey's tail, so he'd stand out. And the pig? Wukong's got Zhu Bajie. Goku's got Oolong.
+Goku is the Monkey King. Son Goku is Sun Wukong read in Japanese. The stretching staff, the flying cloud, the monkey's tail. Even the pig: Zhu Bajie, meet Oolong.
 ```
 
-45 words, about 16 s at 170 wpm (about 21 to 24 s at the clone's pace).
+29 words, about 14 s at the clone's 120 wpm (14 to 15 s across its 114 to 128 wpm).
 Say "Wukong" as "woo-kong" and "Zhu Bajie" as "joo bah-jyeh".
 
 Music: royalty-free, Muse picks, not the track used in the slot before. Thumbnail: as the header (kid Goku on the
@@ -216,20 +216,18 @@ comment CTA kept.
 ```text
 Goku is the Monkey King.
 Son Goku is just Sun Wukong read in Japanese.
-Wukong's staff stretches to any length. That's the Power Pole.
-He rode a cloud. That's the Flying Nimbus.
+Staff that stretches? Power Pole. Cloud he rides? Flying Nimbus.
 Goku's just a boy with a monkey's tail, so he'd stand out.
 Then Toriyama said it was a pain to draw. So it got cut off. Lazy as shit. I respect it.
-Even the pig. Wukong's got Zhu Bajie. Goku's got Oolong.
 Naruto's creator said people hear Son Goku and think Dragon Ball.
 So copy a monkey hard enough, and the monkey becomes the copy. Keep the tail.
 Who else in anime is secretly the Monkey King? Comments.
 ```
 
-110 words, about 39 s at 170 wpm (about 52 to 58 s at the clone's pace). Pronunciation as section 3.
+92 words, about 46 s at the clone's 120 wpm (43 to 48 s across its 114 to 128 wpm). Pronunciation as section 3.
 
-Pictures: the beat table's, in order, minus 3A (the "out came Dragon Ball" line is cut). Text pieces as section 2; 5A
-keeps 108,000 LI. ONE SOMERSAULT. on screen though the voice drops the number, so the screen carries the fact.
+Pictures: 1A, 2A, 4A, 6A, 7A, 9A, 10A, 11A in that order (3A, 5A and 8A drop with their lines; the staff and cloud
+line runs on 4A). Text pieces as section 2.
 
 ### YouTube 3: image post
 
@@ -257,10 +255,10 @@ Sound: a sound already winning in the anime niche, Muse picks, nothing that gets
 Hook in the first second, no Subscribe, no YouTube CTA.
 
 ```text
-Goku is the Monkey King. Son Goku is just Sun Wukong read in Japanese. Wukong's staff stretches to any length: Power Pole. He rode a cloud: Flying Nimbus. Goku got the monkey's tail so he'd stand out, then Toriyama said it was a pain to draw. So it got cut off. Lazy as shit. Even the pig: Zhu Bajie, meet Oolong. Keep the tail.
+Goku is the Monkey King. Son Goku is Sun Wukong read in Japanese. Stretching staff? Power Pole. Flying cloud? Flying Nimbus. He got the monkey's tail so he'd stand out, till Toriyama said it was a pain to draw. Lazy as shit. Even the pig: Zhu Bajie, meet Oolong. Keep the tail.
 ```
 
-64 words, about 23 s at 170 wpm (about 30 to 34 s at the clone's pace).
+52 words, about 26 s at the clone's 120 wpm (24 to 27 s across its 114 to 128 wpm).
 
 ### Instagram 1: carousel (1080 x 1350, 4:5)
 

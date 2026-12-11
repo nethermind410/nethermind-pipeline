@@ -161,8 +161,8 @@ Gaps:
 
 ## 6. Length
 
-YouTube narrated version (spec of 11 Dec): the narrated cut in section 7, 110 words, about 39 s at 170 wpm
-(about 52 to 58 s at the clone's measured pace). The full script in section 3 is the source it was cut from.
+YouTube narrated version (spec of 11 Dec): the narrated cut in section 7, 92 words, about 46 s at the
+clone's 120 wpm (43 to 48 s across 114 to 128 wpm). The full script in section 3 is the source it was cut from.
 
 147 spoken words, 11 beats. The clone read 183 to 195 words in 86 to 103 s (VOICE.md, 9 Dec), so about 65 s.
 
@@ -170,8 +170,8 @@ YouTube narrated version (spec of 11 Dec): the narrated cut in section 7, 110 wo
 
 Condensed from sections 1 to 5 only. Every line below rests on a beat and quote already in the fact gate (section 5);
 nothing new was added. Picture codes (1A and so on) are the beat table's. Word counts are spoken or on-screen words.
-Seconds are at 170 words a minute, as the spec sets; the clone's measured pace (VOICE.md, 9 Dec: 183 to 195 words in
-86 to 103 s, so about 114 to 128 words a minute) is given beside it, as it reads slower.
+Seconds are at the clone's measured pace, 120 words a minute (VOICE.md, 9 Dec: 183 to 195 words in 86 to 103 s, so
+114 to 128 words a minute). Re-cut to that pace on 11 Dec.
 
 ### YouTube 1: slideshow Short (15 to 20 s)
 
@@ -188,10 +188,10 @@ Seven slides, about 2.5 s each, about 17 s in all. One line a slide, shown whole
 VOICE (his cloned voice, over the slides):
 
 ```text
-What does that giant anime sweat drop mean? It's not sweat. It's a code: embarrassment, exasperation, confusion, dismay, shock. Real sweat gets drawn all over the body. And the red cross? A popping vein. Anger. In Unicode since twenty ten. Don't sweat it. Just drop it.
+What does that giant anime sweat drop mean? It's not sweat. It's a code: embarrassment, confusion, shock. The red cross? A popping vein. Don't sweat it. Just drop it.
 ```
 
-46 words, about 16 s at 170 wpm (about 22 to 24 s at the clone's pace).
+29 words, about 14 s at the clone's 120 wpm (14 to 15 s across its 114 to 128 wpm).
 
 Music: royalty-free, Muse picks, not the track used in the slot before. Thumbnail: as the header (Bocchi's face, IT'S
 NOT SWEAT), words kept in the centre of the frame so the Shorts feed crop never cuts them, no arrows. Pin: the pinned
@@ -206,19 +206,18 @@ moral, button and comment CTA kept.
 What does that giant anime sweat drop mean?
 It's not sweat. It's a code. Embarrassment, exasperation, confusion, dismay, shock.
 One writer calls it the oh shit, I'm in trouble reaction.
-Real sweat gets drawn all over the body, even on top of the clothes.
+Real sweat gets drawn all over the body.
 So one big drop on the head? Body's fine. Dignity's dead.
 The red cross? A popping vein. Anger.
-That red emoji you send when you're fuming? Straight out of anime and manga. In Unicode since twenty ten.
-I've worn the big drop at plenty of family dinners.
-So next time you stuff up, don't sweat it. Just drop it.
+That red emoji you send when you're fuming? Straight out of anime and manga.
+I've worn the big drop at family dinners.
+So don't sweat it. Just drop it.
 Which anime character sweats the most? Comments.
 ```
 
-110 words, about 39 s at 170 wpm (about 52 to 58 s at the clone's pace).
+92 words, about 46 s at the clone's 120 wpm (43 to 48 s across its 114 to 128 wpm).
 
-Pictures: the beat table's, in order, minus 7A (the back-of-the-hair line is cut) and 8A (the drop plus vein line is
-cut). Text pieces as section 2.
+Pictures: 1A, 2A, 3A, 4A, 5A, 6A, 9A, 10A, 11A in that order (7A and 8A drop with their lines). Text pieces as section 2.
 
 ### YouTube 3: image post
 
@@ -246,10 +245,10 @@ Sound: a sound already winning in the anime niche, Muse picks, nothing that gets
 Hook in the first second, no Subscribe, no YouTube CTA.
 
 ```text
-What does that giant anime sweat drop mean? It's not sweat. It's a code. Embarrassment, confusion, dismay, shock. Real sweat gets drawn all over the body. The red cross? A popping vein. Anger. Back turned? They slap it on the hair anyway. And that red emoji you send when you're fuming? Straight out of anime and manga. Don't sweat it. Just drop it.
+What does that giant anime sweat drop mean? It's not sweat. It's a code. Real sweat gets drawn all over the body. The red cross? A popping vein. Back turned? They slap it on the hair anyway. Don't sweat it. Just drop it.
 ```
 
-63 words, about 22 s at 170 wpm (about 30 to 33 s at the clone's pace).
+43 words, about 22 s at the clone's 120 wpm (20 to 23 s across its 114 to 128 wpm).
 
 ### Instagram 1: carousel (1080 x 1350, 4:5)
 

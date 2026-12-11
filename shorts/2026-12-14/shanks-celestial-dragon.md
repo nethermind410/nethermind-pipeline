@@ -160,8 +160,8 @@ Gaps:
 
 ## 6. Length
 
-YouTube narrated version (spec of 11 Dec): the narrated cut in section 7, 107 words, about 38 s at 170 wpm
-(about 50 to 56 s at the clone's measured pace). The full script in section 3 is the source it was cut from.
+YouTube narrated version (spec of 11 Dec): the narrated cut in section 7, 85 words, about 42 s at the
+clone's 120 wpm (40 to 45 s across 114 to 128 wpm). The full script in section 3 is the source it was cut from.
 
 146 spoken words, 10 beats. The clone read 183 to 195 words in 86 to 103 s (VOICE.md, 9 Dec), so about 65 s.
 
@@ -169,8 +169,8 @@ YouTube narrated version (spec of 11 Dec): the narrated cut in section 7, 107 wo
 
 Condensed from sections 1 to 5 only. Every line below rests on a beat and quote already in the fact gate (section 5);
 nothing new was added. Picture codes (1A and so on) are the beat table's. Word counts are spoken or on-screen words.
-Seconds are at 170 words a minute, as the spec sets; the clone's measured pace (VOICE.md, 9 Dec: 183 to 195 words in
-86 to 103 s, so about 114 to 128 words a minute) is given beside it, as it reads slower.
+Seconds are at the clone's measured pace, 120 words a minute (VOICE.md, 9 Dec: 183 to 195 words in 86 to 103 s, so
+114 to 128 words a minute). Re-cut to that pace on 11 Dec.
 
 ### YouTube 1: slideshow Short (15 to 20 s)
 
@@ -187,10 +187,10 @@ Seven slides, about 2.5 s each, about 17 s in all. One line a slide, shown whole
 VOICE (his cloned voice, over the slides):
 
 ```text
-The coolest pirate in One Piece was born a Celestial Dragon. His dad is Saint Figarland Garling. His younger twin Shamrock commands the Holy Knights. And Roger's crew found baby Shanks in a treasure chest they'd looted. Is he still a Celestial Dragon deep down?
+The coolest pirate in One Piece was born a Celestial Dragon. His younger twin commands the Holy Knights. And Roger's crew found him in a treasure chest they'd looted.
 ```
 
-45 words, about 16 s at 170 wpm (about 21 to 24 s at the clone's pace).
+29 words, about 14 s at the clone's 120 wpm (14 to 15 s across its 114 to 128 wpm).
 
 Music: royalty-free, Muse picks, not the track used in the slot before. Thumbnail: as the header (Shanks's face, BORN
 ROYAL), words kept in the centre of the frame so the Shorts feed crop never cuts them, no arrows. Pin: the pinned
@@ -204,19 +204,18 @@ comment CTA kept.
 ```text
 The coolest pirate in One Piece was born a Celestial Dragon.
 His dad? Saint Figarland Garling.
-The Figarlands are one of the World Noble bloodlines. The lot with the slaves.
-And Shanks has a twin. Shamrock, commander of the Holy Knights. That lookalike at Elbaf? Not a clone. Family.
+World Noble bloodline. The lot with the slaves.
+And Shanks has a twin. Shamrock, commander of the Holy Knights.
 Roger's crew found him in a treasure chest they'd looted.
 Nicked a box of treasure, got a fucking baby.
 Best thing I've ever found in a box is a spare charger.
-He grew up Roger's apprentice, next to Buggy.
 So check every chest before you nick it. Finders keepers.
 Is Shanks still a Celestial Dragon deep down? Comments.
 ```
 
-107 words, about 38 s at 170 wpm (about 50 to 56 s at the clone's pace).
+85 words, about 42 s at the clone's 120 wpm (40 to 45 s across its 114 to 128 wpm).
 
-Pictures: the beat table's, in order (5A under the lookalike line, 8A under the charger line). Text pieces as section 2.
+Pictures: 1A, 2A, 3A, 4A, 6A, 7A, 8A, 10A in that order (5A and 9A drop with the clone and apprentice lines). Text pieces as section 2.
 
 ### YouTube 3: image post
 
@@ -244,10 +243,10 @@ Sound: a sound already winning in the anime niche, Muse picks, nothing that gets
 Hook in the first second, no Subscribe, no YouTube CTA.
 
 ```text
-The coolest pirate in One Piece was born a Celestial Dragon. Son of Saint Figarland Garling. World Noble blood. The lot with the slaves. His younger twin Shamrock runs the Holy Knights. Not a clone. Family. And Roger's crew found baby Shanks in a treasure chest they'd looted. Nicked a box of treasure, got a fucking baby. Finders keepers.
+The coolest pirate in One Piece was born a Celestial Dragon. World Noble blood. The lot with the slaves. His younger twin runs the Holy Knights. And Roger's crew found him in a treasure chest they'd looted. Nicked a box of treasure, got a fucking baby.
 ```
 
-59 words, about 21 s at 170 wpm (about 28 to 31 s at the clone's pace).
+46 words, about 23 s at the clone's 120 wpm (22 to 24 s across its 114 to 128 wpm).
 
 ### Instagram 1: carousel (1080 x 1350, 4:5)
 
