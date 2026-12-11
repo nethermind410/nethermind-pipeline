@@ -180,19 +180,19 @@ Proof: Beats 2, 3, 5 to 8 and 10 (the paper: the claim, the routine, "University
 
 ### YouTube 2: narrated Short (35 to 50 s at the clone pace)
 
-94 spoken words, about 47 s at 120 a minute (the clone reads 114 to 128). Hook in the first second; ends on the fake moral, the button and the comment CTA. Pictures and text bands: section 2, same beats.
+87 spoken words, about 44 s at 120 a minute (the clone reads 114 to 128). Hook in the first second; ends on the fake moral, the button and the comment CTA. Pictures and text bands: section 2, same beats.
 
 ```
-Why is the strongest man in anime bald?
+Why is the strongest man bald?
 His story: he trained so hard his hair fell out. A hundred push-ups, sit-ups and squats, and a ten K run. Every day.
 So a real university journal checked. Verdict? It's very possible he's got alopecia. Maybe stress, maybe hormones.
 I tried his routine for a week. Lost nothing but my fucking will to live.
 Real reason? ONE saw a world full of cool-looking heroes and made the opposite.
-Want to be the strongest? Buy a hat. Bald is earned.
+Buy a hat. Bald is earned.
 Strongest bald man in anime? Comments.
 ```
 
-Condensed from section 3 to the clone's pace (114 to 128 a minute). Cut: no aircon or heater, the year and a half, "Leicester", "Not the push-ups", the eyebrows, Murata's handsome draft, the blank face. "Very possible" and "maybe" stay as the paper's hedges. One swear, about 30 s in (beat 9), none in the first 3 s.
+Condensed from section 3 to the clone's pace (114 to 128 a minute). Cut: no aircon or heater, the year and a half, "Leicester", "Not the push-ups", the eyebrows, Murata's handsome draft, the blank face. Hook trimmed to "Why is the strongest man bald?" (6 words, 3 s) and "Want to be the strongest?" cut so the hook lands inside 3 s and the open loop stays at 40 to 50% (94 to 87 words). "Very possible" and "maybe" stay as the paper's hedges. One swear, about 29 s in (beat 9), none in the first 3 s.
 
 ### YouTube 3: image posts
 
@@ -218,10 +218,10 @@ Proof: Beats 2, 4 to 7, 11 and 12 and their quotes.
 
 ### TikTok 2: video (15 to 30 s)
 
-44 spoken words, about 22 s at 120 a minute (the clone reads 114 to 128). Hook in the first second, no Subscribe and no YouTube CTA. No swearing.
+42 spoken words, about 21 s at 120 a minute (the clone reads 114 to 128). Hook in the first second, no Subscribe and no YouTube CTA. No swearing.
 
 ```
-Why is the strongest man in anime bald?
+Why is the strongest man bald?
 He says he trained so hard his hair fell out.
 So a Leicester university journal checked. Verdict? Very possible alopecia. Maybe stress, maybe hormones.
 And ONE wanted the opposite of every cool-looking hero.
@@ -257,7 +257,7 @@ Proof: Slides 3 to 14 are beats 2 to 8 and 10 to 12 and their quotes.
 
 ### Instagram 2: Reel
 
-The YouTube narrated cut above (94 words, about 47 s), 9:16, goes up as the Reel. Text stays out of the top 14%, the bottom 35% and 6% each side: so the section 2 LOWER band (55 to 66%) is pulled up to 55 to 64% for the Reel, and TOP stays 14 to 38%.
+The YouTube narrated cut above (87 words, about 44 s), 9:16, goes up as the Reel. Text stays out of the top 14%, the bottom 35% and 6% each side: so the section 2 LOWER band (55 to 66%) is pulled up to 55 to 64% for the Reel, and TOP stays 14 to 38%.
 
 ## 8. CRAFT (copy spec of 11 Dec)
 
@@ -271,26 +271,24 @@ Emphasis system (one per video): Neon word colour, one colour (neon yellow), nev
 
 ### Narrated captions
 
-The YouTube narrated cut (section 7) in phrase chunks of 4 to 6 words, in order, ALL CAPS (18 chunks). Captions sit 50 to 60% down, except where that covers a face, then the beat's section 2 band. The TikTok video and the Reel use the same chunks for the lines they share. The voice keeps "fucking" (beat 9, about 30 s); the caption leaves it out.
+The YouTube narrated cut (section 7) in phrase chunks of 4 to 6 words, in order, ALL CAPS (16 chunks). Captions sit 50 to 60% down, except where that covers a face, then the beat's section 2 band. The TikTok video and the Reel use the same chunks for the lines they share. The voice keeps "fucking" (beat 9, about 29 s); the caption leaves it out.
 
-1. WHY IS THE STRONGEST
-2. MAN IN ANIME BALD?
-3. HIS STORY: HE TRAINED SO
-4. HARD HIS HAIR FELL OUT.
-5. A HUNDRED PUSH-UPS, SIT-UPS AND SQUATS,
-6. AND A TEN K RUN.
-7. EVERY DAY. SO A
-8. REAL UNIVERSITY JOURNAL CHECKED. VERDICT?
-9. IT'S VERY POSSIBLE HE'S GOT ALOPECIA.
-10. MAYBE STRESS, MAYBE HORMONES.
-11. I TRIED HIS ROUTINE FOR
-12. A WEEK. LOST NOTHING BUT
-13. MY WILL TO LIVE. REAL REASON?
-14. ONE SAW A WORLD FULL OF
-15. COOL-LOOKING HEROES AND MADE THE OPPOSITE.
-16. WANT TO BE THE STRONGEST?
-17. BUY A HAT. BALD IS EARNED.
-18. STRONGEST BALD MAN IN ANIME? COMMENTS.
+1. WHY IS THE STRONGEST MAN BALD?
+2. HIS STORY: HE TRAINED SO
+3. HARD HIS HAIR FELL OUT.
+4. A HUNDRED PUSH-UPS, SIT-UPS AND SQUATS,
+5. AND A TEN K RUN.
+6. EVERY DAY. SO A
+7. REAL UNIVERSITY JOURNAL CHECKED. VERDICT?
+8. IT'S VERY POSSIBLE HE'S GOT ALOPECIA.
+9. MAYBE STRESS, MAYBE HORMONES.
+10. I TRIED HIS ROUTINE FOR
+11. A WEEK. LOST NOTHING BUT
+12. MY WILL TO LIVE. REAL REASON?
+13. ONE SAW A WORLD FULL OF
+14. COOL-LOOKING HEROES AND MADE THE OPPOSITE.
+15. BUY A HAT. BALD IS EARNED.
+16. STRONGEST BALD MAN IN ANIME? COMMENTS.
 
 ### First frame
 
@@ -310,7 +308,7 @@ Hard cuts only, no shake. Stills dwell 3 to 5 s, slow zoom-in, or a vertical pan
 
 | Line spoken | Picture | Dwell | Move | Noun check |
 |---|---|---|---|---|
-| Why is the strongest man in anime bald? | 1B vTtda6 | 4 s | slow zoom-in | matches |
+| Why is the strongest man bald? | 1B vTtda6 | 3 s | slow zoom-in | matches |
 | His story: he trained so hard his hair fell out. | 2A ygjjhK | 5 s | slow zoom-in | FLAG noun: Saitama shown, falling hair not (no frame of him with hair, section 5 gap) |
 | A hundred push-ups, sit-ups and squats, | 3A w4wyn8 | 3 s | slow zoom-in | matches (his training flashback) |
 | and a ten K run. Every day. | 4A gXiyuf | 3.5 s | slow zoom-in | FLAG noun: no run shown |
@@ -320,7 +318,7 @@ Hard cuts only, no shake. Stills dwell 3 to 5 s, slow zoom-in, or a vertical pan
 | I tried his routine for a week. | 9A 3x7GZI | 3.5 s | slow zoom-in | FLAG noun: his bit |
 | Lost nothing but my fucking will to live. | 14B 6435127 (tall) | 4 s | vertical pan | FLAG noun: his bit |
 | Real reason? ONE saw a world full of cool-looking heroes | 10A 3289094 | 5 s | slow zoom-in | matches (Garou and a ripped hero, Saitama's blank face in the corner) |
-| and made the opposite. Want to be the strongest? | 11A 3532018 | 4.5 s | slow zoom-in | FLAG noun: the model sheet stands in for "the opposite" |
+| and made the opposite. | 11A 3532018 | 2 s, held to 3 s | slow zoom-in | FLAG noun: the model sheet stands in for "the opposite". FLAG dwell: 2 s of speech |
 | Buy a hat. Bald is earned. | 13A 3UsuXb | 3 s | slow zoom-in | FLAG noun: no hat |
 | Strongest bald man in anime? Comments. | 14A bjhBQu | 3 s | slow zoom-in | matches (CTA) |
 
@@ -328,8 +326,8 @@ Split-stack (anime still on top, manga panel below, yellow hand-drawn ellipse on
 
 ### Narrated structure
 
-- Hook shape: Title-claim restated. "Why is the strongest man in anime bald?" is the title in other words. Spoken it ends at about 4 s (3.75 s at 128): NOT within 3 s. The on-screen hook WHY IS SAITAMA BALD? (section 1) and the first caption chunk land at 0 s. Getting the spoken hook under 3 s needs a trim of section 7 (for example "Why is the strongest man bald?", 3 s); that is outside the changes this brief allows, so it is flagged, not made.
-- Open loop: "So a real university journal checked. Verdict?", "Verdict?" is word 38 of 94, 40%: inside 40 to 50%. The loop the journal opens (was it the training?) is paid off by "Real reason?" near the end.
+- Hook shape: Title-claim restated. "Why is the strongest man bald?" (6 words) is the title in other words, spoken in about 3 s (2.8 s at 128): lands within 3 s. Trimmed from "Why is the strongest man in anime bald?" (11 Dec, condensing only).
+- Open loop: "So a real university journal checked. Verdict?", "Verdict?" is word 36 of 87, 41%: inside 40 to 50% ("Want to be the strongest?" was cut from the end to keep it there after the hook trim). The loop the journal opens (was it the training?) is paid off by "Real reason?" near the end.
 - Ending: Payoff + spoken comment question ("Buy a hat. Bald is earned." then "Strongest bald man in anime? Comments.").
 - Spoken subscribe ask: None spoken in the narrated cut or the TikTok video; nothing cut. Subscribe stays in the pinned comment only.
 

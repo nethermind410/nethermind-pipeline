@@ -162,10 +162,10 @@ Proof: Beats 2, 3, 4, 6, 8, 9 and 10 (Wikipedia infobox 1,180 as of 27 Sep 2026,
 
 ### YouTube 2: narrated Short (35 to 50 s at the clone pace)
 
-83 spoken words, about 42 s at 120 a minute (the clone reads 114 to 128). Hook in the first second; ends on the fake moral, the button and the comment CTA. Pictures and text bands: section 2, same beats.
+80 spoken words, about 40 s at 120 a minute (the clone reads 114 to 128). Hook in the first second; ends on the fake moral, the button and the comment CTA. Pictures and text bands: section 2, same beats.
 
 ```
-One Piece is starting again from episode one.
+One Piece is starting again.
 The original's been on since 1999. Eleven hundred and eighty episodes.
 Netflix and WIT Studio are making it again. Seven episodes, the first fifty chapters. Roughly up to Sanji at the Baratie.
 Never started One Piece? Wait.
@@ -175,7 +175,7 @@ Being lazy finally paid off. Lazy wins.
 Old One Piece or new? Comments.
 ```
 
-Condensed from section 3 to the clone's pace (114 to 128 a minute). Cut: "October", "It's called The One Piece", Fuji TV and Toei, the director, "keeps his voice", "at once", the original's 26 a year, "I started the original at fourteen". Episode count is 1,180 as of the build day (Wikipedia infobox, "As of September 27, 2026"): if the infobox has moved by the post date, Muse says the number on the day. "Roughly" up to the Baratie stays. One swear, about 32 s in (beat 11), none in the first 3 s. The WIT president's "why" line stays held out. Moved for the copy spec (section 8, 11 Dec): "Never started One Piece? Wait." now sits after the Baratie line as the open loop at 49%, paid off by "Being lazy finally paid off"; "Now" trimmed from the Netflix line (84 to 83 words).
+Condensed from section 3 to the clone's pace (114 to 128 a minute). Cut: "October", "It's called The One Piece", Fuji TV and Toei, the director, "keeps his voice", "at once", the original's 26 a year, "I started the original at fourteen". Episode count is 1,180 as of the build day (Wikipedia infobox, "As of September 27, 2026"): if the infobox has moved by the post date, Muse says the number on the day. "Roughly" up to the Baratie stays. One swear, about 31 s in (beat 11), none in the first 3 s. The WIT president's "why" line stays held out. Moved for the copy spec (section 8, 11 Dec): "Never started One Piece? Wait." now sits after the Baratie line as the open loop at 49%, paid off by "Being lazy finally paid off"; "Now" trimmed from the Netflix line (84 to 83 words). Hook trimmed to "One Piece is starting again." (5 words, 2.5 s) so it lands inside 3 s (83 to 80 words); slide 1, the title and section 1 still say episode 1.
 
 ### YouTube 3: image posts
 
@@ -201,10 +201,10 @@ Proof: Beats 2 and 5 to 9 and their quotes.
 
 ### TikTok 2: video (15 to 30 s)
 
-44 spoken words, about 22 s at 120 a minute (the clone reads 114 to 128). Hook in the first second, no Subscribe and no YouTube CTA. No swearing.
+41 spoken words, about 21 s at 120 a minute (the clone reads 114 to 128). Hook in the first second, no Subscribe and no YouTube CTA. No swearing.
 
 ```
-One Piece is starting again from episode one.
+One Piece is starting again.
 Netflix and WIT Studio. Seven episodes, the first fifty chapters, roughly up to Sanji at the Baratie.
 Mayumi Tanaka is back as Luffy. All seven drop February the fourth.
 Never started? Being lazy finally paid off.
@@ -240,7 +240,7 @@ Proof: Slides 2 to 13 are beats 2 to 10 and their quotes.
 
 ### Instagram 2: Reel
 
-The YouTube narrated cut above (83 words, about 42 s), 9:16, goes up as the Reel. Text stays out of the top 14%, the bottom 35% and 6% each side: so the section 2 LOWER band (55 to 66%) is pulled up to 55 to 64% for the Reel, and TOP stays 14 to 38%.
+The YouTube narrated cut above (80 words, about 40 s), 9:16, goes up as the Reel. Text stays out of the top 14%, the bottom 35% and 6% each side: so the section 2 LOWER band (55 to 66%) is pulled up to 55 to 64% for the Reel, and TOP stays 14 to 38%.
 
 ## 8. CRAFT (copy spec of 11 Dec)
 
@@ -254,24 +254,23 @@ Emphasis system (one per video): Neon word colour, one colour (neon yellow), nev
 
 ### Narrated captions
 
-The YouTube narrated cut (section 7) in phrase chunks of 4 to 6 words, in order, ALL CAPS (16 chunks). Captions sit 50 to 60% down, except where that covers a face, then the beat's section 2 band. The TikTok video and the Reel use the same chunks for the lines they share. The voice keeps "fucking" (beat 11, about 32 s); the caption leaves it out.
+The YouTube narrated cut (section 7) in phrase chunks of 4 to 6 words, in order, ALL CAPS (15 chunks). Captions sit 50 to 60% down, except where that covers a face, then the beat's section 2 band. The TikTok video and the Reel use the same chunks for the lines they share. The voice keeps "fucking" (beat 11, about 31 s); the caption leaves it out.
 
-1. ONE PIECE IS STARTING
-2. AGAIN FROM EPISODE ONE.
-3. THE ORIGINAL'S BEEN ON SINCE 1999.
-4. ELEVEN HUNDRED AND EIGHTY EPISODES.
-5. NETFLIX AND WIT STUDIO
-6. ARE MAKING IT AGAIN.
-7. SEVEN EPISODES, THE FIRST FIFTY CHAPTERS.
-8. ROUGHLY UP TO SANJI AT THE
-9. BARATIE. NEVER STARTED ONE PIECE? WAIT.
-10. MAYUMI TANAKA IS BACK AS LUFFY.
-11. ALL SEVEN DROP FEBRUARY THE FOURTH.
-12. I'M STILL ON WATER SEVEN.
-13. I'LL BE DEAD BEFORE
-14. I CATCH UP. BEING LAZY
-15. FINALLY PAID OFF. LAZY WINS.
-16. OLD ONE PIECE OR NEW? COMMENTS.
+1. ONE PIECE IS STARTING AGAIN.
+2. THE ORIGINAL'S BEEN ON SINCE 1999.
+3. ELEVEN HUNDRED AND EIGHTY EPISODES.
+4. NETFLIX AND WIT STUDIO
+5. ARE MAKING IT AGAIN.
+6. SEVEN EPISODES, THE FIRST FIFTY CHAPTERS.
+7. ROUGHLY UP TO SANJI AT THE
+8. BARATIE. NEVER STARTED ONE PIECE? WAIT.
+9. MAYUMI TANAKA IS BACK AS LUFFY.
+10. ALL SEVEN DROP FEBRUARY THE FOURTH.
+11. I'M STILL ON WATER SEVEN.
+12. I'LL BE DEAD BEFORE
+13. I CATCH UP. BEING LAZY
+14. FINALLY PAID OFF. LAZY WINS.
+15. OLD ONE PIECE OR NEW? COMMENTS.
 
 ### First frame
 
@@ -291,7 +290,7 @@ Hard cuts only, no shake. Stills dwell 3 to 5 s, slow zoom-in, or a vertical pan
 
 | Line spoken | Picture | Dwell | Move | Noun check |
 |---|---|---|---|---|
-| One Piece is starting again from episode one. | 3A 8PC9Cv | 4 s | slow zoom-in | matches (new-show Luffy) |
+| One Piece is starting again. | 3A 8PC9Cv | 2.5 s, held to 3 s | slow zoom-in | matches (new-show Luffy) |
 | The original's been on since 1999. Eleven hundred and eighty episodes. | 2A 6Su5JDb | 5.5 s (5.2 s at 128) | slow zoom-in | matches (the 1999 series). FLAG dwell: up to 0.5 s over |
 | Netflix and WIT Studio are making it again. | 1A tXmonj | 3.5 s | slow zoom-in | matches (new-show frame) |
 | Seven episodes, the first fifty chapters. | 6A x7sJQI | 3 s | slow zoom-in | matches (the new show's crew) |
@@ -308,8 +307,8 @@ Split-stack (anime still on top, manga panel below, yellow hand-drawn ellipse on
 
 ### Narrated structure
 
-- Hook shape: Title-claim restated. "One Piece is starting again from episode one." is title 1 word for word. Spoken it ends at about 4 s (3.75 s at 128): NOT within 3 s. The on-screen hook ONE PIECE IS STARTING OVER (section 1) and the first caption chunk land at 0 s. Getting the spoken hook under 3 s needs a trim of section 7 (for example "One Piece is starting again.", 2.5 s); that is outside the changes this brief allows, so it is flagged, not made.
-- Open loop: "Never started One Piece? Wait.", MOVED in section 7: it was at 80% (word 67 of 84). It now sits after the Baratie line, word 41 of 83, 49%, paid off by "Being lazy finally paid off. Lazy wins." "Now" was trimmed from the Netflix line (84 to 83 words, about 42 s). Reorder and trim only, no new words.
+- Hook shape: Title-claim restated. "One Piece is starting again." (5 words) restates title 1, spoken in about 2.5 s: lands within 3 s. Trimmed from "One Piece is starting again from episode one." (11 Dec, condensing only); the on-screen hook ONE PIECE IS STARTING OVER is unchanged.
+- Open loop: "Never started One Piece? Wait.", MOVED in section 7: it was at 80% (word 67 of 84). It now sits after the Baratie line, word 38 of 80, 48%, paid off by "Being lazy finally paid off. Lazy wins." "Now" was trimmed from the Netflix line and the hook trimmed (84 to 80 words, about 40 s). Reorder and trim only, no new words.
 - Ending: Payoff + spoken comment question ("Being lazy finally paid off. Lazy wins." then "Old One Piece or new? Comments.").
 - Spoken subscribe ask: None spoken in the narrated cut or the TikTok video; nothing cut. Subscribe stays in the pinned comment only.
 
