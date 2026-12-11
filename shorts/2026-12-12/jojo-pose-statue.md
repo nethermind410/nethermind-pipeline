@@ -174,7 +174,7 @@ Topic of every slide set (YouTube slideshow, TikTok photo post, Instagram carous
 
 ### YouTube 1: slideshow Short (text and music only)
 
-7 slides, about 2.4 s a slide, about 14 to 17 s in all. One line per slide, 8 words or fewer.
+7 slides, about 2.8 s a slide, about 17 to 20 s in all. One line per slide, 8 words or fewer.
 
 1. The JoJo pose? Statues. (4 words; picture 1A)
 2. Name: JoJo-dachi. "JoJo standing." (4 words; picture 2A)

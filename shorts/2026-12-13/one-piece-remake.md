@@ -138,13 +138,13 @@ YouTube narrated version (spec of 11 Dec): the cut in section 7, 84 spoken words
 
 Spec: shorts/PLATFORMS.md (his order of 11 Dec). Condensed from sections 1 to 5 only; nothing here is new fact. 1,180 is "as of the build day": Muse uses the infobox number on the post day (slide 1 of the TikTok set and slide 4 of the carousel too). "Worked on" Attack on Titan, never "directed". "Roughly" up to the Baratie. Why it was made (the WIT president's 4:3 line) stays held out.
 
-### YouTube 1: slideshow Short (about 14 to 17 s)
+### YouTube 1: slideshow Short (about 17 to 20 s)
 
 **Topic (every set stays on it, shorts/PLATFORMS.md):** THE ONE PIECE remake. Slide 1 frames it: "Remake: the easiest way in"
 
 Comparison kept (checked, fits): the remake's 7 episodes against the original's 1,180 (as of the build day). No fact outside the fact gate is on any slide.
 
-7 slides, about 2.4 s a slide, about 14 to 17 s in all. Text and music only. One line per slide, 8 words or fewer, shown whole. 1,180 is as of the build day: Muse uses the Wikipedia infobox number on the post day.
+7 slides, about 2.8 s a slide, about 17 to 20 s in all. Text and music only. One line per slide, 8 words or fewer, shown whole. 1,180 is as of the build day: Muse uses the Wikipedia infobox number on the post day.
 
 1. Remake: the easiest way in (5 words)
 2. Original: 1,180 episodes. Nope. (4 words)

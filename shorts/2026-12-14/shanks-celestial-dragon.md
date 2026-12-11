@@ -172,9 +172,9 @@ nothing new was added. Picture codes (1A and so on) are the beat table's. Word c
 Seconds are at the clone's measured pace, 120 words a minute (VOICE.md, 9 Dec: 183 to 195 words in 86 to 103 s, so
 114 to 128 words a minute). Re-cut to that pace on 11 Dec.
 
-### YouTube 1: slideshow Short (about 14 to 17 s)
+### YouTube 1: slideshow Short (about 17 to 20 s)
 
-Seven slides, about 2.4 s a slide, about 14 to 17 s in all. Text and music only. One line a slide, shown whole. Font Rye, as the header.
+Seven slides, about 2.8 s a slide, about 17 to 20 s in all. Text and music only. One line a slide, shown whole. Font Rye, as the header.
 
 Topic: Shanks, born a Celestial Dragon. One subject the whole set, first person, his take in every line, no swearing.
 
