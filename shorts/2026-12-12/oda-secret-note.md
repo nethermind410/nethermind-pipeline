@@ -159,25 +159,24 @@ YouTube narrated version (spec of 11 Dec): the narrated cut in section 7, 93 wor
 
 ## 7. PER PLATFORM (spec of 11 Dec)
 
-Spec: shorts/PLATFORMS.md (Courtney, 11 Dec, relayed by Muse in PR 79 comment 7606870888). Every line below is cut from the beats and proof quotes in sections 1 to 5; nothing new is claimed, and the hedges stay. Word counts: every space-separated word, numbers as one word. Seconds at 120 wpm, his clone's measured pace (VOICE.md, Length, 9 Dec: 114 to 128 wpm). Sized to the clone's pace: slideshow VOICE 28 to 32 words, narrated cut 75 to 95, TikTok video 30 to 58. "766" and "2014" count as one word each but are spoken as two or three. Pictures: each slide or beat names the section 2 picture it uses (A or B); no picture appears twice inside one build.
+Spec: shorts/PLATFORMS.md (Courtney, 11 Dec, relayed by Muse in PR 79 comment 7606870888). Every line below is cut from the beats and proof quotes in sections 1 to 5; nothing new is claimed, and the hedges stay. Word counts: every space-separated word, numbers as one word. Seconds at 120 wpm, his clone's measured pace (VOICE.md, Length, 9 Dec: 114 to 128 wpm). Sized to the clone's pace: narrated cut 75 to 95 words, TikTok video 30 to 58. "766" and "2014" count as one word each but are spoken as two or three. Pictures: each slide or beat names the section 2 picture it uses (A or B); no picture appears twice inside one build.
 
 Topic of every slide set (YouTube slideshow, TikTok photo post, Instagram carousel): Oda's hidden goodbye to Naruto in chapter 766, and Kishimoto's answer back. Every slide stays on it; every slide line carries a checked fact in his voice, first person, his take in the line; no slide swears. Comparisons used are only ones already in the fact gate (no new page opened).
 
-### YouTube 1: slideshow Short (15 to 20 s)
+### YouTube 1: slideshow Short (text and music only)
 
-7 slides, about 2.5 s each, one line per slide (at 0.3 s a word every line fits its slide).
+7 slides, about 1.5 s a slide, about 8 to 11 s in all. One line per slide, 5 words or fewer.
 
-1. Oda hid a goodbye to Naruto inside One Piece. (9 words; picture 1A)
-2. Chapter 766 shared Naruto's final issue. Perfect timing. (8 words; picture 2A)
-3. Title page: Luffy eating Ichiraku ramen. Obvious nod. (8 words; picture 3A)
-4. Each menu sign's first character spells a message. Genius. (9 words; picture 5A)
-5. "Naruto, good job after working so long." I'm crying. (9 words; picture 5B)
-6. Kishimoto's reply: Luffy's Jolly Roger on Naruto's last page. (9 words; picture 7A)
-7. Kishimoto calls Oda his rival. Goodbye returned. Respect. (8 words; picture 8A)
+1. Oda hid a goodbye. (4 words; picture 1A)
+2. Chapter 766, Naruto's final issue. (5 words; picture 2A)
+3. Luffy eating Ichiraku ramen. Cute. (5 words; picture 3A)
+4. Menu signs' first characters spell: (5 words; picture 5A)
+5. "Naruto, good job." I'm crying. (5 words; picture 5B)
+6. Kishimoto replied: Luffy's Jolly Roger. (5 words; picture 7A)
+7. "My rival is Eiichiro Oda." (5 words; picture 8A)
 
-VOICE (his cloned voice, over the slides): "Oda hid a secret note to Naruto in One Piece. The menu signs' first characters spell: Naruto, good job after working so long. Kishimoto answered: Luffy's Jolly Roger on Naruto's last page." (32 words, about 16 s at 120 wpm)
+Sound: royalty-free music only, Muse picks from the pool. No voice track.
 
-Music: royalty-free, from the Drive Music bank, Muse picks (no track named here; never MONTAGEM GLORIA, ZORA or NEON BLADE).
 Thumbnail: Luffy's face from beat 1A dead centre (centre-safe: nothing that matters outside the middle 1080 x 1080), 3 words: ODA'S SECRET NOTE. No arrows, circles or pointer marks.
 Title: section 4, option 1. Pinned comment: the one in section 4 (it ends with the Subscribe CTA).
 

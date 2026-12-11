@@ -158,25 +158,24 @@ YouTube narrated version (spec of 11 Dec): the narrated cut in section 7, 94 wor
 
 ## 7. PER PLATFORM (spec of 11 Dec)
 
-Spec: shorts/PLATFORMS.md (Courtney, 11 Dec, relayed by Muse in PR 79 comment 7606870888). Every line below is cut from the beats and proof quotes in sections 1 to 5; nothing new is claimed, and the hedges stay. Word counts: every space-separated word, numbers as one word. Seconds at 120 wpm, his clone's measured pace (VOICE.md, Length, 9 Dec: 114 to 128 wpm). Sized to the clone's pace: slideshow VOICE 28 to 32 words, narrated cut 75 to 95, TikTok video 30 to 58. Pictures: each slide or beat names the section 2 picture it uses (A or B); no picture appears twice inside one build.
+Spec: shorts/PLATFORMS.md (Courtney, 11 Dec, relayed by Muse in PR 79 comment 7606870888). Every line below is cut from the beats and proof quotes in sections 1 to 5; nothing new is claimed, and the hedges stay. Word counts: every space-separated word, numbers as one word. Seconds at 120 wpm, his clone's measured pace (VOICE.md, Length, 9 Dec: 114 to 128 wpm). Sized to the clone's pace: narrated cut 75 to 95 words, TikTok video 30 to 58. Pictures: each slide or beat names the section 2 picture it uses (A or B); no picture appears twice inside one build.
 
 Topic of every slide set (YouTube slideshow, TikTok photo post, Instagram carousel): where Whitebeard's name comes from (Edward Teach, the real Blackbeard), set beside the name everyone already knows, Marshall D. Teach. Every slide stays on it; every slide line carries a checked fact in his voice, first person, his take in the line; no slide swears. Comparisons used are only ones already in the fact gate (no new page opened).
 
-### YouTube 1: slideshow Short (15 to 20 s)
+### YouTube 1: slideshow Short (text and music only)
 
-7 slides, about 2.5 s each, one line per slide (at 0.3 s a word every line fits its slide).
+7 slides, about 1.5 s a slide, about 8 to 11 s in all. One line per slide, 5 words or fewer.
 
-1. Whitebeard's named after Blackbeard. The real one. (7 words; picture 1A)
-2. Real Blackbeard's name? Edward Teach. Remember the Edward. (8 words; picture 2A)
-3. Whitebeard is Edward Newgate. That Edward's off Teach. (8 words; picture 3A)
-4. Everyone clocks Marshall D. Teach. I missed Whitebeard. (8 words; picture 4A)
-5. Teach's other recorded name is Thatch. It gets worse. (9 words; picture 5A)
-6. Thatch: the commander Blackbeard killed. Same pirate's name. (8 words; picture 9A (no Thatch picture exists: gap in section 5))
-7. Captain, killer, victim: one pirate. Planned? Your call. (8 words; picture 6A)
+1. Whitebeard's named after Blackbeard. (4 words; picture 1A)
+2. The real one: Edward Teach. (5 words; picture 2A)
+3. Edward Newgate? Edward's off Teach. (5 words; picture 3A)
+4. Everyone clocks Marshall D. Teach. (5 words; picture 4A)
+5. Teach's other recorded name: Thatch. (5 words; picture 5A)
+6. Blackbeard killed Thatch. Yikes. (4 words; picture 9A (no Thatch picture exists: gap in section 5))
+7. One pirate. Planned? Your call. (5 words; picture 6A)
 
-VOICE (his cloned voice, over the slides): "Whitebeard is named after Blackbeard. The real one, Edward Teach. Whitebeard's real name? Edward Newgate. Oda's Blackbeard? Marshall D. Teach. Old records say Thatch. Thatch is who Blackbeard killed. Planned? Your call." (32 words, about 16 s at 120 wpm)
+Sound: royalty-free music only, Muse picks from the pool. No voice track.
 
-Music: royalty-free, from the Drive Music bank, Muse picks (no track named here; never MONTAGEM GLORIA, ZORA or NEON BLADE).
 Thumbnail: Whitebeard's face from beat 1A dead centre (centre-safe: nothing that matters outside the middle 1080 x 1080), 3 words: NAMED AFTER BLACKBEARD. No arrows, circles or pointer marks.
 Title: section 4, option 1. Pinned comment: the one in section 4 (it ends with the Subscribe CTA).
 

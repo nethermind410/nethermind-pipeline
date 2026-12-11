@@ -142,24 +142,23 @@ YouTube narrated version (spec of 11 Dec): the narrated cut in section 7, 88 wor
 
 ## 7. PER PLATFORM (spec of 11 Dec)
 
-Spec: shorts/PLATFORMS.md (Courtney, 11 Dec, relayed by Muse in PR 79 comment 7606870888). Every line below is cut from the beats and proof quotes in sections 1 to 5; nothing new is claimed, and the hedges stay. Word counts: every space-separated word, numbers as one word. Seconds at 120 wpm, his clone's measured pace (VOICE.md, Length, 9 Dec: 114 to 128 wpm). Sized to the clone's pace: slideshow VOICE 28 to 32 words, narrated cut 75 to 95, TikTok video 30 to 58. Pictures: each slide or beat names the section 2 picture it uses (A or B); no picture appears twice inside one build.
+Spec: shorts/PLATFORMS.md (Courtney, 11 Dec, relayed by Muse in PR 79 comment 7606870888). Every line below is cut from the beats and proof quotes in sections 1 to 5; nothing new is claimed, and the hedges stay. Word counts: every space-separated word, numbers as one word. Seconds at 120 wpm, his clone's measured pace (VOICE.md, Length, 9 Dec: 114 to 128 wpm). Sized to the clone's pace: narrated cut 75 to 95 words, TikTok video 30 to 58. Pictures: each slide or beat names the section 2 picture it uses (A or B); no picture appears twice inside one build.
 
 Topic of every slide set (YouTube slideshow, TikTok photo post, Instagram carousel): who put the earrings on Tanjiro (his editor), set beside the story's own answer (his dad's, then Yoriichi's). Every slide stays on it; every slide line carries a checked fact in his voice, first person, his take in the line; no slide swears. Comparisons used are only ones already in the fact gate (no new page opened).
 
-### YouTube 1: slideshow Short (15 to 20 s)
+### YouTube 1: slideshow Short (text and music only)
 
-6 slides, about 2.5 s each, one line per slide (at 0.3 s a word every line fits its slide).
+6 slides, about 1.5 s a slide, about 8 to 11 s in all. One line per slide, 5 words or fewer.
 
-1. Tanjiro's earrings were his editor's call. I'm serious. (8 words; picture 1A)
-2. First draft Tanjiro: no scar, no earrings. Bare. (8 words; picture 2A)
-3. Editor said no impact. Wanted Kenshin's scar energy. (8 words; picture 3A)
-4. Gotouge's whole reply: "Got it." Then drew them. (8 words; picture 4A)
-5. Everyone credits Yoriichi. The editor got there first. (8 words; picture 7A)
-6. Even he first thought them "a little feminine". Ha. (9 words; picture 6A)
+1. Tanjiro's earrings? Editor's call. (4 words; picture 1A)
+2. First draft: no earrings. (4 words; picture 2A)
+3. Editor: "no impact". Harsh. (4 words; picture 3A)
+4. Gotouge said "got it". Legend. (5 words; picture 4A)
+5. Lore says Yoriichi. Editor first. (5 words; picture 7A)
+6. His verdict: "a little feminine". (5 words; picture 6A)
 
-VOICE (his cloned voice, over the slides): "Why does Tanjiro wear earrings? Blame his editor. First draft: no scar, no earrings. The editor wanted him to pop, like Kenshin's scar. Gotouge said got it. Editor's verdict? A little feminine." (32 words, about 16 s at 120 wpm)
+Sound: royalty-free music only, Muse picks from the pool. No voice track.
 
-Music: royalty-free, from the Drive Music bank, Muse picks (no track named here; never MONTAGEM GLORIA, ZORA or NEON BLADE).
 Thumbnail: Tanjiro's face from beat 1A dead centre, both earrings in frame (centre-safe: nothing that matters outside the middle 1080 x 1080), 3 words: EARRINGS = EDITOR. No arrows, circles or pointer marks.
 Title: section 4, option 1. Pinned comment: the one in section 4 (it ends with the Subscribe CTA).
 
