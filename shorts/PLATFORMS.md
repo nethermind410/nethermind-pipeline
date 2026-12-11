@@ -21,3 +21,7 @@ Music: royalty-free bank only. MONTAGEM GLORIA, ZORA and NEON BLADE stay banned 
 
 ## Word counts use the clone's real pace
 His clone reads about 114 to 128 words a minute (9 Dec: 183 to 195 words took 86 to 103 s, shorts/VOICE.md). So: slideshow voice 28 to 32 words, narrated 75 to 95 words, TikTok video 30 to 58 words. Never size a script at 160 to 180 words a minute.
+
+## Slide text in his voice (Courtney, 11 Dec, PR 79 comment 7607637713)
+His words: "Next time we need to add our way of talking to the text. Can't just be boring plain facts".
+Every slide line (YouTube slideshow, TikTok photo post, Instagram carousel) is written the way he would say it out loud: first person, a take or an opinion inside the line (shorts/VOICE.md). A neutral plain-fact slide is a fail. The fact inside the line stays exactly as checked; the take is clearly his opinion, never a new fact. No swearing on slides. Applies from the Sat 12 slate.
