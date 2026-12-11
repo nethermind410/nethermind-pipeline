@@ -142,13 +142,13 @@ Spec: shorts/PLATFORMS.md (his order of 11 Dec). Condensed from sections 1 to 5 
 
 7 slides at about 2.5 to 3 s each. One line per slide, shown whole; at 0.3 s a word every line fits its slot.
 
-1. ONE PIECE IS STARTING OVER (5 words)
-2. Netflix's The One Piece, by WIT Studio (7 words)
-3. 7 episodes. The first 50 chapters. (6 words)
-4. Roughly up to Sanji at the Baratie (7 words)
-5. Mayumi Tanaka is back as Luffy (6 words)
-6. All 7 at once. 4 February. (6 words)
-7. The original keeps going: 26 a year, max (8 words)
+1. One Piece is starting over. I'm not okay. (8 words)
+2. Netflix's The One Piece, by WIT Studio. Yes please. (9 words)
+3. 7 episodes. The first 50 chapters. Ambitious. (7 words)
+4. Roughly up to Sanji at the Baratie. Perfect stop. (9 words)
+5. Mayumi Tanaka is back as Luffy. Thank god. (8 words)
+6. All 7 at once, 4 February. Clear your weekend. (9 words)
+7. The original keeps going, 26 a year max. Phew. (9 words)
 
 VOICE (his cloned voice, over the slides; 32 words, about 16 s):
 
@@ -182,13 +182,13 @@ Up to 10 images: the YouTube slideshow slides above, plus beats from section 2 i
 
 7 slides, reworded and reordered from the YouTube set, short text per slide:
 
-1. 1,180 episodes. Too many? (4 words)
-2. Netflix and WIT Studio are starting it over (8 words)
-3. Its director worked on Attack on Titan (7 words)
-4. 7 episodes cover the first 50 chapters (7 words)
-5. The story runs roughly to Sanji at the Baratie (9 words)
-6. Luffy's voice, Mayumi Tanaka, returns (5 words)
-7. All 7 drop on Netflix, 4 Feb (7 words)
+1. 1,180 episodes. Too many? Yeah, honestly. (6 words)
+2. Netflix and WIT Studio are starting it over. Finally. (9 words)
+3. Its director worked on Attack on Titan. Promising. (8 words)
+4. 7 episodes cover the first 50 chapters. Tight. (8 words)
+5. Story runs roughly to Sanji at the Baratie. Good. (9 words)
+6. Luffy's voice, Mayumi Tanaka, returns. Non-negotiable. (6 words)
+7. All 7 drop on Netflix, 4 Feb. Sorted. (8 words)
 
 Caption: "Your excuse to finally start One Piece. #onepiece #anime"
 
@@ -211,21 +211,21 @@ Never started? Being lazy finally paid off.
 
 15 slides. Text in the centre column (the grid crops to 3:4), never over a face. Pictures from section 2, none twice. Music attached: a royalty-free bank track, Muse picks.
 
-1. ONE PIECE IS STARTING OVER (5 words)
-2. NETFLIX IS REMAKING IT FROM THE START (7 words) **(STRONG: Instagram re-serves non-followers from slide 2)**
-3. The original: on since October 1999 (6 words)
-4. 1,180 episodes and counting (4 words)
-5. The new one: THE ONE PIECE, by WIT Studio (9 words)
-6. With Shueisha, Fuji TV and Toei Animation (7 words)
-7. Director Masashi Koizuka worked on Attack on Titan (8 words)
-8. Season 1: 7 episodes (4 words)
-9. The first 50 chapters of the East Blue Saga (9 words)
-10. Roughly up to Luffy meeting Sanji at the Baratie (9 words)
-11. Mayumi Tanaka is back as Luffy (6 words)
-12. All 7 episodes at once: 4 February 2027 (8 words)
-13. The original keeps going: max 26 episodes a year (9 words)
-14. Never started? Being lazy finally paid off. (7 words)
-15. Old One Piece or new? Comment. (6 words)
+1. ONE PIECE IS STARTING OVER. I'M NOT OKAY. (8 words)
+2. NETFLIX IS REMAKING IT FROM THE START. FINALLY. (8 words) **(STRONG: Instagram re-serves non-followers from slide 2)**
+3. The original: on since October 1999. Longer than some marriages. (10 words)
+4. 1,180 episodes and counting. Nobody has time. (7 words)
+5. The new one: THE ONE PIECE, by WIT Studio. Good hands. (11 words)
+6. With Shueisha, Fuji TV and Toei Animation. The whole family. (10 words)
+7. Director Masashi Koizuka worked on Attack on Titan. Promising. (9 words)
+8. Season 1: 7 episodes. Short and sweet. (7 words)
+9. The first 50 chapters of the East Blue Saga. The good stuff. (12 words)
+10. Roughly up to Luffy meeting Sanji at the Baratie. Perfect place to stop. (13 words)
+11. Mayumi Tanaka is back as Luffy. Thank god. (8 words)
+12. All 7 episodes at once: 4 February 2027. Clear your weekend. (11 words)
+13. The original keeps going: max 26 episodes a year. Phew. (10 words)
+14. Never started? Episode 1 again in February. Lazy wins. (9 words)
+15. 1999 One Piece or 2027 One Piece? Pick a side. (10 words)
 
 Slide 2 is the strong one: who is doing it, said as the headline, so a non-follower served slide 2 gets the claim at once.
 

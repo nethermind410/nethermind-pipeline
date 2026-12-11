@@ -149,13 +149,13 @@ Spec: shorts/PLATFORMS.md (his order of 11 Dec). Condensed from sections 1 to 5 
 
 7 slides at about 2.5 to 3 s each. One line per slide, shown whole; at 0.3 s a word every line fits its slot.
 
-1. LUFFY ASKS: WHO IS IMU? (5 words)
-2. The secret ruler over the Five Elders (7 words)
-3. First seen in 2018, at a giant straw hat (9 words)
-4. Shredded Luffy's and Blackbeard's wanted posters (6 words)
-5. Killed Cobra for knowing Imu exists (6 words)
-6. Switched off Sabo's fire. Completely. (5 words)
-7. Name: Saint Nerona Imu, King of the World (8 words)
+1. Who's Imu? The boss most people don't know. (8 words)
+2. Imu rules over the Five Elders. Secret boss. (8 words)
+3. First seen 2018, at a giant straw hat. Creepy. (9 words)
+4. Shredded Luffy's and Blackbeard's posters. Petty, honestly. (7 words)
+5. Killed Cobra for knowing Imu exists. Cold. (7 words)
+6. Switched off Sabo's fire. Completely. Rude. (6 words)
+7. The name: Saint Nerona Imu. Took long enough. (8 words)
 
 VOICE (his cloned voice, over the slides; 32 words, about 16 s):
 
@@ -190,13 +190,13 @@ Up to 10 images: the YouTube slideshow slides above, plus beats from section 2 i
 
 7 slides, reworded and reordered from the YouTube set, short text per slide:
 
-1. The World Government has a secret boss (7 words)
-2. Most of the world doesn't know Imu exists (8 words)
-3. Cobra found out. Imu killed him. (6 words)
-4. Then Sabo got framed for it (6 words)
-5. Sabo's fire? Imu switched it off (6 words)
-6. Imu shredded Luffy's poster. And Blackbeard's. (6 words)
-7. 8 years of red eyes. Now: Saint Nerona Imu (9 words)
+1. The World Government has a secret boss. Obviously. (8 words)
+2. Most people don't know Imu exists. Lucky them. (8 words)
+3. Cobra found out. Imu killed him. Savage. (7 words)
+4. Then Sabo got framed for it. Classic. (7 words)
+5. Sabo's fire? Imu switched it off. Disrespectful. (7 words)
+6. Imu shredded Luffy's poster. And Blackbeard's. Bold. (7 words)
+7. 8 years. Finally a name: Saint Nerona Imu. (8 words)
 
 Caption: "8 years of red eyes. Now a name. (Manga spoilers.) #onepiece #anime"
 
@@ -219,20 +219,20 @@ NETHER: Different king. Luffy or Imu?
 
 14 slides. Text in the centre column (the grid crops to 3:4), never over a face. Pictures from section 2, none twice. Music attached: a royalty-free bank track, Muse picks.
 
-1. LUFFY ASKS: WHO IS IMU? (5 words)
-2. THE SECRET RULER OVER THE FIVE ELDERS (7 words) **(STRONG: Instagram re-serves non-followers from slide 2)**
-3. Most of the world doesn't know Imu exists (8 words)
-4. First seen at the end of chapter 906, in 2018 (10 words)
-5. Walking up to a giant copy of Luffy's straw hat (10 words)
-6. Later, Imu shreds two wanted posters: Luffy's and Blackbeard's (9 words)
-7. Both carry the D. Why that matters: not explained yet (10 words)
-8. Imu showed themselves to Cobra, king of Arabasta, at the Reverie (11 words)
-9. For knowing, Cobra was killed by Imu and the Five Elders (11 words)
-10. Sabo was framed for it (5 words)
-11. Sabo's fire? Imu switched it off. Completely. (7 words)
-12. For 8 years: a dark shape with red eyes (9 words)
-13. Now a name: Saint Nerona Imu, King of the World (10 words)
-14. Luffy or Imu? Comment. (4 words)
+1. LUFFY ASKS: WHO IS IMU? THE ELDERS' BOSS. (8 words)
+2. THE SECRET RULER OVER THE FIVE ELDERS. YES, THEIR BOSS. (10 words) **(STRONG: Instagram re-serves non-followers from slide 2)**
+3. Most of the world doesn't know Imu exists. Bliss. (9 words)
+4. First seen at the end of chapter 906, in 2018. Chills. (11 words)
+5. Walking up to a giant copy of Luffy's straw hat. Creepy as. (12 words)
+6. Later, Imu shreds two wanted posters: Luffy's and Blackbeard's. Petty. (10 words)
+7. Both carry the D. Why that matters: not explained yet. I have theories. (13 words)
+8. Imu showed themselves to Cobra, king of Arabasta, at the Reverie. Bad move for Cobra. (15 words)
+9. For knowing, Cobra was killed by Imu and the Five Elders. Cold. (12 words)
+10. Sabo was framed for it. Of course he was. (9 words)
+11. Sabo's fire? Imu switched it off. Completely. Rude. (8 words)
+12. For 8 years: a dark shape with red eyes. We waited. (11 words)
+13. Now a name: Saint Nerona Imu, King of the World. Bit much. (12 words)
+14. Imu outranks the Five Elders. Luffy or Imu? Comments. (9 words)
 
 Slide 2 is the strong one: one line that says who Imu is, the answer the cover slide asks for.
 

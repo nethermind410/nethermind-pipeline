@@ -161,12 +161,12 @@ Spec: shorts/PLATFORMS.md (his order of 11 Dec). Condensed from sections 1 to 5 
 
 6 slides at about 2.5 to 3 s each. One line per slide, shown whole; at 0.3 s a word every line fits its slot.
 
-1. WHY IS SAITAMA BALD? (4 words)
-2. His story: he trained his hair off (7 words)
-3. 100 push-ups, 100 sit-ups, 100 squats, 10 km (8 words)
-4. A real university journal checked (5 words)
-5. Verdict: alopecia is very possible (5 words)
-6. Real reason: ONE made him the opposite (7 words)
+1. Why is Saitama bald? Someone finally checked. (7 words)
+2. He reckons training took his hair. Sure, Saitama. (8 words)
+3. 100 push-ups, sit-ups, squats, 10 km. Daily. Nope. (8 words)
+4. A real university journal checked. I love science. (8 words)
+5. Verdict: alopecia is very possible. Poor guy. (7 words)
+6. Real reason? ONE made him the opposite. Genius. (8 words)
 
 VOICE (his cloned voice, over the slides; 32 words, about 16 s):
 
@@ -200,13 +200,13 @@ Up to 10 images: the YouTube slideshow slides above, plus beats from section 2 i
 
 7 slides, reworded and reordered from the YouTube set, short text per slide:
 
-1. Saitama says training took his hair (6 words)
-2. 100 push-ups, 100 sit-ups, 100 squats, 10 km. Daily. (9 words)
-3. 18 months in: bald (4 words)
-4. So a Leicester university journal looked into it (8 words)
-5. Verdict: very possible alopecia (4 words)
-6. Maybe stress. Maybe hormones. Not the push-ups. (7 words)
-7. Even his eyebrows got thinner (5 words)
+1. Saitama says training took his hair. I doubt it. (9 words)
+2. 100 push-ups, sit-ups, squats every day? I'd die. (8 words)
+3. 18 months of that and he's bald. Brutal. (8 words)
+4. So a Leicester university journal checked. Legends. (7 words)
+5. Their verdict: very possible alopecia. Called it. (7 words)
+6. Maybe stress, maybe hormones. Not the push-ups. Ha. (8 words)
+7. Even his eyebrows got thinner. Leave him alone. (8 words)
 
 Caption: "A university journal actually checked his head. #onepunchman #anime"
 
@@ -230,20 +230,20 @@ Bald is earned.
 
 14 slides. Text in the centre column (the grid crops to 3:4), never over a face. Pictures from section 2, none twice. Music attached: a royalty-free bank track, Muse picks.
 
-1. WHY IS SAITAMA BALD? (4 words)
-2. A REAL UNIVERSITY JOURNAL CHECKED HIS HEAD (7 words) **(STRONG: Instagram re-serves non-followers from slide 2)**
-3. His story: he trained so hard his hair fell out (10 words)
-4. 100 push-ups, 100 sit-ups, 100 squats and a 10 km run, every day (13 words)
-5. No aircon in summer. No heater in winter. (8 words)
-6. A year and a half in: bald (7 words)
-7. University of Leicester, Journal of Interdisciplinary Science Topics, 2023 (9 words)
-8. Verdict: it's very possible he has alopecia (7 words)
-9. Maybe stress. Maybe hormones from training. (6 words)
-10. His eyebrows got thinner too (5 words)
-11. ONE saw a world full of cool-looking heroes and made the opposite (12 words)
-12. Murata drew him handsome first, stars in his eyes. Scrapped. (10 words)
-13. The blank face is on purpose. For laughs. (8 words)
-14. Strongest bald man in anime? Comment. (6 words)
+1. WHY IS SAITAMA BALD? SCIENCE CHECKED. (6 words)
+2. A REAL UNIVERSITY JOURNAL CHECKED HIS HEAD. I'M OBSESSED. (9 words) **(STRONG: Instagram re-serves non-followers from slide 2)**
+3. His story: he trained so hard his hair fell out. Sure. (11 words)
+4. 100 push-ups, 100 sit-ups, 100 squats and a 10 km run, every day. I'd quit by lunch. (17 words)
+5. No aircon in summer. No heater in winter. Unhinged. (9 words)
+6. A year and a half in: bald. Worth it? (9 words)
+7. University of Leicester, Journal of Interdisciplinary Science Topics, 2023. A real paper. (12 words)
+8. Verdict: it's very possible he has alopecia. Poor guy. (9 words)
+9. Maybe stress. Maybe hormones from training. Not the push-ups, apparently. (10 words)
+10. His eyebrows got thinner too. Kick him while he's down. (10 words)
+11. ONE saw a world full of cool-looking heroes and made the opposite. Love that. (14 words)
+12. Murata drew him handsome first, stars in his eyes. Scrapped. Rightly. (11 words)
+13. The blank face is on purpose. For laughs. Works on me. (11 words)
+14. Bald by design. Strongest bald man in anime? Go. (9 words)
 
 Slide 2 is the strong one: a real journal checking a cartoon head is the surprise, given before the story.
 
