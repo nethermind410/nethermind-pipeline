@@ -154,3 +154,98 @@ Picture gaps:
 ## 6. Length
 
 147 spoken words, 12 beats. The clone read 183 to 195 words in 86 to 103 s (VOICE.md, 9 Dec), so about 70 s.
+
+YouTube narrated version (spec of 11 Dec): the narrated cut in section 7, 126 words, about 44 s at 170 wpm. The full script in section 3 is the long telling the cuts come from; it is not the YouTube narrated build.
+
+## 7. PER PLATFORM (spec of 11 Dec)
+
+Spec: shorts/PLATFORMS.md (Courtney, 11 Dec, relayed by Muse in PR 79 comment 7606870888). Every line below is cut from the beats and proof quotes in sections 1 to 5; nothing new is claimed, and the hedges stay. Word counts: every space-separated word, numbers as one word. Seconds at 170 wpm. The clone has read slower than 170 wpm (VOICE.md, 9 Dec: 183 to 195 words in 86 to 103 s, about 115 wpm); at that pace each cut runs about 1.5 times the seconds given, so Muse times the first render and cuts lines, never speeds the voice. "766" and "2014" count as one word each but are spoken as two or three. Pictures: each slide or beat names the section 2 picture it uses (A or B); no picture appears twice inside one build.
+
+### YouTube 1: slideshow Short (15 to 20 s)
+
+7 slides, about 2.5 s each, one line per slide (at 0.3 s a word every line fits its slide).
+
+1. Oda hid a secret note to Naruto. (7 words; picture 1A)
+2. Chapter 766 ran beside Naruto's last two chapters. (8 words; picture 2A)
+3. Luffy eating Ichiraku ramen. Konoha emblem on Nami. (8 words; picture 3A)
+4. Each menu sign's first character spells a message. (8 words; picture 5A)
+5. "Naruto, good job after working so long." (7 words; picture 5B)
+6. Naruto's last page: Luffy's Jolly Roger on a mountain. (9 words; picture 7A)
+7. Kishimoto: "My rival is Eiichiro Oda." (6 words; picture 8A)
+
+VOICE (his cloned voice, over the slides): "Oda hid a secret note to Naruto inside One Piece. Chapter 766, same Jump issue as Naruto's last chapters. Luffy eats Ichiraku ramen. The menu signs' first characters spell: Naruto, good job after working so long. Kishimoto answered. Naruto's last page? Luffy's Jolly Roger." (44 words, about 16 s at 170 wpm)
+
+Music: royalty-free, from the Drive Music bank, Muse picks (no track named here; never MONTAGEM GLORIA, ZORA or NEON BLADE).
+Thumbnail: Luffy's face from beat 1A dead centre (centre-safe: nothing that matters outside the middle 1080 x 1080), 3 words: ODA'S SECRET NOTE. No arrows, circles or pointer marks.
+Title: section 4, option 1. Pinned comment: the one in section 4 (it ends with the Subscribe CTA).
+
+### YouTube 2: narrated Short (35 to 50 s)
+
+Cut from the full script in section 3: beat 4 (the logo) and beat 9 (meeting up) are dropped. Hook, the one swear (beat 7, about 25 s in), the first-person bit, the fake moral, button and comment CTA all kept, word for word.
+
+Oda hid a secret note to Naruto inside One Piece.
+2014. Naruto's last two chapters, same Jump issue as One Piece chapter 766.
+Title page: Luffy eating Ichiraku ramen, the Leaf symbol on Nami's dress.
+And the menu signs? First character of each one spells: Naruto, good job after working so long.
+I can't read a menu without ordering wrong. Oda hides thank-yous in his.
+Kishimoto answered. Naruto's last page: Luffy's Jolly Roger graffitied on the mountain, by Boruto. Little shit tagged a mountain.
+His words: my rival is Eiichiro Oda. Oda wrote it back in print.
+Naruto's done. One Piece is still going.
+So when you quit, hide a goodbye in the menu. Order the ramen.
+Who would you leave a secret note for? Comments.
+
+Count: 126 words, about 44 s at 170 wpm. Pictures: 1A, 2A, 3A, 5A, 6A, 7A, 8A, 10A, 11A, 12A. Title, description and pinned comment: section 4.
+
+### YouTube 3: image posts
+
+Up to 10 images: beats 1, 2, 3, 4, 5, 7, 8, 9, 10 and 12 (beat 6 is the menu joke, beat 11 the moral), each Picture A with its on-screen text piece from section 2, text in the band set there, never over a face. 10 images.
+
+### TikTok 1: photo post
+
+7 slides, its own cut (reworded and reordered, not the YouTube lines).
+
+1. One Piece chapter 766 hides a goodbye. (7 words; picture 1B)
+2. Read the menu signs in the background. (7 words; picture 5A)
+3. First characters: "Naruto otsukaresan deshita". (5 words; picture 6A)
+4. "Naruto, good job after working so long." (7 words; picture 5B)
+5. Same Jump issue as Naruto's last two chapters. (8 words; picture 2A)
+6. Kishimoto answered on Naruto's last page. (6 words; picture 4B)
+7. Luffy's Jolly Roger, drawn on a mountain by Boruto. (9 words; picture 7A)
+
+Caption: "Read the menu. #onepiece #naruto"
+Sound: a sound already winning in the anime niche, Muse picks, nothing that gets tagged or removed.
+
+### TikTok 2: video (15 to 30 s)
+
+"Oda hid a secret note to Naruto inside One Piece. Chapter 766 ran in the same Jump issue as Naruto's last two chapters. Luffy's eating Ichiraku ramen, and the first character of each menu sign spells: Naruto, good job after working so long. Kishimoto answered. Naruto's last page: Luffy's Jolly Roger on the mountain, drawn by Boruto. Who would you leave a secret note for?"
+
+Count: 65 words, about 23 s at 170 wpm. Hook in the first second; no Subscribe, no YouTube CTA. No swearing in this cut. Pictures: 1A, 2A, 3A, 5A, 7A, 12A.
+
+### Instagram 1: carousel (1080 x 1350, 4:5)
+
+17 slides. Text in the centre column (the grid crops to 3:4), 120 px in from each side, never over a face. Royalty-free music attached, Muse picks from the Drive Music bank.
+
+1. Oda hid a secret note to Naruto inside One Piece. (picture 1A)
+2. The first character of each menu sign spells: "Naruto, good job after working so long." (picture 5A) **STRONG SLIDE 2: Instagram re-serves non-followers from this slide.**
+3. One Piece chapter 766. Weekly Shōnen Jump, issue 50 of 2014. (picture 1B)
+4. Same issue as Naruto's final two chapters. (picture 2A)
+5. On the title page, Luffy eats Ichiraku ramen. (picture 3A)
+6. The Konoha emblem is on Nami's dress. (picture 3B)
+7. The One Piece logo: a Konoha symbol, a shuriken and Naruto himself. (picture 4A)
+8. In Japanese: "Naruto otsukaresan deshita". (picture 5B)
+9. Kishimoto answered on Naruto's very last page. (picture 4B)
+10. Luffy's Jolly Roger, drawn on a mountain by Boruto. (picture 7A)
+11. Kishimoto: "My rival is Eiichiro Oda." (picture 8A)
+12. Oda wrote it back, in print. (picture 8B)
+13. They'd meet up and wonder how long their manga would go. (picture 9A)
+14. Naruto ended in November 2014. (picture 10B)
+15. One Piece: in Jump since July 1997. Still going. (picture 10A)
+16. Order the ramen. (picture 11A)
+17. Who would you leave a secret note for? (picture 12A)
+
+Caption: "When Naruto ended in 2014, One Piece chapter 766 ran in the same Jump issue with a hidden goodbye: Luffy eating Ichiraku ramen, the Konoha emblem on Nami's dress, and menu signs whose first characters spell "Naruto, good job after working so long." Naruto's last page answered with Luffy's Jolly Roger on the mountain."
+Hashtags (5): #onepiece #naruto #eiichirooda #anime #manga
+
+### Instagram 2: Reel
+
+The YouTube narrated cut above goes up as the Reel (same 9:16 mp4). Text sits out of the top 14% (the first 269 px of 1920), the bottom 35% (the last 672 px, so nothing below 65% down) and 6% each side (65 px; the 120 px margin already clears it). So on the Reel the LOWER band runs 55 to 64%, not 55 to 66%, and the TOP band starts at 14%. Caption and hashtags: the carousel ones above.

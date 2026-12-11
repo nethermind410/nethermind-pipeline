@@ -153,3 +153,91 @@ Picture gaps:
 
 149 spoken words (the year written as spoken), 11 beats. The clone read 183 to 195 words in 86 to 103 s (VOICE.md,
 9 Dec), so about 70 s.
+
+YouTube narrated version (spec of 11 Dec): the narrated cut in section 7, 119 words, about 42 s at 170 wpm. The full script in section 3 is the long telling the cuts come from; it is not the YouTube narrated build.
+
+## 7. PER PLATFORM (spec of 11 Dec)
+
+Spec: shorts/PLATFORMS.md (Courtney, 11 Dec, relayed by Muse in PR 79 comment 7606870888). Every line below is cut from the beats and proof quotes in sections 1 to 5; nothing new is claimed, and the hedges stay. Word counts: every space-separated word, numbers as one word. Seconds at 170 wpm. The clone has read slower than 170 wpm (VOICE.md, 9 Dec: 183 to 195 words in 86 to 103 s, about 115 wpm); at that pace each cut runs about 1.5 times the seconds given, so Muse times the first render and cuts lines, never speeds the voice. Pictures: each slide or beat names the section 2 picture it uses (A or B); no picture appears twice inside one build.
+
+### YouTube 1: slideshow Short (15 to 20 s)
+
+7 slides, about 2.5 s each, one line per slide (at 0.3 s a word every line fits its slide).
+
+1. Whitebeard is named after Blackbeard. The real one. (8 words; picture 1A)
+2. Real Blackbeard: Edward Teach. English pirate, killed 1718. (8 words; picture 2A)
+3. Whitebeard's real name: Edward Newgate. Edward from Teach. (8 words; picture 3A)
+4. Oda's own Blackbeard? Marshall D. Teach. (6 words; picture 4A)
+5. Old records also write Teach as Thatch. (7 words; picture 5A)
+6. Thatch: the commander Blackbeard killed for his fruit. (8 words; picture 9A (no Thatch picture exists: gap in section 5))
+7. One pirate. Three names. Planned? Your call. (7 words; picture 6A)
+
+VOICE (his cloned voice, over the slides): "Whitebeard is named after Blackbeard. The real one. Edward Teach, English pirate. Whitebeard's real name? Edward Newgate. That Edward comes off Teach. Oda's own Blackbeard? Marshall D. Teach. Old records also write Teach as Thatch. And Thatch is the commander Blackbeard killed. Planned? Your call." (45 words, about 16 s at 170 wpm)
+
+Music: royalty-free, from the Drive Music bank, Muse picks (no track named here; never MONTAGEM GLORIA, ZORA or NEON BLADE).
+Thumbnail: Whitebeard's face from beat 1A dead centre (centre-safe: nothing that matters outside the middle 1080 x 1080), 3 words: NAMED AFTER BLACKBEARD. No arrows, circles or pointer marks.
+Title: section 4, option 1. Pinned comment: the one in section 4 (it ends with the Subscribe CTA).
+
+### YouTube 2: narrated Short (35 to 50 s)
+
+Cut from the full script in section 3: beat 7 (Shirohige) and beat 9 (the wounds) are dropped. Hook, the one swear (beat 5, about 15 s in), the first-person bit, the fake moral, button and comment CTA all kept, word for word.
+
+Whitebeard is named after Blackbeard. The real one.
+Real Blackbeard was Edward Teach. English pirate, killed in seventeen eighteen.
+Whitebeard's real name? Edward Newgate. That Edward is lifted straight off Teach.
+Then Oda named his actual Blackbeard Marshall D. Teach.
+But the old records also write Teach as Thatch. And Thatch is the Whitebeard commander Blackbeard fucking murdered for his Devil Fruit.
+Edward, Teach, Thatch. Captain, killer and victim, all wearing one dead pirate's names. Planned? Your call.
+I grew a moustache in year eleven. Nobody named an emperor after it.
+So name your kid after a pirate. Pick the beard colour first. Facial hair is destiny.
+Who else in One Piece is named after a real pirate? Comments.
+
+Count: 119 words, about 42 s at 170 wpm. Pictures: 1A, 2A, 3A, 4A, 5A, 6A, 8A, 10A, 11A. Title, description and pinned comment: section 4.
+
+### YouTube 3: image posts
+
+Up to 10 images: beats 1 to 11 less beat 8 (the year-eleven line is a voice joke, not a fact), each Picture A with its on-screen text piece from section 2, text in the band set there (TOP 12 to 38% or LOWER 55 to 66%), never over a face. 10 images.
+
+### TikTok 1: photo post
+
+7 slides, its own cut (reworded and reordered, not the YouTube lines).
+
+1. Whitebeard's first name came from a real pirate. (8 words; picture 1A)
+2. Edward Newgate. The Edward is Edward Teach's. (7 words; picture 3A)
+3. And Edward Teach was the real Blackbeard. (7 words; picture 2A)
+4. Oda called his own Blackbeard Marshall D. Teach. (8 words; picture 4A)
+5. Teach's other recorded name? Thatch. (5 words; picture 7A)
+6. Thatch is who Blackbeard killed for the Devil Fruit. (9 words; picture 5A)
+7. Captain, killer, victim. One pirate's names. Planned? (7 words; picture 6A)
+
+Caption: "Read the names again. #onepiece #whitebeard"
+Sound: a sound already winning in the anime niche, Muse picks, nothing that gets tagged or removed.
+
+### TikTok 2: video (15 to 30 s)
+
+"Whitebeard is named after Blackbeard. The real one. Real Blackbeard was Edward Teach, English pirate. Whitebeard's real name? Edward Newgate. That Edward is lifted straight off Teach. Oda named his own Blackbeard Marshall D. Teach. Old records also write Teach as Thatch. Thatch is the commander Blackbeard murdered for his Devil Fruit. Captain, killer, victim. Planned? Your call. Who else in One Piece is named after a real pirate?"
+
+Count: 69 words, about 24 s at 170 wpm. Hook in the first second; no Subscribe, no YouTube CTA. No swearing in this cut. Pictures: 1A, 2A, 3A, 4A, 5A, 6A, 11A.
+
+### Instagram 1: carousel (1080 x 1350, 4:5)
+
+11 slides. Text in the centre column (the grid crops to 3:4), 120 px in from each side, never over a face. Royalty-free music attached, Muse picks from the Drive Music bank.
+
+1. WHITEBEARD IS NAMED AFTER BLACKBEARD. THE REAL ONE. (picture 1A)
+2. His real name is Edward Newgate. The Edward comes from Edward Teach. (picture 3A) **STRONG SLIDE 2: Instagram re-serves non-followers from this slide.**
+3. Edward Teach was the real Blackbeard: an English pirate, killed in 1718. (picture 2A)
+4. Then Oda named his own Blackbeard Marshall D. Teach. (picture 4A)
+5. Old records also write Teach as Thatch. (picture 5A)
+6. Thatch: the 4th division commander Blackbeard killed for the Devil Fruit. (picture 8A (no Thatch picture exists: gap in section 5))
+7. Edward. Teach. Thatch. Captain, killer, victim. Planned? Your call. (picture 6A)
+8. In Japanese he's Shirohige. Hige covers a moustache. (picture 7A)
+9. Real Blackbeard: shot five times, cut about twenty. Whitebeard: hundreds of wounds. (picture 9A)
+10. Facial hair is destiny. (picture 10A)
+11. Who else in One Piece is named after a real pirate? (picture 11A)
+
+Caption: "Whitebeard's real name is Edward Newgate, and the Edward comes from Edward Teach, the real Blackbeard. Teach is One Piece's Blackbeard too, and old records also call him Thatch. Planned? Your call."
+Hashtags (5): #onepiece #whitebeard #blackbeard #anime #manga
+
+### Instagram 2: Reel
+
+The YouTube narrated cut above goes up as the Reel (same 9:16 mp4). Text sits out of the top 14% (the first 269 px of 1920), the bottom 35% (the last 672 px, so nothing below 65% down) and 6% each side (65 px; the 120 px margin already clears it). So on the Reel the LOWER band runs 55 to 64%, not 55 to 66%, and the TOP band starts at 14%. Caption and hashtags: the carousel ones above.
