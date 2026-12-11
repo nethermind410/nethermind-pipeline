@@ -158,13 +158,13 @@ Spec: shorts/PLATFORMS.md (his order of 11 Dec). Condensed from sections 1 to 5 
 
 ### YouTube 1: slideshow Short (about 8 to 11 s)
 
-**Topic (every set stays on it, shorts/PLATFORMS.md):** Where Naruto's name comes from. Slide 1 frames it: "Naruto's a real whirlpool strait"
+**Topic (every set stays on it, shorts/PLATFORMS.md):** Where Naruto's name comes from. Slide 1 frames it: "Naruto's also a whirlpool strait"
 
 Comparison kept (checked, fits): against the ramen fishcake explanation: the fishcake is itself named after the whirlpools, and the professor calls fishcake-as-origin a humorous addition. No fact outside the fact gate is on any slide.
 
 6 slides, about 1.5 s a slide, about 8 to 11 s in all. Text and music only. One line per slide, 5 words or fewer, shown whole.
 
-1. Naruto's a real whirlpool strait (5 words)
+1. Naruto's also a whirlpool strait (5 words)
 2. Fastest current in Japan. Yikes. (5 words)
 3. Whirlpools up to 20 metres (5 words)
 4. The fishcake's named after them (5 words)
