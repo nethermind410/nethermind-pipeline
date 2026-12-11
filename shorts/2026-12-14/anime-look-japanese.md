@@ -161,5 +161,121 @@ Gaps:
 
 ## 6. Length
 
+YouTube narrated version (spec of 11 Dec): the narrated cut in section 7, 106 words, about 37 s at 170 wpm
+(about 50 to 56 s at the clone's measured pace). The full script in section 3 is the source it was cut from.
+
 149 spoken words, 11 beats (12 script lines; beat 9 carries two). The clone read 183 to 195 words in 86 to 103 s
 (VOICE.md, 9 Dec), so about 65 s.
+
+## 7. PER PLATFORM (spec of 11 Dec)
+
+Condensed from sections 1 to 5 only. Every line below rests on a beat and quote already in the fact gate (section 5);
+nothing new was added. Picture codes (1A and so on) are the beat table's. Word counts are spoken or on-screen words.
+Seconds are at 170 words a minute, as the spec sets; the clone's measured pace (VOICE.md, 9 Dec: 183 to 195 words in
+86 to 103 s, so about 114 to 128 words a minute) is given beside it, as it reads slower.
+
+### YouTube 1: slideshow Short (15 to 20 s)
+
+Seven slides, about 2.5 s each, about 17 s in all. One line a slide, shown whole. Font Anton-Regular, as the header.
+
+1. Why don't anime characters look Japanese? (6 words) on 1A
+2. Japan has a word: mukokuseki. Statelessness. (6 words) on 2A
+3. Textbook examples: Hello Kitty, Mario, Light Yagami. (7 words) on 3A
+4. One theory: sell worldwide without looking Japanese. (7 words) on 5A
+5. Others say drawn bodies read as no race. (8 words) on 7A
+6. Blond hair is anime shorthand for foreigner. (7 words) on 8A
+7. 2017: Hollywood made him Light Turner. White American. (8 words) on 9A
+
+VOICE (his cloned voice, over the slides):
+
+```text
+Why don't anime characters look Japanese? Japan has a word for it: mukokuseki, statelessness. One theory: sell it worldwide without making it obvious it's Japanese. Others say drawn bodies just aren't any race. Blond hair? Shorthand for foreigner. Then Hollywood made Light Yagami a white American.
+```
+
+46 words, about 16 s at 170 wpm (about 22 to 24 s at the clone's pace).
+
+Music: royalty-free, Muse picks, not the track used in the slot before. Thumbnail: as the header (Light's face, NOT
+JAPANESE?), words kept in the centre of the frame so the Shorts feed crop never cuts them, no arrows. Pin: the pinned
+comment in section 4 (calm on purpose; it carries the Subscribe line).
+
+### YouTube 2: narrated Short (35 to 50 s)
+
+Cut down from the full script in section 3. Hook in the first second, no swear (as the package), fake moral, button and
+comment CTA kept. Every reason still said as a theory.
+
+```text
+Why don't anime characters look Japanese?
+Japan has a word for it. Mukokuseki. Statelessness.
+The textbook examples? Hello Kitty, Mario, and Light Yagami. Only one of them kills people with a notebook.
+Why? One theory: sell it worldwide without making it obvious it's Japanese.
+Others say it's just drawing. Abstracted bodies, so nobody reads as any race.
+Blond hair, though? That's anime shorthand for foreigner.
+Then Hollywood made Death Note in twenty seventeen. Light Yagami became Light Turner. White American.
+I watched it once. Once.
+So draw everyone with no nationality, and Hollywood hands them one. Passport pending.
+Which anime character looks the least Japanese? Comments.
+```
+
+106 words, about 37 s at 170 wpm (about 50 to 56 s at the clone's pace).
+
+Pictures: the beat table's, in order, minus 4A (the "more Caucasian" line is cut) and 6A (the World War Two line is
+cut). Text pieces as section 2.
+
+### YouTube 3: image post
+
+Up to 10 images: 1A to 9A and 11A in beat order (10A, the moral, is left out to stay at ten), each with its on-screen
+text piece from section 2. Text in the beat's TOP or LOWER band, nothing within 120 px of an edge.
+
+### TikTok 1: photo post
+
+Its own cut, theory one and theory two as a pair. Seven slides, short text.
+
+1. Ever noticed anime characters don't look Japanese? (7 words) on 1A
+2. Japan's word for it: mukokuseki. "Stateless." (6 words) on 2A
+3. Light Yagami is a textbook case. (6 words) on 3A
+4. Theory one: export without looking Japanese. (6 words) on 5A
+5. Theory two: drawn faces aren't any race. (7 words) on 7A
+6. Blond hair = foreigner. Most often, American. (6 words) on 8A
+7. Hollywood, 2017: Light Turner. White American. (6 words) on 9A
+
+Caption: "Japan has a word for this. #anime #deathnote"
+
+Sound: a sound already winning in the anime niche, Muse picks, nothing that gets tagged or removed.
+
+### TikTok 2: video (15 to 30 s)
+
+Hook in the first second, no Subscribe, no YouTube CTA.
+
+```text
+Why don't anime characters look Japanese? Japan has a word for it: mukokuseki. Statelessness. One theory: sell it worldwide without making it obvious it's Japanese. Others say drawn bodies just aren't any race. Blond hair, though? Anime shorthand for foreigner. And when Hollywood made Death Note, Light Yagami became Light Turner. White American. Passport pending.
+```
+
+55 words, about 19 s at 170 wpm (about 26 to 29 s at the clone's pace).
+
+### Instagram 1: carousel (1080 x 1350, 4:5)
+
+Eleven slides, text in the centre column, each picture cut to 4:5 on its focus point. No picture twice.
+
+1. Why don't anime characters look Japanese? (6 words) on 1A
+2. Japan has a word for it: mukokuseki. Statelessness. (8 words) on 2A. **Slide 2, the strong one**: a word most viewers have never heard, which works cold for a non-follower who lands here first.
+3. Textbook examples: Hello Kitty, Mario and Light Yagami. (8 words) on 3A
+4. One writer: Light looks more like a Caucasian character. (9 words) on 4A
+5. One theory: sell it worldwide without it looking Japanese. (9 words) on 5A
+6. The worry: anti-Japanese feeling left from World War Two. (9 words) on 6A
+7. Others say abstracted, drawn bodies read as no race. (9 words) on 7A
+8. Blond hair? Anime shorthand for foreigner. Most often, American. (9 words) on 8A
+9. 2017: Hollywood made him Light Turner, a white American. (9 words) on 9A
+10. No nationality on paper. Hollywood hands them one. (8 words) on 10A
+11. Which anime character looks the least Japanese? Comments. (8 words) on 11A
+
+Caption: "Japan has a word for why anime characters don't look Japanese: mukokuseki. Swipe for the theories."
+
+Hashtags (5): #anime #manga #deathnote #animefacts #sailormoon
+
+Music: royalty-free, attached to the post, Muse picks.
+
+### Instagram 2: Reel
+
+The YouTube narrated Short above goes up as the Reel, nothing added. Text sits clear of the top 14%, the bottom 35%
+and 6% at each side: the TOP band runs 14 to 38% down and the LOWER band 55 to 65% down. Any line `pick_band` puts
+lower than 65% moves up to 65%. Beat 1's line (LOWER, above the logo) and beat 5's (58 to 66%) end at 65% in the Reel.

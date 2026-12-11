@@ -161,4 +161,121 @@ Gaps:
 
 ## 6. Length
 
+YouTube narrated version (spec of 11 Dec): the narrated cut in section 7, 110 words, about 39 s at 170 wpm
+(about 52 to 58 s at the clone's measured pace). The full script in section 3 is the source it was cut from.
+
 147 spoken words, 11 beats. The clone read 183 to 195 words in 86 to 103 s (VOICE.md, 9 Dec), so about 65 s.
+
+## 7. PER PLATFORM (spec of 11 Dec)
+
+Condensed from sections 1 to 5 only. Every line below rests on a beat and quote already in the fact gate (section 5);
+nothing new was added. Picture codes (1A and so on) are the beat table's. Word counts are spoken or on-screen words.
+Seconds are at 170 words a minute, as the spec sets; the clone's measured pace (VOICE.md, 9 Dec: 183 to 195 words in
+86 to 103 s, so about 114 to 128 words a minute) is given beside it, as it reads slower.
+
+### YouTube 1: slideshow Short (15 to 20 s)
+
+Seven slides, about 2.5 s each, about 17 s in all. One line a slide, shown whole. Font Anton-Regular, as the header.
+
+1. What does the anime sweat drop mean? (7 words) on 1A
+2. It's not sweat. It's a code. (6 words) on 3A
+3. Embarrassment, exasperation, confusion, dismay or shock. (6 words) on 2A
+4. Real sweat? Drops all over the body. (7 words) on 4A
+5. The red cross is a popping vein. Anger. (8 words) on 6A
+6. In Unicode as an emoji since 2010. (7 words) on 9A
+7. Who sweats the most in anime? Comments. (7 words) on 11A
+
+VOICE (his cloned voice, over the slides):
+
+```text
+What does that giant anime sweat drop mean? It's not sweat. It's a code: embarrassment, exasperation, confusion, dismay, shock. Real sweat gets drawn all over the body. And the red cross? A popping vein. Anger. In Unicode since twenty ten. Don't sweat it. Just drop it.
+```
+
+46 words, about 16 s at 170 wpm (about 22 to 24 s at the clone's pace).
+
+Music: royalty-free, Muse picks, not the track used in the slot before. Thumbnail: as the header (Bocchi's face, IT'S
+NOT SWEAT), words kept in the centre of the frame so the Shorts feed crop never cuts them, no arrows. Pin: the pinned
+comment in section 4 (it carries the Subscribe line).
+
+### YouTube 2: narrated Short (35 to 50 s)
+
+Cut down from the full script in section 3. Hook in the first second, the one swear (a quote) well after 3 s, fake
+moral, button and comment CTA kept.
+
+```text
+What does that giant anime sweat drop mean?
+It's not sweat. It's a code. Embarrassment, exasperation, confusion, dismay, shock.
+One writer calls it the oh shit, I'm in trouble reaction.
+Real sweat gets drawn all over the body, even on top of the clothes.
+So one big drop on the head? Body's fine. Dignity's dead.
+The red cross? A popping vein. Anger.
+That red emoji you send when you're fuming? Straight out of anime and manga. In Unicode since twenty ten.
+I've worn the big drop at plenty of family dinners.
+So next time you stuff up, don't sweat it. Just drop it.
+Which anime character sweats the most? Comments.
+```
+
+110 words, about 39 s at 170 wpm (about 52 to 58 s at the clone's pace).
+
+Pictures: the beat table's, in order, minus 7A (the back-of-the-hair line is cut) and 8A (the drop plus vein line is
+cut). Text pieces as section 2.
+
+### YouTube 3: image post
+
+Up to 10 images: 1A to 9A and 11A in beat order (10A, the moral, is left out to stay at ten), each with its on-screen
+text piece from section 2. Text in the beat's TOP or LOWER band, nothing within 120 px of an edge.
+
+### TikTok 1: photo post
+
+Its own cut, opening on the answer instead of the question. Seven slides, short text.
+
+1. That giant anime drop? Not sweat. (6 words) on 1A
+2. Usually means: I'm in trouble. (5 words) on 3A
+3. Or embarrassed, confused, exasperated, shocked. (5 words) on 2A
+4. Real sweat gets drawn all over. (6 words) on 4A
+5. Red cross on the head? Popping vein. (7 words) on 6A
+6. Back turned? It goes on the hair. (7 words) on 7A
+7. The anger emoji? Unicode since 2010. (6 words) on 9A
+
+Caption: "The drop isn't sweat. #anime #manga"
+
+Sound: a sound already winning in the anime niche, Muse picks, nothing that gets tagged or removed.
+
+### TikTok 2: video (15 to 30 s)
+
+Hook in the first second, no Subscribe, no YouTube CTA.
+
+```text
+What does that giant anime sweat drop mean? It's not sweat. It's a code. Embarrassment, confusion, dismay, shock. Real sweat gets drawn all over the body. The red cross? A popping vein. Anger. Back turned? They slap it on the hair anyway. And that red emoji you send when you're fuming? Straight out of anime and manga. Don't sweat it. Just drop it.
+```
+
+63 words, about 22 s at 170 wpm (about 30 to 33 s at the clone's pace).
+
+### Instagram 1: carousel (1080 x 1350, 4:5)
+
+Eleven slides, text in the centre column, each picture cut to 4:5 on its focus point. No picture twice.
+
+1. What does the anime sweat drop mean? (7 words) on 1A
+2. That giant drop isn't sweat. It's a code. (8 words) on 2A. **Slide 2, the strong one**: it answers the question cold for a non-follower who lands here first.
+3. One writer calls it the "I'm in trouble" reaction. (9 words) on 3A
+4. Embarrassment, exasperation, confusion, dismay or shock. (6 words) on 5A
+5. Real sweat is drawn all over the body, even on clothes. (11 words) on 4A
+6. The red cross on the forehead? A popping vein. Anger. (10 words) on 6A
+7. More throbs, more anger. Back turned? It goes on the hair. (11 words) on 7A
+8. Drop plus vein: confused and annoyed at what someone said. (10 words) on 8A
+9. The red anger emoji? An anime and manga symbol. Unicode, 2010. (11 words) on 9A
+10. So don't sweat it. Just drop it. (7 words) on 10A
+11. Which anime character sweats the most? Comments. (7 words) on 11A
+
+Caption: "The anime sweat drop isn't sweat, and the red cross is a vein. Swipe for what each one means."
+
+Hashtags (5): #anime #manga #animefacts #bocchitherock #konosuba
+
+Music: royalty-free, attached to the post, Muse picks.
+
+### Instagram 2: Reel
+
+The YouTube narrated Short above goes up as the Reel, nothing added. Text sits clear of the top 14%, the bottom 35%
+and 6% at each side: the TOP band runs 14 to 38% down and the LOWER band 55 to 65% down. Any line `pick_band` puts
+lower than 65% moves up to 65%. Beat 1's line (LOWER, above the Japanese text at 70%) and beat 9's (55 to 60%) already
+fit.

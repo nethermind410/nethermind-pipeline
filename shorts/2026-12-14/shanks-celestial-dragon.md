@@ -160,4 +160,124 @@ Gaps:
 
 ## 6. Length
 
+YouTube narrated version (spec of 11 Dec): the narrated cut in section 7, 107 words, about 38 s at 170 wpm
+(about 50 to 56 s at the clone's measured pace). The full script in section 3 is the source it was cut from.
+
 146 spoken words, 10 beats. The clone read 183 to 195 words in 86 to 103 s (VOICE.md, 9 Dec), so about 65 s.
+
+## 7. PER PLATFORM (spec of 11 Dec)
+
+Condensed from sections 1 to 5 only. Every line below rests on a beat and quote already in the fact gate (section 5);
+nothing new was added. Picture codes (1A and so on) are the beat table's. Word counts are spoken or on-screen words.
+Seconds are at 170 words a minute, as the spec sets; the clone's measured pace (VOICE.md, 9 Dec: 183 to 195 words in
+86 to 103 s, so about 114 to 128 words a minute) is given beside it, as it reads slower.
+
+### YouTube 1: slideshow Short (15 to 20 s)
+
+Seven slides, about 2.5 s each, about 17 s in all. One line a slide, shown whole. Font Rye, as the header.
+
+1. Shanks was born a Celestial Dragon. (6 words) on 1A
+2. His dad: Saint Figarland Garling. (5 words) on 2A
+3. World Noble bloodline. The lot with the slaves. (8 words) on 3A
+4. His younger twin Shamrock commands the Holy Knights. (8 words) on 4A
+5. Roger's crew found him in a looted treasure chest. (9 words) on 6A
+6. He grew up Roger's apprentice, next to Buggy. (8 words) on 9A
+7. Still a Celestial Dragon deep down? Comments. (7 words) on 10A
+
+VOICE (his cloned voice, over the slides):
+
+```text
+The coolest pirate in One Piece was born a Celestial Dragon. His dad is Saint Figarland Garling. His younger twin Shamrock commands the Holy Knights. And Roger's crew found baby Shanks in a treasure chest they'd looted. Is he still a Celestial Dragon deep down?
+```
+
+45 words, about 16 s at 170 wpm (about 21 to 24 s at the clone's pace).
+
+Music: royalty-free, Muse picks, not the track used in the slot before. Thumbnail: as the header (Shanks's face, BORN
+ROYAL), words kept in the centre of the frame so the Shorts feed crop never cuts them, no arrows. Pin: the pinned
+comment in section 4 (it carries the Subscribe line).
+
+### YouTube 2: narrated Short (35 to 50 s)
+
+Cut down from the full script in section 3. Hook in the first second, swear well after 3 s, fake moral, button and
+comment CTA kept.
+
+```text
+The coolest pirate in One Piece was born a Celestial Dragon.
+His dad? Saint Figarland Garling.
+The Figarlands are one of the World Noble bloodlines. The lot with the slaves.
+And Shanks has a twin. Shamrock, commander of the Holy Knights. That lookalike at Elbaf? Not a clone. Family.
+Roger's crew found him in a treasure chest they'd looted.
+Nicked a box of treasure, got a fucking baby.
+Best thing I've ever found in a box is a spare charger.
+He grew up Roger's apprentice, next to Buggy.
+So check every chest before you nick it. Finders keepers.
+Is Shanks still a Celestial Dragon deep down? Comments.
+```
+
+107 words, about 38 s at 170 wpm (about 50 to 56 s at the clone's pace).
+
+Pictures: the beat table's, in order (5A under the lookalike line, 8A under the charger line). Text pieces as section 2.
+
+### YouTube 3: image post
+
+Up to 10 images: the ten A pictures in beat order (1A to 10A), each with its on-screen text piece from section 2. Text
+in the beat's TOP or LOWER band, nothing within 120 px of an edge. Ten pictures, so the limit is met exactly.
+
+### TikTok 1: photo post
+
+Its own cut, reordered to lead with the chest. Seven slides, short text.
+
+1. Red Hair Shanks? World Noble blood. (6 words) on 1A
+2. Roger's pirates looted a treasure chest. Baby inside. (8 words) on 6A
+3. That baby: son of Saint Figarland Garling. (7 words) on 2A
+4. Raised as Roger's apprentice, beside Buggy. (6 words) on 9A
+5. Plot twist: a twin. Shamrock. (5 words) on 4A
+6. Holy Knights commander. Not a clone. (6 words) on 5A
+7. Pirate or Celestial Dragon at heart? (6 words) on 10A
+
+Caption: "The Red Hair's family tree is wild. #onepiece #shanks"
+
+Sound: a sound already winning in the anime niche, Muse picks, nothing that gets tagged or removed.
+
+### TikTok 2: video (15 to 30 s)
+
+Hook in the first second, no Subscribe, no YouTube CTA.
+
+```text
+The coolest pirate in One Piece was born a Celestial Dragon. Son of Saint Figarland Garling. World Noble blood. The lot with the slaves. His younger twin Shamrock runs the Holy Knights. Not a clone. Family. And Roger's crew found baby Shanks in a treasure chest they'd looted. Nicked a box of treasure, got a fucking baby. Finders keepers.
+```
+
+59 words, about 21 s at 170 wpm (about 28 to 31 s at the clone's pace).
+
+### Instagram 1: carousel (1080 x 1350, 4:5)
+
+Eleven slides, text in the centre column, each picture cut to 4:5 on its focus point. No picture twice.
+
+1. Shanks was born a Celestial Dragon. (6 words) on 1A
+2. Roger's crew found baby Shanks in a looted treasure chest. (10 words) on 6A. **Slide 2, the strong one**: it works cold for a non-follower who lands here first.
+3. His dad: Saint Figarland Garling. (5 words) on 2A
+4. The Figarlands: one of the World Noble bloodlines. (8 words) on 3A
+5. World Nobles are Celestial Dragons. The lot with the slaves. (10 words) on GAP (see below)
+6. And Shanks has a twin: Shamrock. (6 words) on 4A
+7. Shamrock commands the Holy Knights. Not a clone. His twin. (10 words) on 5A
+8. The chest? Roger's crew had looted it. (7 words) on 7A
+9. He grew up Roger's apprentice, right next to Buggy. (9 words) on 9A
+10. That baby became one of the Four Emperors. (8 words) on 8A
+11. Is he still a Celestial Dragon deep down? Comments. (9 words) on 10A
+
+Gap: the set has ten official 1080+ Shanks pictures and the carousel needs eleven. Slide 5 needs one more picture:
+an official 1080+ Celestial Dragon or Figarland Garling picture (the beat 2 and beat 3 gaps in section 5), for Gemini
+to source. Until it comes, the carousel runs ten slides with slides 4 and 5 joined on 3A ("The Figarlands: World
+Nobles. Celestial Dragons. The lot with the slaves."), which is one under the 11 minimum.
+
+Caption: "Shanks: Celestial Dragon dad, a twin who runs the Holy Knights, and a looted treasure chest. Swipe to the end."
+
+Hashtags (5): #onepiece #shanks #anime #manga #onepiecemanga
+
+Music: royalty-free, attached to the post, Muse picks.
+
+### Instagram 2: Reel
+
+The YouTube narrated Short above goes up as the Reel, nothing added. Text sits clear of the top 14%, the bottom 35%
+and 6% at each side: the TOP band runs 14 to 38% down and the LOWER band 55 to 65% down. Any line `pick_band` puts
+lower than 65% moves up to 65%.

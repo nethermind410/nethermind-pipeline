@@ -171,4 +171,121 @@ Gaps:
 
 ## 6. Length
 
+YouTube narrated version (spec of 11 Dec): the narrated cut in section 7, 110 words, about 39 s at 170 wpm
+(about 52 to 58 s at the clone's measured pace). The full script in section 3 is the source it was cut from.
+
 148 spoken words, 11 beats. The clone read 183 to 195 words in 86 to 103 s (VOICE.md, 9 Dec), so about 65 s.
+
+## 7. PER PLATFORM (spec of 11 Dec)
+
+Condensed from sections 1 to 5 only. Every line below rests on a beat and quote already in the fact gate (section 5);
+nothing new was added. Picture codes (1A and so on) are the beat table's. Word counts are spoken or on-screen words.
+Seconds are at 170 words a minute, as the spec sets; the clone's measured pace (VOICE.md, 9 Dec: 183 to 195 words in
+86 to 103 s, so about 114 to 128 words a minute) is given beside it, as it reads slower.
+
+### YouTube 1: slideshow Short (15 to 20 s)
+
+Seven slides, about 2.5 s each, about 17 s in all. One line a slide, shown whole. Font SaiyanSans, as the header.
+
+1. Goku is the Monkey King. (5 words) on 1A
+2. Son Goku is Sun Wukong, read in Japanese. (8 words) on 2A
+3. Wukong's staff stretches. That's the Power Pole. (7 words) on 4A
+4. Wukong's cloud? That's the Flying Nimbus. (6 words) on 5A
+5. A boy with a monkey's tail, to stand out. (9 words) on 6A
+6. Toriyama said the tail was a pain to draw. (9 words) on 7A
+7. Wukong's got Zhu Bajie. Goku's got Oolong. (7 words) on 8A
+
+VOICE (his cloned voice, over the slides):
+
+```text
+Goku is the Monkey King. Son Goku is Sun Wukong read in Japanese. Wukong's stretching staff: the Power Pole. He rode a cloud: the Flying Nimbus. Goku got the monkey's tail, so he'd stand out. And the pig? Wukong's got Zhu Bajie. Goku's got Oolong.
+```
+
+45 words, about 16 s at 170 wpm (about 21 to 24 s at the clone's pace).
+Say "Wukong" as "woo-kong" and "Zhu Bajie" as "joo bah-jyeh".
+
+Music: royalty-free, Muse picks, not the track used in the slot before. Thumbnail: as the header (kid Goku on the
+Nimbus, THE MONKEY KING), words kept in the centre of the frame so the Shorts feed crop never cuts them, no arrows. Pin:
+the pinned comment in section 4 (it carries the Subscribe line).
+
+### YouTube 2: narrated Short (35 to 50 s)
+
+Cut down from the full script in section 3. Hook in the first second, swear well after 3 s, fake moral, button and
+comment CTA kept.
+
+```text
+Goku is the Monkey King.
+Son Goku is just Sun Wukong read in Japanese.
+Wukong's staff stretches to any length. That's the Power Pole.
+He rode a cloud. That's the Flying Nimbus.
+Goku's just a boy with a monkey's tail, so he'd stand out.
+Then Toriyama said it was a pain to draw. So it got cut off. Lazy as shit. I respect it.
+Even the pig. Wukong's got Zhu Bajie. Goku's got Oolong.
+Naruto's creator said people hear Son Goku and think Dragon Ball.
+So copy a monkey hard enough, and the monkey becomes the copy. Keep the tail.
+Who else in anime is secretly the Monkey King? Comments.
+```
+
+110 words, about 39 s at 170 wpm (about 52 to 58 s at the clone's pace). Pronunciation as section 3.
+
+Pictures: the beat table's, in order, minus 3A (the "out came Dragon Ball" line is cut). Text pieces as section 2; 5A
+keeps 108,000 LI. ONE SOMERSAULT. on screen though the voice drops the number, so the screen carries the fact.
+
+### YouTube 3: image post
+
+Up to 10 images: 1A to 9A and 11A in beat order (10A, the moral, is left out to stay at ten), each with its on-screen
+text piece from section 2. Text in the beat's TOP or LOWER band, nothing within 120 px of an edge.
+
+### TikTok 1: photo post
+
+Its own cut, name first, then the kit piece by piece. Seven slides, short text.
+
+1. Goku's name comes from the Monkey King. (7 words) on 1A
+2. Sun Wukong, read in Japanese: Son Goku. (7 words) on 2A
+3. Stretching staff = Power Pole. (4 words) on 4A
+4. Flying cloud = Flying Nimbus. (4 words) on 5A
+5. The tail? So he'd stand out. (6 words) on 6A
+6. Cut off later: "a pain to draw." (7 words) on 7A
+7. Now say Son Goku, people think Dragon Ball. (8 words) on 9A
+
+Caption: "Name, staff, cloud, tail. #dragonball #goku"
+
+Sound: a sound already winning in the anime niche, Muse picks, nothing that gets tagged or removed.
+
+### TikTok 2: video (15 to 30 s)
+
+Hook in the first second, no Subscribe, no YouTube CTA.
+
+```text
+Goku is the Monkey King. Son Goku is just Sun Wukong read in Japanese. Wukong's staff stretches to any length: Power Pole. He rode a cloud: Flying Nimbus. Goku got the monkey's tail so he'd stand out, then Toriyama said it was a pain to draw. So it got cut off. Lazy as shit. Even the pig: Zhu Bajie, meet Oolong. Keep the tail.
+```
+
+64 words, about 23 s at 170 wpm (about 30 to 34 s at the clone's pace).
+
+### Instagram 1: carousel (1080 x 1350, 4:5)
+
+Eleven slides, text in the centre column, each picture cut to 4:5 on its focus point. No picture twice.
+
+1. Goku is the Monkey King. (5 words) on 1A
+2. "Son Goku" is just "Sun Wukong" read in Japanese. (9 words) on 2A. **Slide 2, the strong one**: the name reveal works cold for a non-follower who lands here first.
+3. Toriyama went back to Journey to the West. Out came Dragon Ball. (12 words) on 3A
+4. Wukong's staff stretches to any length. The Power Pole. (9 words) on 4A
+5. He rode a cloud: 108,000 li in one somersault. The Flying Nimbus. (12 words) on 5A
+6. Not a full monkey. Just the tail, so he'd stand out. (11 words) on 6A
+7. Toriyama later said the tail was a pain to draw. So it got cut off. (15 words) on 7A
+8. Wukong's got Zhu Bajie. Goku's got Oolong. (7 words) on 8A
+9. Naruto's creator: say "Son Goku" now and people think Dragon Ball. (11 words) on 9A
+10. Copy a monkey hard enough, the monkey becomes the copy. (10 words) on 10A
+11. Who else in anime is secretly the Monkey King? (9 words) on 11A
+
+Caption: "Goku is the Monkey King. Name, staff, cloud, tail, even the pig. Swipe for the proof."
+
+Hashtags (5): #dragonball #goku #anime #manga #journeytothewest
+
+Music: royalty-free, attached to the post, Muse picks.
+
+### Instagram 2: Reel
+
+The YouTube narrated Short above goes up as the Reel, nothing added. Text sits clear of the top 14%, the bottom 35%
+and 6% at each side: the TOP band runs 14 to 38% down and the LOWER band 55 to 65% down. Any line `pick_band` puts
+lower than 65% moves up to 65%: beat 4 (58 to 66%), beat 5 (62 to 66%) and beat 10 (62 to 66%) end at 65% in the Reel.
