@@ -193,9 +193,9 @@ Title: section 4, option 1. Pinned comment: the one in section 4 (it ends with t
 
 ### YouTube 2: narrated Short (35 to 50 s)
 
-Cut from the full script in section 3, whole sentences only: beats 4 (museums), 5 (Michelangelo), 8 (Jonathan) and 9 (heavy metal) dropped, and "Could land you in a museum." from the moral. Hook, the one swear (about 15 s in), the first-person bit, the fake moral, button and comment CTA kept.
+Cut from the full script in section 3, whole sentences only: beats 4 (museums), 5 (Michelangelo), 8 (Jonathan) and 9 (heavy metal) dropped, and "Could land you in a museum." from the moral. Hook, the one swear (about 19 s in after the 11 Dec line move and hook trim), the first-person bit, the fake moral, button and comment CTA kept.
 
-Why does everyone in JoJo stand like that?
+Why does everyone in JoJo pose?
 It's even got a name: JoJo-dachi. JoJo standing.
 Araki's own words: as for Italy, I'm very inspired by the statues.
 His words: the torsion of the body in all its forms. Twist the fucker till it looks expensive.
@@ -205,7 +205,7 @@ Studied statues in museums, ended up in the Louvre.
 So stand weird. Hold that pose.
 Who stands the weirdest in JoJo? Comments.
 
-Count: 95 words, about 48 s at 120 wpm. Pictures: 1A, 2A, 3A (else 3B; 3A was never seen, section 5), 6A, 7A, 10A, 11A, 12A, 13A. Title, description and pinned comment: section 4. Line order changed 11 Dec for the copy spec's open loop (section 8): "Then the Louvre picked him. One of five artists in its 2009 comic show." swaps places with the mirror line. No word changed; still 95 words.
+Count: 93 words, about 46 s at 120 wpm (hook trimmed 11 Dec to "Why does everyone in JoJo pose?", 6 words, inside 3 s). Pictures: 1A, 2A, 3A (else 3B; 3A was never seen, section 5), 6A, 7A, 10A, 11A, 12A, 13A. Title, description and pinned comment: section 4. Line order changed 11 Dec for the copy spec's open loop (section 8): "Then the Louvre picked him. One of five artists in its 2009 comic show." swaps places with the mirror line. No word changed; still 95 words.
 
 ### YouTube 3: image posts
 
@@ -228,9 +228,9 @@ Sound: a sound already winning in the anime niche, Muse picks, nothing that gets
 
 ### TikTok 2: video (15 to 30 s)
 
-"Why does everyone in JoJo stand like that? It's even got a name: JoJo-dachi. Araki's own words: as for Italy, I'm very inspired by the statues. What he likes to see most? The torsion of the body. Then in 2009 the Louvre picked him. Studied statues, ended up in the Louvre. Who stands the weirdest?"
+"Why does everyone in JoJo pose? It's even got a name: JoJo-dachi. Araki's own words: as for Italy, I'm very inspired by the statues. What he likes to see most? The torsion of the body. Then in 2009 the Louvre picked him. Studied statues, ended up in the Louvre. Who stands the weirdest?"
 
-Count: 55 words, about 28 s at 120 wpm. Hook in the first second; no Subscribe, no YouTube CTA. No swearing in this cut. Pictures: 1A, 2A, 3A (else 3B), 6A, 10A, 11A, 13A.
+Count: 53 words, about 26 s at 120 wpm (hook trimmed 11 Dec as in the narrated cut). Hook in the first second; no Subscribe, no YouTube CTA. No swearing in this cut. Pictures: 1A, 2A, 3A (else 3B), 6A, 10A, 11A, 13A.
 
 ### Instagram 1: carousel (1080 x 1350, 4:5)
 
@@ -272,28 +272,27 @@ Emphasis system for this video: neon word colours (one neon yellow), captions on
 
 ### Narrated captions
 
-The narrated cut from section 7, 95 words, in phrase chunks of 4 to 6 words, in order. Captions sit 50 to 60% down, except on the beats listed under Movement where that covers a face; there the beat's band. Swear words are starred in the captions (VOICE.md: keep swearing out of on-screen text); the voice says them in full, never in the first 3 s.
+The narrated cut from section 7, 93 words, in phrase chunks of 4 to 6 words, in order. Captions sit 50 to 60% down, except on the beats listed under Movement where that covers a face; there the beat's band. Swear words are starred in the captions (VOICE.md: keep swearing out of on-screen text); the voice says them in full, never in the first 3 s.
 
-1. WHY DOES EVERYONE IN (4)
-2. JOJO STAND LIKE THAT? (4)
-3. IT'S EVEN GOT A (4)
-4. NAME: JOJO-DACHI. JOJO STANDING. (4)
-5. ARAKI'S OWN WORDS: AS FOR ITALY, (6)
-6. I'M VERY INSPIRED BY THE STATUES. (6)
-7. HIS WORDS: THE TORSION OF THE (6)
-8. BODY IN ALL ITS FORMS. TWIST (6)
-9. THE F**KER TILL IT LOOKS EXPENSIVE. (6)
-10. THEN THE LOUVRE PICKED HIM. (5)
-11. ONE OF FIVE ARTISTS (4)
-12. IN ITS 2009 COMIC SHOW. (5)
-13. I TRIED ONE IN (4)
-14. THE MIRROR. PULLED SOMETHING. (4)
-15. MARBLE DOESN'T PULL A HAMSTRING. (5)
-16. STUDIED STATUES IN MUSEUMS, (4)
-17. ENDED UP IN THE LOUVRE. (5)
-18. SO STAND WEIRD. HOLD (4)
-19. THAT POSE. WHO STANDS (4)
-20. THE WEIRDEST IN JOJO? COMMENTS. (5)
+1. WHY DOES EVERYONE IN JOJO POSE? (6)
+2. IT'S EVEN GOT A (4)
+3. NAME: JOJO-DACHI. JOJO STANDING. (4)
+4. ARAKI'S OWN WORDS: AS FOR ITALY, (6)
+5. I'M VERY INSPIRED BY THE STATUES. (6)
+6. HIS WORDS: THE TORSION OF THE (6)
+7. BODY IN ALL ITS FORMS. TWIST (6)
+8. THE F**KER TILL IT LOOKS EXPENSIVE. (6)
+9. THEN THE LOUVRE PICKED HIM. (5)
+10. ONE OF FIVE ARTISTS (4)
+11. IN ITS 2009 COMIC SHOW. (5)
+12. I TRIED ONE IN (4)
+13. THE MIRROR. PULLED SOMETHING. (4)
+14. MARBLE DOESN'T PULL A HAMSTRING. (5)
+15. STUDIED STATUES IN MUSEUMS, (4)
+16. ENDED UP IN THE LOUVRE. (5)
+17. SO STAND WEIRD. HOLD (4)
+18. THAT POSE. WHO STANDS (4)
+19. THE WEIRDEST IN JOJO? COMMENTS. (5)
 
 ### First frame
 
@@ -306,7 +305,7 @@ Hard cuts only, no shake anywhere. Stills dwell 3 to 5 s (there are no clips in 
 
 | # | Line | Seconds | Picture(s) | Move | Image = spoken noun? | Captions |
 |---|---|---|---|---|---|---|
-| 1 | Why does everyone in JoJo stand like that? | 4.0 s | 7B (first frame, see above) | slow zoom-in from the face-fill crop | FLAG: says everyone in JoJo, shows Jotaro alone | beat band: face at 45%, captions go LOWER 55 to 66% only if 260 px clear, else pick_band decides |
+| 1 | Why does everyone in JoJo pose? | 3.0 s | 7B (first frame, see above) | slow zoom-in from the face-fill crop | FLAG: says everyone in JoJo, shows Jotaro alone | beat band: face at 45%, captions go LOWER 55 to 66% only if 260 px clear, else pick_band decides |
 | 2 | It's even got a name: JoJo-dachi. JoJo standing. | 4.0 s | 2A | slow zoom-in on Jolyne (66%,38%) | the poses (matches) | LOWER band 55 to 66% |
 | 3 | Araki's own words: as for Italy, I'm very inspired by the statues. | 6.0 s (2 pictures, about 3.0 s each) | 3B for "Araki's own words: as for Italy,", 3A for "I'm very inspired by the statues." | hard cut; 3A is a tall print: vertical pan down the statues | 3B Italy (Golden Wind) (matches); 3A statues (matches) (3A never seen: if it fails the look gate, 3B holds the whole line) | 3B 50 to 60% (Giorno 47%: LOWER band if it sits on him); 3A band set once viewed |
 | 4 | His words: the torsion of the body in all its forms. Twist the fucker till it looks expensive. | 9.0 s FLAG: over the 5 s still maximum, no unused picture of this noun in the package | 6A for the first sentence, 6B for "Twist the fucker till it looks expensive." | hard cut; both are tall scans: vertical pan down each | the twist (matches) on both | LOWER band 55 to 66% (faces 20 and 23%) |
@@ -320,9 +319,9 @@ No split-stack: Araki's words are from an interview, not a panel, and the Louvre
 
 ### Narrated structure
 
-- Hook shape: title-claim restated. "Why does everyone in JoJo stand like that?" restates title option 1 ("Where Does the JoJo Pose Come From?") as the question everyone has, 8 words, about 4 s at 120 wpm. The hook text JOJO POSE = STATUE is on screen from frame 1, so the claim reads at 0 s; the spoken question runs about 1 s past 3 s. Not trimmed: no shorter wording of it is in the package.
-- Open loop: "Then the Louvre picked him." It opens on word 46 of 95: 48% in. It opens the statues-to-Louvre turn that "Studied statues in museums, ended up in the Louvre." closes.
-- Ending: payoff + spoken comment question (fake moral "So stand weird. Hold that pose.", then "Who stands the weirdest in JoJo? Comments."; "stands" loops back to the hook).
+- Hook shape: title-claim restated. "Why does everyone in JoJo pose?" restates title option 1 ("Where Does the JoJo Pose Come From?") in the title's own word, 6 words, about 3 s at 120 wpm. Lands within 3 s. Trimmed 11 Dec from "Why does everyone in JoJo stand like that?".
+- Open loop: "Then the Louvre picked him." It opens on word 44 of 93: 46% in. It opens the statues-to-Louvre turn that "Studied statues in museums, ended up in the Louvre." closes.
+- Ending: payoff + spoken comment question (fake moral "So stand weird. Hold that pose.", then "Who stands the weirdest in JoJo? Comments."; "Hold that pose" loops back to the hook's "pose").
 - Spoken subscribe ask: none in the narrated cut or the TikTok video (checked); the Subscribe line stays only in the pinned comment.
 - Moved in section 7 (the open loop rule): "Then the Louvre picked him. One of five artists in its 2009 comic show." swaps places with the mirror line. No word changed; still 95 words.
 

@@ -183,7 +183,7 @@ Title: section 4, option 1. Pinned comment: the one in section 4 (it ends with t
 
 ### YouTube 2: narrated Short (35 to 50 s)
 
-Cut from the full script in section 3, whole sentences only: beats 7 (Shirohige) and 9 (the wounds) dropped, plus "English pirate, killed in seventeen eighteen.", "Edward, Teach, Thatch. Captain, killer and victim, all wearing one dead pirate's names." and "Pick the beard colour first." "Then" dropped from beat 4. Hook, the one swear (about 17 s in), the first-person bit, the fake moral, button and comment CTA kept.
+Cut from the full script in section 3, whole sentences only: beats 7 (Shirohige) and 9 (the wounds) dropped, plus "English pirate, killed in seventeen eighteen.", "Edward, Teach, Thatch. Captain, killer and victim, all wearing one dead pirate's names." and "Pick the beard colour first." "Then" dropped from beat 4. Hook, the one swear (about 31 s in after the 11 Dec line move), the first-person bit, the fake moral, button and comment CTA kept.
 
 Whitebeard is named after Blackbeard. The real one.
 Real Blackbeard was Edward Teach.

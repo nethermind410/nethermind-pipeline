@@ -186,7 +186,7 @@ Title: section 4, option 1. Pinned comment: the one in section 4 (it ends with t
 
 Cut from the full script in section 3, whole sentences only: beats 2 (2014, chapter 766), 4 (the logo), 8 (the rival line), 9 (meeting up) and 10 (Naruto's done) dropped. Hook, the one swear (about 26 s in), the first-person bit, the fake moral, button and comment CTA kept.
 
-Oda hid a secret note to Naruto inside One Piece.
+Oda's secret note to Naruto. Inside One Piece.
 Title page: Luffy eating Ichiraku ramen, the Leaf symbol on Nami's dress.
 And the menu signs? First character of each one spells: Naruto, good job after working so long.
 Kishimoto answered. Naruto's last page: Luffy's Jolly Roger graffitied on the mountain, by Boruto. Little shit tagged a mountain.
@@ -194,7 +194,7 @@ I can't read a menu without ordering wrong. Oda hides thank-yous in his.
 So when you quit, hide a goodbye in the menu. Order the ramen.
 Who would you leave a secret note for? Comments.
 
-Count: 93 words, about 46 s at 120 wpm. Pictures: 1A, 3A, 5A, 6A, 7A, 11A, 12A. Title, description and pinned comment: section 4. Line order changed 11 Dec for the copy spec's open loop (section 8): the Kishimoto line now comes before "I can't read a menu without ordering wrong. Oda hides thank-yous in his.", so the menu joke sits next to the menu moral. No word changed; still 93 words.
+Count: 91 words, about 46 s at 120 wpm (hook trimmed 11 Dec to "Oda's secret note to Naruto.", 5 words, inside 3 s). Pictures: 1A, 3A, 5A, 6A, 7A, 11A, 12A. Title, description and pinned comment: section 4. Line order changed 11 Dec for the copy spec's open loop (section 8): the Kishimoto line now comes before "I can't read a menu without ordering wrong. Oda hides thank-yous in his.", so the menu joke sits next to the menu moral. No word changed; still 93 words.
 
 ### YouTube 3: image posts
 
@@ -217,9 +217,9 @@ Sound: a sound already winning in the anime niche, Muse picks, nothing that gets
 
 ### TikTok 2: video (15 to 30 s)
 
-"Oda hid a secret note to Naruto inside One Piece. Luffy's eating Ichiraku ramen, and the first character of each menu sign spells: Naruto, good job after working so long. Kishimoto answered. Naruto's last page: Luffy's Jolly Roger on the mountain, drawn by Boruto. Who would you leave a secret note for?"
+"Oda's secret note to Naruto. Inside One Piece. Luffy's eating Ichiraku ramen, and the first character of each menu sign spells: Naruto, good job after working so long. Kishimoto answered. Naruto's last page: Luffy's Jolly Roger on the mountain, drawn by Boruto. Who would you leave a secret note for?"
 
-Count: 52 words, about 26 s at 120 wpm. Hook in the first second; no Subscribe, no YouTube CTA. No swearing in this cut. Pictures: 1A, 3A, 5A, 7A, 12A.
+Count: 50 words, about 25 s at 120 wpm (hook trimmed 11 Dec as in the narrated cut). Hook in the first second; no Subscribe, no YouTube CTA. No swearing in this cut. Pictures: 1A, 3A, 5A, 7A, 12A.
 
 ### Instagram 1: carousel (1080 x 1350, 4:5)
 
@@ -261,10 +261,10 @@ Emphasis system for this video: neon word colours (one neon yellow), captions on
 
 ### Narrated captions
 
-The narrated cut from section 7, 93 words, in phrase chunks of 4 to 6 words, in order. Captions sit 50 to 60% down, except on the beats listed under Movement where that covers a face; there the beat's band. Swear words are starred in the captions (VOICE.md: keep swearing out of on-screen text); the voice says them in full, never in the first 3 s.
+The narrated cut from section 7, 91 words, in phrase chunks of 4 to 6 words, in order. Captions sit 50 to 60% down, except on the beats listed under Movement where that covers a face; there the beat's band. Swear words are starred in the captions (VOICE.md: keep swearing out of on-screen text); the voice says them in full, never in the first 3 s.
 
-1. ODA HID A SECRET NOTE (5)
-2. TO NARUTO INSIDE ONE PIECE. (5)
+1. ODA'S SECRET NOTE TO (4)
+2. NARUTO. INSIDE ONE PIECE. (4)
 3. TITLE PAGE: LUFFY EATING ICHIRAKU RAMEN, (6)
 4. THE LEAF SYMBOL ON NAMI'S DRESS. (6)
 5. AND THE MENU SIGNS? FIRST CHARACTER (6)
@@ -294,7 +294,7 @@ Hard cuts only, no shake anywhere. Stills dwell 3 to 5 s (there are no clips in 
 
 | # | Line | Seconds | Picture(s) | Move | Image = spoken noun? | Captions |
 |---|---|---|---|---|---|---|
-| 1 | Oda hid a secret note to Naruto inside One Piece. | 5.0 s | 1A | slow zoom-in from the face-fill crop | FLAG: says Oda and Naruto, shows Luffy standing in for One Piece (no picture of Oda; Naruto not in frame) | 50 to 60% (face 32%) |
+| 1 | Oda's secret note to Naruto. Inside One Piece. | 4.0 s | 1A | slow zoom-in from the face-fill crop | FLAG: says Oda and Naruto, shows Luffy standing in for One Piece (no picture of Oda; Naruto not in frame) | 50 to 60% (face 32%) |
 | 2 | Title page: Luffy eating Ichiraku ramen, the Leaf symbol on Nami's dress. | 6.0 s (2 pictures, about 3.0 s each) | 3A for "Title page: Luffy eating Ichiraku ramen,", 3B for "the Leaf symbol on Nami's dress." | hard cut; slow zoom-in on Luffy, then on Nami | Luffy (matches) and Nami (matches). FLAG: no ramen and no Leaf symbol on screen (the title page itself is not sourced) | 3A TOP band (Nami's face at 63%); 3B 50 to 60% (Nami 17%) |
 | 3 | And the menu signs? First character of each one spells: Naruto, good job after working so long. | 8.5 s (2 pictures, about 4.2 s each) | 5A for "And the menu signs? First character of each one spells:", 2A for "Naruto, good job after working so long." | hard cut; slow zoom-in on each | FLAG: no menu signs on screen; 2A shows Naruto (matches) on his name | 5A beat band LOWER 55 to 66% (Nami 45%); 2A 50 to 60% (Naruto 25%) |
 | 4 | Kishimoto answered. Naruto's last page: Luffy's Jolly Roger graffitied on the mountain, by Boruto. Little shit tagged a mountain. | 9.5 s (3 pictures, about 3.2 s each) | 7B for "Kishimoto answered. Naruto's last page:", 7A for "Luffy's Jolly Roger graffitied on the mountain, by Boruto.", 9B for "Little shit tagged a mountain." | hard cuts; slow zoom-in on each (9B is a tall poster: vertical pan down to Boruto) | 7B the mountain (matches); 7A Boruto (matches); 9B Boruto (matches). FLAG: no Jolly Roger graffiti on screen, no Kishimoto | 7B 50 to 60% (Naruto 25%; the carved faces sit at 60%, keep the caption above them); 7A LOWER 55 to 66% (Boruto 35%); 9B 50 to 60% unless it sits on Boruto (42%), then TOP |
@@ -309,8 +309,8 @@ Split-stack (anime still on top, manga panel below, yellow hand-drawn ellipse on
 
 ### Narrated structure
 
-- Hook shape: title-claim restated. "Oda hid a secret note to Naruto" restates title option 1 ("One Piece Hid a Goodbye to Naruto"), 7 words, about 3.5 s at 120 wpm (3.3 s at 128). The hook text ODA'S SECRET NOTE is on screen from frame 1, so the claim reads at 0 s; the spoken claim lands just after 3 s. Not trimmed: "secret note" is what the ending loops back to.
-- Open loop: "Kishimoto answered." It opens on word 40 of 93: 42% in. It opens the answer back from the rival, paid off in the same line and in the comment question.
+- Hook shape: title-claim restated. "Oda's secret note to Naruto." restates title option 1 ("One Piece Hid a Goodbye to Naruto") and the hook text ODA'S SECRET NOTE, 5 words, about 2.5 s at 120 wpm. Lands within 3 s. Trimmed 11 Dec from "Oda hid a secret note to Naruto inside One Piece."; "Inside One Piece." now follows as its own sentence, and "secret note" stays for the ending to loop back to.
+- Open loop: "Kishimoto answered." It opens on word 38 of 91: 41% in. It opens the answer back from the rival, paid off in the same line and in the comment question.
 - Ending: payoff + spoken comment question (fake moral "So when you quit, hide a goodbye in the menu. Order the ramen.", then "Who would you leave a secret note for? Comments."; "secret note" loops back to the hook).
 - Spoken subscribe ask: none in the narrated cut or the TikTok video (checked); the Subscribe line stays only in the pinned comment.
 - Moved in section 7 (the open loop rule): the Kishimoto line now comes before "I can't read a menu without ordering wrong. Oda hides thank-yous in his.", so the menu joke sits next to the menu moral. No word changed; still 93 words.
