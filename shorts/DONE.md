@@ -8,6 +8,9 @@ Refresh this list from the channel before writing pitches, and add any subject C
 - Super Saiyan blond hair (Blond = Less Work, killed 10 Dec as "already done"; also on the channel, unlisted, 7O7lgMD_5t0)
 
 ## On the channel (newest first, title | id | status | date)
+- 2026-12-11 How Blackbeard Stole Whitebeard's Fruit | _Sp82gNmEmU | public
+- 2026-12-11 Mihawk Has Never Lost | Cy0lFPhycvM | public
+- 2026-12-11 Luffy and Krillin Are the Same Person | QCjeeZ1QNSo | public
 - 2026-12-11 Why Are Anime Eyes So Big? | B3syLK2laaI | public
 - 2026-12-11 Why Is Zoro Called Roronoa? | gEQEjoa7pxI | public
 - 2026-12-11 Netero Can Die | eAoyqeDLbKs | public
