@@ -257,3 +257,87 @@ Proof: Slides 2 to 12 are beats 2 to 7 and their quotes (slide 3: "a channel bet
 ### Instagram 2: Reel
 
 The YouTube narrated cut above (88 words, about 44 s), 9:16, goes up as the Reel. Text stays out of the top 14%, the bottom 35% and 6% each side: so the section 2 LOWER band (55 to 66%) is pulled up to 55 to 64% for the Reel, and TOP stays 14 to 38%.
+
+## 8. CRAFT (copy spec of 11 Dec)
+
+Spec: Muse's copy spec, PR 79 comment 7610555827 (from the creator teardown he ordered). No new facts; hedges as in sections 5 and 7.
+
+### Text treatment
+
+ALL CAPS, white fill, black stroke 5 to 10% of letter height, hard drop shadow, font Bangers (the font line at the top of this file). Same treatment on the slideshow lines, the TikTok photo slides and the carousel.
+
+Emphasis system (one per video): Neon word colour, one colour (neon yellow), never boxes, never mixed. Coloured in the narrated captions: NARUTO (first chunk only), WHIRLPOOL, WHIRLPOOLS, STRAIT, FISHCAKE, UZUMAKI, SWIRL, TWICE.
+
+### Narrated captions
+
+The YouTube narrated cut (section 7) in phrase chunks of 4 to 6 words, in order, ALL CAPS (16 chunks). Captions sit 50 to 60% down, except where that covers a face, then the beat's section 2 band. The TikTok video and the Reel use the same chunks for the lines they share. The voice keeps "fucking" (beat 3, about 12 s); the caption leaves it out (no swearing in on-screen text, VOICE.md).
+
+1. WHY IS IT CALLED NARUTO?
+2. BLAME A WHIRLPOOL. TWO, ACTUALLY. NARUTO
+3. IS A REAL STRAIT IN JAPAN.
+4. WHIRLPOOLS UP TO TWENTY METRES ACROSS.
+5. FASTEST CURRENT IN JAPAN.
+6. THE SWIRLY FISHCAKE IN HIS
+7. RAMEN IS NAMED AFTER THEM.
+8. AND UZUMAKI? JAPANESE FOR SWIRL.
+9. SO A PROFESSOR IN COLOGNE RECKONS
+10. HIS WHOLE NAME IS THE WHIRLPOOLS.
+11. TWICE. I NAMED MY GOLDFISH
+12. AFTER WHAT I HAD FOR DINNER.
+13. SAME ENERGY, WORSE CAREER. SO NAME
+14. YOUR KID AFTER YOUR LUNCH.
+15. GO WITH THE FLOW. WHICH
+16. ANIME NAME MEANS SOMETHING DUMB? COMMENTS.
+
+### First frame
+
+No intro cards. The opening picture fills frame 1, crop instruction "face fills 80%+ width".
+
+| Build | Opening picture | Crop |
+|---|---|---|
+| Slideshow (slide 1) | 8A, Safebooru 6455807 (2809x4154, Naruto's face filling the frame, Pain behind) | crop 1405 x 2498 centred on 60%,47%: face fills 80%+ width, full resolution |
+| Narrated | same 8A | same crop; beat 1 opens on it, so 1A (28397) is not used in the narrated cut |
+| TikTok video | same 8A | same crop |
+
+1A (the book cover) was checked first: its face is about 37% of the image width, so a crop with the face at 80% would be about 725 px wide, under 1080. 8A carries it at full size, and beat 8 (ramen over udon) is not in the narrated or TikTok cuts, so the picture is still used once.
+
+### Movement (narrated cut)
+
+Hard cuts only, no shake. Stills dwell 3 to 5 s, slow zoom-in, or a vertical pan on a tall panel. Times are at 120 a minute (the clone reads 114 to 128). FLAG = the picture is not the exact noun spoken, or the dwell falls outside 3 to 5 s.
+
+| Line spoken | Picture | Dwell | Move | Noun check |
+|---|---|---|---|---|
+| Why is it called Naruto? Blame a whirlpool. Two, actually. | 8A 6455807 | 5 s | slow zoom-in | FLAG noun: Naruto shown, the whirlpool is not (it is shown from beat 3) |
+| Naruto is a real strait in Japan. | 2A 1970341 | 3.5 s | slow zoom-in | FLAG noun: no picture of the strait (section 5 gap: only Commons photos, not anime art); swirl clouds stand in |
+| Whirlpools up to twenty metres across. Fastest fucking current in Japan. | 3A 411410 (tall) | 5.5 s (5.2 s at 128) | vertical pan up the spiral | FLAG noun: Kishimoto's spiral stands in for the real whirlpools. FLAG dwell: up to 0.5 s over |
+| The swirly fishcake in his ramen is named after them. | 4A 6396771 (tall) | 5 s | vertical pan | FLAG noun: no fishcake or ramen art (section 5 gap); an official 1080p Ichiraku frame is the right picture |
+| And Uzumaki? Japanese for swirl. So a professor in Cologne | 5A 1970877 | 5 s | slow zoom-in on the UZUMAKI NARUTO title | matches (the word Uzumaki is on the cover) |
+| reckons his whole name is the whirlpools. Twice. | 6A 767858 | 4 s | slow zoom-in | matches (the Naruto Uzumaki signature and the spiral) |
+| I named my goldfish after what I had for dinner. | 9A 69095 | 5 s | slow zoom-in | FLAG noun: his bit, no goldfish (as section 2) |
+| Same energy, worse career. So name your kid after your lunch. | 7A 408083 | 5 s | slow zoom-in | FLAG noun: fake moral, no kid or lunch |
+| Go with the flow. | 11A 4456753 | 2 s | slow zoom-in on the Rasengan | FLAG dwell: 2 s, the button lands on a hard cut |
+| Which anime name means something dumb? Comments. | 12A 6402916 | 3.5 s | slow zoom-in | matches (CTA) |
+
+Split-stack (anime still on top, manga panel below, yellow hand-drawn ellipse on the proof detail): None. The facts are geography and a professor's reading; no manga panel shows them, so no split-stack.
+
+### Narrated structure
+
+- Hook shape: Title-claim restated. "Why is it called Naruto?" is the title, spoken in about 2.5 s: lands within 3 s.
+- Open loop: "And Uzumaki?", word 40 of 88, 45%: inside 40 to 50%. It opens the second whirlpool, paid off by "Twice." three lines later.
+- Ending: Payoff + spoken comment question ("Go with the flow." then "Which anime name means something dumb? Comments.").
+- Spoken subscribe ask: None spoken in the narrated cut or the TikTok video; nothing cut. Subscribe stays in the pinned comment only.
+
+### Slideshow
+
+Slideshow dwell stays 2.8 s (format lock); copy spec 5 to 7 s not applied.
+
+### Poll (YouTube community)
+
+Question: "Where does Naruto's name come from?"
+
+- The Naruto Strait whirlpools
+- The swirl fishcake in his ramen
+- Both: the fishcake is named after the whirlpools
+
+Every option is from the fact gate (beats 2, 4, 6, 7).
+

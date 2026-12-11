@@ -134,7 +134,7 @@ Picture gaps:
 
 142 spoken words, 13 beats. The clone read 183 to 195 words in 86 to 103 s (VOICE.md, 9 Dec), so about 65 s.
 
-YouTube narrated version (spec of 11 Dec): the cut in section 7, 84 spoken words, about 42 s at 120 a minute (the clone reads 114 to 128). The full script in section 3 is the long version, kept for reference and as the source of every cut.
+YouTube narrated version (spec of 11 Dec): the cut in section 7, 83 spoken words, about 42 s at 120 a minute (the clone reads 114 to 128). The full script in section 3 is the long version, kept for reference and as the source of every cut.
 
 ## 7. PER PLATFORM (spec of 11 Dec)
 
@@ -162,19 +162,20 @@ Proof: Beats 2, 3, 4, 6, 8, 9 and 10 (Wikipedia infobox 1,180 as of 27 Sep 2026,
 
 ### YouTube 2: narrated Short (35 to 50 s at the clone pace)
 
-84 spoken words, about 42 s at 120 a minute (the clone reads 114 to 128). Hook in the first second; ends on the fake moral, the button and the comment CTA. Pictures and text bands: section 2, same beats.
+83 spoken words, about 42 s at 120 a minute (the clone reads 114 to 128). Hook in the first second; ends on the fake moral, the button and the comment CTA. Pictures and text bands: section 2, same beats.
 
 ```
 One Piece is starting again from episode one.
 The original's been on since 1999. Eleven hundred and eighty episodes.
-Now Netflix and WIT Studio are making it again. Seven episodes, the first fifty chapters. Roughly up to Sanji at the Baratie.
+Netflix and WIT Studio are making it again. Seven episodes, the first fifty chapters. Roughly up to Sanji at the Baratie.
+Never started One Piece? Wait.
 Mayumi Tanaka is back as Luffy. All seven drop February the fourth.
 I'm still on Water Seven. I'll be fucking dead before I catch up.
-Never started One Piece? Wait. Being lazy finally paid off. Lazy wins.
+Being lazy finally paid off. Lazy wins.
 Old One Piece or new? Comments.
 ```
 
-Condensed from section 3 to the clone's pace (114 to 128 a minute). Cut: "October", "It's called The One Piece", Fuji TV and Toei, the director, "keeps his voice", "at once", the original's 26 a year, "I started the original at fourteen". Episode count is 1,180 as of the build day (Wikipedia infobox, "As of September 27, 2026"): if the infobox has moved by the post date, Muse says the number on the day. "Roughly" up to the Baratie stays. One swear, about 30 s in (beat 11), none in the first 3 s. The WIT president's "why" line stays held out.
+Condensed from section 3 to the clone's pace (114 to 128 a minute). Cut: "October", "It's called The One Piece", Fuji TV and Toei, the director, "keeps his voice", "at once", the original's 26 a year, "I started the original at fourteen". Episode count is 1,180 as of the build day (Wikipedia infobox, "As of September 27, 2026"): if the infobox has moved by the post date, Muse says the number on the day. "Roughly" up to the Baratie stays. One swear, about 32 s in (beat 11), none in the first 3 s. The WIT president's "why" line stays held out. Moved for the copy spec (section 8, 11 Dec): "Never started One Piece? Wait." now sits after the Baratie line as the open loop at 49%, paid off by "Being lazy finally paid off"; "Now" trimmed from the Netflix line (84 to 83 words).
 
 ### YouTube 3: image posts
 
@@ -239,4 +240,90 @@ Proof: Slides 2 to 13 are beats 2 to 10 and their quotes.
 
 ### Instagram 2: Reel
 
-The YouTube narrated cut above (84 words, about 42 s), 9:16, goes up as the Reel. Text stays out of the top 14%, the bottom 35% and 6% each side: so the section 2 LOWER band (55 to 66%) is pulled up to 55 to 64% for the Reel, and TOP stays 14 to 38%.
+The YouTube narrated cut above (83 words, about 42 s), 9:16, goes up as the Reel. Text stays out of the top 14%, the bottom 35% and 6% each side: so the section 2 LOWER band (55 to 66%) is pulled up to 55 to 64% for the Reel, and TOP stays 14 to 38%.
+
+## 8. CRAFT (copy spec of 11 Dec)
+
+Spec: Muse's copy spec, PR 79 comment 7610555827 (from the creator teardown he ordered). No new facts; hedges as in sections 5 and 7.
+
+### Text treatment
+
+ALL CAPS, white fill, black stroke 5 to 10% of letter height, hard drop shadow, font Bangers (the font line at the top of this file). Same treatment on the slideshow lines, the TikTok photo slides and the carousel.
+
+Emphasis system (one per video): Neon word colour, one colour (neon yellow), never boxes, never mixed. Coloured in the narrated captions: the numbers only: 1999, ELEVEN HUNDRED AND EIGHTY, SEVEN, FIFTY, FEBRUARY THE FOURTH.
+
+### Narrated captions
+
+The YouTube narrated cut (section 7) in phrase chunks of 4 to 6 words, in order, ALL CAPS (16 chunks). Captions sit 50 to 60% down, except where that covers a face, then the beat's section 2 band. The TikTok video and the Reel use the same chunks for the lines they share. The voice keeps "fucking" (beat 11, about 32 s); the caption leaves it out.
+
+1. ONE PIECE IS STARTING
+2. AGAIN FROM EPISODE ONE.
+3. THE ORIGINAL'S BEEN ON SINCE 1999.
+4. ELEVEN HUNDRED AND EIGHTY EPISODES.
+5. NETFLIX AND WIT STUDIO
+6. ARE MAKING IT AGAIN.
+7. SEVEN EPISODES, THE FIRST FIFTY CHAPTERS.
+8. ROUGHLY UP TO SANJI AT THE
+9. BARATIE. NEVER STARTED ONE PIECE? WAIT.
+10. MAYUMI TANAKA IS BACK AS LUFFY.
+11. ALL SEVEN DROP FEBRUARY THE FOURTH.
+12. I'M STILL ON WATER SEVEN.
+13. I'LL BE DEAD BEFORE
+14. I CATCH UP. BEING LAZY
+15. FINALLY PAID OFF. LAZY WINS.
+16. OLD ONE PIECE OR NEW? COMMENTS.
+
+### First frame
+
+No intro cards. The opening picture fills frame 1, crop instruction "face fills 80%+ width".
+
+| Build | Opening picture | Crop |
+|---|---|---|
+| Slideshow (slide 1) | 3A, TMDB 8PC9CvzYqXbH5zJMDVnhtP2LrFg (1920x1080, new-show Luffy grinning, hand on his hat) | crop 607 x 1080 centred on 35%,45%: face fills 80%+ width |
+| Narrated | same 3A | same crop; beat 1's line opens on it, and 1A (tXmonj) moves to the Netflix line, so no picture is used twice |
+| TikTok video | same 3A | same crop |
+
+1A (tXmonj) was checked first: Luffy's face is about 13% of the frame width, too small. 3A's face is about 30% (about 575 px), so it fills the 607 px crop. Every 9:16 crop of a 1920x1080 frame is 607 px wide, so this opener is scaled up about 1.8 times.
+
+### Movement (narrated cut)
+
+Hard cuts only, no shake. Stills dwell 3 to 5 s, slow zoom-in, or a vertical pan on a tall panel. Times are at 120 a minute (the clone reads 114 to 128). FLAG = the picture is not the exact noun spoken, or the dwell falls outside 3 to 5 s.
+
+| Line spoken | Picture | Dwell | Move | Noun check |
+|---|---|---|---|---|
+| One Piece is starting again from episode one. | 3A 8PC9Cv | 4 s | slow zoom-in | matches (new-show Luffy) |
+| The original's been on since 1999. Eleven hundred and eighty episodes. | 2A 6Su5JDb | 5.5 s (5.2 s at 128) | slow zoom-in | matches (the 1999 series). FLAG dwell: up to 0.5 s over |
+| Netflix and WIT Studio are making it again. | 1A tXmonj | 3.5 s | slow zoom-in | matches (new-show frame) |
+| Seven episodes, the first fifty chapters. | 6A x7sJQI | 3 s | slow zoom-in | matches (the new show's crew) |
+| Roughly up to Sanji at the Baratie. | 7A rBYQFm | 3.5 s | slow zoom-in | matches (Sanji) |
+| Never started One Piece? Wait. | 5A 5kRsMu | 2.5 s, held to 3 s | slow zoom-in | FLAG noun: Zoro glaring stands in |
+| Mayumi Tanaka is back as Luffy. | 8A mbMlUd | 3 s | slow zoom-in | FLAG noun: no picture of her (a real person, section 5); Usopp stands in |
+| All seven drop February the fourth. | 9A Netflix poster (portrait) | 3 s | slow zoom-in | matches (FEBRUARY 2027 on the poster) |
+| I'm still on Water Seven. | 11A 6kxmLv | 3 s (2.5 s held) | slow zoom-in | FLAG noun: no Water Seven frame |
+| I'll be fucking dead before I catch up. | 10A h9GuqeO | 4 s | slow zoom-in | FLAG noun: his bit |
+| Being lazy finally paid off. Lazy wins. | 12A y4bEst | 3.5 s | slow zoom-in | FLAG noun: fake moral |
+| Old One Piece or new? Comments. | 13A 3WP3CJ | 3 s | slow zoom-in | matches "old" only (CTA) |
+
+Split-stack (anime still on top, manga panel below, yellow hand-drawn ellipse on the proof detail): None. The facts are release facts from Tudum, Anime Corner and Wikipedia; no manga panel proves them.
+
+### Narrated structure
+
+- Hook shape: Title-claim restated. "One Piece is starting again from episode one." is title 1 word for word. Spoken it ends at about 4 s (3.75 s at 128): NOT within 3 s. The on-screen hook ONE PIECE IS STARTING OVER (section 1) and the first caption chunk land at 0 s. Getting the spoken hook under 3 s needs a trim of section 7 (for example "One Piece is starting again.", 2.5 s); that is outside the changes this brief allows, so it is flagged, not made.
+- Open loop: "Never started One Piece? Wait.", MOVED in section 7: it was at 80% (word 67 of 84). It now sits after the Baratie line, word 41 of 83, 49%, paid off by "Being lazy finally paid off. Lazy wins." "Now" was trimmed from the Netflix line (84 to 83 words, about 42 s). Reorder and trim only, no new words.
+- Ending: Payoff + spoken comment question ("Being lazy finally paid off. Lazy wins." then "Old One Piece or new? Comments.").
+- Spoken subscribe ask: None spoken in the narrated cut or the TikTok video; nothing cut. Subscribe stays in the pinned comment only.
+
+### Slideshow
+
+Slideshow dwell stays 2.8 s (format lock); copy spec 5 to 7 s not applied.
+
+### Poll (YouTube community)
+
+Question: "Which One Piece are you watching?"
+
+- The original (1,180 episodes and counting)
+- The 7-episode remake, 4 Feb
+- Both
+
+From the fact gate (beats 2, 6, 9); 1,180 is as of the build day, Muse uses the infobox number on the post day.
+

@@ -247,3 +247,93 @@ Proof: Slides 2 to 14 are beats 2, 4 and 6 to 11 and their quotes (slide 7: Loop
 ### Instagram 2: Reel
 
 The YouTube narrated cut above (93 words, about 46 s), 9:16, goes up as the Reel. Text stays out of the top 14%, the bottom 35% and 6% each side: so the section 2 LOWER band (55 to 66%) is pulled up to 55 to 64% for the Reel, and TOP stays 14 to 38%.
+
+## 8. CRAFT (copy spec of 11 Dec)
+
+Spec: Muse's copy spec, PR 79 comment 7610555827 (from the creator teardown he ordered). No new facts; hedges as in sections 5 and 7.
+
+### Text treatment
+
+ALL CAPS, white fill, black stroke 5 to 10% of letter height, hard drop shadow, font Bangers (the font line at the top of this file). Same treatment on the slideshow lines, the TikTok photo slides and the carousel.
+
+Emphasis system (one per video): White only for every caption word, with the small LUFFY / NETHER speaker tag above each chunk (section 2 format). No neon, no boxes.
+
+### Narrated captions
+
+The YouTube narrated cut (section 7) in phrase chunks of 4 to 6 words, in order, ALL CAPS (19 chunks). Captions sit 50 to 60% down, except where that covers a face, then the beat's section 2 band. The TikTok video and the Reel use the same chunks for the lines they share. The voice keeps "fucking" (beat 9, about 30 s); the caption leaves it out. Two LUFFY turns are under 4 words ("My hat?!"; "I'm gonna be King / of the Pirates!" split 4 and 3): a speaker's turn is never chunked across into the other speaker.
+
+1. LUFFY: OI NETHER. WHO'S IMU?
+2. NETHER: THE SECRET BOSS OVER THE FIVE
+3. NETHER: ELDERS. FIRST SEEN IN 2018,
+4. NETHER: WALKING UP TO A
+5. NETHER: GIANT COPY OF YOUR HAT.
+6. LUFFY: MY HAT?!
+7. NETHER: IMU SHREDDED YOUR WANTED POSTER. AND
+8. NETHER: BLACKBEARD'S. YOU BOTH CARRY THE D.
+9. NETHER: MAKE OF THAT WHAT YOU WILL.
+10. NETHER: COBRA FOUND OUT IMU EXISTS.
+11. NETHER: IMU AND THE FIVE ELDERS
+12. NETHER: KILLED HIM. SABO'S FIRE? SWITCHED OFF.
+13. NETHER: EIGHT YEARS OF RED EYES.
+14. NETHER: NOW A NAME: SAINT NERONA IMU,
+15. NETHER: KING OF THE WORLD.
+16. LUFFY: I'M GONNA BE KING
+17. LUFFY: OF THE PIRATES!
+18. NETHER: DIFFERENT KING. MORAL: GUARD THE HAT.
+19. NETHER: LUFFY OR IMU? COMMENTS.
+
+### First frame
+
+No intro cards. The opening picture fills frame 1, crop instruction "face fills 80%+ width".
+
+| Build | Opening picture | Crop |
+|---|---|---|
+| Slideshow (slide 1) | 1A, TMDB 14XS0mbKpzl1SPON5aOy4raEoGk (3840x2160, Luffy close up, straw hat, wide eyes) | crop 1215 x 2160 centred on 50%,35%: face fills 80%+ width, full resolution |
+| Narrated | same 1A | same crop |
+| TikTok video | same 1A | same crop |
+
+Luffy's face in 1A is about 36% of the frame width (about 1380 px), wider than the 1215 px crop, so it fills the frame at full resolution.
+
+### Movement (narrated cut)
+
+Hard cuts only, no shake. Stills dwell 3 to 5 s, slow zoom-in, or a vertical pan on a tall panel. Times are at 120 a minute (the clone reads 114 to 128). FLAG = the picture is not the exact noun spoken, or the dwell falls outside 3 to 5 s.
+
+| Line spoken | Picture | Dwell | Move | Noun check |
+|---|---|---|---|---|
+| LUFFY: Oi Nether. Who's Imu? | 1A 14XS0mb | 3 s (2 s of speech, held 1 s) | slow zoom-in | matches |
+| NETHER: The secret boss over the Five Elders. First seen in 2018, | 2A tuKznk | 5.5 s (5.2 s at 128) | slow zoom-in on the red eyes | FLAG noun: Five Elders not shown (section 5 gap); 2A is a visual match for Imu's eyes, not a confirmed label (Muse checks). FLAG dwell: up to 0.5 s over |
+| walking up to a giant copy of your hat. | 4A fFI7Cy | 4.5 s | slow zoom-in on the hat | FLAG noun: Luffy's real hat stands in for the giant copy (section 5 gap). SPLIT-STACK candidate: chapter 906 panel of Imu at the giant hat |
+| LUFFY: My hat?! | 5A zZIDBo | 1 s | hard cut, no move | FLAG dwell: a 1 s reaction sting, under 3 s |
+| NETHER: Imu shredded your wanted poster. And Blackbeard's. | 6A eCKsEJ | 3 s | slow pan across the posters | matches (MONKEY D LUFFY poster). SPLIT-STACK candidate: the panel of Imu shredding both posters |
+| You both carry the D. Make of that what you will. | 3A etkytIV | 5.5 s (5.2 s at 128) | slow zoom-in | FLAG noun: Luffy grinning, not the D. FLAG dwell: up to 0.5 s over |
+| Cobra found out Imu exists. Imu and the Five Elders killed him. | 7A wMcOo | 6 s | slow zoom-in | FLAG noun: stand-in, no Cobra or Five Elders frame (section 5 gap). FLAG dwell: 1 s over; a second picture (Cobra) is a GAP for Gemini |
+| Sabo's fire? Switched off. | 8A idwqaN | 2 s | slow zoom-in | FLAG noun: Luffy with flame stands in for Sabo (gap). FLAG dwell: 2 s |
+| Eight fucking years of red eyes. | GAP (beat 9) | 3 s | none, black with the caption | GAP for Gemini: official 1080p frame of Imu's shadow on the Empty Throne |
+| Now a name: Saint Nerona Imu, King of the World. | GAP (beat 10) | 5 s | none, name card | GAP: manga only (chapter 1179). SPLIT-STACK candidate: the chapter panel with the name |
+| LUFFY: I'm gonna be King of the Pirates! | 11A x3ZpEH | 3.5 s | slow zoom-in | matches |
+| NETHER: Different king. Moral: guard the hat. | 12A sjnncd | 3 s | slow zoom-in | matches (the hat) |
+| Luffy or Imu? Comments. | 13A 1uQhUp | 2 s, last frame held 1 s | slow zoom-in | matches (CTA); the shadow is not Imu and no caption says it is |
+
+Split-stack (anime still on top, manga panel below, yellow hand-drawn ellipse on the proof detail): Three candidates, all GAP: no manga panel is in the package. (1) chapter 906, Imu walking up to the giant straw hat; (2) Imu shredding Luffy's and Blackbeard's posters; (3) the chapter with Imu's face and name. Each: anime still on top, the panel below, a yellow hand-drawn ellipse on the hat, the two posters or the name. Panels from his manga subscription at full size, via Gemini.
+
+### Narrated structure
+
+- Hook shape: Dialogue challenge. LUFFY: "Oi Nether. Who's Imu?", spoken in about 2 s: lands within 3 s.
+- Open loop: "You both carry the D. Make of that what you will.", words 35 to 43 of 93, 38% to 46%: inside 40 to 50% by its close. Left open on purpose (the source says why the D matters is not explained yet), handed to the comments.
+- Ending: Payoff + spoken comment question (the name, "Different king. Moral: guard the hat.", then "Luffy or Imu? Comments.").
+- Spoken subscribe ask: None spoken in the narrated cut or the TikTok video; nothing cut. Subscribe stays in the pinned comment only.
+
+### Slideshow
+
+Slideshow dwell stays 2.8 s (format lock); copy spec 5 to 7 s not applied.
+
+### Poll (YouTube community)
+
+Question: "Who really runs One Piece's world?"
+
+- Imu
+- The Five Elders
+- Luffy (King of the Pirates, pending)
+
+From the fact gate (beats 2 and 11): Imu rules over the Five Elders; Luffy's goal is King of the Pirates. Manga spoilers flag stays in the post text.
+

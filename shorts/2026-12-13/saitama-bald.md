@@ -258,3 +258,92 @@ Proof: Slides 3 to 14 are beats 2 to 8 and 10 to 12 and their quotes.
 ### Instagram 2: Reel
 
 The YouTube narrated cut above (94 words, about 47 s), 9:16, goes up as the Reel. Text stays out of the top 14%, the bottom 35% and 6% each side: so the section 2 LOWER band (55 to 66%) is pulled up to 55 to 64% for the Reel, and TOP stays 14 to 38%.
+
+## 8. CRAFT (copy spec of 11 Dec)
+
+Spec: Muse's copy spec, PR 79 comment 7610555827 (from the creator teardown he ordered). No new facts; hedges as in sections 5 and 7.
+
+### Text treatment
+
+ALL CAPS, white fill, black stroke 5 to 10% of letter height, hard drop shadow, font Bangers (the font line at the top of this file). Same treatment on the slideshow lines, the TikTok photo slides and the carousel.
+
+Emphasis system (one per video): Neon word colour, one colour (neon yellow), never boxes, never mixed. Coloured in the narrated captions: BALD, HAIR, ALOPECIA, STRESS, HORMONES, OPPOSITE.
+
+### Narrated captions
+
+The YouTube narrated cut (section 7) in phrase chunks of 4 to 6 words, in order, ALL CAPS (18 chunks). Captions sit 50 to 60% down, except where that covers a face, then the beat's section 2 band. The TikTok video and the Reel use the same chunks for the lines they share. The voice keeps "fucking" (beat 9, about 30 s); the caption leaves it out.
+
+1. WHY IS THE STRONGEST
+2. MAN IN ANIME BALD?
+3. HIS STORY: HE TRAINED SO
+4. HARD HIS HAIR FELL OUT.
+5. A HUNDRED PUSH-UPS, SIT-UPS AND SQUATS,
+6. AND A TEN K RUN.
+7. EVERY DAY. SO A
+8. REAL UNIVERSITY JOURNAL CHECKED. VERDICT?
+9. IT'S VERY POSSIBLE HE'S GOT ALOPECIA.
+10. MAYBE STRESS, MAYBE HORMONES.
+11. I TRIED HIS ROUTINE FOR
+12. A WEEK. LOST NOTHING BUT
+13. MY WILL TO LIVE. REAL REASON?
+14. ONE SAW A WORLD FULL OF
+15. COOL-LOOKING HEROES AND MADE THE OPPOSITE.
+16. WANT TO BE THE STRONGEST?
+17. BUY A HAT. BALD IS EARNED.
+18. STRONGEST BALD MAN IN ANIME? COMMENTS.
+
+### First frame
+
+No intro cards. The opening picture fills frame 1, crop instruction "face fills 80%+ width".
+
+| Build | Opening picture | Crop |
+|---|---|---|
+| Slideshow (slide 1) | 1B, TMDB vTtda6BLXNXcOKJzBqSKe6R5kfo (1920x1080, extreme close-up, wide eyes, red glove) | crop 607 x 1080 centred on 65%,55%: face fills 80%+ width (the face is wider than the crop) |
+| Narrated | same 1B | same crop |
+| TikTok video | same 1B | same crop |
+
+1A (lXHUqf) was checked first: his face is about 15% of the frame width, so a 9:16 crop puts it at about 48%. 1B carries it. Every 9:16 crop of a 1920x1080 frame is 607 px wide, so this opener is scaled up about 1.8 times; if Muse wants full resolution, an official 1080p close-up taller than wide is a GAP for Gemini.
+
+### Movement (narrated cut)
+
+Hard cuts only, no shake. Stills dwell 3 to 5 s, slow zoom-in, or a vertical pan on a tall panel. Times are at 120 a minute (the clone reads 114 to 128). FLAG = the picture is not the exact noun spoken, or the dwell falls outside 3 to 5 s.
+
+| Line spoken | Picture | Dwell | Move | Noun check |
+|---|---|---|---|---|
+| Why is the strongest man in anime bald? | 1B vTtda6 | 4 s | slow zoom-in | matches |
+| His story: he trained so hard his hair fell out. | 2A ygjjhK | 5 s | slow zoom-in | FLAG noun: Saitama shown, falling hair not (no frame of him with hair, section 5 gap) |
+| A hundred push-ups, sit-ups and squats, | 3A w4wyn8 | 3 s | slow zoom-in | matches (his training flashback) |
+| and a ten K run. Every day. | 4A gXiyuf | 3.5 s | slow zoom-in | FLAG noun: no run shown |
+| So a real university journal checked. Verdict? | 5A 3289125 (tall) | 3.5 s | vertical pan | FLAG noun: the paper is not shown (a PDF page is not anime art, section 5) |
+| It's very possible he's got alopecia. | 6A qQnGxv | 3 s | slow zoom-in on the top of his head | matches (his bald head) |
+| Maybe stress, maybe hormones. | 7A 6540993 (tall) | 2.5 s | vertical pan | FLAG dwell: 2.5 s; hold to 3 s into the next line |
+| I tried his routine for a week. | 9A 3x7GZI | 3.5 s | slow zoom-in | FLAG noun: his bit |
+| Lost nothing but my fucking will to live. | 14B 6435127 (tall) | 4 s | vertical pan | FLAG noun: his bit |
+| Real reason? ONE saw a world full of cool-looking heroes | 10A 3289094 | 5 s | slow zoom-in | matches (Garou and a ripped hero, Saitama's blank face in the corner) |
+| and made the opposite. Want to be the strongest? | 11A 3532018 | 4.5 s | slow zoom-in | FLAG noun: the model sheet stands in for "the opposite" |
+| Buy a hat. Bald is earned. | 13A 3UsuXb | 3 s | slow zoom-in | FLAG noun: no hat |
+| Strongest bald man in anime? Comments. | 14A bjhBQu | 3 s | slow zoom-in | matches (CTA) |
+
+Split-stack (anime still on top, manga panel below, yellow hand-drawn ellipse on the proof detail): None from the package. The proof detail would be ONE's own page of the routine reveal (the hair loss); no manga panel is in the package. GAP for Gemini, from his manga subscription at full size, for the split-stack on "His story".
+
+### Narrated structure
+
+- Hook shape: Title-claim restated. "Why is the strongest man in anime bald?" is the title in other words. Spoken it ends at about 4 s (3.75 s at 128): NOT within 3 s. The on-screen hook WHY IS SAITAMA BALD? (section 1) and the first caption chunk land at 0 s. Getting the spoken hook under 3 s needs a trim of section 7 (for example "Why is the strongest man bald?", 3 s); that is outside the changes this brief allows, so it is flagged, not made.
+- Open loop: "So a real university journal checked. Verdict?", "Verdict?" is word 38 of 94, 40%: inside 40 to 50%. The loop the journal opens (was it the training?) is paid off by "Real reason?" near the end.
+- Ending: Payoff + spoken comment question ("Buy a hat. Bald is earned." then "Strongest bald man in anime? Comments.").
+- Spoken subscribe ask: None spoken in the narrated cut or the TikTok video; nothing cut. Subscribe stays in the pinned comment only.
+
+### Slideshow
+
+Slideshow dwell stays 2.8 s (format lock); copy spec 5 to 7 s not applied.
+
+### Poll (YouTube community)
+
+Question: "Why is Saitama really bald?"
+
+- His training, like he says
+- Alopecia (a uni journal says very possible)
+- ONE made him the opposite of cool heroes
+
+Every option is from the fact gate (beats 2, 6, 10); the journal option keeps "very possible".
+
