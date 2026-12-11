@@ -158,9 +158,9 @@ Spec: shorts/PLATFORMS.md (his order of 11 Dec). Condensed from sections 1 to 5 
 
 ### YouTube 1: slideshow Short (15 to 20 s)
 
-**Claim (every slideshow set argues this one claim, shorts/PLATFORMS.md):** Naruto shares his name with Japan's wildest whirlpools.
+**Topic (every set stays on it, shorts/PLATFORMS.md):** Where Naruto's name comes from. Slide 1 frames it: "Naruto shares his name with Japan's wildest whirlpools."
 
-Comparison: A "why" claim with no rivals, so the comparison is against the explanation people usually reach for (the ramen fishcake): the fishcake is itself named after the whirlpools, and the professor calls the fishcake-as-origin a humorous addition. No comparison fact outside the fact gate was added (no new page opened), so none is on a slide.
+Comparison kept (checked, fits): against the ramen fishcake explanation: the fishcake is itself named after the whirlpools, and the professor calls fishcake-as-origin a humorous addition. No fact outside the fact gate is on any slide.
 
 6 slides at about 2.5 to 3 s each. One line per slide, shown whole; at 0.3 s a word every line fits its slot.
 

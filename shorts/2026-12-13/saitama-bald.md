@@ -159,9 +159,9 @@ Spec: shorts/PLATFORMS.md (his order of 11 Dec). Condensed from sections 1 to 5 
 
 ### YouTube 1: slideshow Short (15 to 20 s)
 
-**Claim (every slideshow set argues this one claim, shorts/PLATFORMS.md):** Saitama's push-ups didn't make him bald.
+**Topic (every set stays on it, shorts/PLATFORMS.md):** Why Saitama is bald. Slide 1 frames it: "Saitama's push-ups didn't make him bald."
 
-Comparison: A "why" claim with no rivals, so the comparison is against the explanation everyone knows (his training story): the journal puts it on secondary effects, maybe stress or hormones, not the routine, and the real-world reason is ONE's design. The claim is the paper's own conclusion ("secondary consequences of the exercise as opposed to the regime itself"); the cause stays "maybe" on every slide. No comparison fact outside the fact gate was added (no new page opened), so none is on a slide.
+Comparison kept (checked, fits): his training story against the journal's reading (secondary effects, maybe stress or hormones, not the routine itself) and ONE's design reason; the cause stays "maybe" on every slide. No fact outside the fact gate is on any slide.
 
 6 slides at about 2.5 to 3 s each. One line per slide, shown whole; at 0.3 s a word every line fits its slot.
 

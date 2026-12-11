@@ -140,9 +140,9 @@ Spec: shorts/PLATFORMS.md (his order of 11 Dec). Condensed from sections 1 to 5 
 
 ### YouTube 1: slideshow Short (15 to 20 s)
 
-**Claim (every slideshow set argues this one claim, shorts/PLATFORMS.md):** The One Piece remake is the easiest way in.
+**Topic (every set stays on it, shorts/PLATFORMS.md):** THE ONE PIECE remake. Slide 1 frames it: "The One Piece remake is the easiest way in."
 
-Comparison: Rival: the original series (1,180 episodes as of the build day, since 1999, still going at up to 26 a year) against the remake's 7 episodes. Both sides are in the fact gate; no other show was compared. No comparison fact outside the fact gate was added (no new page opened), so none is on a slide.
+Comparison kept (checked, fits): the remake's 7 episodes against the original's 1,180 (as of the build day) and up to 26 a year. No fact outside the fact gate is on any slide.
 
 7 slides at about 2.5 to 3 s each. One line per slide, shown whole; at 0.3 s a word every line fits its slot.
 
