@@ -13,6 +13,7 @@ Refresh this list from the channel before writing pitches, and add any subject C
 - 2026-12-12 Where Does the JoJo Pose Come From? | 5_EYmztiAhI | public
 - 2026-12-12 Whitebeard Was Named After Blackbeard | Vh5yhLwGY_o | public
 - 2026-12-12 Thank You For 100 Subs!! | wnwUbblF37A | public
+- 2026-12-12 Tanjiro's Earrings Were His Editor's Idea | Ix_rBsZhpH4 | public
 - 2026-12-11 How Blackbeard Stole Whitebeard's Fruit | _Sp82gNmEmU | public
 - 2026-12-11 Mihawk Has Never Lost | Cy0lFPhycvM | public
 - 2026-12-11 Luffy and Krillin Are the Same Person | QCjeeZ1QNSo | public
