@@ -1,0 +1,49 @@
+{
+ "slug": "blackbeard-two-fruits",
+ "slides": true,
+ "headline": "TWO FRUITS. HOW?",
+ "music": "../../parts/pool-montagem-supersonic-cut.m4a",
+ "background": {
+  "file": "teach_grinning.png",
+  "box": [
+   490,
+   0,
+   1430,
+   1671
+  ]
+ },
+ "panels": [
+  {
+   "file": "teach_gura_gura.png",
+   "grade": false,
+   "fact": "Teach is the first person ever shown using two Devil Fruits at once."
+  },
+  {
+   "file": "teach_grinning.png",
+   "grade": false,
+   "fact": "Nobody saw how he took the second one. His crew hid Whitebeard's body under a black cloth.",
+   "box": [
+    360,
+    0,
+    1560,
+    680
+   ]
+  },
+  {
+   "file": "marco_marineford.png",
+   "grade": false,
+   "fact": "Marco's only explanation: Teach's body is \"atypical\"."
+  },
+  {
+   "file": "teach_yami_darkness.png",
+   "grade": false,
+   "fact": "His darkness cancels any Devil Fruit power it touches."
+  },
+  {
+   "file": "blackbeard_jolly_roger.png",
+   "grade": false,
+   "fact": "Three skulls on his flag. Is Teach more than one person?"
+  }
+ ],
+ "font": "Rye.ttf"
+}

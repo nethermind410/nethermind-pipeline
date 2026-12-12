@@ -33,11 +33,30 @@ used when the script is about it, and it is labelled on screen.
 
 ## 2. Where the fetch runs
 
-On the Mac, through the Quiet Empire source desk (`studio/runner/sourcedesk.py`), not from a cloud machine. Its own
-notes say why: "YouTube blocks datacentre internet", and the Mac's home internet does not get blocked. The desk already
-tries every legal route in the order above and writes a manifest of what it got. Muse builds from that material.
+**In the cloud. There is no Mac** (Courtney, 6 Dec: "I don't have a laptop anymore. I'm not using it ... Haven't in so
+fucking long"). Never hand a fetch to the Mac or the Quiet Empire ticket board.
 
-A 360p pull is a failed fetch. It is never the fallback.
+What the cloud can reach, tested 6 Dec:
+- MANGA Plus web reader: opens; free chapters (first and latest few) come as 784 x 1145 pages, under the 1080 bar on
+  their own. Every other chapter and full quality need his subscription login, signed in by him in Muse's browser.
+- one-piece.com news art: up to 1200 x 800, under the bar.
+- Fan wiki and YouTube: blocked by bot checks from the cloud. Do not try to get around them.
+Sourcing is Gemini's station (group chat M42): Gemini hands forward direct links to full-size pictures with their sizes; Claude downloads, checks the size, picks per beat and packages; Claude never sources.
+
+## 2b. The station 1 method (6 Dec; posted in the PR 79 thread)
+
+Courtney, 6 Dec: "Finding good content is the most important thing ... the sourced images and clips need to be really
+good." Sourcing is the most important station. Gemini, through Muse's browser, follows this on every set:
+1. Google Images: character + moment + "4k" / "wallpaper" / "key visual", then Tools > Size > Large; read the real size
+   from the full image.
+2. Best first: official key visuals and posters, real 1080p frames from official uploads, full-size official manga
+   pages. Wallpaper sites only when the picture is official art or a real frame.
+3. Reject: fan art, AI art, under 1080 short side, borders, watermarks, text over the face, re-crops, far-away figures,
+   talking heads.
+4. Pick for impact: the character big and clear, face readable at phone size, something happening; a famous shot beats
+   an obscure one.
+5. Hand forward in the thread: per beat, 2 direct image links with native size and source page. Claude checks each,
+   picks and packages; a beat with nothing at the bar is named, never filled with a weak picture.
 
 ## 3. The quality floor
 

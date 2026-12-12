@@ -35,3 +35,15 @@ Rebuilt so every line, tab and logo sits at least 120 px in from each side and c
 Font: NinjaNaruto (franchise font, Naruto sets).
 
 Looked at: check.jpg, 4 Dec. Background recognisable at a glance and sharp; all five lines read at phone size, inside the margins.
+
+
+## Fact gate, 4 Dec 2026 (Courtney: "You need to get your facts correct")
+Every line re-checked word by word against a page opened on 4 Dec. Lines changed where the source said otherwise. These lines supersede any older wording above.
+
+| # | Line as built | Source | Words that prove it |
+|---|---|---|---|
+| 1 | Naruto's creator says it out loud: "Without Ninku, Naruto would not exist." | https://naruto-official.com/en/special/naruto-ninku | "NARUTO was immensely influenced by NINKŪ. Without NINKŪ, NARUTO would not exist." |
+| 2 | Ninku is a 1993 Shonen Jump manga. Its martial art is ninjutsu crossed with karate. | https://naruto-official.com/en/special/naruto-ninku | "'NINKŪ' refers to a martial art unique to the series that resembles a combination of ninjutsu and karate" |
+| 3 | Ninku's hero Fusuke is 12 and fights with wind. Kishimoto calls him Naruto's secret mentor. | https://naruto-official.com/en/special/naruto-ninku | "Simply put, Fūsuke is Naruto's secret mentor." |
+| 4 | Fusuke's pet penguin farts so hard it launches them both into the air. | https://en.wikipedia.org/wiki/Ninku | "release explosive farts powerful enough to propel Fūsuke and itself" |
+| 5 | A new Naruto anime is coming where kid Naruto meets Fusuke. Four episodes. | https://naruto-official.com/en/special/naruto-ninku | "It consists of 4 episodes in total." |

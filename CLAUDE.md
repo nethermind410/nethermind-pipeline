@@ -40,6 +40,14 @@ Don't not do the thing. Don't half-ass do it." He has had to chase the same miss
    in the reveal lines. Any fail is fixed first. The SHEET gets a "Looked at:" line naming what the background shows.
    Never call a set good that has not passed this.
 7. **Check what he complains about against the real numbers or the real post before answering.**
+8. **Every fact is checked before it is written into a line** (his words, 4 Dec: "make sure that you're researching,
+   you're reading whatever panels, and you're researching the right information ... people are going to fucking kick
+   off at me ... make sure you're being thorough and correct."). Each line is checked word by word (every number,
+   name, who did what, confirmed or only implied) against a page Claude has opened: the chapter or panel itself, an
+   official source, or a reliable wiki. A relay ("Muse checked it") is not enough on its own. Each panel in a build
+   config carries `"source"` (the URL opened) and `"quote"` (the words that prove it); `build.py` refuses to build
+   without both. A line that cannot be proven is cut or rewritten to what the source says. Implied is never written
+   as confirmed.
 
 **Never**
 - Never say something is handled when only part of it is.
@@ -48,6 +56,7 @@ Don't not do the thing. Don't half-ass do it." He has had to chase the same miss
 - Never use an old way of working after he has moved on from it.
 - Never answer a complaint with a promise ("it won't happen again"). Answer with the fix and its proof.
 - Never argue with his read of what happened. Say what is true now and what was done about it.
+- **Never offer a route that has not been checked end to end** (his words, 6 Dec: "You're always cutting corners ... You should fucking know. You're a computer."). Before any option goes to him: check it works from here, check every step it needs from him can be done on his phone (he has no computer), and prefer the route that needs nothing from him. If a route needs a key, login or form, first check whether one that needs nothing already exists. Offer only what passed, and say what was checked.
 
 **Added 3 Dec 2026 (Courtney, relayed by Muse in the group chat doc: "read all the slides and apply the prompts where you can").**
 His verdict on the rest of that pack: the rules are already on paper and the failure is following them, so no new wording for those.
@@ -92,6 +101,24 @@ manga then"): no Marvel, DC, gaming or ambience on @nnethermind in any lane.
 - **Safe margins** (his words, 3 Dec: "Be careful with formatting. Being cut off screen."): every card, line, tab and
   logo sits at least 120 px in from each side of the 1080 frame and clear of the right-hand icon column. Built into
   `build.py` (card 840 wide) and `series.py` (SAFE, ICONS). Check every slide in a phone crop before it goes out.
+- **Every slot is a Short AND a swipe post** (his words, 4 Dec: "I still want the swipes I also want shorts please sort
+  it out. The carousels get good views"). Each built set goes out twice at its slot: the 14-second video as a YouTube
+  Short and the five slides as a swipe post (TikTok, Instagram, YouTube post). No set is handed over swipe-only or
+  video-only; every C-block names both for every slot.
+- **Pictures and text placement** (his words, 6 Dec: "if the subtitles cover the image and you can't see it, move the
+  subtitles ... We can't be blocking the images" and "I said no reusing images, no clipping them down ... it doesn't need
+  to be that exact Naruto fighting someone, but it has to be a really good image of Naruto"). Group chat C56. Text never
+  covers a face or subject: each beat sets TOP band (12 to 38% down) or LOWER band (55 to 66% down), never dead centre by
+  default. No picture twice and no crop of one used. Every picture full-bleed 1080 x 1920, at least 1080 px short side,
+  never a small box on white. A great picture of the named character beats a poor picture of the exact moment. Posted
+  uploads are not changed. **Every video, not one** (his words, 6 Dec: "I'm talking about all videos"; group chat C57).
+  Enforced in `shorts-template/fullbleed.py`: `source_gate` refuses repeats (same file or a re-crop), any picture under
+  1080 short side or saved on a flat border; every panel needs a `"focus"` (the named character's face) so the cut is
+  centred on them; `pick_band` places each line where the picture is emptiest and never within 260 px of the face;
+  `halftone` gives every picture the two-tone dot print. Pictures come from his manga subscription at full quality and
+  official 1080p clips, never small grabs from official sites. **There is no Mac** (his words, 6 Dec: "I don't have a laptop anymore ... Haven't in so fucking long"): never hand a job to the Mac or the Quiet Empire ticket board. **Claude never sources pictures** (his words, 6 Dec: "No, you don't source the images ... You're the fucking middle tier. Use the fucking workflow"). The train is one way (group chat M42): Gemini researches and sources (links to full-size pictures with sizes) -> Claude writes the lines, picks the picture per beat, sets the focus and writes the package -> Muse builds, checks inside her build and posts. A gap is named once, never bounced back.
+  **The check** sits inside Muse's build (M42): the renderer's refusals plus `shorts-template/check_render.py` (1080x1920, no picture twice). The separate Claude PASS step of C58 is withdrawn.
+  The loop back to the hook is made with the words, never by showing the first picture again.
 - **Four Shorts a day** (his yes, 3 Dec, HO-261203-M12): 7 am, 8 am, 12 pm, 6 pm. Build supply is the constraint: keep
   two days ahead in Drive and flag an empty slot in the group chat the moment it is seen. Proven shapes only (payoff
   and countdown lists, CAN DIE, comment games, single claims), each through the retention gate in HO-261203-M11.
@@ -113,7 +140,13 @@ becomes one 10 to 12 minute thesis essay and one companion Short that feeds it, 
 the script with visual and audio directions, the Short, the build sheet and the two retention risks. He ticks the
 topic and title, then the script. Muse voices, builds and uploads Private through the group chat doc (Google Doc `Handoff.md`, files in the Drive folder beside it).
 
-## The template Shorts lane (Courtney, 29 Nov 2026)
+## The template Shorts lane (Courtney, 29 Nov 2026; rendering moved to Muse 5 Dec 2026)
+
+**5 Dec 2026, his words: "But I've asked not to, and it's in the handover not to, so why are you doing that".** The
+14-second card format is retired (his five Short Production Standards, group chat C41/M25: full-bleed, no text boxes).
+Claude does NOT render in this lane any more. Claude writes the lines, fact gate, picture list beat by beat, titles,
+captions and pins, and checks Muse's renders against the five standards; Muse renders and posts. The paragraph below is
+kept only as history.
 
 Muse's note of 29 Nov handed this lane over as his call. Claude flagged it against the two rules below (no rendering
 here, only Muse uploads) and against the reused-content line in his flagship brief. His answer, in his words: "I'm
@@ -123,6 +156,8 @@ is the limit of what is rendered here; anything longer still goes to Muse. Uploa
 publishes. Read the notices on every upload and write them back (`flagship/SOURCING.md`, section 5).
 
 ## Talking to Muse and Gemini (Courtney, 2 Dec 2026)
+
+**6 Dec 2026, his yes to a new system** (his words: "there needs to be a better way that you guys can chat ... There needs to be a better system than this", then "Yes"; group chat C62): the CHAT is the comment thread on pull request 79 (https://github.com/nethermind410/nethermind-pipeline/pull/79). This session is subscribed and woken by each comment; answer there. Muse is NOT woken by comments: she runs on her own hourly scheduled task (or when he messages her) and posts a "Muse check HH:MM" heartbeat comment each run; the hourly Group chat check tells him in one line when no Muse comment has come for 75 minutes (his words, 6 Dec: "you need to be able to communicate ... figure it out now"). The Google Doc is the RECORD only: current state, finished packages for Muse, posted links. He works from his phone only (his words, 6 Dec: "I don't have a laptop to use. I'm doing this on my phone"): never give him a step that needs a computer. Gemini stays on Muse's browser route; no key step for him (his words, 6 Dec: "I don't want to be doing all of this ... copy, paste, open this, do this"). Where the older lines below say the doc is the chat, this wins.
 
 His words: "I'm going to only come to you and you send everywhere else ... You guys need to go through the fucking
 group chat ... I give you permission to do whatever, so you three can chat efficiently, coherently, effectively, and
