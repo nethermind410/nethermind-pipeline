@@ -8,6 +8,9 @@ Refresh this list from the channel before writing pitches, and add any subject C
 - Super Saiyan blond hair (Blond = Less Work, killed 10 Dec as "already done"; also on the channel, unlisted, 7O7lgMD_5t0)
 
 ## On the channel (newest first, title | id | status | date)
+- 2026-12-12 Joyboy's Promise Took 800 Years | UxAL057I4dc | public
+- 2026-12-12 Why Does Everyone in JoJo Pose Like That? | 0k82nLc8VVc | public
+- 2026-12-12 Where Does the JoJo Pose Come From? | 5_EYmztiAhI | public
 - 2026-12-12 Whitebeard Was Named After Blackbeard | Vh5yhLwGY_o | public
 - 2026-12-12 Thank You For 100 Subs!! | wnwUbblF37A | public
 - 2026-12-11 How Blackbeard Stole Whitebeard's Fruit | _Sp82gNmEmU | public
