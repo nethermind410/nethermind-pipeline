@@ -66,6 +66,13 @@ up to 20 pages and filtered to well-known series; every file was downloaded once
 `d14/sweat/`, measured with PIL, and opened on a gridded preview, with close crops of the drop or vein, to set the
 focus).
 
+Fell back to panels or stills (his order, 13 Dec, PR 79 7667215673: fandom sources first, then manga panels and anime
+clips): none. Every beat is official colour art (booru originals), not a panel or a still. Fan art was checked on 13 Dec
+for the weakest pictures (beat 6, chibi Usagi small at the right; beat 7, the vein seen from behind): Safebooru
+anger_vein + solo for One Piece, Jujutsu Kaisen, Naruto and Spy x Family, and anger_vein + from_behind. Looked at and
+not used: Zoro (post 6256250, a Christmas card, vein small), Anya (post 5361341, @higemu, vein half hidden in her hair
+bun), Sanji (post 5515055, sketch on white). None was clearly better, so every beat stays as it was.
+
 ## 3. Full script (read aloud)
 
 What does that giant anime sweat drop actually mean?
@@ -95,6 +102,8 @@ in words. Nosebleeds are not mentioned (the 10 Dec Short). No banned words, no e
 Description: "That giant drop on an anime head isn't sweat. It's a code: embarrassment, exasperation, confusion, dismay,
 shock. Real sweat gets drawn all over the body. The red cross is a popping vein, it goes on the back of the hair too,
 and it has been in Unicode since 2010."
+
+Credits: no fan artist or colourist used; every picture is official art (Bocchi the Rock!, KonoSuba, Sailor Moon R, Dandadan), credited to the series as usual.
 
 Swipe caption: "The anime sweat drop isn't sweat, and the red cross is a vein. Swipe for what each one means."
 

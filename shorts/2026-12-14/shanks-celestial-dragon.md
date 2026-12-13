@@ -23,21 +23,33 @@ Thumbnail: Shanks's face filling the frame (Picture 1A), two huge words: BORN RO
 ## 2. Beat table
 
 Sizes: measured by downloading each file once (W x H) with PIL. Every picture listed is 1080+ on the short side;
-nothing is UNDER 1080. Focus = Shanks's face, x%,y% of the full image. All files are Safebooru posts carrying the
-official_art tag, files at safebooru.org/images/<dir>/<file>, except 2A and 3A (13 Dec upgrade, his best-image ruling,
-PR 79 7667149655): official anime stills of Figarland Garling from the God Valley episodes, original files off the One
-Piece Wiki (static.wikia.nocookie.net), downloaded once, measured with PIL and looked at full size. The two Shanks
-pictures they replaced are now 2B and 3B. No picture or crop of one appears twice. Only beats 2 and 3 have a B.
+nothing is UNDER 1080. Focus = Shanks's face unless the row names someone else, x%,y% of the full image. All files are Safebooru posts carrying the
+official_art tag, files at safebooru.org/images/<dir>/<file>, except where the row says otherwise.
+13 Dec upgrade (his best-image ruling, PR 79 7667149655, and his order PR 79 7667215673: "Use those first and anything
+we can't find on there then go to the original manga panels and the anime clips"): 3A, 4A, 5A and 7A are now fan art
+(booru originals of the artists' own posts, artist handles in each row and in Credits); 2A is an official anime still
+of Figarland Garling (One Piece Wiki original file). Every new file was downloaded once, measured with PIL and looked at
+full size; every watermark is kept and the text band keeps clear of it. The pictures they replaced are kept as B (beat
+3 also has a C). No picture or crop of one appears twice.
+
+Fell back to panels or stills (his order: say which and why):
+- Beat 2 (2A, anime still): the only Garling fan art at 1080+ shows him old, half sketched, face hidden behind a
+  sword (post 5218623), or small; the episode 1129 still is the biggest, sharpest Garling.
+- Beats 1, 6, 8, 9 and 10 keep official colour art (booru originals, not panels or stills). The fan art found for
+  Shanks at 1080+ was no stronger than these, and no fan colourisation of the treasure-chest moment exists at 1080+.
+- Rejected fan art: post 6272299 (@umaio29, both twins, but the art carries "REUPLOADING IS PROHIBITED"), 6090546 (twins
+  side by side, the child versions' faces sit in the LOWER band and the adults' in TOP), 5954796 (Shamrock close-up,
+  mouth and signature inside the LOWER band), 4694884 (baby Shanks sketches, small figures on white).
 
 | # | Spoken line | On-screen text piece | Picture A | Picture B | What it shows (A) | Focus A | Source URL | Proof quote |
 |---|---|---|---|---|---|---|---|---|
 | 1 | The coolest pirate in One Piece was born a Celestial Dragon. | BORN A CELESTIAL DRAGON | https://safebooru.org/images/4619/b2bccd87bc6e6396d08a4122bcd6fcbeb73c70ac.jpg (2480x3508, official colour art, Safebooru post 4862308) | none | Shanks crouched, red hair, scar, looking straight at camera, pink petals | 52%,18% | https://en.wikipedia.org/wiki/Four_Emperors_(One_Piece) | "The son of Celestial Dragon Figarland Garling and Magnolia" |
 | 2 | His dad? Saint Figarland Garling. | DAD: FIGARLAND GARLING | https://static.wikia.nocookie.net/onepiece/images/6/6b/Figarland_Garling_38_Years_Ago.png (1889x4088, official anime still, Toei Animation, One Piece episode 1129 (chapter 1095), from the One Piece Wiki original file; no watermark; band LOWER 55 to 66%, over his cape and sword hilt) | https://safebooru.org/images/4616/c200ac7a9692c8a33cd81525ac70a6dc99339743.jpg (1169x1618, One Piece Card Game official art, Safebooru post 5589802; card logo top left, copyright line bottom 3%; Shanks full body, focus 54%,17%, band LOWER) | Saint Figarland Garling himself, 38 years ago at God Valley: full body, swept blond hair, fur collar, red cape, sword held across him, blue sky; face sharp at full size | 49%,15% | https://en.wikipedia.org/wiki/Four_Emperors_(One_Piece) and https://dexerto.com/anime/one-piece-the-figarland-family-explained-2350023 | "The son of Celestial Dragon Figarland Garling" / "Saint Garling Figarland is the only known character in One Piece from the Figarland family." |
-| 3 | The Figarlands are one of the World Noble bloodlines. Celestial Dragons. The lot with the slaves. | WORLD NOBLE BLOODLINE | https://static.wikia.nocookie.net/onepiece/images/5/51/Garling_Hunting.png (1920x1080, official anime still, Toei Animation, One Piece episode 1130 (chapter 1096), from the One Piece Wiki original file; no watermark; band LOWER 55 to 66%, over his coat and the fleeing people) | https://safebooru.org/images/4362/29a04160a7630c2721e4d4cb5627b44af44771ca.png (1170x1672, official art, Safebooru post 5652712; copyright line bottom 2%; Shanks slashing with Conqueror's lightning, focus 27%,53%, band TOP) | Garling, the Figarland Celestial Dragon, mid-swing at God Valley, people running from him through the fire; his face big and sharp at the left | 32%,25% | https://dexerto.com/anime/one-piece-the-figarland-family-explained-2350023 and https://comicbook.com/anime/news/one-piece-shanks-brother-shamrock-past | "one of the royal bloodlines of the World Nobles ... meaning they're Celestial Dragons." / "Despite their noble status, they engage in human trafficking, slavery, and all kinds of vile crimes." |
-| 4 | And Shanks has a twin. Shamrock, commander of the Holy Knights. | TWIN: SHAMROCK | https://safebooru.org/images/4168/4574e24f1282238c9093c3754e33b9bc246742ce.jpg (3136x2290, official "F4UR EMPERORS" colour spread by Eiichiro Oda, Safebooru post 4354529; title text across the bottom 35%) | none | the four Emperors side by side: Buggy, Shanks, Blackbeard, Luffy in Gear 5 | 40%,28% | https://comicbook.com/anime/news/one-piece-1137-shanks-brother-figarland-shamrock-fate and https://comicbook.com/anime/news/one-piece-shanks-brother-shamrock-past | "the current commander of the Holy Knights and Figarland Garling's son, Shamrock." / "Shamrock unveils that Shanks is his younger twin brother." |
-| 5 | Shamrock said it himself: Shanks is his younger twin brother. That lookalike at Elbaf everyone called a clone? Not a clone. Family. | NOT A CLONE. HIS TWIN. | https://safebooru.org/images/4362/5b0a62691272205553d3e105db0e38648339e47c.jpg (1080x1351, official black and white art, Safebooru post 5653601) | none | Roger, Luffy and Shanks in manga ink; Shanks at the right edge, half his face in frame | 90%,40% | https://comicbook.com/anime/news/one-piece-shanks-brother-shamrock-past and https://comicbook.com/anime/news/one-piece-1137-shanks-brother-figarland-shamrock-fate | "Shamrock unveils that Shanks is his younger twin brother." / "the Shanks' lookalike currently at Elbaf" / "Shamrock is most definitely Shanks' brother and not a clone as quite a few fan theories have speculated" |
+| 3 | The Figarlands are one of the World Noble bloodlines. Celestial Dragons. The lot with the slaves. | WORLD NOBLE BLOODLINE | https://safebooru.org/images/4382/14b995c8fed1294565a483ba3a7565299cf1f949.jpg (1458x2048, fan art by @MajimartBCN, from his X post 1977442304756478379 via Safebooru post 6160785 (tags celestial_dragons_(one_piece), figarland_garling); signature "MajimartBCN" bottom right, 75 to 98% across, 95 to 98% down, kept; band LOWER 55 to 66%, over the bloody sword, clear of face and signature) | B: https://static.wikia.nocookie.net/onepiece/images/5/51/Garling_Hunting.png (1920x1080, official anime still, Toei Animation, One Piece episode 1130 (chapter 1096), from the One Piece Wiki original file; no watermark; band LOWER 55 to 66%, over his coat and the fleeing people) (Garling hunting, focus 32%,25%, band LOWER) / C: https://safebooru.org/images/4362/29a04160a7630c2721e4d4cb5627b44af44771ca.png (1170x1672, official art, Safebooru post 5652712; copyright line bottom 2%; Shanks slashing with Conqueror's lightning, focus 27%,53%, band TOP) | Saint Figarland Garling at God Valley seen from below, purple cape flying, blood dripping off his huge sword, the silhouettes of his victims in a red haze; face sharp, top right | 66%,10% | https://dexerto.com/anime/one-piece-the-figarland-family-explained-2350023 and https://comicbook.com/anime/news/one-piece-shanks-brother-shamrock-past | "one of the royal bloodlines of the World Nobles ... meaning they're Celestial Dragons." / "Despite their noble status, they engage in human trafficking, slavery, and all kinds of vile crimes." |
+| 4 | And Shanks has a twin. Shamrock, commander of the Holy Knights. | TWIN: SHAMROCK | https://safebooru.org/images/575/6ac98133cccfdaf388c7d660d297aa7e13a234d3.jpg (2714x4000, fan art by @iamosix2 (X) / @IAMOSIX (Instagram), X post 2061123897752256944, via Safebooru post 6818658, tagged figarland_shamrock, shanks_(one_piece), twins; watermark "@IAMOSIX" at the left edge, 3 to 21% across, 57 to 59% down, kept; band LOWER at 62 to 66%, below the watermark and clear of the face) | https://safebooru.org/images/4168/4574e24f1282238c9093c3754e33b9bc246742ce.jpg (3136x2290, official "F4UR EMPERORS" colour spread by Eiichiro Oda, Safebooru post 4354529; title text across the bottom 35%) (focus 40%,28%, band TOP) | one face split down the middle by a sword blade: the left half Shamrock (no scar, braid), the right half Shanks (scar over the eye), red eyes, red hair, black background | 52%,40% | https://comicbook.com/anime/news/one-piece-1137-shanks-brother-figarland-shamrock-fate and https://comicbook.com/anime/news/one-piece-shanks-brother-shamrock-past | "the current commander of the Holy Knights and Figarland Garling's son, Shamrock." / "Shamrock unveils that Shanks is his younger twin brother." |
+| 5 | Shamrock said it himself: Shanks is his younger twin brother. That lookalike at Elbaf everyone called a clone? Not a clone. Family. | NOT A CLONE. HIS TWIN. | https://safebooru.org/images/289/9e1e83ba37b73860e951a4dc3dbf1e33b65f502f.jpg (1219x2048, fan art by @niina_1oo9, X post 1985361309626733012, via Safebooru post 6222437, tagged figarland_shamrock; small rabbit signature bottom right, 82 to 92% across, 88 to 96% down, kept; band LOWER 55 to 66%, over his ascot and cape) | https://safebooru.org/images/4362/5b0a62691272205553d3e105db0e38648339e47c.jpg (1080x1351, official black and white art, Safebooru post 5653601) (Roger, Luffy and Shanks in manga ink; Shanks at the right edge, half his face in frame; focus 90%,40%) | Shamrock alone, upper body: long red hair, no scar, glaring sideways, pulling on a red glove, black Holy Knight cape with gold trim; face big and sharp | 37%,35% | https://comicbook.com/anime/news/one-piece-shanks-brother-shamrock-past and https://comicbook.com/anime/news/one-piece-1137-shanks-brother-figarland-shamrock-fate | "Shamrock unveils that Shanks is his younger twin brother." / "the Shanks' lookalike currently at Elbaf" / "Shamrock is most definitely Shanks' brother and not a clone as quite a few fan theories have speculated" |
 | 6 | So how does a noble baby end up a pirate? Roger's crew found him in a treasure chest. | FOUND IN A TREASURE CHEST | https://safebooru.org/images/1117/4e000aee68fc27b41c43e5c8cbebafb3fdcd8713.png (2000x2897, official anime key art, Safebooru post 7372506) | none | Luffy leaping, the cast behind, an open treasure chest spilling gold across the bottom; Shanks on the right | Shanks 83%,30% (chest 40%,88%) | https://en.wikipedia.org/wiki/Four_Emperors_(One_Piece) and https://dexerto.com/anime/one-piece-the-figarland-family-explained-2350023 | "He was found in a treasure chest looted by the Roger Pirates after the ordeal and the crew took him in." / "Roger found baby Shanks in a treasure chest during the God Valley Incident." |
-| 7 | A chest they'd looted. Nicked a box of treasure, got a fucking baby. | LOOTED | https://safebooru.org/images/4502/a093fa068a7f8b2497812e397ffc88bd5f7fc213.jpg (1433x2048, official colour art, Safebooru post 4694923) | none | the Roger Pirates crowded together: Rayleigh, Roger, Oden, young Shanks in the straw hat and young Buggy at the front | young Shanks 71%,57% | https://en.wikipedia.org/wiki/Four_Emperors_(One_Piece) and https://comicbook.com/anime/news/one-piece-shanks-brother-shamrock-past | "found in a treasure chest looted by the Roger Pirates" / "He picked a one-year-old baby from a treasure chest during the God Valley Incident." |
+| 7 | A chest they'd looted. Nicked a box of treasure, got a fucking baby. | LOOTED | https://safebooru.org/images/4578/cd6a0366b5e2c7eaf54eb48dd90630a18b4b7f71.jpg (2100x2600, fan art by @rakkarts (Rakkarts, Instagram; X @Rakkarts), X post 1635642991301001216, via Safebooru post 4773273; two "@RAKKARTS" watermarks kept, one at 30 to 52% across, 35 to 37% down, one at 38 to 63% across, 76 to 79% down; band LOWER 55 to 66%, over Roger's chest and arms, between the two watermarks) | https://safebooru.org/images/4502/a093fa068a7f8b2497812e397ffc88bd5f7fc213.jpg (1433x2048, official colour art, Safebooru post 4694923) (the Roger Pirates crowded together: Rayleigh, Roger, Oden, young Shanks in the straw hat and young Buggy at the front; focus 71%,57%, band TOP) | Roger in the straw hat and red captain's coat, laughing and winking, holding baby Shanks (red hair, star-print sleepsuit) who is kissing his cheek; sea behind | baby Shanks 25%,25% (Roger 57%,25%) | https://en.wikipedia.org/wiki/Four_Emperors_(One_Piece) and https://comicbook.com/anime/news/one-piece-shanks-brother-shamrock-past | "found in a treasure chest looted by the Roger Pirates" / "He picked a one-year-old baby from a treasure chest during the God Valley Incident." |
 | 8 | Best thing I've ever found in a box is a spare charger. Roger found a future Emperor. | A FUTURE EMPEROR | https://safebooru.org/images/1290/97d26b01fa3219cad5d7bc888e6f17f16c47cde9.jpg (1200x1715, official colour art, Safebooru post 5641413; copyright line bottom 2%) | none | Shanks grinning, hugging little Luffy, straw hat on his head | 50%,20% | https://en.wikipedia.org/wiki/Four_Emperors_(One_Piece) | page title and section: Shanks is listed as one of the Four Emperors; "the captain of the Red Haired Pirate crew" |
 | 9 | He grew up Roger's apprentice, right next to Buggy. | ROGER'S APPRENTICE | https://safebooru.org/images/792/edda729bceac46ed8077f0e28c508a55b7327fe8.jpg (2480x3508, official colour art, Safebooru post 6009994) | none | young Shanks in the straw hat and young Buggy fighting over a cake, Roger laughing behind | young Shanks 78%,30% (Buggy 30%,55%) | https://en.wikipedia.org/wiki/Four_Emperors_(One_Piece) and https://comicbook.com/anime/news/one-piece-shanks-brother-shamrock-past | "A young Shanks was an apprentice of the late Pirate King Gol D. Roger and served as an apprentice with fellow pirate Buggy the Clown." / "Roger was Shanks' father figure" |
 | 10 | So check every chest before you nick it. Could be royalty in there. Finders keepers. Is Shanks still a Celestial Dragon deep down? Comments. | STILL A DRAGON DEEP DOWN? | https://safebooru.org/images/4043/a9889c11dca08f5c478f68977b5f4a94b8ee34f3.jpg (2765x4096, official One Piece Film Red poster, Safebooru post 4224235; title and credits bottom 40%) | none | Shanks top left looking down, Luffy holding his hat, Uta in the middle | 25%,14% | none (fake moral, button "Finders keepers.", CTA) | none |
@@ -46,13 +58,18 @@ Text placement: TOP band (12 to 38%) where the face sits low in frame, LOWER ban
 Per beat:
 - 1 face 18%: LOWER, over the red trousers. 2 (Garling, tall 1889x4088) face 15%: LOWER at 55 to 66%, over the cape
   and the sword, far below the face.
-- 3 (landscape 1920x1080) face 25% at x 32%: the 9:16 cut centres on Garling; LOWER at 55 to 66%, over his coat and
-  belt, clear of the face. (3B, if used: face 53%, TOP over the skull flag.)
-- 4 landscape 3136x2290: the 9:16 cut is centred on Shanks (40%), keeping Buggy's edge and Blackbeard's edge; the
-  F4UR EMPERORS title sits at 70 to 95% and is cut by the frame height on most crops. Line goes TOP over the hair.
-- 5 face 40% at the right edge: the cut anchors on the right side; line goes LOWER over Shanks's coat.
+- 3 face 10% at x 66%: LOWER at 55 to 66%, over the bloody sword, clear of the MajimartBCN signature at 95%. The 9:16 cut (79% of the width) anchors right, 21 to
+  100% across, so the signature stays in frame (never crop it out). (3B: face
+  25%, LOWER; 3C: face 53%, TOP over the skull flag.)
+- 4 face 40%: LOWER at 62 to 66% only, under the @IAMOSIX watermark at 57 to 59% on the left edge; TOP would sit on
+  the eyes. The 9:16 cut (83% of the width) anchors left, 0 to 83% across, so the watermark at 3 to 21% stays in
+  frame; the face at 52% is still well inside. (4B, the F4UR spread: TOP over the hair.)
+- 5 face 35%: LOWER at 55 to 66%, over the ascot and cape, clear of the signature at 88%. The 9:16 cut (94.5% of the width) anchors right so the
+  signature at 82 to 92% across stays in. (5B: LOWER over Shanks's
+  coat, cut anchored right.)
 - 6 face 30%: LOWER band sits on Nami and Usopp; TOP is over Luffy's face. Use LOWER at 55%, clear of the chest at 88%.
-- 7 face 57%: TOP at 30 to 38%, over Rayleigh's and Roger's chests, clear of Roger's face at 15%.
+- 7 faces 25%: LOWER at 55 to 66%, over Roger's chest and the baby's legs, between the @RAKKARTS marks at 36% and
+  77%. The 9:16 cut (70% of the width) centred at 42% (7 to 77% across) keeps both faces and both marks in frame. (7B: TOP at 30 to 38%.)
 - 8 face 20%: LOWER, over the hug.
 - 9 face 30%: LOWER at 62 to 66%, over the cake, clear of Buggy's face at 55%.
 - 10 face 14%: LOWER would land on Uta and the title; use TOP at 30 to 38% over Luffy's jacket, clear of both faces.
@@ -103,7 +120,7 @@ Description: "The coolest pirate in One Piece is the son of Saint Figarland Garl
 bloodlines. His younger twin Shamrock runs the Holy Knights. And Roger's crew found baby Shanks in a treasure chest
 they'd looted."
 
-Credits: "Art: Eiichiro Oda / Shueisha. Anime stills: Toei Animation." (no fan colourist used in this package)
+Credits: "Art: Eiichiro Oda / Shueisha. Anime stills: Toei Animation. Fan art: @MajimartBCN, @iamosix2 (IG @IAMOSIX), @niina_1oo9, @rakkarts."
 
 Swipe caption: "Shanks: Celestial Dragon dad, a twin in the Holy Knights, found as a baby in a looted treasure chest.
 Swipe for the proof."
@@ -159,16 +176,15 @@ Cut or reworded from the pitch:
 Gaps:
 - **Figarland Garling (beat 2)**: closed 13 Dec. 2A is now Garling himself, the official anime still from episode 1129
   (1889x4088).
-- **Celestial Dragons (beat 3)**: closed 13 Dec. 3A is Garling, a Figarland Celestial Dragon, hunting people at God
-  Valley (episode 1130, 1920x1080). No slave is in the picture; the line's "the lot with the slaves" is said over him.
-- **Shamrock (beats 4 and 5)**: no official 1080+ picture. Every Safebooru figarland_shamrock post is fan art, and he is
-  manga only (chapters 1137 and 1138); no Manga Plus panel was reached here. The four Emperors spread and Shanks in
-  manga ink stand in. This is the weakest picture stretch of the Short.
-- **Baby Shanks in the chest (beat 6)**: no official picture of the scene itself. The key art with the treasure chest
-  stands in; it shows a chest of gold, not a baby.
-- **Beat 5A is a fallback**: Shanks sits at the right edge of a 1080x1351 picture, half his face in frame. If the look
-  gate wants his whole face, this beat has no other picture.
-- **B pictures**: only beats 2 and 3 have one (the Shanks pictures 2A and 3A replaced on 13 Dec).
+- **Celestial Dragons (beat 3)**: closed 13 Dec. 3A is Garling, a Figarland Celestial Dragon, standing over his
+  victims at God Valley (fan art, @MajimartBCN). No slave is in the picture; "the lot with the slaves" is said over him.
+- **Shamrock (beats 4 and 5)**: closed 13 Dec with fan art (fandom first, his order): 4A is the twins' split face
+  (@iamosix2), 5A is Shamrock alone (@niina_1oo9). His official card art (OP18-119 Saint Shamrock, incl. the Yoshitaka
+  Amano parallel) was checked: the official card list image is 600x838 and the only Amano image found is 1080x597, both
+  under 1080. No OPDCC or fan colourisation of the chapter 1138 panel was found at 1080+.
+- **Baby Shanks in the chest (beat 6)**: no picture of the chest scene itself at 1080+. 6A (key art, a chest of gold)
+  stays; 7A is now Roger holding baby Shanks (@rakkarts), the "got a baby" half of the joke.
+- **B pictures**: beats 2, 3 (with a C), 4, 5 and 7, the pictures replaced on 13 Dec.
 
 ## 6. Length
 
@@ -225,7 +241,7 @@ noble baby end up a pirate?" was moved in from the full script in section 3 on 1
 "Coolest pirate? Born a Celestial Dragon." so it lands inside 3 s; the loop line then moved one line down, after the
 chest line, so it starts at 44% (copy spec; see section 8).
 
-Pictures: the per-beat order in section 8 (all ten A pictures, each once). Text pieces as section 2.
+Pictures: the per-beat order in section 8 (nine A pictures and 5B, each once; 5A, Shamrock, goes with his line, which this cut drops). Text pieces as section 2.
 
 ### YouTube 3: image post
 
@@ -269,7 +285,7 @@ Topic: Shanks, born a Celestial Dragon. One subject the whole set, first person,
 1. Shanks was born a Celestial Dragon. I'm not making this up. (11 words) on 1A
 2. His dad is Saint Figarland Garling, a World Noble. My jaw dropped. (12 words) on 2A. **Slide 2, the strong one**: his father named, the deepest cut in the set, works cold for a non-follower who lands here first.
 3. The Figarlands are a royal World Noble bloodline. Celestial Dragons, in other words. (13 words) on 3A
-4. The lot with the slaves. Not the family I'd pick. (10 words) on 3B (Shanks slashing; 3A shows Garling on slide 3)
+4. The lot with the slaves. Not the family I'd pick. (10 words) on 3B (the Garling hunting still; 3A is on slide 3)
 5. His twin Shamrock commands the Holy Knights. Also Garling's son. Same blood. (12 words) on 4A
 6. Shamrock says Shanks is his younger twin. Fans called him a clone. Wrong. (13 words) on 5A
 7. So how does a noble end up a pirate? Roger's crew found him in a treasure chest. (17 words) on 6A
@@ -280,8 +296,8 @@ Topic: Shanks, born a Celestial Dragon. One subject the whole set, first person,
 
 Comparisons kept (checked in section 5, and they fit the topic): against what fans believed (the lookalike was a clone: wrong, his younger twin) and against Roger, his father figure, beside Garling, his father.
 
-Gap closed 13 Dec: with 2A and 3A now Garling stills, the set has twelve pictures, so slide 4 runs on 3B and the
-carousel has its eleven slides, no picture twice. (2B is spare.)
+Gap closed 13 Dec: with the B pictures added, slide 4 runs on 3B and the carousel has its eleven slides, no picture
+twice.
 
 Caption: "Shanks: Celestial Dragon dad, a twin who runs the Holy Knights, and a looted treasure chest. Swipe to the end."
 
@@ -348,16 +364,16 @@ Hard cuts only, no shake anywhere. Seconds are at the clone's 120 wpm. Stills ho
 |---|---|---|---|---|---|---|
 | 1 | Coolest pirate? Born a Celestial Dragon. | 1A | 3.0 s | slow zoom-in from the face crop | 50 to 60% | ok |
 | 2 | His dad? Saint Figarland Garling. | 2A | 2.5 s, 0.5 s UNDER | slow zoom-in | 50 to 60% | ok: Garling himself (2A, upgraded 13 Dec) |
-| 3 | World Noble bloodline. The lot with the slaves. | 3A | 4.0 s | slow zoom-in on Garling's face | LOWER band 55 to 66% (face at 25%) | part: a Celestial Dragon (Garling) hunting people; no slave pictured |
-| 4 | And Shanks has a twin. Shamrock, commander of the Holy Knights. | 4A | 5.5 s, 0.5 s OVER | slow zoom-in on Shanks in the spread | 50 to 60% | NOUN: Shamrock is not pictured (section 5 gap) |
+| 3 | World Noble bloodline. The lot with the slaves. | 3A | 4.0 s | vertical pan up the sword to Garling's face | LOWER band 55 to 66% (face at 10%) | part: a Celestial Dragon (Garling) over his victims; no slave pictured |
+| 4 | And Shanks has a twin. Shamrock, commander of the Holy Knights. | 4A | 5.5 s, 0.5 s OVER | slow zoom-in on the split face | LOWER 62 to 66% (watermark at 58%) | ok: Shanks and Shamrock, one face |
 | 5 | Roger's crew found him in a treasure chest they'd looted. | 6A | 5.0 s | vertical pan down to the chest at 88% | beat band, LOWER at 55% | part: the chest is shown, the baby is not |
 | 6 | So how does a noble baby end up a pirate? (open loop) | 9A | 5.0 s | vertical pan down from young Shanks to Roger | TOP band (Buggy's face at 55%) | ok: young Shanks with Roger's crew |
-| 7 | Nicked a box of treasure, got a fucking baby. | 7A | 4.5 s | slow zoom-in on young Shanks | TOP band (young Shanks at 57%) | part: Roger's crew, no box |
+| 7 | Nicked a box of treasure, got a fucking baby. | 7A | 4.5 s | slow zoom-in on baby Shanks | LOWER 55 to 66% (faces at 25%) | part: Roger and the baby, no box |
 | 8 | Best thing I've ever found in a box is a spare charger. | 8A | 6.0 s, 1.0 s OVER | slow zoom-in | 50 to 60% | NOUN: no box or charger (a joke line); Shanks hugging Luffy |
-| 9 | So check every chest before you nick it. Finders keepers. | 5A | 5.0 s | slow zoom-in, anchored right on Shanks | beat band, LOWER over his coat | NOUN: no chest; Roger, Luffy and Shanks |
+| 9 | So check every chest before you nick it. Finders keepers. | 5B | 5.0 s | slow zoom-in, anchored right on Shanks | beat band, LOWER over his coat | NOUN: no chest; Roger, Luffy and Shanks (5B, the old 5A; 5A is now Shamrock and his line is not in this cut) |
 | 10 | Is Shanks still a Celestial Dragon deep down? Comments. | 10A | 4.5 s | vertical pan down from Shanks at 14% | TOP band 30 to 38% | ok |
 
-Every A picture is used once, so a long beat has no spare picture to split onto: beats 4 and 8 run over and beat 2 under, as marked.
+Each picture is used once (5B stands in for 5A, whose Shamrock line is not in this cut); B pictures could split a long beat, but none is assigned here: beats 4 and 8 run over and beat 2 under, as marked.
 
 Split-stack: none. No beat has an anime still and a manga panel of the same proof in this package. Where it would go, for Gemini: beat 4 (the chapter 1138 panel where Shamrock calls Shanks his younger twin, under an anime still of Shanks) and beat 6 (the God Valley panel of the baby in the chest), yellow ellipse on Shamrock's face and on the baby.
 

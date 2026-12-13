@@ -35,7 +35,21 @@ circles or pointer marks.
 Sizes: measured by downloading each file once (W x H) with PIL. Every picture is 1080+ on the short side; nothing is
 UNDER 1080. Focus = Goku's face unless the beat names someone else, x%,y% of the full image. All files are Safebooru
 posts carrying the official_art tag (Akira Toriyama's art and Katsuyoshi Nakatsuru's official illustrations). No picture
-or crop of one appears twice. No beat has a B (see gaps).
+or crop of one appears twice. 5A and 6A were upgraded 13 Dec (his best-image ruling, PR 79 7667149655) to colour art
+off the Dragon Ball Wiki's original files; the pictures they replaced are now 5B and 6B. No other beat has a B.
+
+Fell back to panels or stills (his order, PR 79 7667215673: "Use those first and anything we can't find on there then go
+to the original manga panels and the anime clips"):
+- Beat 3 (3A, Toriyama's black and white chapter header): no colour or fan version of the 1984 title spread at 1080+.
+  Looked at and rejected: the chapter 93 colour cover (Goku small), a 2005 "20th ANNIVERSARY" piece (Safebooru post
+  3600932, the words 20th ANNIVERSARY across the top, artist not named on the post).
+- Beat 7 (7A, Toriyama's black and white manga art): the colour version of the same dinosaur ride found is Kenta
+  Shinohara's Super Gallery tribute (Safebooru post 3902045, 1592x2048): a magazine page with a Japanese text sidebar
+  and Goku small. Rejected.
+- Every other beat is official colour art or an official colour page (booru originals, wiki original files, an
+  artbook scan), none of it panels or stills. Fan art of kid Goku at 1080+ (Safebooru dragon_ball_(classic), mostly
+  @amayuki318) was looked through; none showed these beats' nouns better than the official art. No fan colourisation
+  of a classic Dragon Ball panel is tagged on Safebooru (search "colorized" returned nothing).
 
 | # | Spoken line | On-screen text piece | Picture A | Picture B | What it shows (A) | Focus A | Source URL | Proof quote |
 |---|---|---|---|---|---|---|---|---|
@@ -43,8 +57,8 @@ or crop of one appears twice. No beat has a B (see gaps).
 | 2 | Son Goku is just Sun Wukong read in Japanese. The Monkey King from Journey to the West, a sixteenth century Chinese novel. | SON GOKU = SUN WUKONG | https://safebooru.org/images/794/ed141520a0b9fca27446a395190ce397aead2afc.jpg (2875x3563, official Toriyama art, Safebooru post 6053474) | none | Kid Goku mid-air throwing a punch at Tien, colour art on white | Goku 72%,25% (Tien 35%,22%) | https://en.wikipedia.org/wiki/Sun_Wukong and https://en.wikipedia.org/wiki/Goku | "is based on Sun Wukong, as attested by his monkey tail, staff, flying cloud, and name (which is simply the Japanese reading of the same name in Chinese: 孫悟空)" / "a main character of the classic 16th-century Chinese novel Journey to the West" |
 | 3 | Toriyama went back to it. Out came Dragon Ball. | DRAGON BALL WAS BORN | https://safebooru.org/images/3175/4e9ae304d6750713ed1db53b0d16e25840c4f66e.jpg (4096x2610, official Toriyama chapter header, Safebooru post 3302417; landscape, short side 2610) | none | The DRAGON BALL title over Bulma's convertible, kid Goku riding the Nimbus alongside, black and white | 80%,30% | https://comicbook.com/anime/news/dragon-ball-why-do-goku-saiyans-have-tail-anime | "Dragon Ball was inspired years ago after Akira Toriyama revisited the story Journey to the West." |
 | 4 | Wukong's staff stretches to any length. That's the Power Pole. | POWER POLE | https://safebooru.org/images/4099/bb8c3a9358c9a7c6a9a3ebdc2bae856ed77d8242.jpg (3115x4096, official Toriyama art, Safebooru post 5382424) | none | Kid Goku gritting his teeth, both fists on the red staff, Shenron coiled around him | 38%,40% (Shenron 18%,73%) | https://www.cbr.com/dragon-ball-journey-to-the-west-inspiration/ and https://en.wikipedia.org/wiki/Goku | "a staff that can stretch to any length" ... "dead ringers for Goku's signature Power Pole and Flying Nimbus" / "a magic staff that extends and retracts on command" |
-| 5 | He rode a cloud. A hundred and eight thousand li in one somersault. That's the Flying Nimbus. | 108,000 LI. ONE SOMERSAULT. | https://safebooru.org/images/591/ed4e9f830800dae781f2f1725f8db24ae2a868c9.png (1449x2048, official Toriyama manga art, Safebooru post 7143010; copyright line bottom right) | none | Goku crouched on the Nimbus streaking over the sea, Piccolo flying below, black and white | 55%,15% (Piccolo 25%,57%) | https://en.wikipedia.org/wiki/Sun_Wukong and https://www.cbr.com/dragon-ball-journey-to-the-west-inspiration/ | "He is extremely fast, able to travel 108,000 li (54,000 km, 34,000 mi) in one somersault." / "a cloud on which he soared through the skies" ... "dead ringers for Goku's signature Power Pole and Flying Nimbus" |
-| 6 | Not a full monkey, though. Just a boy with a monkey's tail, so he'd stand out. | JUST THE TAIL | https://safebooru.org/images/4354/725d41aaf2b870cb370197f299ce95f161eb6bac.jpg (1449x1702, official Toriyama art, scan, Safebooru post 5338721; art on white) | none | Kid Goku crouched grinning with a staff in each hand, his furry tail curling out at the left | 52%,40% | https://en.wikipedia.org/wiki/Goku and https://comicbook.com/anime/news/dragon-ball-why-do-goku-saiyans-have-tail-anime | "Toriyama designed Goku as a human boy with a monkey's tail, rather than a complete simian, because the tail would give the character a distinguishing feature." / "Toriyama brought select parts of Wukong to Dragon Ball, and the tail made the cut." |
+| 5 | He rode a cloud. A hundred and eight thousand li in one somersault. That's the Flying Nimbus. | 108,000 LI. ONE SOMERSAULT. | https://static.wikia.nocookie.net/dragonball/images/2/29/The_Path_to_Power_-_Goku_on_Nimbus_art_%28Supplemental_Daizenshuu%29.jpg (2048x1414, official colour art for the 1996 Toei film The Path to Power, Supplemental Daizenshuu scan, Dragon Ball Wiki original file; no watermark, full-bleed, light print grain; band LOWER 62 to 66%, over the Nimbus) | https://safebooru.org/images/591/ed4e9f830800dae781f2f1725f8db24ae2a868c9.png (1449x2048, official Toriyama manga art, Safebooru post 7143010; copyright line bottom right; Goku on the Nimbus over the sea, Piccolo below, black and white, focus 55%,15%) | Kid Goku in colour riding the yellow Flying Nimbus at speed, Power Pole in both hands, Dragon Balls flying round him, Shenron behind; Goku and the cloud fill the frame | 39%,33% | https://en.wikipedia.org/wiki/Sun_Wukong and https://www.cbr.com/dragon-ball-journey-to-the-west-inspiration/ | "He is extremely fast, able to travel 108,000 li (54,000 km, 34,000 mi) in one somersault." / "a cloud on which he soared through the skies" ... "dead ringers for Goku's signature Power Pole and Flying Nimbus" |
+| 6 | Not a full monkey, though. Just a boy with a monkey's tail, so he'd stand out. | JUST THE TAIL | https://static.wikia.nocookie.net/dragonball/images/8/80/The_Tail_of_Goku.jpg (2778x4096, Toriyama's own colour title page for chapter 40, "Goku's Tail" (悟空のシッポ), Dragon Ball Wiki original file; DRAGON BALL logo and chapter title top 0 to 38%, white page margin round the panel, no watermark; band TOP 30 to 38%, over the chapter-title strip, far above the face) | https://safebooru.org/images/4354/725d41aaf2b870cb370197f299ce95f161eb6bac.jpg (1449x1702, official Toriyama art, scan, Safebooru post 5338721; art on white; Goku with a staff in each hand, tail at the left, focus 52%,40%) | Kid Goku in colour leaping at the camera, fists up, his brown monkey tail swinging out behind him over the tournament gate; face big and sharp | 45%,60% (tail 85%,57%) | https://en.wikipedia.org/wiki/Goku and https://comicbook.com/anime/news/dragon-ball-why-do-goku-saiyans-have-tail-anime | "Toriyama designed Goku as a human boy with a monkey's tail, rather than a complete simian, because the tail would give the character a distinguishing feature." / "Toriyama brought select parts of Wukong to Dragon Ball, and the tail made the cut." |
 | 7 | Then Toriyama said it was a pain to draw. So it got cut off. Lazy as shit. I respect it. | "A PAIN TO DRAW" | https://safebooru.org/images/591/055cf92ed82f642867865c1b7f0d24fda3b1090f.png (1987x2048, official Toriyama manga art, Safebooru post 7143076; framed panel, copyright line bottom right) | none | Kid Goku and Bulma riding a long-necked dinosaur, black and white | Goku 40%,25% (Bulma 30%,10%) | https://en.wikipedia.org/wiki/Goku | "He later stated that the tail was a pain to draw, hence why he had it get cut off early on." |
 | 8 | Even the pig. Wukong's got Zhu Bajie. Goku's got Oolong. | THE PIG TOO | https://safebooru.org/images/1044/c8e0a026ccacf1d58ea7e9b7b41ad0777b6c6176.jpg (2971x4096, official Toriyama art, Safebooru post 5919495) | none | The early cast tumbling out of a dragon's mouth: Goku up top, Oolong the pig in green with a fan, Roshi, Yamcha, Puar | Oolong 62%,65% (Goku 40%,28%) | https://www.cbr.com/dragon-ball-journey-to-the-west-inspiration/ | "Just like Zhu Bajie, who took the form of a pig demon" / "Oolong made a name for himself by abducting young ladies" |
 | 9 | Now it's flipped. Naruto's creator said people hear Son Goku and think Dragon Ball. | NOW GOKU OWNS THE NAME | https://safebooru.org/images/4121/50c64eabd56d6c9fd7e9931e8dea4ace6a0f49ef.jpg (1775x2528, official art by Katsuyoshi Nakatsuru, scan, Safebooru post 6036035) | none | Super Saiyan Goku firing a Kamehameha, gold aura and lightning | 62%,52% | https://en.wikipedia.org/wiki/Goku | "Kishimoto stated that when people hear the name "Son Goku", no longer do they think of the Journey to the West character, but instead Dragon Ball's protagonist comes to mind." |
@@ -57,8 +71,8 @@ Per beat:
 - 2 face 25%: LOWER, over Goku's trousers and Tien's back.
 - 3 landscape: the 9:16 cut centres on Goku (80%). LOWER, over the road and grass below the Nimbus.
 - 4 face 40%: LOWER at 58 to 66%, over the staff and Goku's legs, right of Shenron's head at 18%,73%.
-- 5 face 15%: LOWER is near Piccolo at 25%,57%. Set the line on the right half at 62 to 66%, over the sea spray.
-- 6 face 40%: LOWER, over the sash and trousers.
+- 5 (landscape 2048x1414) face 33% at x 39%: the 9:16 cut centres on Goku; LOWER at 62 to 66%, over the Nimbus.
+- 6 face 60%: LOWER would sit on the face; TOP at 30 to 38%, over the chapter-title strip and the top of his hair.
 - 7 face 25%: LOWER, over the dinosaur's body.
 - 8 Oolong 65%, Goku 28%: neither band is clean. TOP band at 34 to 38% on the right, over the blue dragon's eye. `pick_band` checks the 260 px rule against both faces.
 - 9 face 52%: TOP, over the smoke clouds.
@@ -104,6 +118,8 @@ Voice checks:
 Description: "Goku is the Monkey King. Son Goku is the Japanese reading of Sun Wukong, the Monkey King of the 16th-century Chinese
 novel Journey to the West. The Power Pole, the Flying Nimbus, the tail, even Oolong the pig all match. Toriyama later
 said the tail was a pain to draw, so it got cut off early."
+
+Credits: "Art: Akira Toriyama / Shueisha. Official illustrations: Katsuyoshi Nakatsuru. The Path to Power art: Toei Animation." (no fan colourist used in this package)
 
 Swipe caption: "Goku is the Monkey King. Name, staff, cloud, tail, even the pig. Swipe for the proof."
 
@@ -164,12 +180,12 @@ Gaps:
 - **No picture of Zhu Bajie.** Beat 8 shows Oolong only.
 - **Flat-border risk.** These four are scanned pages with a panel frame or white page margin, and `source_gate` may read them as saved on a flat border:
   - 3A (3302417)
-  - 5A (7143010)
   - 7A (7143076)
   - 11A (4856308), white margin top and left
+  - 6A (chapter 40 title page), white page margin round the panel; 6B is the same risk (art on white)
   - If one is refused, that beat has no other 1080+ official picture here. Name it as a gap; never fill it with a weak pick.
-- **6A is art on a plain white background** (a cut-out illustration, not a border).
-- **No beat has a B.** Eleven official 1080+ pictures fit these lines, and each is used once as an A.
+- **B pictures**: only beats 5 and 6 (the pictures replaced on 13 Dec).
+- **13 Dec look, rejected**: Goku's Charge (chapter 93 colour cover, 2778x4096, Goku small), Goku on Kinto'un (3085x3300, unsourced vector cut-out on white), The Golden Warrior Nimbus art (3753x4096, the same art as 1A). No colour or colourised panel of the tail being cut off or of Zhu Bajie was found at 1080+.
 
 ## 6. Length
 
@@ -344,8 +360,8 @@ Hard cuts only, no shake anywhere. Seconds are at the clone's 120 wpm. Stills ho
 | 1 | Goku is the Monkey King. | 1A | 2.5 s, 0.5 s UNDER | slow zoom-in from the face crop | 50 to 60% | ok: Goku with staff, cloud and tail |
 | 2 | Son Goku is just Sun Wukong read in Japanese. | 2A | 4.5 s | slow zoom-in on Goku | 50 to 60% | part: Goku shown, Sun Wukong not (section 5 gap) |
 | 3 | Staff that stretches? Power Pole. | 4A | 2.5 s, 0.5 s UNDER | vertical pan along the staff | beat band, LOWER 58 to 66% | ok: the staff |
-| 4 | Cloud he rides? Flying Nimbus. | 5A | 2.5 s, 0.5 s UNDER | slow zoom-in on the Nimbus | beat band, right half 62 to 66% (Piccolo at 57%) | ok: the Nimbus |
-| 5 | Goku's just a boy with a monkey's tail, so he'd stand out. | 6A | 6.0 s, 1.0 s OVER | slow zoom-in on the tail | 50 to 60% | ok: the tail |
+| 4 | Cloud he rides? Flying Nimbus. | 5A | 2.5 s, 0.5 s UNDER | slow zoom-in on the Nimbus | LOWER 62 to 66% (face at 33%) | ok: the Nimbus, in colour |
+| 5 | Goku's just a boy with a monkey's tail, so he'd stand out. | 6A | 6.0 s, 1.0 s OVER | slow zoom-in on the tail | TOP 30 to 38% (face at 60%) | ok: the tail, chapter 40 "Goku's Tail" |
 | 6 | Then Toriyama said it was a pain to draw. (open loop) | 7A | 4.5 s | slow zoom-in on Goku | 50 to 60% | part: a manga page, not the tail |
 | 7 | So it got cut off. Lazy as shit. I respect it. | 3A | 5.0 s | slow zoom-in on Goku on the Nimbus | 50 to 60% | NOUN: no picture of the tail cut off (section 5 gap) |
 | 8 | Naruto's creator said people hear Son Goku and think Dragon Ball. | 9A | 5.5 s, 0.5 s OVER | slow zoom-in | TOP band (face at 52%) | ok: Dragon Ball's Goku |

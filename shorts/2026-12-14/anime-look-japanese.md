@@ -65,6 +65,12 @@ official_art; every file was downloaded once into the scratchpad folder `d14/jap
 gridded preview to set the focus). Sailor Moon posts used in the 11 Dec eyes Short were left out so no picture repeats
 on the channel.
 
+Fell back to panels or stills (his order, 13 Dec, PR 79 7667215673: fandom sources first, then manga panels and anime
+clips): none. Every beat is official colour art (Takeshi Obata's Death Note artbook pages, Naoko Takeuchi's Sailor
+Moon art, Hidekaz Himaruya's Hetalia art), all booru originals, not panels or stills. On 13 Dec no fan art was found
+that would beat Obata's and Takeuchi's own colour pages for these lines, so every beat stays as it was. Beats 3 (Hello
+Kitty, Mario) and 9 (the 2017 film) still show Light, as the channel is anime and manga only.
+
 ## 3. Full script (read aloud)
 
 Why don't anime characters look Japanese?
@@ -95,6 +101,8 @@ the least Japanese", so the end loops to the hook in words. No banned words, no 
 Description: "Why don't anime characters look Japanese? Japan has a word for it: mukokuseki, statelessness. Light Yagami
 is the textbook example. One theory is selling it worldwide without it looking Japanese; others say drawn bodies read as
 no race at all. Blond hair is anime's shorthand for foreigner. And Hollywood made Light white in 2017."
+
+Credits: no fan artist or colourist used; art by Takeshi Obata (Death Note), Naoko Takeuchi (Sailor Moon) and Hidekaz Himaruya (Hetalia).
 
 Swipe caption: "Japan has a word for why anime characters don't look Japanese: mukokuseki. Swipe for the theories."
 
