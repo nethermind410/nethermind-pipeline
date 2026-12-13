@@ -132,11 +132,13 @@ every word Muse needs; Muse posts YouTube, TikTok and Instagram at the slot time
 
 ## The flagship lane (Courtney, 28 Nov 2026)
 
-**13 Dec 2026, his ruling (relayed by Muse, PR 79 7667127211), wins over the length below:** long-form is a 2 to 3
-minute narrated essay posted WIDESCREEN (16:9), so its watch time counts toward the 4,000 hours. Read in his real voice
-at about 150 to 170 words a minute: 300 to 500 words. Shape: claim flat in the first lines, the stack, a reframe,
-proof as quoted dialogue, callback close restating the hook. Written narrative, never statement stacks and never
-describing the pictures. The 10 to 12 and 18 to 25 minute shapes are superseded.
+**13 Dec 2026, his ruling (relayed by Muse, PR 79 7667127211, corrected 7667143521), wins over the length below:**
+long-form is 2 to 3 minutes, posted WIDESCREEN (16:9), read in his real voice at about 150 to 170 words a minute (300
+to 500 words). The timeframe is locked, the shape is not: a video takes whatever form suits the topic. The 10 to 12
+and 18 to 25 minute shapes are superseded.
+**The script standard for EVERY package, Shorts and long-form, every series (same ruling):** written narrative. Claim
+stated flat up front, one idea per line, a reframe, stakes that rise, proof carried as quoted dialogue or panels, a
+close that lands. Never statement stacks, never narration describing the pictures.
 
 He gave you a brief on 28 Nov: you run the flagship essays end to end as written work. Subjects are open to
 any anime or manga since 29 Nov ("The flagship is whatever fucking works"); results decide what is kept. **Read
