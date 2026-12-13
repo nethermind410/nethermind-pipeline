@@ -204,7 +204,7 @@ Cut or reworded from the pitch:
   ages of 9 and 14" in another. No age is written.
 - **Imu's name, face and Joyboy friendship**: not written (13 Dec Short and the Imu Shorts on the channel).
 
-Gaps (for Gemini, through Muse; updated 13 Dec):
+Gaps (gaps named once; updated 13 Dec):
 - **The giant straw hat itself (beat 8)**: CLOSED. 8A is the episode 885 frame of the hat frozen in ice with Imu over
   it (One Piece Wiki, 1920x1080).
 - **Joyboy's chapter 1122 silhouette (beat 9)**: CLOSED. 9A is fan art of Joyboy in the hat (slug2thecore, 1656x1501);
@@ -413,7 +413,7 @@ Beats 2, 3 and 4 run 6 to 6.5 s and split onto their B pictures, so every still 
 "Stomped" instead, so 4A and 4B take 3.0 s each (the line still runs 6.0 s).
 
 Split-stack: none. Beats 8 and 9 now show the hat itself (8A the frozen hat, 9A and 9B Joyboy in the hat), so the
-split-stack asked of Gemini there is no longer needed. If the chapter 1122 panel arrives, it can go over 9B with a
+split-stack asked for there is no longer needed. If the chapter 1122 panel arrives, it can go over 9B with a
 yellow ellipse on the hat.
 
 ### Narrated structure

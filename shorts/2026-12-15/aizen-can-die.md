@@ -199,7 +199,7 @@ Gaps:
   of the trial ("Aizen bondage picture 1/2", "Ep310Central46Trial"), checked 13 Dec: the trial frame shows Aizen a few
   pixels high in the spotlight, and the bound close-up is an upscaled SD frame, soft at full size (face about 115 px,
   blurred), so neither passes "sharp". No fan or game piece of the gag found. 5A is now Ma0Ma0_0's fan art of Aizen
-  under the seal band, the nearest sharp picture. For Gemini: a sharp colourisation of the chapter 423 sentencing panel.
+  under the seal band, the nearest sharp picture. Still wanted: a sharp colourisation of the chapter 423 sentencing panel.
 - **The Mugetsu (beat 2)**: CLOSED 13 Dec. 2A is Brave Souls' Mugetsu Ichigo art (4096x1880). The episode 309 Mugetsu
   frame on the wiki (1920x1080) is a black sky over white peaks, no Ichigo, so not used.
 - **Beat 8 shows Yhwach, not Aizen nearly dying**: the TYBW episode 49 stills of the moment are 1200x675 (under 1080).
@@ -414,7 +414,7 @@ Beats 1, 2, 4 and 5 split onto their B pictures so no still runs past 5 s (beat 
 split, 13 Dec). 1B, 3B, 5B and 6B come in only for these splits; every picture is still used once.
 
 Split-stack: none. The package has anime stills and official art only, no anime still and manga panel of the same proof.
-Where it would go, for Gemini: beat 4 (the sentencing panel of chapter 423 over the anime chair frame 4A).
+Where it would go (gap, still wanted): beat 4 (the sentencing panel of chapter 423 over the anime chair frame 4A).
 
 ### Narrated structure
 

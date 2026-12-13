@@ -200,7 +200,7 @@ Cut or reworded from the brief:
 Gaps:
 - **The Stampede Eternal Pose (beat 4)**: STILL OPEN. No fan colourisation, fan art or 1080+ frame of the Eternal Pose
   with "Laugh Tale" on it was found (13 Dec: One Piece Wiki file search, Danbooru, web search). The Oda Stampede poster
-  is now 4A (it names the film the line is about); Nami's sheet is 4B. For Gemini: the Stampede frame of the Laugh Tale
+  is now 4A (it names the film the line is about); Nami's sheet is 4B. Still wanted: the Stampede frame of the Laugh Tale
   Eternal Pose, 1080p.
 - **Roger laughing on Laugh Tale (beat 1)**: CLOSED 13 Dec. 1A is noonvincent's colourisation of the laughing Roger,
   1B the episode 968 frame of the same moment.

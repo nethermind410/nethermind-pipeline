@@ -196,7 +196,7 @@ Cut or reworded:
 - **Akane's blue hair is shiny black**: ST1 has it as one teacher's suggestion ("may be attributable"). Cut.
 - **Marmalade Boy's author gave purple hair to a cousin who "didn't deserve" brown, and the crew put green on Arimi for
   her "cocky character"**: proven (ST1, Yoshizumi's own words), cut for want of a second Marmalade Boy picture. Strong
-  spare if Gemini finds anime stills of Arimi and Rokudanda.
+  spare if anyone finds anime stills of Arimi and Rokudanda.
 - **Miyazaki gives realistic hair colours**: proven (Wikipedia EN, Anime: "the works of Hayao Miyazaki are known for
   having realistically proportioned eyes, as well as realistic hair colors"), cut for want of an official 1080+ Ghibli
   picture in this session (none searched past Safebooru; not checked elsewhere).
@@ -207,7 +207,7 @@ Cut or reworded:
 Gaps:
 - **Beat 4 picture**: Usagi's blank hair shows the "reads blonde" half, but she is blonde in colour, so the picture does
   not show a black-haired character drawn blank. Missing: a manga panel of a black-haired character with un-inked hair
-  (ST1's own example is Alice, Please Save My Earth volume 1, by Saki Hiwatari) for Gemini. Still open after a 13 Dec
+  (ST1's own example is Alice, Please Save My Earth volume 1, by Saki Hiwatari) (still wanted). Still open after a 13 Dec
   search (nothing found at 1080+).
 - **Beat 10 watermark**: CLOSED 13 Dec. 10A is now a clean scan of the illustration book cover (yande.re 22233,
   1701x2340, no watermark); the watermarked art is 10B.
