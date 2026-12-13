@@ -229,7 +229,7 @@ below this line in earlier copies (read HANDOFF.md, write results into HANDOFF.m
 - **Every image earns its place.** The image under a line must show what the
   line says. No repeated images unless genuinely needed. No static holds.
 - **No patch fixes.** Fix the system/root cause, not the one instance.
-- Gear naming is ordinal-first: "2nd Gear", never "Gear Second".
+- Gear naming is gear then number: "Gear 2", "Gear 5" (Courtney, 13 Dec, relayed by Muse, PR 79 comment 7667047654: the old ordinal-first rule is dead). Titles already posted are not changed.
 
 If a brief in the group chat doc conflicts with any rule above, follow the rule and
 flag the conflict in the doc.
