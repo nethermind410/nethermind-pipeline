@@ -30,6 +30,7 @@ Refresh this list from the channel before writing pitches, and add any subject C
 - 2026-12-12 Whitebeard Was Named After Blackbeard | Vh5yhLwGY_o | public
 - 2026-12-12 Thank You For 100 Subs!! | wnwUbblF37A | public
 - 2026-12-12 Tanjiro's Earrings Were His Editor's Idea | Ix_rBsZhpH4 | public
+- 2026-12-12 Why Does Tanjiro Wear Those Earrings? (17 s) | _YZkG8VubPM | public
 - 2026-12-12 Oda Hid a Goodbye to Naruto in Chapter 766 | pU9lZShzTKo | public
 - 2026-12-12 Whitebeard Carried The Name Of The Man Who Killed Him | wF1zh7F1IOM | public
 - 2026-12-11 How Blackbeard Stole Whitebeard's Fruit | _Sp82gNmEmU | public
