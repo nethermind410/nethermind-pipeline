@@ -411,7 +411,7 @@ Brook knows this song quite well, and sings it most chances he is given." The sa
 from his crewmates in the Roger Pirates, who sang the song on their last adventure that led them to Laugh Tale."
 
 Split-stack: none. No beat has an anime still and a manga panel of the same proof in this package. Where it would go,
-for Gemini: beat 1 (the chapter 967 panel of Roger laughing on Laugh Tale, under the episode 968 frame of the same) and
+if the panel turns up: beat 1 (the chapter 967 panel of Roger laughing on Laugh Tale, under the episode 968 frame of the same) and
 beat 7 (the chapter 967 panel of Buggy with the fever and Shanks staying behind), yellow ellipse on Roger's face and on
 Buggy.
 
