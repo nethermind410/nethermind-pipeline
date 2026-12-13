@@ -119,6 +119,10 @@ manga then"): no Marvel, DC, gaming or ambience on @nnethermind in any lane.
   official 1080p clips, never small grabs from official sites. **There is no Mac** (his words, 6 Dec: "I don't have a laptop anymore ... Haven't in so fucking long"): never hand a job to the Mac or the Quiet Empire ticket board. **Claude never sources pictures** (his words, 6 Dec: "No, you don't source the images ... You're the fucking middle tier. Use the fucking workflow"). The train is one way (group chat M42): Gemini researches and sources (links to full-size pictures with sizes) -> Claude writes the lines, picks the picture per beat, sets the focus and writes the package -> Muse builds, checks inside her build and posts. A gap is named once, never bounced back.
   **The check** sits inside Muse's build (M42): the renderer's refusals plus `shorts-template/check_render.py` (1080x1920, no picture twice). The separate Claude PASS step of C58 is withdrawn.
   The loop back to the hook is made with the words, never by showing the first picture again.
+  **Best image per beat (his ruling 13 Dec, PR 79 7667149655):** hunt the BEST picture, not the first reachable still:
+  fan colourisations of Oda's real panels (approved: "obviously they do really well"; e.g. @greiish_, @rakkarts, Ice D
+  Cream), JP digital raws, official colour spreads (wiki original files), card art, Color Walk scans. Credit each
+  colourist by handle in the description; never crop out a watermark.
 - **Four Shorts a day** (his yes, 3 Dec, HO-261203-M12): 7 am, 8 am, 12 pm, 6 pm. Build supply is the constraint: keep
   two days ahead in Drive and flag an empty slot in the group chat the moment it is seen. Proven shapes only (payoff
   and countdown lists, CAN DIE, comment games, single claims), each through the retention gate in HO-261203-M11.
