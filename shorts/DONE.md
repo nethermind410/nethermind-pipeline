@@ -8,6 +8,14 @@ Refresh this list from the channel before writing pitches, and add any subject C
 - Super Saiyan blond hair (Blond = Less Work, killed 10 Dec as "already done"; also on the channel, unlisted, 7O7lgMD_5t0)
 
 ## On the channel (newest first, title | id | status | date)
+- 2026-12-13 One Piece Is Being Remade In 7 Episodes | fKJ8qZaDtwY | public
+- 2026-12-13 One Piece Is Being Remade In 7 Episodes | oTqxfYLtDRw | unlisted
+- 2026-12-13 One Piece Is Starting Again From Episode 1 | F4Ck1qSgS7o | public
+- 2026-12-13 Luffy Asks: Who Is Imu? | ZqHbcacB-vw | public
+- 2026-12-13 A University Checked Why Saitama Is Bald | oo5AqS2ZOsM | public
+- 2026-12-13 Why Is Saitama Bald? | JvmypE3DSZM | public
+- 2026-12-13 Naruto Uzumaki Means Whirlpool Whirlpool | -Xv9JgHrFo8 | public
+- 2026-12-13 Why Is It Called Naruto? | lTEg8oFAmcA | public
 - 2026-12-12 Joyboy's Promise Took 800 Years | UxAL057I4dc | public
 - 2026-12-12 Why Does Everyone in JoJo Pose Like That? | 0k82nLc8VVc | public
 - 2026-12-12 Where Does the JoJo Pose Come From? | 5_EYmztiAhI | public
