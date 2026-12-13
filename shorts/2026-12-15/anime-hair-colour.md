@@ -29,7 +29,16 @@ foreigner" (the 12pm Mon 14 Dec mukokuseki Short) are left out.
 Sizes: measured by downloading each file once (W x H) with PIL. Every picture listed is 1080+ on the short side;
 nothing is UNDER 1080. Focus = the named character's face, x%,y% of the full image. All files are Safebooru posts
 carrying the official_art tag (tag read off each post in this session), files at safebooru.org/images/<dir>/<file>.
-No picture or crop of one appears twice, A or B. Beats 3, 4, 7, 8, 10 and 13 have no B (see gaps).
+No picture or crop of one appears twice, A or B. Beats 3, 4, 7, 8 and 13 have no B (see gaps).
+
+**Picture upgrade, 13 Dec (his rulings, PR 79 7667149655 and 7667215673: fandom sources first, the best picture per
+beat).** Beat 10 has a new A: a clean scan of the Marmalade Boy illustration book cover (yande.re 22233, 1701x2340,
+no watermark), downloaded once, measured with PIL and looked at on a gridded preview; the old watermarked A is now
+10B. Source order: fandom first was NOT used for this package, on purpose. Every beat here is a claim about the
+official page or the official colouring (black on the page, red in colour, blank hair that reads blonde), so a fan
+colourisation would show a colour the claim says is not official; beats 1 to 14 stay on official art and covers.
+Fandom pieces were still searched for the two gaps (Danbooru suzuki_arimi, rated general, 1080+: none; TMDB Marmalade
+Boy backdrops tv/35507: no green-haired Arimi), and beats 12 and 14 were not searched further.
 
 Sources (both opened 12 Dec 2026, full text read):
 - WIKI = https://en.wikipedia.org/wiki/Anime (raw text at https://en.wikipedia.org/w/index.php?title=Anime&action=raw)
@@ -51,7 +60,7 @@ Sources (both opened 12 Dec 2026, full text read):
 | 7 | Girl Ranma? Black hair on the manga page. | GIRL RANMA: BLACK? | https://safebooru.org/images/518/131b299b9fd249dcab743b868ac54054aac1c3c8.jpg (1846x2048, official Ranma 1/2 black and white art by Rumiko Takahashi, post 5490653) | none | girl Ranma (braid, Chinese dress) in black and white, hair inked solid black, Akane behind her | girl Ranma 68%,19% (Akane 50%,18%) | ST1 | "the female version of Rumiko Takahashi's magically gender-shifting character Ranma has hair which looks as black as her male counterpart's in the manga" |
 | 8 | In colour? Redhead. One writer reckons that's the tell: not the real Ranma. | REDHEAD = NOT THE REAL ONE | https://safebooru.org/images/4153/eb20e1da6b1773f58b9bd1a723b2425bddb8eace.jpg (1080x1250, official Ranma 1/2 1991 calendar art, post 6705078; "1991 CALENDAR" top 7%, logo bottom 20%) | none | girl Ranma, red hair, winking on the panda's knee; boy Ranma, black hair, on the left | girl Ranma 70%,34% (boy Ranma 24%,17%) | ST1 | "but is revealed to be red when seen in color." / "Ranma's redheaded female persona in Ranma 1/2 (whose atypical fiery hair is probably, as Levi suggests, intended as an indicator that this is not Ranma's true self)" / "it is also a tip-off as to which is the real, the proper Ranma." |
 | 9 | Kurama too. Black on the page, red on the telly. | KURAMA: BLACK, THEN RED | https://safebooru.org/images/778/4d4fb5a5181893f065035abe0c072f8c13d13e31.png (1979x2000, official Yu Yu Hakusho art, post 5636000; logo bottom left) | https://safebooru.org/images/351/36181bdd521fd25e7112d71fea51d3d9253acab6.png (1495x2115, official Yu Yu Hakusho poster, post 7391196, busy cast; focus Kurama 78%,55%) | Kurama with long red hair on the right; Yusuke, Kuwabara (orange) and Hiei around him | Kurama 72%,50% (Hiei 57%,11%, Yusuke 43%,47%) | ST1 | "Kurama, the rehabilitated fox demon in human form featured in Yu Yu Hakusho , whose hair is red in the anime and other full-color portrayals, but, like the girl Ranma's, appears black in the interior pages of the manga." |
-| 10 | Marmalade Boy's anime crew okayed green and purple hair. Pink? Too weird. Fuck knows why. | GREEN: FINE. PINK: "TOO WEIRD" | https://safebooru.org/images/405/d8aa55e97e3bb80edb63179f1e4234be4cc41d2c.jpg (1429x2160, official Marmalade Boy art by Wataru Yoshizumi, post 405333; tagged watermark: a site logo top right, 79 to 98% across, 0 to 9% down) | none | Miki, Marmalade Boy's heroine, in an orange hat and green top | 45%,22% | ST1 and ST2 | "According to the animation staff, green and purple can be used for hair and is considered acceptable, while pink is too weird." / "Pink hair, which the Marmalade Boy animators told Wataru Yoshizumi was "too weird" to be used for anyone in their show's cast" |
+| 10 | Marmalade Boy's anime crew okayed green and purple hair. Pink? Too weird. Fuck knows why. | GREEN: FINE. PINK: "TOO WEIRD" | https://files.yande.re/image/0b48f09bc4bbd5c693813569e59ddc91/yande.re%2022233%20koishikawa_miki%20marmalade_boy%20matsuura_yuu%20yoshizumi_wataru.jpg (1701x2340, cover of Wataru Yoshizumi's Marmalade Boy illustration book, yande.re post 22233; no watermark; MARMALADE BOY logo top 0 to 22%, author name bottom 96 to 100%) | B: old A, https://safebooru.org/images/405/d8aa55e97e3bb80edb63179f1e4234be4cc41d2c.jpg (1429x2160, official art, Safebooru post 405333; site watermark top right, 79 to 98% across, 0 to 9% down) | A: Miki (yellow beret, brown braid) and Yuu (black cap, blond hair) cheek to cheek, his arms round her, pink sweet peas on blue / B: Miki in an orange hat and green top | A Miki 66%,47% (Yuu 40%,42%) / B Miki 45%,22% | ST1 and ST2 | "According to the animation staff, green and purple can be used for hair and is considered acceptable, while pink is too weird." / "Pink hair, which the Marmalade Boy animators told Wataru Yoshizumi was "too weird" to be used for anyone in their show's cast" |
 | 11 | Rumiko Takahashi's non-black hair? Mostly aliens, demons and curses. | ALIENS. DEMONS. CURSES. | https://safebooru.org/images/4147/83a2290cfc6ee8e7abf10cb4cfc96a779c4ed7e4.png (1824x3117, official Urusei Yatsura art, post 4332809) | https://safebooru.org/images/1280/dc95926bc3676e448ae9c04b729a1a93dd6f20a7.jpg (2057x3013, official Inuyasha art, post 5184107; focus Inuyasha 47%,17%, Kagome 62%,33%) | Lum, the alien princess, teal-green hair, tiger-stripe bikini, on black | Lum 30%,14% | ST1 | "all of these definitely non-black-haired characters are either aliens, (part) demons, or artificial personas created by the influence of a magical spell." / "the (usually) green-haired alien princess Lum" / "the white-haired half-human, half-dog demon Inuyasha" |
 | 12 | Me? Same boring hair my whole life. Background character. | BACKGROUND CHARACTER | https://safebooru.org/images/1305/e63e6b436f5240f226eb21fbdc845676eed1fb26.jpg (1918x1400, official Demon Slayer colour page of the modern-day descendants, post 6032498) | https://safebooru.org/images/4432/d086c47763984e408140e297d210d915a152519a.jpg (2048x1493, official Demon Slayer Jump colour page, post 7170157; Japanese text across the top and right; focus Tanjiro 25%,30%) | the modern-day Kamado and Agatsuma kids on school stairs, cherry blossom, one boy waving | waving boy 13%,21% | none (first-person bit, generic, no invented fact about him) | none |
 | 13 | So keep it black. One writer reckons every other shade's suspect. Dye at your own risk. | DYE AT YOUR OWN RISK | https://safebooru.org/images/815/b22af6c3963dacaf757688ca5a6612b1d9350c23.jpg (3238x4092, official Newtype November 2024 cover, Ranma 1/2, post 6517756; Newtype logo top 17%, cover lines down the right, Ranma logo bottom 28%) | none | boy Ranma (black hair) and Akane (blue-black hair) holding a kettle | Akane 65%,58% (boy Ranma 23%,36%) | ST1 | "As might be expected in a country where most of the population has black hair, that color has positive connotations. Other shades are suspect until proven otherwise." |
@@ -71,7 +80,8 @@ Per beat:
 - 7 faces 19%: LOWER, over the dresses.
 - 8 face 34%: LOWER, over her trousers and the panda, above the logo at 80%. The 9:16 cut anchors right on her.
 - 9 Kurama 50%, Hiei 11%: TOP at 22 to 30%, over the green background between them.
-- 10 face 22%: LOWER, over her green top. The watermark sits top right (see gaps).
+- 10 portrait 1701x2340: cut 1316 px wide centred at 53% (both faces, 40 to 66% across, 42 to 47% down); line LOWER
+  at 62 to 66% over Yuu's blue vest, above Miki's hand at 70%. The logo (top 22%) and author name stay in the cut.
 - 11 face 14%: LOWER, over the black background beside her legs.
 - 12 face 21% at the left: the cut anchors left; LOWER over the school cardigans.
 - 13 Akane 58%: TOP at 20 to 26%, under the Newtype logo, over boy Ranma's hair; the cut centres on Akane.
@@ -120,6 +130,9 @@ Description: "Manga is mostly printed in one colour, so artists leave some hair 
 faces apart. Blank hair reads blonde, but old shoujo fans knew it was black. The loud colours trace back to manga
 covers. Girl Ranma and Kurama are black-haired on the page and red in colour. And Marmalade Boy's anime crew okayed
 green hair but called pink too weird."
+
+Credits: none needed. Every picture is official art (beat 10A is the cover of Wataru Yoshizumi's own illustration
+book, credited by the author's name already printed on it).
 
 Swipe caption: "Anime hair isn't random. Swipe for where every colour came from."
 
@@ -194,16 +207,19 @@ Cut or reworded:
 Gaps:
 - **Beat 4 picture**: Usagi's blank hair shows the "reads blonde" half, but she is blonde in colour, so the picture does
   not show a black-haired character drawn blank. Missing: a manga panel of a black-haired character with un-inked hair
-  (ST1's own example is Alice, Please Save My Earth volume 1, by Saki Hiwatari) for Gemini.
-- **Beat 10 picture**: the only official Marmalade Boy art at 1080+ found is Miki, with a site watermark top right
-  (79 to 98% across, 0 to 9% down; a 9:16 cut cannot drop all of it), and no green or purple hair in shot. Missing: a
-  1080p anime still of Arimi's green hair (Marmalade Boy, 1994 TV series), or a clean scan of the same art.
+  (ST1's own example is Alice, Please Save My Earth volume 1, by Saki Hiwatari) for Gemini. Still open after a 13 Dec
+  search (nothing found at 1080+).
+- **Beat 10 watermark**: CLOSED 13 Dec. 10A is now a clean scan of the illustration book cover (yande.re 22233,
+  1701x2340, no watermark); the watermarked art is 10B.
+- **Beat 10 green hair**: still open. Neither picture has green or purple hair in shot. Searched 13 Dec: TMDB Marmalade
+  Boy backdrops (tv/35507, no Arimi), Danbooru suzuki_arimi rated general at 1080+ (none), the one TMDB poster
+  candidate was 1000x1500 (under 1080). Missing: a 1080p anime still of Arimi's green hair (1994 TV series).
 - **Beat 1A**: in this 2024 art girl Ranma's hair reads pink-red, not the classic red of 8A. Fine for the hook; 8A
   carries the red.
 - **Beat 2A**: text room is tight between Inuyasha's face and Kagome's. 2B is the fallback.
 - **Beat 12A** shows the modern-day Kamado and Agatsuma descendants (tagged kamado_kanata, kamado_sumihiko, agatsuma_yoshiteru, agatsuma_touko), not the main cast. Stand-in for the
   "background character" joke.
-- **No B for beats 3, 4, 7, 8, 10, 13**: girl Ranma in black and white at 1080+ was found once (7A); the Sailor Moon
+- **No B for beats 3, 4, 7, 8, 13** (10 has a B since 13 Dec): girl Ranma in black and white at 1080+ was found once (7A); the Sailor Moon
   black and white set gave two (3A, 4A); every other picture found is used once.
 
 ## 6. Length
@@ -396,7 +412,7 @@ Hard cuts only, no shake anywhere. Seconds are at the clone's 120 wpm. Stills ho
 | 5 | Then the colour covers. Loud, eye-catching, kids' manga stuff. | 5A | 4.5 s | slow zoom-out from Jiro to the whole cover | 50 to 60% | ok: a colour manga cover |
 | 6 | Girl Ranma? Black hair on the page. (open loop) | 7A | 3.5 s | slow zoom-in on girl Ranma | 50 to 60% | ok |
 | 7 | In colour? Redhead. One writer reckons: not the real Ranma. | 8A | 5.0 s | slow zoom-in on girl Ranma | 50 to 60% | ok: red-haired girl Ranma beside black-haired boy Ranma |
-| 8 | Marmalade Boy's crew okayed green. Pink? Too weird. Fuck knows. | 10A | 5.0 s | slow zoom-in on Miki | 50 to 60% | NOUN: Marmalade Boy's heroine, no green hair in shot (section 5 gap) |
+| 8 | Marmalade Boy's crew okayed green. Pink? Too weird. Fuck knows. | 10A | 5.0 s | slow zoom-in on Miki and Yuu | LOWER 62 to 66% | NOUN: Marmalade Boy's leads, no green hair in shot (section 5 gap) |
 | 9 | Me? Same boring hair my whole life. | 12A | 3.5 s | slow pan right across the kids | 50 to 60% | NOUN: no "me"; a crowd of plain-haired kids |
 | 10 | So keep it black. Dye at your own risk. | 13A | 4.5 s | slow zoom-in on Akane | beat band, TOP 20 to 26% | ok: black and blue-black hair |
 | 11 | What's the best anime hair colour? Comments. | 14A | 3.5 s | slow pan left to right along the five | 50 to 60% | ok |
