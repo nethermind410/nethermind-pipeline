@@ -8,6 +8,7 @@ Refresh this list from the channel before writing pitches, and add any subject C
 - Super Saiyan blond hair (Blond = Less Work, killed 10 Dec as "already done"; also on the channel, unlisted, 7O7lgMD_5t0)
 
 ## On the channel (newest first, title | id | status | date)
+- 2026-12-14 Shunsui's Bankai Is a Play Where Everyone Dies (long-form, 2:57) | wKuApEsMx-c | public
 - 2026-12-13 One Piece Is Being Remade In 7 Episodes | fKJ8qZaDtwY | public
 - 2026-12-13 One Piece Is Being Remade In 7 Episodes | oTqxfYLtDRw | unlisted
 - 2026-12-13 One Piece Is Starting Again From Episode 1 | F4Ck1qSgS7o | public
