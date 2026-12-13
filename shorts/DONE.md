@@ -8,6 +8,10 @@ Refresh this list from the channel before writing pitches, and add any subject C
 - Super Saiyan blond hair (Blond = Less Work, killed 10 Dec as "already done"; also on the channel, unlisted, 7O7lgMD_5t0)
 
 ## On the channel (newest first, title | id | status | date)
+- 2026-12-14 What That Red Cross In Anime Means | eW-t9Hcs0nM | public
+- 2026-12-14 The Anime Sweat Drop Isn't Sweat | Cvyajy4uc_k | public
+- 2026-12-14 Shunsui's Bankai Is a Play Where Everyone Dies (long-form, 3:02, second upload) | EYAsN-xGbOs | public
+- 2026-12-14 What Does The Anime Sweat Drop Mean? | SeOCsJMDbIE | public
 - 2026-12-14 Shanks Has A Twin | KUXlVOYOBWI | public
 - 2026-12-14 Shanks Was Found In A Treasure Chest | k5wo0IG6sy8 | public
 - 2026-12-14 Shanks Was Born A Celestial Dragon | QpFH1UU-cVI | public
