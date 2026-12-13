@@ -123,6 +123,10 @@ manga then"): no Marvel, DC, gaming or ambience on @nnethermind in any lane.
   fan colourisations of Oda's real panels (approved: "obviously they do really well"; e.g. @greiish_, @rakkarts, Ice D
   Cream), JP digital raws, official colour spreads (wiki original files), card art, Color Walk scans. Credit each
   colourist by handle in the description; never crop out a watermark.
+  **Order (his words, 13 Dec, PR 79 7667215673): "Use those first and anything we can't find on there then go to the
+  original manga panels and the anime clips."** Fandom sources first for every beat (source order: Pixiv/X original >
+  booru original > game-wiki PNG > artbook scan > Instagram; Pinterest/FB/Reddit for finding only, never shipped).
+  Each package names which beats fell back to panels or clips and why.
 - **Four Shorts a day** (his yes, 3 Dec, HO-261203-M12): 7 am, 8 am, 12 pm, 6 pm. Build supply is the constraint: keep
   two days ahead in Drive and flag an empty slot in the group chat the moment it is seen. Proven shapes only (payoff
   and countdown lists, CAN DIE, comment games, single claims), each through the retention gate in HO-261203-M11.
