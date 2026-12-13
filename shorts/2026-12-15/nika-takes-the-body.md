@@ -20,7 +20,7 @@ No statement stacks, no narrating the pictures.
 | "Nika planned it since Gear 2" / "every Gear was a test" | **No page says this. Two pages say the opposite on origin:** Wikipedia, "After observing CP9's Shave technique, Luffy develops a technique called Gear 2"; the Gear 4 wiki page: "It was developed by Luffy during his training". Gear 2's life cost is Lucci's guess ("Rob Lucci speculated that using this technique would likely reduce his lifespan"). Wikipedia also says that after the timeskip he "is no longer affected by their drawbacks" (Gears 2 and 3). | His claim stays as the hook, **asked as a question** ("Was he planning it since Gear 2?"). The long-form says outright that the manga hasn't said it. |
 | "Gear 2 burned his life, Gear 3 shrank him, Gear 4 took his Haki" | All three hold, with the wording above (Lucci "reckoned"; shrink lasts about as long as Gear 3 was used; no Haki for ten minutes after Gear 4, ch. 786). | Stated, Gear 2 as Lucci's view. |
 | "Only one man can give Luffy his body back" | **No source.** The exemplar names Shanks; no chapter, wiki or news page opened today says anyone can. | Asked as a question: "Who gives Luffy his body back?" Nobody named. |
-| Exact English wording of the 1200/1201 lines | **Not opened.** MANGA Plus could not be reached from this session. The one real panel reached is a Japanese raw on the wiki (ch. 1200, Luffy and Nika arguing). Its two lines are quoted here in Claude's own literal translation, marked as such. | Gemini to check both lines against the official English release before the build (see section 5, gaps). |
+| Exact English wording of the 1200/1201 lines | **Not opened.** MANGA Plus could not be reached from this session. The one real panel reached is a Japanese raw on the wiki (ch. 1200, Luffy and Nika arguing). Its two lines are quoted here in Claude's own literal translation, marked as such. | Official English NOT CHECKED (Gemini has no station; MANGA Plus unreachable here). GameRant (https://gamerant.com/one-piece-chapter-1200-luffy-vs-nika/, opened 13 Dec) backs the meaning: "Nika was also shown speaking for the first time, wanting control over Luffy's body as it was dying anyway." Muse: if your build can open the official English, the spoken words follow it. |
 | Channel overlap | Already on the channel: "Nika Told Luffy He's Dead" (4v47OJ8DKIg, 29 Nov) and "Luffy Isn't in Control Anymore. Nika Is." (BHaJECuQav8, 21 Nov). | New angle here is the Gear cost stack and the ch. 1200 rule. The "dead" line is used only as Nika's own words in the panel, never as a claim. He ordered the topic; flagged, not dropped. |
 
 Format: YouTube narrated Short, 93 words, about 46.5 s at the clone's 120 wpm, slow push on every still, each text piece
@@ -30,12 +30,13 @@ version in section 9.
 Font: Bangers (slides and captions), see the header.
 Music: Muse picks a royalty-free pool track, not the one used in the slot before. MONTAGEM GLORIA, ZORA and NEON BLADE
 stay banned.
-Thumbnail: Anton. Picture 1A (the chapter 1198 monkey Nika panel) cut tight on the roaring face, or Picture 9A (the half
-black, half Luffy face) if the panel reads soft at thumbnail size. Three huge words: NIKA TOOK IT. No arrows, circles or
+Thumbnail: Anton. Picture 1A (@SvetoShumovaya's Nika grin, 1934x3011) cut tight on the grin at 47%,37%; the signature
+stays in frame. Three huge words: NIKA TOOK IT. No arrows, circles or
 pointer marks. Words in the centre of the frame.
 
-Recurring dark-Nika motif: 1A (Nika's black monkey form, ch. 1198 panel), 7A (black-ink Gear 5 laugh), 9A (Luffy's face
-half swallowed by black), 11A (night, full moon) and the black-ground 4A. The opening and the close both sit in the dark.
+Recurring dark-Nika motif: 1A (Nika grinning, lit cyan), 7A (Nika's black face, only the grin showing), 8A (Nika's face
+rising from black water), 10A (Nika dropping out of the sky, red-eyed) and the black-ground 4A. The opening and the close
+both sit on Nika's face.
 
 ## 1. Hook
 
@@ -52,24 +53,28 @@ half swallowed by black), 11A (night, full moon) and the black-ground 4A. The op
 Sizes: measured by downloading each file once (W x H) with PIL into a fresh scratch folder. Focus = the named character's
 face, x%,y% of the full image. No picture or crop of one appears twice. Safebooru files are posts tagged official_art,
 at safebooru.org/images/<dir>/<file>. Wiki files are the One Piece Wiki's own uploads (static.wikia.nocookie.net),
-original size from the wiki's file API. One picture is UNDER 1080 (4A note: none; 7A panel W4: 1006x836, see gaps).
+original size from the wiki's file API. Danbooru files (cdn.donmai.us/original) are fan art, each with the artist's own X
+post as its source; credited by handle in the description. **Fandom first** (Courtney, 13 Dec, PR 79 7667215673): beats 1,
+7, 8 and 10 run on fan art; the rest fell back (see "Fell back" below). Every picture in the table is 1080+ on its short
+side; the one panel under 1080 (the ch. 1200 raw, 1006x836) is no longer in the build, only named in the gaps.
 
 | # | Spoken line | On-screen text piece | Picture A | Picture B | What it shows (A) | Focus A | Source URL | Proof quote |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Nika just took Luffy's body. Was he planning it since Gear 2? | NIKA TOOK HIS BODY / SINCE GEAR 2? | https://static.wikia.nocookie.net/onepiece/images/d/d9/Luffy_Monkey_Form.png/revision/latest (1151x1149, manga panel, ch. 1198, wiki file "Luffy Monkey Form.png", uploaded 22 Nov 2026) | none | Luffy's awakened body as Nika, black arms and torso, monkey tail, roaring | 50%,22% | https://onepiece.fandom.com/wiki/Nika and https://onepiece.fandom.com/wiki/Hito_Hito_no_Mi,_Model:_Nika | "Luffy's body was taken over by the awakened fruit's will and transformed into a chaotic, monkey-like being." / caption on the file: "The user's Awakened Form while undertaking a Zoan transformation." |
+| 1 | Nika just took Luffy's body. Was he planning it since Gear 2? | NIKA TOOK HIS BODY / SINCE GEAR 2? | https://cdn.donmai.us/original/74/ae/74aea6568b5b73376a54b411c0d5081a.jpg (1934x3011, fan art by @SvetoShumovaya, Danbooru 12526778, source https://x.com/SvetoShumovaya/status/2118811449934184448; signature bottom right 60 to 95% across, 96 to 99% down) | https://static.wikia.nocookie.net/onepiece/images/d/d9/Luffy_Monkey_Form.png/revision/latest (1151x1149, manga panel, ch. 1198, wiki file "Luffy Monkey Form.png"; the real takeover panel, black and white; focus 50%,22%) | Nika-form Luffy crouched, black-blue skin lit cyan, cloud hair, teeth bared in a grin straight at camera | 47%,37% (eye 45%,30%) | https://onepiece.fandom.com/wiki/Nika and https://onepiece.fandom.com/wiki/Hito_Hito_no_Mi,_Model:_Nika | "Luffy's body was taken over by the awakened fruit's will and transformed into a chaotic, monkey-like being." / caption on the file: "The user's Awakened Form while undertaking a Zoan transformation." |
 | 2 | Gear 2? Lucci reckoned it'd shorten his life. | GEAR 2: SHORTER LIFE? | https://safebooru.org/images/4619/2f73bdca72ed2a3b5038ea50fa392e5bff3b34a3.jpg (1250x1767, One Piece Card Game official art, post 4962084; card logo bottom 85 to 95%) | https://safebooru.org/images/1290/06a3e0750c043a7c72961658ee4d23e45d530752.jpg (1170x1672, official art, post 5642168: Gear 5 Luffy top, Rob Lucci in leopard form bottom right, Lucci focus 88%,64%) | Luffy teeth gritted, white steam ripping off him, shirt open | 37%,21% | https://onepiece.fandom.com/wiki/Gomu_Gomu_no_Mi/Gear_2_Techniques and https://en.wikipedia.org/wiki/Monkey_D._Luffy and https://www.cbr.com/one-piece-luffy-gear-technique-facts/ | "Rob Lucci speculated that using this technique would likely reduce his lifespan." / "can shorten his lifespan if used too long" / "Lucci even speculated that using the ability would shorten the rubber boy's life." |
 | 3 | Gear 3 blew him up, then shrank him tiny. | GEAR 3: SHRANK HIM | https://safebooru.org/images/1096/355f24feb5f04d37fd54e82b05d1919fa33908ef.jpg (1080x1080, official art, post 7004244) | none | Luffy punching straight at camera, the fist huge in the foreground | 70%,37% (fist 50%,57%) | https://onepiece.fandom.com/wiki/Gomu_Gomu_no_Mi/Gear_3_Techniques and https://en.wikipedia.org/wiki/Monkey_D._Luffy | "The deactivation of Gear 3 brings about shrinking" / "The amount of time Luffy spends in his shrunken form is roughly equivalent to the amount of time spent in Gear 3 mode." / "makes him shrink afterward" |
 | 4 | Gear 4? Ten minutes, no Haki. | GEAR 4: ZERO HAKI | https://safebooru.org/images/1290/5bb224a73a01a7e510eccd82e3c00e4c73648fb5.jpg (1170x1672, official art, post 5641425; copyright line bottom 2%) | https://safebooru.org/images/4168/ccbd7cf4fb4d80c2eccd5ed15e56507983d5fb0a.jpg (3000x5332, official art, post 4354528: Doflamingo grinning over Luffy's punch, the fight where the cost first hit; Luffy focus 47%,76%) | Gear 4 Snakeman Luffy, black Haki arms, floating fists, black ground; Yamato below | 47%,24% | https://onepiece.fandom.com/wiki/Gomu_Gomu_no_Mi/Gear_4_Techniques | "He is also left unable to use Haki for ten minutes after using this technique, as it quickly depletes his Haki reserves." (ref ch. 786) |
 | 5 | Every Gear cost him. So what does Gear 5 cost? (open loop) | WHAT DOES GEAR 5 COST? | https://safebooru.org/images/4106/f46a2a74a12082007cdb51953d2c1d9d07ec7547.jpg (1200x1715, official art, post 5648297; copyright line bottom 2%) | https://safebooru.org/images/3776/4ad812cecd7f78bc6f89894f3f5d29bcbf1e4890.jpg (2893x4044, official art, post 3943743: Luffy grinning wild-eyed in a wall of fire; focus 33%,26%) | Gear 5 Luffy grinning top, Kaido's dragon jaws below | 52%,17% | beats 2 to 4 (each Gear's cost) | "Every Gear cost him" totals beats 2 to 4. Gear 5 is the awakened form: "In Gear 5 ... Luffy's hair and clothes also turn white" (Wikipedia). |
 | 6 | Chapter 1200: an awakened fruit's will tries to consume you. | THE FRUIT'S WILL CONSUMES | https://static.wikia.nocookie.net/onepiece/images/a/a6/Jailer_Beasts_Infobox.png/revision/latest (1272x1329, manga panel, Impel Down, wiki file "Jailer Beasts Infobox.png") | none | Minokoala, a Jailer Beast, in the Impel Down gate; the beasts Gaban names | 50%,20% | https://onepiece.fandom.com/wiki/Chapter_1200 and https://onepiece.fandom.com/wiki/Jailer_Beasts | "Gaban explains that when a Zoan user awakens their Devil Fruit, the will within the fruit will attempt to consume the user" / "The group is identified as 'Awakened Zoans'." (ch. 544) / "Their degraded personalities are a result of their Devil Fruit powers awakening" |
-| 7 | Nika tells him, "Your body's about to die." Luffy screams back, "It's my body!" | "YOUR BODY'S ABOUT TO DIE" then "IT'S MY BODY!" | https://static.wikia.nocookie.net/onepiece/images/3/35/Luffy_Fighting_DF_For_Control.png/revision/latest (1006x836, **UNDER 1080**, Japanese raw panel, ch. 1200, wiki file "Luffy Fighting DF For Control.png", uploaded 29 Nov 2026) | https://safebooru.org/images/4279/facae319f2e17c134ec9407b20515190483a00de.png (1920x1080, official art, post 4467842: black-ink close-up of Gear 5's laughing face, the episode 1071 number drawn into the eye; focus 45%,30%) | Luffy's face (left) and Nika's black face (right) sharing one head, both shouting; balloons right and left | Luffy 38%,70%; Nika 82%,50% | https://onepiece.fandom.com/wiki/Nika (file caption) and https://onepiece.fandom.com/wiki/Chapter_1200 | Panel text (Japanese, read off the file): Nika "オマエがモウ死ヌカラダ!!! モンキー・D・ルフィ!!!"; Luffy "バカ言え!! 生きてるじゃねェか!!! おれの体だ 勝手に動くな!!!". Claude's literal translation: "You're a body that's about to die, Monkey D. Luffy!!!" / "Don't be stupid!! I'm alive, aren't I!!! It's my body, don't move on your own!!!" File caption: "Luffy and Nika struggle for control." |
-| 8 | Chapter 1201, Nika shoves him down anyway. | SHOVED DOWN | https://safebooru.org/images/4621/027c8617b6b0a5e583f0d53c326ac099e9f68b4c.jpg (2000x1413, official art, post 5162584) | none | Luffy's face half swallowed by black shadow, one eye glowing, red ground | 42%,47% | https://onepiece.fandom.com/wiki/Chapter_1201 and https://www.dexerto.com/anime/one-piece-chapter-1201-release-date-major-spoilers-3433353/ | "Nika, who is able to successfully push Luffy's mind down for the time being" / "who has lost consciousness and transformed into Nika." |
+| 7 | Nika tells him, "Your body's about to die." Luffy screams back, "It's my body!" | "YOUR BODY'S ABOUT TO DIE" then "IT'S MY BODY!" | https://cdn.donmai.us/original/be/eb/beebfe6474ab7ca7c924287f8dfb10bc.jpg (1819x1819, fan art by @sawa_0826, Danbooru 12679326, source https://x.com/sawa_0826/status/2123699226345607246; handle "@sawa_0826" at 30 to 45% across, 82 to 85% down; small hand-lettered balloon "ウキャ" at 63 to 72%, 25 to 38%) | https://safebooru.org/images/4279/facae319f2e17c134ec9407b20515190483a00de.png (1920x1080, official art, post 4467842: black-ink close-up of Gear 5's laughing face; focus 45%,30%) | Nika's black face under the cloud hair, eyes hidden, only the shark grin showing: the thing talking to Luffy | 45%,46% (the grin) | https://onepiece.fandom.com/wiki/Nika (file caption) and https://onepiece.fandom.com/wiki/Chapter_1200 | Panel text (Japanese, read off the file): Nika "オマエがモウ死ヌカラダ!!! モンキー・D・ルフィ!!!"; Luffy "バカ言え!! 生きてるじゃねェか!!! おれの体だ 勝手に動くな!!!". Claude's literal translation: "You're a body that's about to die, Monkey D. Luffy!!!" / "Don't be stupid!! I'm alive, aren't I!!! It's my body, don't move on your own!!!" File caption: "Luffy and Nika struggle for control." |
+| 8 | Chapter 1201, Nika shoves him down anyway. | SHOVED DOWN | https://cdn.donmai.us/original/69/0c/690c70ee6fc298968c665314c0508d1a.jpg (2048x1234, fan art by @slug2thecore, Danbooru 12524523, source https://x.com/slug2thecore/status/2119671330337702330; faint signature 33 to 43% across, 77 to 80% down) | https://safebooru.org/images/4621/027c8617b6b0a5e583f0d53c326ac099e9f68b4c.jpg (2000x1413, official art, post 5162584: Luffy's face half swallowed by black shadow; focus 42%,47%) | Tiny Luffy on a black shore; Nika's giant face, horn-like hair, rising out of grey water with red eyes, red eyes in the fog around him | Nika 53%,72%; Luffy 25%,70% | https://onepiece.fandom.com/wiki/Chapter_1201 and https://www.dexerto.com/anime/one-piece-chapter-1201-release-date-major-spoilers-3433353/ | "Nika, who is able to successfully push Luffy's mind down for the time being" / "who has lost consciousness and transformed into Nika." |
 | 9 | I need coffee to wake up. Luffy needs a fucking exorcist. | LUFFY NEEDS AN EXORCIST | https://safebooru.org/images/793/09143653ea86aefaf5f102fa7a6fab384120e06e.jpg (1144x1600, One Piece Card Game official art, post 6028869; logo bottom 82 to 92%) | none | Gear 5 Luffy mid-leap, grin, white clouds and blue splash | 50%,38% | none (first-person joke, no fact) | none |
-| 10 | Who gives Luffy his body back? | WHO GIVES IT BACK? | https://safebooru.org/images/4619/85abd2889b9dbebc38fc624cbc3fc46ca9466940.jpg (1200x1697, official art, post 4925525) | https://static.wikia.nocookie.net/onepiece/images/3/36/Nika_Elbaph_Design.png/revision/latest (1508x1080, Elbaf's carving of the Sun God Nika, sword and shield, ch. 1136; focus 48%,40%) | Luffy at night under a full moon, arm thrown up, laughing | 52%,50% | https://onepiece.fandom.com/wiki/Chapter_1201 | Question only. No page names who can give it back (section 0). |
+| 10 | Who gives Luffy his body back? | WHO GIVES IT BACK? | https://cdn.donmai.us/original/95/5e/955e8f7f80613716d93251734c2c2606.jpg (1440x1920, fan art by @BoruDBrian, Danbooru 12646916, source https://x.com/BoruDBrian/status/2126692591194214458; skull logo signature bottom left 0 to 8% across, 88 to 98% down) | https://safebooru.org/images/4619/85abd2889b9dbebc38fc624cbc3fc46ca9466940.jpg (1200x1697, official art, post 4925525: Luffy at night under a full moon, laughing; focus 52%,50%) | Nika-form Luffy leaping down out of a blue sky, red-eyed, mouth wide, a lightning bolt behind, tail whipping, black shadow figures below | 40%,38% | https://onepiece.fandom.com/wiki/Chapter_1201 | Question only. No page names who can give it back (section 0). |
 
 Text placement: TOP band (12 to 38%) where the face sits low, LOWER band (55 to 66%) where it sits high, never within
 260 px of the face. Per beat:
-- 1 face 22%: LOWER at 58 to 66%, over the black torso, clear of the tail curl at 70%.
+- 1 face 37%: LOWER at 58 to 66%, over the purple sash and arms, clear of the signature at 96%. 1B (panel, face 22%): LOWER
+  58 to 66%.
 - 2 face 21%: LOWER over the chest, above the card logo. 2B (Lucci at 64%): TOP at 25 to 38%, over Luffy's arms.
 - 3 face 37%: TOP at 12 to 22%, left of the hat. The square cut to 9:16 is 608 px wide (scaled about 1.78x); look gate
   must check it is sharp. If it reads soft, 2B runs here and beat 2 runs on 2A alone.
@@ -77,15 +82,16 @@ Text placement: TOP band (12 to 38%) where the face sits low, LOWER band (55 to 
   above Doflamingo's hair.
 - 5 face 17%: TOP at 31 to 38%, over the black slash between Luffy and the dragon. 5B: LOWER at 58 to 66% over the flames.
 - 6 face 20%: LOWER at 55 to 66%, over the beast's jacket.
-- 7 the panel: subtitle each line in the band away from the face that speaks: Nika's line TOP at 15 to 25% (over Luffy's
-  balloon side, Nika's face at 50%); Luffy's line TOP at 15 to 25% over Nika's balloons once Nika's line clears. **Highlight
-  sentence:** first Nika's "オマエがモウ死ヌカラダ!!!" (yellow ellipse on Nika's balloon, top right), then Luffy's
-  "おれの体だ 勝手に動くな!!!" (yellow ellipse on Luffy's balloon, left, 45 to 70% down). Never cover either face.
-- 8 face 47%: LOWER at 60 to 66%, over the chest. The 9:16 cut is 795 px wide, centred at 42%.
+- 7 grin 46%: both quoted lines TOP at 12 to 24% over the cloud hair, one after the other (Nika's, then Luffy's); clear of
+  the balloon at 25 to 38% and the handle at 82%. **Highlight sentence:** if a full-size ch. 1200 page at 1080+ turns up, it
+  replaces 7A and the highlight is Nika's "オマエがモウ死ヌカラダ!!!" then Luffy's "おれの体だ 勝手に動くな!!!" (yellow
+  ellipses in turn). Never cover either face.
+- 8 Nika 72%, Luffy 70%: TOP at 12 to 30% over the fog. The 9:16 cut is 694 px wide, centred at 39% so Luffy (25%) and
+  Nika (53%) both stay in; the signature at 33 to 43% stays in, uncovered.
 - 9 face 38%: TOP at 12 to 24%, over the blue splash.
-- 10 face 50%: TOP at 20 to 30%, over the moon, clear of the raised arm at 25 to 35% across.
-The renderer's `pick_band` has the final say. No watermark sits on any picture listed; the card logos and copyright lines
-are left in, never cropped (none sits in a text band).
+- 10 face 38%: LOWER at 58 to 66%, over the clouds right of the tail; clear of the signature at 88%.
+The renderer's `pick_band` has the final say. Fan artists' signatures and handles stay in, never cropped and never under
+a text band (positions listed per picture); the card logos and copyright lines are left in too.
 
 Where the pictures came from (every Safebooru URL read off an API listing fetched in this session, tags
 monkey_d._luffy + official_art, gear_fifth + official_art, gear_fourth + official_art, gear_second, gear_third; wiki files
@@ -97,7 +103,22 @@ the scratchpad folders `nika_img/` and `nika_wiki/`, measured with PIL, opened o
 - Rejected after viewing: 6243882 (NBA merchandise poster), 6486073 (championship logo across the subject),
   5011812 (volume cover, Luffy tiny), 1928899 and 5546982 (crowd spreads, Luffy small; kept for 16:9 only).
 - Colourised panels (Courtney's ruling, PR 79 7667149655): searched DeviantArt and the web for colourised ch. 1198 to 1201
-  panels; none found at 1080+. Instagram (@greiish_, @rakkarts, Ice D Cream) cannot be read from this session. See gaps.
+  panels; none found at 1080+. Instagram (@greiish_, @rakkarts, Ice D Cream, @magimeokaart) cannot be read from this
+  session; OPDCC, OPTCG parallel art and the Treasure Cruise / Bounty Rush wikis were not reached beyond the boorus. See gaps.
+- Fan art (fandom first, PR 79 7667215673): Danbooru API, tags monkey_d._luffy + monkey_tail (the Nika form), posts since
+  Nov 2026, rating general/sensitive only, 1080+ only: 28 pieces downloaded, measured and viewed on one contact sheet.
+  Picked for a face he can name at a glance: @SvetoShumovaya (1A; long-form shot 2), @sawa_0826 (7A), @slug2thecore (8A;
+  long-form shot 15), @BoruDBrian (10A), @iamosix2 (long-form shot 11). Rejected after viewing: shipping pieces with Nami,
+  sketch sheets on white, gag strips, and one abstract piece (12526758) that fails look gate (1).
+- A follow-up Danbooru search for Gear 2, 3 and 4 fan art hit a Cloudflare check and returned nothing.
+
+**Fell back to official art, panels or anime (and why):**
+- Beats 2, 3, 4, 5: official art. Gear 2/3/4 fan art could not be searched (Cloudflare check on Danbooru); no colourised
+  Gear panel reached. Still wanted: fan pieces or colourisations of Gear 2 steam, Gear 3 shrink, Gear 4 Snakeman.
+- Beat 6: manga panel (Jailer Beasts). No fan art of Gaban's line or the Jailer Beasts at 1080+ found.
+- Beat 9: official card art. A joke line; the fan pieces left are weaker (sketch sheets, white grounds).
+- Long-form shots 1, 3 to 10, 13, 14, 16: official art or panels for the same reasons; shot 12 waits for the real ch. 1200
+  page because the highlight needs Oda's own balloons.
 
 ## 3. Full script (read aloud)
 
@@ -135,13 +156,13 @@ names "Gear 2" to "Gear 5" everywhere.
 Description: "Gear 2, Lucci reckoned it would shorten Luffy's life. Gear 3 shrank him. Gear 4 left him ten minutes with no
 Haki. Then in Elbaf the awakened fruit's will took his body. Chapter 1200 says an awakened Zoan's will tries to consume its
 user. Was Nika planning this since Gear 2? That part is theory. You decide.
-Credits: no fan colourisation used in this cut. If Muse swaps in colourised panels, each colourist is credited here by
-handle."
+Credits: art by @SvetoShumovaya, @sawa_0826, @slug2thecore and @BoruDBrian (fan art, used with credit). One Piece by
+Eiichiro Oda."
 
 Swipe caption: "Every Gear cost Luffy something. Gear 5 cost him the wheel. Swipe to the panel."
 
 Swipe post (five slides, 9:16 and 4:5): 1A with NIKA TOOK HIS BODY, 2A with GEAR 2: SHORTER LIFE?, 4A with GEAR 4: ZERO
-HAKI, 7A with "IT'S MY BODY!", 10A with WHO GIVES IT BACK?
+HAKI, 7A with "IT'S MY BODY!", 10A with WHO GIVES IT BACK? Swipe caption carries the same credits line.
 
 Pinned comment: "Was Nika planning it since Gear 2, or did Imu just break him at the wrong moment? Best answer gets
 pinned. Subscribe. One new claim every day."
@@ -205,16 +226,16 @@ Cut or reworded from the request:
 
 Gaps:
 - **Official English wording (beats 6 and 7)**: MANGA Plus was not reachable from this session. Beat 6 rests on the wiki's
-  summary of Gaban's line; beat 7 on Claude's translation of the Japanese raw. Gemini to read the official English of both
-  pages and send the exact lines; if the official English differs, the spoken words follow it and section 5 is updated.
-- **7A is UNDER 1080** (1006x836, the only ch. 1200 panel reached). The panel this beat wants is the full-size page, ideally
-  a colourised version (Courtney's ruling, PR 79 7667149655: @greiish_, @rakkarts, Ice D Cream), at 1080+ short side.
-  Until it comes, 7B (black-ink Gear 5 laugh, 1920x1080) runs under the two quoted lines with the Japanese balloons shown as
-  an inset only if the look gate passes it; otherwise 7B alone.
-- **Ch. 1201 panel (beat 8)**: no panel reached. 8A is official art standing in. Wanted: the page where Nika pushes Luffy's
+  summary of Gaban's line; beat 7 on Claude's translation of the Japanese raw. Official English not checked. GameRant (https://gamerant.com/one-piece-chapter-1200-luffy-vs-nika/, opened 13 Dec) backs the meaning: "Nika was also shown speaking for the first time, wanting control over Luffy's body as it was dying anyway."
+  If Muse's build can open the official English and it differs, the spoken words follow it.
+- **The ch. 1200 panel is UNDER 1080** (1006x836, the only one reached), so it is out of the build. 7A is now
+  @sawa_0826's Nika grin. Wanted: the full-size page, ideally colourised (@greiish_, @rakkarts, Ice D Cream), 1080+ short
+  side; if it comes it replaces 7A and carries the balloon highlight.
+- **Ch. 1201 panel (beat 8)**: no panel reached. 8A is @slug2thecore's fan piece of Luffy facing Nika in the water; it shows
+  the idea, not Oda's page. Wanted: the page where Nika pushes Luffy's
   mind down, and the warship page, colourised if one exists.
-- **Colourised ch. 1198 panel (beat 1)**: 1A is the black-and-white panel from the wiki (1151x1149). A colourised version at
-  1080+ would beat it; credit the colourist by handle in the description and never crop the watermark.
+- **Colourised ch. 1198 panel (beat 1)**: 1A is now fan art; 1B is the black-and-white panel (1151x1149). A colourised
+  ch. 1198 panel at 1080+ would beat both; credit the colourist by handle and never crop the watermark.
 - **Gear 2 (beat 2) and Gear 3 (beat 3)**: no official 1080+ picture of either Gear. 2A shows Luffy straining with steam
   (card art, not labelled Gear 2); 3A shows a giant foreshortened fist (not Gear 3). Wanted: anime 1080p frames of Gear 2's
   steam (Enies Lobby, episode 272 onward) and Gear 3's shrink (episode 288 onward), or Color Walk scans.
@@ -275,8 +296,8 @@ Pictures: the per-beat order in section 8. Text pieces as section 2.
 
 ### YouTube 3: image post
 
-Up to 10 images: the ten A pictures in beat order (1A to 10A), each with its on-screen text piece from section 2. 7A only
-if the full-size panel has come in (gap); otherwise 7B. Text in the beat's band, nothing within 120 px of an edge.
+Up to 10 images: the ten A pictures in beat order (1A to 10A), each with its on-screen text piece from section 2. 7A is
+@sawa_0826's Nika grin unless the full-size ch. 1200 page comes in (gap). Text in the beat's band, nothing within 120 px of an edge.
 
 ### TikTok 1: photo post
 
@@ -380,11 +401,9 @@ Captions censor the one swear (chunk 20, about 39 s in); the voice says it in fu
 ### First frame
 
 No intro cards. Each build opens on a face filling at least 80% of the frame width from frame 1.
-- Slideshow, narrated and TikTok video: 1A cut tight on Nika's roaring face at 50%,22%. Face check: the face is about 35% of
-  the 1151 px width (about 400 px), so an 80% crop is scaled about 2.7x. Manga ink holds better than a photo, but that is a
-  lot: **if the look gate reads it soft, open on 8A instead** (Luffy's half-black face, about 15% of 2000 px width = 300 px,
-  same issue at 2000 px; 8A cut at its full 1413 height reads sharper). A colourised 1080+ ch. 1198 panel would fix both
-  (gap).
+- Slideshow, narrated and TikTok video: 1A (@SvetoShumovaya, 1934x3011) cut on Nika's grin at 47%,37%. The head is about
+  45% of the 1934 px width (about 870 px), so a face-filling crop is scaled about 1.2x: sharp. Slow pull back to the
+  crouch over the first line.
 
 ### Movement (narrated build; the TikTok video uses the same beats for its lines)
 
@@ -393,16 +412,16 @@ exact noun spoken.
 
 | # | Line | Picture | Dwell | Move | Caption | Noun check |
 |---|---|---|---|---|---|---|
-| 1 | Nika just took Luffy's body. Was he planning it since Gear 2? | 1A | 6.0 s, 1.0 s OVER | slow push from the face crop out to the full figure | LOWER 58 to 66% | ok: Nika in Luffy's body |
+| 1 | Nika just took Luffy's body. Was he planning it since Gear 2? | 1A | 6.0 s, 1.0 s OVER | slow pull from the grin out to the full crouch | LOWER 58 to 66% | ok: Nika in Luffy's body |
 | 2 | Gear 2? Lucci reckoned it'd shorten his life. | 2A then 2B | 4.0 s (2A 2.0, 2B 2.0) | 2A slow push; 2B tilt down to Lucci | 2A LOWER; 2B TOP | NOUN: 2A is steam, not labelled Gear 2; 2B shows Lucci |
 | 3 | Gear 3 blew him up, then shrank him tiny. | 3A | 4.5 s | slow pull back from the fist | TOP 12 to 22% | NOUN: a giant fist, not Gear 3 (gap) |
 | 4 | Gear 4? Ten minutes, no Haki. | 4A then 4B | 3.0 s (1.5 each) | 4A push on face; 4B tilt up to Doflamingo | 4A LOWER 55 to 58%; 4B TOP | ok |
 | 5 | Every Gear cost him. So what does Gear 5 cost? (open loop) | 5A then 5B | 5.0 s (2.5 each) | 5A tilt from Gear 5 down to the dragon; 5B push into the eyes | 5A TOP 31 to 38%; 5B LOWER | ok |
 | 6 | Chapter 1200: an awakened fruit's will tries to consume you. | 6A | 5.0 s | slow push on Minokoala | LOWER | part: the Jailer Beasts Gaban names, not Gaban |
-| 7 | Nika tells him, "Your body's about to die." Luffy screams back, "It's my body!" | 7A (if full size arrives) else 7B | 7.0 s, 2.0 s OVER | 7A: pan right to left, Nika's balloon to Luffy's; ellipses in turn. 7B: slow push into the eye | TOP 15 to 25% | ok on 7A; NOUN on 7B (Gear 5, not the argument) |
-| 8 | Chapter 1201, Nika shoves him down anyway. | 8A | 3.5 s | slow push into the dark half of the face | LOWER 60 to 66% | part: art, not the 1201 panel (gap) |
+| 7 | Nika tells him, "Your body's about to die." Luffy screams back, "It's my body!" | 7A then 7B | 7.0 s, 2.0 s OVER (7A 4.0 on Nika's line, 7B 3.0 on Luffy's) | 7A slow push into the grin; 7B slow push into the eye | TOP 12 to 24% | ok: Nika speaks on 7A; 7B is Luffy's own laughing face for his line |
+| 8 | Chapter 1201, Nika shoves him down anyway. | 8A | 3.5 s | slow pan from Luffy on the shore across to Nika's face in the water | TOP 12 to 30% | part: fan art of the idea, not the 1201 page (gap) |
 | 9 | I need coffee to wake up. Luffy needs a fucking exorcist. | 9A | 5.5 s, 0.5 s OVER | slow push | TOP 12 to 24% | NOUN: joke line |
-| 10 | Who gives Luffy his body back? | 10A then 10B | 3.0 s (10A 2.0, 10B 1.0) | 10A tilt up the arm to the moon; 10B hold on the carving | TOP 20 to 30% | ok |
+| 10 | Who gives Luffy his body back? | 10A | 3.0 s | slow push into the face as he drops | LOWER 58 to 66% | ok: Nika loose, the question over him |
 
 Beats 1, 7 and 9 run over; beat 4 under, as marked. Each B is used once.
 
@@ -520,7 +539,7 @@ measured with PIL. Text sits in the third of the frame away from the face, never
 | Shot | Time | Lines | Picture (full size, measured) | 16:9 cut | Focus | Text on screen and placement |
 |---|---|---|---|---|---|---|
 | 1 | 0:00 | "Nika just took Luffy's body." / "That part isn't a theory ..." | https://safebooru.org/images/4621/027c8617b6b0a5e583f0d53c326ac099e9f68b4c.jpg (2000x1413) | 2000x1125, centred at 47% down | 42%,47% | NIKA TOOK HIS BODY, upper right third (x 62 to 92%, y 10 to 30%), over the empty red |
-| 2 | 0:05 | ch. 1198 line | https://static.wikia.nocookie.net/onepiece/images/d/d9/Luffy_Monkey_Form.png/revision/latest (1151x1149) | **cannot fill 16:9 at 1080 tall** (needs 1920 wide). Gap: Gemini to source the full ch. 1198 double page or a colourised version at 1920+ wide. Until then, shot 1 holds through this line | 50%,22% | CHAPTER 1198 |
+| 2 | 0:05 | ch. 1198 line | https://cdn.donmai.us/original/bd/d6/bdd6b4910f5b5881e111c84f33e42440.jpg (4096x2347, fan art by @SvetoShumovaya, Danbooru 12526780, source https://x.com/SvetoShumovaya/status/2119212776610775425: Nika-form Luffy tumbling in the straw hat, red eye, orange ground; signature bottom 25 to 55% across, 93 to 100% down) | 4096x2304, bottom-anchored so the signature stays | 30%,63% | CHAPTER 1198, upper right (x 60 to 95%, y 5 to 25%) over the dark sky |
 | 3 | 0:13 | "Here's the theory ... Gear 2?" | https://safebooru.org/images/4241/d298f3e059e5683527ff501ecd802c5435489c8d.jpg (4000x2480, official art, post 4429408: Gear 4 Luffy and Yamato against Kaido's dragon; title "ONE PIECE 1049" bottom left 5 to 40% across, 70 to 92% down) | 4000x2250, top-anchored (title stays in, low left) | Luffy 52%,28% | THEORY: SINCE GEAR 2?, upper left (x 8 to 40%, y 8 to 25%), above the dragon's eye |
 | 4 | 0:20 | Gear 2 line | https://safebooru.org/images/3776/4ad812cecd7f78bc6f89894f3f5d29bcbf1e4890.jpg (2893x4044) | 2893x1627, rows 8 to 48% | 33%,26% | GEAR 2: "SHORTEN HIS LIFE" (Lucci), right third over the flames |
 | 5 | 0:25 | Gear 3 line | https://safebooru.org/images/4168/ccbd7cf4fb4d80c2eccd5ed15e56507983d5fb0a.jpg (3000x5332) | 3000x1688, rows 60 to 92% (Luffy's face and the fist) | 47%,76% | GEAR 3: SHRINKS, left third. NOUN: a fist, not Gear 3 (gap) |
@@ -529,17 +548,17 @@ measured with PIL. Text sits in the third of the frame away from the face, never
 | 8 | 0:58 | Five Elders line | https://safebooru.org/images/1847/d4bbf525388c2b77ad5d3e874631d150b495c2fb.jpeg (1980x1440, Oda colour spread, post 1928899, Wano) | 1980x1114, centred | Luffy (Gear 4, top) 60%,22% | 800 YEARS, lower left. Gap: a Five Elders panel (ch. 1044) |
 | 9 | 1:09 | Kaido "catch up" line | https://safebooru.org/images/4241/... (both Kaido spreads are used in shots 3 and 6); shot 9 runs on the **ch. 1046 panel** (gap) or holds shot 8 | | | MIND AND BODY CATCH UP (Kaido, ch. 1046), quoted in a lower band |
 | 10 | 1:21 | Gear 5 awakens | https://safebooru.org/images/4279/facae319f2e17c134ec9407b20515190483a00de.png (1920x1080, Gear 5 laugh, episode 1071 sketch) | full frame, no cut | 45%,30% | GEAR 5, top right. Dark-Nika motif |
-| 11 | 1:26 | Elbaf, Imu | ch. 1198 panel (gap, as shot 2); stand-in https://static.wikia.nocookie.net/onepiece/images/3/36/Nika_Elbaph_Design.png/revision/latest (1508x1080, Elbaf's Nika carving): cannot fill 16:9 at 1080 tall either (1508 wide). Gap | | 48%,40% | ELBAF |
+| 11 | 1:26 | Elbaf, Imu | https://cdn.donmai.us/original/14/2c/142c95652408447f806b5be1807d60de.jpg (3840x2160, fan art by @iamosix2, Danbooru 12606866, source https://x.com/iamosix2/status/2124586844507849025: Nika's dark face, one red eye, shark grin, lightning; handle "@iamosix" at 25 to 33% across, 70 to 72% down; black letterbox bars about 9% top and bottom) | inside the bars: 3110x1750, x from 0 to 81% (the bars would read as a flat border to `source_gate`) | 40%,42% | ELBAF, upper right (x 62 to 92%, y 14 to 30%) over the shield, clear of the handle |
 | 12 | 1:33 | ch. 1200 dialogue | ch. 1200 panel: https://static.wikia.nocookie.net/onepiece/images/3/35/Luffy_Fighting_DF_For_Control.png/revision/latest (1006x836, UNDER) | Gap: full-size page or colourised version, 1920+ wide, wanted. Built as a split: the panel on a black ground is not allowed (small box rule), so this shot waits for the full page | Luffy 38%,70%; Nika 82%,50% | **Highlight:** Nika's balloon "オマエがモウ死ヌカラダ!!!" then Luffy's "おれの体だ 勝手に動くな!!!" (yellow ellipses in turn), English lines as subtitles in the lower band |
 | 13 | 1:54 | Gaban, Jailer Beasts | https://static.wikia.nocookie.net/onepiece/images/a/a6/Jailer_Beasts_Infobox.png/revision/latest (1272x1329) | 1272 wide: cannot fill 16:9 at 1080 tall. Gap: an Impel Down Jailer Beasts anime 1080p frame | 50%,20% | AWAKENED ZOANS |
 | 14 | 2:06 | Usopp line | https://safebooru.org/images/2055/099bcdc7930a4f92f1f8482eb7b7fa371f6fcda3.jpg (2200x1606, Oda colour spread, post 5546982: the crew as chess pieces, Gear 5 Luffy kicking top right, Usopp among the pieces) | 2200x1238, centred | Luffy 72%,25% | LUFFY'S NOT A ZOAN?, lower left over the chessboard |
-| 15 | 2:11 | ch. 1201 | ch. 1201 panel (gap) | | | CHAPTER 1201 |
+| 15 | 2:11 | ch. 1201 | https://cdn.donmai.us/original/69/0c/690c70ee6fc298968c665314c0508d1a.jpg (2048x1234, fan art by @slug2thecore, Danbooru 12524523; Luffy on the shore, Nika's face rising from the water) | 2048x1152, bottom-anchored (signature at 77 to 80% stays) | Nika 53%,72%; Luffy 25%,70% | CHAPTER 1201, upper left (x 8 to 40%, y 10 to 25%) over the fog. Gap: Oda's 1201 page still wanted |
 | 16 | 2:22 | "So was every Gear a test?" | https://safebooru.org/images/46/0cfe22ab0e34239a7a6145f6a47332106d45eec2.jpg (1920x1080, card game art, post 6486073; CHAMPIONSHIP 26-27 logo 55 to 80% across, 60 to 85% down, kept, never cropped) | full frame | 52%,30% | WAS EVERY GEAR A TEST?, upper left, clear of the logo |
 | 17 | 2:34 | close | holds 16, then cuts to black on "Who gives it back?" | | | WHO GIVES IT BACK? centred on black (the only flat frame, one line, at the end) |
 
-Pictures used once each in the long-form. Five shots (2, 9, 11, 12, 13, 15) need panels or frames Gemini has to source at
-1920+ wide (colourisations preferred, credited by handle; JP digital raws; anime 1080p frames). Named once here; the
-shot list carries them as gaps.
+Pictures used once each in the long-form. Three shots still need a picture at 1920+ wide (gap, named once): 9 (Kaido,
+ch. 1046), 12 (the ch. 1200 page, for the balloon highlight) and 13 (Jailer Beasts). Fan art or colourisations first,
+credited by handle; then JP digital raws or anime 1080p frames. Shots 2, 11 and 15 now run on fan art.
 
 ### Titles (long-form, widescreen)
 
@@ -565,7 +584,7 @@ out the rule. Was Nika planning it since Gear 2? That part is theory, and I say 
 2:11 Chapter 1201
 2:22 Was every Gear a test?
 
-Credits: no fan colourisation used yet. Each colourist whose panel is used is credited here by handle.
+Credits: art by @SvetoShumovaya, @iamosix2 and @slug2thecore (fan art, used with credit). One Piece by Eiichiro Oda.
 
 #onepiece #luffy #nika"
 

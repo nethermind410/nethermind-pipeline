@@ -33,44 +33,53 @@ Thumbnail: Roger's laughing face filling the frame (Picture 1A), two huge words:
 
 Sizes: measured by downloading each file once (W x H) with PIL, 12 Dec 2026. Every picture listed is 1080+ on the short
 side; nothing is UNDER 1080. Focus = the named character's face, x%,y% of the full image, read off a gridded preview.
-All files are Safebooru posts carrying the official_art tag (Oda colour art, Toei anime art, One Piece Card Game art,
-official account art), files at safebooru.org/images/<dir>/<file>. No picture or crop of one appears twice in this
-package. Beats 4 and 10 have no B (see gaps). Four pictures (1A, 2A, 7A, 9B) were also used in the 14 Dec Shanks
-package; they are the only official 1080+ pictures of laughing Roger, his crew, and Shanks with Buggy found. If two
-One Piece Shorts so close together must not share a picture, those beats fall back to their other option.
+**Picture upgrade, 13 Dec (Courtney's rulings, PR 79 7667149655 and 7667215673):** fandom sources first (fan
+colourisations, fan art, game art), manga panels and anime stills only where none was found. Beats 1, 7, 8 and 10 now
+open on a fandom-source A; beats 2 and 4 moved to a better official picture; the old A drops to C (or B) in the same
+row. Danbooru originals were measured once with PIL and opened on a gridded preview; One Piece Wiki files likewise.
+**Source order per beat:** fandom A: 1 (noonvincent colourisation), 7 and 8 (Thousand Storm game art), 10 (musasabiop
+fan art). Fell back to stills, official art or panels: 2 (no fan piece of the crew laughing found; the episode 968 frame
+is the exact moment), 3 and 6 (Raftel and the editors are words, nothing for a fan piece to show), 4 (no fan art or
+colourisation of the Stampede Eternal Pose found; the Oda poster names the film), 5 (the one fan Brook singing found,
+Danbooru 11494659 by NoburuArt, carries a handle top left that a 9:16 cut on Brook would crop off, so not used), 9 (fake
+moral, not searched further). Older note kept: the remaining official files are Safebooru posts carrying the
+official_art tag, files at safebooru.org/images/<dir>/<file>. No picture or crop of one appears twice in this package.
+The 14 Dec Shanks pictures (old 1A, 2A, 7A) are now C options only; 9B still repeats one (see gaps).
 
 | # | Spoken line | On-screen text piece | Picture A | Picture B | What it shows (A) | Focus A | Source URL | Proof quote |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Roger named the final island after a laugh. | NAMED AFTER A LAUGH | https://safebooru.org/images/792/edda729bceac46ed8077f0e28c508a55b7327fe8.jpg (2480x3508, official colour art, Safebooru post 6009994) | https://safebooru.org/images/4362/5b0a62691272205553d3e105db0e38648339e47c.jpg (1080x1351, official black and white art, post 5653601: Roger top left, Luffy, Shanks; focus Roger 12%,20%) | Roger at the top, head back, eyes shut, laughing; young Buggy and young Shanks fighting over a cake below | Roger 30%,8% | https://onepiece.fandom.com/wiki/Chapter_967 and https://onepiece.fandom.com/wiki/Laugh_Tale | "when Roger found Joy Boy's treasure, he and the crew reacted with hearty laughter ... Because of this, he decided to name this island "Laugh Tale"." |
-| 2 | His crew found Joy Boy's treasure and pissed themselves laughing. | JOY BOY'S TREASURE | https://safebooru.org/images/4502/a093fa068a7f8b2497812e397ffc88bd5f7fc213.jpg (1433x2048, official colour art, post 4694923) | https://safebooru.org/images/4619/3b4177ea285c18edee263cb1a9218707a50e18c6.jpg (1190x1664, One Piece Card Game official art, post 4894162: Oden mid-slash; card logo and copyright bottom 15%; focus Oden 48%,51%) | the Roger Pirates grinning together: Rayleigh, Roger, Gaban behind, Oden grinning in the middle, young Buggy and young Shanks at the front | Roger 47%,14% (Oden 45%,40%) | https://onepiece.fandom.com/wiki/Laugh_Tale | "While there, they discovered Joy Boy's treasure; it is currently unknown exactly what they found, but it is known that when they saw it, Roger and his crew burst into laughter." |
+| 1 | Roger named the final island after a laugh. | NAMED AFTER A LAUGH | https://cdn.donmai.us/original/86/18/8618edde07bbdac597eaa1a9ea5155d9.jpg (1125x2436, fan colourisation by noonvincent of the chapter 967 / episode 968 laughing Roger, Danbooru post 7364674, original https://twitter.com/noonvincent/status/1571156036693680129; artist's handle signed bottom left, 0 to 25% across, 97 to 100% down: keep it in the cut) | B: https://static.wikia.nocookie.net/onepiece/images/5/56/Roger_Laugh_After_Finding_Joy_Boy%27s_Treasure.png (1914x1080, episode 968 frame of the same moment, One Piece Wiki file, source Episode 968 / Chapter 967; focus Roger 52%,35%) / C: https://safebooru.org/images/792/edda729bceac46ed8077f0e28c508a55b7327fe8.jpg (2480x3508, official colour art, Safebooru post 6009994) / spare: https://safebooru.org/images/4362/5b0a62691272205553d3e105db0e38648339e47c.jpg (1080x1351, official black and white art, post 5653601: Roger top left, Luffy, Shanks; focus Roger 12%,20%) | Roger in close-up, head back, eyes screwed shut, a tear at the eye, mouth wide open laughing: the Laugh Tale laugh, in colour | Roger 50%,33% (eyes 50%,28%, mouth 52%,38%) | https://onepiece.fandom.com/wiki/Chapter_967 and https://onepiece.fandom.com/wiki/Laugh_Tale | "when Roger found Joy Boy's treasure, he and the crew reacted with hearty laughter ... Because of this, he decided to name this island "Laugh Tale"." |
+| 2 | His crew found Joy Boy's treasure and pissed themselves laughing. | JOY BOY'S TREASURE | https://static.wikia.nocookie.net/onepiece/images/8/86/Roger_Pirates_Laughing.png (1914x1151, episode 968 frame, One Piece Wiki file, source Episode 968 / Chapter 967: the crew laughing on Laugh Tale) | B: https://safebooru.org/images/4619/3b4177ea285c18edee263cb1a9218707a50e18c6.jpg (1190x1664, One Piece Card Game official art, post 4894162: Oden mid-slash; card logo and copyright bottom 15%; focus Oden 48%,51%) / C: https://safebooru.org/images/4502/a093fa068a7f8b2497812e397ffc88bd5f7fc213.jpg (1433x2048, official colour art, post 4694923) | the Roger Pirates on Laugh Tale doubled over laughing: Oden, Rayleigh, Gaban, Crocus and the rest, mouths open | Oden 33%,55% (Rayleigh 53%,63%, the big crewman 45%,13%) | https://onepiece.fandom.com/wiki/Laugh_Tale | "While there, they discovered Joy Boy's treasure; it is currently unknown exactly what they found, but it is known that when they saw it, Roger and his crew burst into laughter." |
 | 3 | Raftel? Same word. In Japanese it's Rafuteru. | RAFTEL = LAUGH TALE | https://safebooru.org/images/1845/ede529e6ee1d280808b9183e3ec7fb877b56eaf3.jpeg (1980x1440, Oda colour spread, Wano style, post 1927421; ONE PIECE logo top, Oda's name top right) | https://safebooru.org/images/2055/099bcdc7930a4f92f1f8482eb7b7fa371f6fcda3.jpg (2200x1606, Oda colour spread "The King is a fighting Piece", post 5546982; title and credit text in the corners; focus Robin 40%,15%) | Oda's Wano spread in ukiyo-e style: Luffy in Gear 4 roaring at the top, Kiku, Brook, Carrot, Chopper, the minks | Luffy 60%,18% | https://onepiece.fandom.com/wiki/Laugh_Tale and https://www.oricon.co.jp/news/2148735/full/ | jname "ラフテル", rname "Rafuteru", ename "Laugh Tale (VIZ, Funimation); ... Raftel (formerly VIZ, Funimation)" / "「LaughTale（ラフテル）」というつづり" ("the spelling LaughTale (Rafuteru)") |
-| 4 | Stampede spelt it first. On an Eternal Pose. | A MOVIE SPELT IT FIRST | https://safebooru.org/images/4153/0d27619646a84060d2e9bd68f885ba3aa8bb2872.png (1944x1464, official One Piece Stampede concept art from one-piece.com, post 4338971; white sheet background) | none | Nami's Stampede outfit sheet, four views, Log Pose on her wrist | front Nami 15%,10% | https://onepiece.fandom.com/wiki/Laugh_Tale and https://www.oricon.co.jp/news/2148735/full/ | "In the movie, however, the name is spelled as "Laugh Tale" on an Eternal Pose." / "それだけ重要で、かつ原作でもまだ出していなかった情報を『STAMPEDE』で初めて出す事にした。" ("information that important, and not yet given in the manga, was put out first in Stampede") |
+| 4 | Stampede spelt it first. On an Eternal Pose. | A MOVIE SPELT IT FIRST | https://static.wikia.nocookie.net/onepiece/images/8/84/Stampede_Poster.png (1446x2048, official One Piece Stampede poster drawn by Oda, One Piece Wiki file; STAMPEDE logo 55 to 80% down, date bottom right) | B: https://safebooru.org/images/4153/0d27619646a84060d2e9bd68f885ba3aa8bb2872.png (1944x1464, official One Piece Stampede concept art from one-piece.com, post 4338971; white sheet background) | the Stampede poster: Luffy leaping and roaring at the top, the cast around him, the film's STAMPEDE logo big across the middle | Luffy 57%,13% | https://onepiece.fandom.com/wiki/Laugh_Tale and https://www.oricon.co.jp/news/2148735/full/ | "In the movie, however, the name is spelled as "Laugh Tale" on an Eternal Pose." / "それだけ重要で、かつ原作でもまだ出していなかった情報を『STAMPEDE』で初めて出す事にした。" ("information that important, and not yet given in the manga, was put out first in Stampede") |
 | 5 | Binks' Sake ends on funny tale. Roger quoted it, then named it. | THE SONG SAID IT | https://safebooru.org/images/4134/35dc0a0859def049eaf54bed3d027b7a2f35dae8.jpg (1414x2000, official art from the One Piece official account, post 4319812) | https://safebooru.org/images/4432/dcdc8e24b7cba8194dd75cf89c7f27e595ab8e74.jpg (2893x4096, official anime key visual, post 4622212: Straw Hats at Egghead, Brook at the right; One Piece logo bottom 20%, 25th badge top right; focus Brook 85%,52%) | Brook upside down under a spotlight, singing into a mic | Brook 62%,32% | https://onepiece.fandom.com/wiki/Laugh_Tale and https://onepiece.fandom.com/wiki/Binks%27_Sake | "the final line of the famous pirate song "Binks' Sake" contains the phrase "funny tale" (笑い話 waraibanashi, or literally "laugh tale"). Roger also quoted this exact line before naming the island." / lyric: "Hatenashi, atenashi, waraibanashi" |
 | 6 | How long did Oda know the spelling? His editors were told way before. | EDITORS KNEW EARLY | https://safebooru.org/images/526/47da3e7ea455dde8bfc51346e42f2ee428a81f5e.jpg (2400x1500, official art from the One Piece official account, post 5756309; Japanese title across the top 18%) | https://safebooru.org/images/527/08c61a38e8b1adf734e8d4d34f09b4c4e1019f2d.jpg (2866x4096, official Toei art by Takashi Kojima, post 5797669: Straw Hats on a rocky shore; copyright line bottom 2%; focus Nami 22%,37%) | the Straw Hats round a radio-show table in headphones, Luffy cheering in the middle, food everywhere | Luffy 47%,57% | https://www.oricon.co.jp/news/2148735/full/ | Takuma Naito (Weekly Shonen Jump editor on One Piece), 14 Nov 2019: "ぼくら担当編集は、このつづりや意味するところを前々から聞かされていました。" ("We, the editors in charge, had been told this spelling and what it means long before.") |
-| 7 | Shanks and Buggy? Missed it. Buggy had a fever. | SHANKS AND BUGGY MISSED IT | https://safebooru.org/images/4168/4574e24f1282238c9093c3754e33b9bc246742ce.jpg (3136x2290, official "F4UR EMPERORS" colour spread by Eiichiro Oda, post 4354529; ONE PIECE logo top, title bottom 30%) | https://safebooru.org/images/1290/f538bc8d3fcb9422f06db92a7e14f658bebe5ee9.jpg (1170x1672, official Toei anime art, post 5642124: Buggy screaming in front of Cross Guild and wanted posters; copyright bottom 2%; focus Buggy 33%,68%) | Buggy and Shanks side by side (Blackbeard and Gear 5 Luffy to the right) | Buggy 15%,38% and Shanks 37%,35% | https://onepiece.fandom.com/wiki/Chapter_967 and https://onepiece.fandom.com/wiki/Chapter_968 | "as they drew close to it, Buggy came down with a fever and he and Shanks stayed behind, with the latter saying they would get there on their own ship in the future." / "After returning from Laugh Tale, Shanks and Buggy are reunited with the rest of Roger Pirates." |
-| 8 | Missed the fucking One Piece. I've gone to work hungover. | MISSED THE ONE PIECE | https://safebooru.org/images/3/33963a0446e23e942fad66aac11675fb7b8aa876.jpg (3072x4096, official coloured pencil art from the One Piece official account, post 5348692; pale paper background) | https://safebooru.org/images/4362/9d97bef4c0a70e429b00fec590284cbdaf7558f2.jpg (1650x1750, official painted art "Art by 百々田", post 5653527: Buggy, Crocodile, Mihawk; credit bottom right; focus Buggy 35%,30%) | Buggy screaming in his huge captain's coat and hat | Buggy 60%,38% | https://onepiece.fandom.com/wiki/Chapter_968 | "The world at large referred to everything that Roger gained as the "One Piece"." (with beat 7: they stayed behind) |
+| 7 | Shanks and Buggy? Missed it. Buggy had a fever. | SHANKS AND BUGGY MISSED IT | https://static.wikia.nocookie.net/onepiece/images/3/30/Shanks_and_Buggy_Apprentices_Thousand_Storm.png (1420x1832, One Piece Thousand Storm game art, "Shanks & Buggy" apprentices unit, One Piece Wiki file; black background) | B: https://safebooru.org/images/1290/f538bc8d3fcb9422f06db92a7e14f658bebe5ee9.jpg (1170x1672, official Toei anime art, post 5642124: Buggy screaming in front of Cross Guild and wanted posters; copyright bottom 2%; focus Buggy 33%,68%) / C: https://safebooru.org/images/4168/4574e24f1282238c9093c3754e33b9bc246742ce.jpg (3136x2290, official "F4UR EMPERORS" colour spread by Eiichiro Oda, post 4354529; ONE PIECE logo top, title bottom 30%) | young Shanks (in the straw hat) and young Buggy arm in arm, grinning, as Roger's cabin boys: the age they missed Laugh Tale | Shanks 31%,23% and Buggy 64%,22% | https://onepiece.fandom.com/wiki/Chapter_967 and https://onepiece.fandom.com/wiki/Chapter_968 | "as they drew close to it, Buggy came down with a fever and he and Shanks stayed behind, with the latter saying they would get there on their own ship in the future." / "After returning from Laugh Tale, Shanks and Buggy are reunited with the rest of Roger Pirates." |
+| 8 | Missed the fucking One Piece. I've gone to work hungover. | MISSED THE ONE PIECE | https://static.wikia.nocookie.net/onepiece/images/3/37/Buggy_Thousand_Storm.png (1156x1799, One Piece Thousand Storm game art, One Piece Wiki file; black background) | B: https://safebooru.org/images/3/33963a0446e23e942fad66aac11675fb7b8aa876.jpg (3072x4096, official coloured pencil art from the One Piece official account, post 5348692; pale paper background) / C: https://safebooru.org/images/4362/9d97bef4c0a70e429b00fec590284cbdaf7558f2.jpg (1650x1750, official painted art "Art by 百々田", post 5653527: Buggy, Crocodile, Mihawk; credit bottom right; focus Buggy 35%,30%) | Buggy full length in his captain's hat and fur coat, grinning, one gloved hand thrust out | Buggy 38%,13% | https://onepiece.fandom.com/wiki/Chapter_968 | "The world at large referred to everything that Roger gained as the "One Piece"." (with beat 7: they stayed behind) |
 | 9 | So never call in sick on treasure day. | NEVER CALL IN SICK | https://safebooru.org/images/4143/026222aa7833c223f9d7f3394b3278e97b690465.jpg (2500x3435, Eiichiro Oda colour art, post 6529505; orange map border round the art, about 7% each side; "EIICHIRO ODA" bottom) | https://safebooru.org/images/1117/4e000aee68fc27b41c43e5c8cbebafb3fdcd8713.png (2000x2897, official anime key art, post 7372506: Luffy leaping, cast behind, treasure chest and gold across the bottom; focus Luffy 30%,25%) | the Straw Hats charging over a beach of gold coins, Luffy grinning at the front | Luffy 50%,52% | none (fake moral) | none |
-| 10 | What made Roger laugh that hard? Comments. | WHAT WAS SO FUNNY? | https://safebooru.org/images/4619/550946c8127ebff3ba084160e99507ba8bf789ff.jpg (1425x2039, official Toei art by Takashi Kojima, post 4977233; copyright line bottom 2%) | none | Rayleigh, of Roger's crew, leaning in with a drink, half a smile | Rayleigh 50%,28% | https://onepiece.fandom.com/wiki/Laugh_Tale (CTA) | "it is currently unknown exactly what they found" |
+| 10 | What made Roger laugh that hard? Comments. | WHAT WAS SO FUNNY? | https://cdn.donmai.us/original/68/65/6865e75fd5a4dc7afd763d8747e72d60.jpg (2047x1447, fan art by musasabiop, Danbooru post 7313542, original Pixiv 114664479; no signature seen in the corners) | B: https://static.wikia.nocookie.net/onepiece/images/9/9d/Rayleigh_First_Mate_Thousand_Storm.png (1441x1757, Thousand Storm game art of young Rayleigh, Roger's first mate; focus 42%,10%) / C: https://safebooru.org/images/4619/550946c8127ebff3ba084160e99507ba8bf789ff.jpg (1425x2039, official Toei art by Takashi Kojima, post 4977233; copyright line bottom 2%) | Roger grinning in the middle of his crew on a boat at sunset, Rayleigh and Gaban behind, young Shanks and Buggy at the right | Roger 58%,37% | https://onepiece.fandom.com/wiki/Laugh_Tale (CTA) | "it is currently unknown exactly what they found" |
 
 Text placement: TOP band (12 to 38%) where the face sits low in frame, LOWER band (55 to 66%) where it sits high.
 Per beat:
-- 1 face 8%: LOWER at 55 to 66% lands on young Buggy's face (58%). Use TOP at 30 to 38%, over Buggy's hat, about 420 px
-  below Roger's face in a 1920 frame. The 9:16 cut (1973 px wide) anchors on the left edge to keep Roger.
-- 2 face 14%, Oden 40%, the kids 57 to 60%: tight. LOWER at 66% over Oden's sash, between the two kids; `pick_band`
-  decides.
+- 1 (new A, 1125x2436) face 33%: LOWER at 58 to 66%, over his red coat and cravat, about 480 px under the mouth. The
+  9:16 cut is the full width (1125 x 2000): anchor it to the BOTTOM edge so the artist's handle (bottom left) stays in;
+  the face at 33% (800 px down) stays inside the cut.
+- 2 (new A, landscape 1914x1151): the 9:16 cut (647 px wide) centres on Oden (33%); the big crewman's face (13%) sits in
+  the cut. Line TOP at 27 to 33%, over his purple vest, between his face and Oden's (55%).
 - 3 landscape 1980x1440: the 9:16 cut (810 px wide) is centred on Luffy (60%). Line LOWER at 62 to 66% over Kiku's
   kimono; Kiku's face (58%,52%) is close, so `pick_band` may move it.
-- 4 face 10%: LOWER at 55 to 66% over the legs. The sheet is on plain white: if `source_gate` reads it as a flat
-  border, this beat has no picture (see gaps).
+- 4 (new A) face 13%: TOP at 30 to 38%, over Luffy's chest and shorts; LOWER would sit on the STAMPEDE logo (55 to
+  80%). (4B, the Nami sheet on plain white, keeps its old note: `source_gate` may read the white as a flat border.)
 - 5 face 32%: LOWER at 58 to 66% over the hair and coat; the cut anchors right on the skull.
 - 6 landscape 2400x1500, face 57%: the cut is centred on Luffy; the title sits in the top 18%. Line TOP at 25 to 35%,
   over the meat and cards, about 420 px above his face.
-- 7 landscape 3136x2290, faces 35 to 38%: the cut (1288 px wide) is centred between Buggy and Shanks (26%). Line LOWER
-  at 58 to 66% over Shanks's fist and sword guard; the F4UR EMPERORS title starts at 70%.
-- 8 face 38%: LOWER at 58 to 66% over the coat.
+- 7 (new A, 1420x1832) faces 22 to 23%: the 9:16 cut (1030 px wide) centres between them (47%). Line LOWER at 55 to
+  66%, over the sash and shorts.
+- 8 (new A, 1156x1799) face 13%: the cut (1012 px wide) centres on him. LOWER at 55 to 66%, over his trousers.
 - 9 face 52%, Franky 25%: TOP at 32 to 38% over Franky's chest and the Sunny's lion. The cut must start below the
   orange border at the top (7%).
-- 10 face 28%: LOWER at 58 to 66% over his shirt.
+- 10 (new A, landscape 2047x1447) face 37%: the 9:16 cut (814 px wide) centres on Roger (58%). LOWER at 58 to 66%,
+  over his open pink shirt.
 The renderer's `pick_band` has the final say.
 
 Where the pictures came from (every URL was read off a Safebooru API listing fetched in this session, tags
@@ -81,6 +90,15 @@ the full one_piece + official_art listing (1,913 posts); every file was download
 - Every 1080+ gol_d._roger post without the official_art tag was checked by tags and source: all are fan art
   (Pixiv, X artists), so none used. Only five Roger posts carry official_art; three are usable here.
 - Every 1080+ one_piece:_stampede post other than 4338971 has no official_art tag: fan art, none used.
+- 13 Dec upgrade: One Piece Wiki files found through the wiki's own API (file search and page image lists for Laugh
+  Tale, Chapter 967, Episode 968, Gol D. Roger, One Piece: Stampede, Eternal Pose); each file's own page read for its
+  source (episode or game). Danbooru API searches (rating general, 1080+ short side): gol_d._roger laughing, laugh_tale,
+  colorized with gol_d._roger / one_piece, shanks_(one_piece) aged_down, buggy_the_clown aged_down,
+  brook_(one_piece) singing, silvers_rayleigh smile. Every chosen file downloaded once into a fresh scratchpad folder,
+  measured with PIL, opened on a gridded preview, corners checked for signatures.
+- Rejected 13 Dec: wiki "Morgans Surprised With Laugh Tale's Eternal Pose" (1920x1080: the Pose is not in shot, only
+  Morgans on a screen), Danbooru 11494659 (watermark would be cropped, see section 2), Bounty Rush Buggy (face about 60
+  px), the OPDCC coloured volumes on archive.org (the item is dark: 403).
 - Rejected after viewing: post 5414504 (tagged Roger, but it is a radio show poster of Luffy, Kin'emon and Momonosuke;
   Roger is not visible), post 3628355 (Oda's 5545x1393 panorama: Roger is a speck and the 9:16 cut is 784 px wide),
   post 1997415 (a Jump crossover spread, not One Piece art).
@@ -113,6 +131,9 @@ makes". Australian spelling throughout ("spelt").
 Description: "Roger's crew found Joy Boy's treasure and burst out laughing, so he named the final island Laugh Tale. In
 Japanese, Raftel and Laugh Tale are the same word. The movie Stampede spelt it first, the last line of Binks' Sake is
 "funny tale", and Shanks and Buggy missed the whole thing."
+
+Credits: (add under the description) "Roger colourisation: @noonvincent (X). Roger Pirates art: musasabiop (Pixiv).
+Shanks, Buggy and Rayleigh art: One Piece Thousand Storm (Bandai Namco)."
 
 Swipe caption: "Laugh Tale: named after a laugh, spelt first in a movie, hiding in Binks' Sake, and Shanks missed it.
 Swipe for the proof."
@@ -177,17 +198,21 @@ Cut or reworded from the brief:
 - **Shanks cried at Roger's answer (chapter 968)**: true, cut for length.
 
 Gaps:
-- **The Stampede Eternal Pose (beat 4)**: no official 1080+ picture of the Eternal Pose with "Laugh Tale" on it was
-  found; every Stampede post at 1080+ but one is fan art. Nami's concept sheet stands in, and it shows a Log Pose, not
-  the Eternal Pose. For Gemini: the Stampede frame of the Laugh Tale Eternal Pose, 1080p official. Beat 4 has no B.
-- **Laugh Tale itself and Roger laughing on the island (beats 1 and 2)**: no official 1080+ picture of the island or of
-  the episode 968 laughing scene was found. For Gemini: episode 968 frames of the crew laughing on Laugh Tale.
+- **The Stampede Eternal Pose (beat 4)**: STILL OPEN. No fan colourisation, fan art or 1080+ frame of the Eternal Pose
+  with "Laugh Tale" on it was found (13 Dec: One Piece Wiki file search, Danbooru, web search). The Oda Stampede poster
+  is now 4A (it names the film the line is about); Nami's sheet is 4B. For Gemini: the Stampede frame of the Laugh Tale
+  Eternal Pose, 1080p.
+- **Roger laughing on Laugh Tale (beat 1)**: CLOSED 13 Dec. 1A is noonvincent's colourisation of the laughing Roger,
+  1B the episode 968 frame of the same moment.
+- **The episode 968 laughing crew (beat 2)**: CLOSED 13 Dec. 2A is the episode 968 frame of the crew laughing (anime
+  still: no fan piece of this moment found).
+- **Laugh Tale the island itself**: still no 1080+ picture (wiki infobox is 1720x646). Not needed by any line.
 - **Raftel and the editors (beats 3 and 6)**: nothing to picture literally; Oda colour spreads and crew art stand in.
-- **Beat 10 has no B**: eighteen usable official pictures were found for twenty slots.
-- **Roger's face for the first frame**: about 12% of the 2480 px width (about 310 px). An 80% crop is about 390 px wide,
-  scaled up about 2.8x; the look gate must check it at phone size. If soft, this is a GAP for Gemini (a larger official
-  Roger face, 1080+ across the face).
-- **Reuse across packages**: 1A, 2A, 7A and 9B also sit in the 14 Dec Shanks package (see section 2).
+- **Beat 5 fandom option**: the one fan piece of Brook singing (NoburuArt) cannot be cut to 9:16 without losing its
+  watermark, so beat 5 stays on official art.
+- **First-frame face**: CLOSED. New 1A's face is about 650 px wide (section 8).
+- **Reuse across packages**: old 1A, 2A and 7A (14 Dec Shanks package) are now C options only. 9B still repeats the 14
+  Dec package (treasure key art): use 9A only.
 
 ## 6. Length
 
@@ -354,14 +379,13 @@ crude word (P***ED, chunk 4, about 5 s in), as VOICE.md keeps swearing out of on
 
 No intro cards. Each build opens on a face filling at least 80% of the frame width from frame 1.
 
-- Slideshow: 1A (slide 1), crop "face fills 80%+ width" centred on Roger's face at 30%,8%
+- Slideshow: 1A (slide 1), crop "face fills 80%+ width" centred on Roger's face at 50%,33%
 - Narrated: 1A, same crop, then the beat holds on it
 - TikTok video: 1A, same crop
 
-Face check (measured on the gridded preview, 12 Dec): Roger's face is about 12% of the 2480 px width, about 310 px, so
-an 80% crop is about 390 px wide and is scaled up about 2.8x. That is a big push; the look gate must check it at phone
-size. If it reads soft, open on the 1A face at 50% width instead and log the GAP for Gemini (section 5). 1B's Roger
-face is about 20% of 1080 px, smaller in pixels.
+Face check (13 Dec, new 1A, gridded preview and a full-size crop of the face): Roger's face runs about 20% to 80% of
+the 1125 px width, about 650 px, so an 80% crop is about 810 px wide, scaled up about 1.3x; the line work is sharp at
+full size. 1B (episode 968 frame) is the swap: its face fills the whole 1080 px height.
 
 ### Movement (narrated build; the TikTok video uses the same beats for its lines)
 
@@ -369,16 +393,16 @@ Hard cuts only, no shake anywhere. Seconds are at the clone's 120 wpm. Stills ho
 
 | # | Line | Picture | Dwell | Move | Caption | Noun check |
 |---|---|---|---|---|---|---|
-| 1 | Roger named the final island after a laugh. | 1A | 4.0 s | slow zoom-out from the face crop | TOP 30 to 38% | ok: Roger laughing |
-| 2 | His crew found Joy Boy's treasure and pissed themselves laughing. | 2A | 5.0 s | vertical pan down from Roger to Oden's grin | LOWER at 66% | part: the crew grinning, no treasure |
+| 1 | Roger named the final island after a laugh. | 1A | 4.0 s | slow zoom-out from the face crop | LOWER 58 to 66% | ok: Roger laughing (the chapter 967 moment, coloured) |
+| 2 | His crew found Joy Boy's treasure and pissed themselves laughing. | 2A | 5.0 s | horizontal pan from Oden (33%) to Rayleigh (53%) | TOP 27 to 33% | ok: the crew laughing on Laugh Tale (episode 968); no treasure in shot |
 | 3 | Raftel? Same word. In Japanese it's Rafuteru. | 3A | 3.5 s | slow zoom-in on Luffy | LOWER 62 to 66% | NOUN: no island, no name on screen; the on-screen text carries it |
-| 4 | Stampede spelt it first. On an Eternal Pose. | 4A | 4.0 s | slow zoom-in on the wrist pose at 18%,44% | LOWER 55 to 66% | NOUN: a Log Pose from Stampede art, not the Eternal Pose (section 5 gap) |
+| 4 | Stampede spelt it first. On an Eternal Pose. | 4A | 4.0 s | slow vertical pan down from Luffy to the STAMPEDE logo | TOP 30 to 38% | part: Stampede (the poster and its logo), no Eternal Pose (section 5 gap) |
 | 5 | Binks' Sake ends on funny tale. Roger quoted it, then named it. | 5A | 6.0 s, 1.0 s OVER | slow zoom-in on the mic | LOWER 58 to 66% | part: Brook singing (Binks' Sake is his song in the story), no Roger |
 | 6 | How long did Oda know the spelling? His editors were told way before. (open loop) | 6A | 6.5 s, 1.5 s OVER | horizontal pan across the table to Luffy | TOP 25 to 35% | NOUN: no editors; the crew laughing stands in |
-| 7 | Shanks and Buggy? Missed it. Buggy had a fever. | 7A | 4.5 s | horizontal pan from Buggy to Shanks | LOWER 58 to 66% | ok: Buggy and Shanks |
-| 8 | Missed the fucking One Piece. I've gone to work hungover. | 8A | 5.0 s | slow zoom-in on Buggy's face | LOWER 58 to 66% | ok: Buggy (a joke line) |
+| 7 | Shanks and Buggy? Missed it. Buggy had a fever. | 7A | 4.5 s | horizontal pan from Shanks to Buggy | LOWER 55 to 66% | ok: young Shanks and Buggy |
+| 8 | Missed the fucking One Piece. I've gone to work hungover. | 8A | 5.0 s | slow zoom-in on Buggy's face | LOWER 55 to 66% | ok: Buggy (a joke line) |
 | 9 | So never call in sick on treasure day. | 9A | 4.0 s | vertical pan down to the gold | TOP 32 to 38% | ok: treasure |
-| 10 | What made Roger laugh that hard? Comments. | 10A | 3.5 s | slow zoom-in on Rayleigh | LOWER 58 to 66% | part: Rayleigh, of Roger's crew, no Roger |
+| 10 | What made Roger laugh that hard? Comments. | 10A | 3.5 s | slow zoom-in on Roger | LOWER 58 to 66% | ok: Roger grinning with his crew |
 
 Beats 5 and 6 run over. Where the look gate passes both pictures, split them on the B option instead of holding (5A
 then 5B at "Roger quoted it"; 6A then 6B at "His editors"), so no still holds past 5 s. Beat 5's note that Binks' Sake is
