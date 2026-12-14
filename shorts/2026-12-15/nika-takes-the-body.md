@@ -492,24 +492,29 @@ this topic: **the bill**. The claim flat, then each Gear's cost climbing, an hon
 reframe from the people who know the fruit, the takeover told through the chapter 1200 panel's own dialogue, and a close
 that restates the hook as a question. No "say" notes or bracket cues: read as written.
 
+**Draft gate, 14 Dec (PR 79 7696678005):** re-swept. Fixed: the Gear 2 / Gear 3 / Gear 4 lines all opened the same way
+(parallel stack), now three different shapes; "Every Gear ... Every Gear ..." (repeated construction) is one line; "Here's the
+theory" and "But listen to the people who know this fruit" (narrator flourishes) rewritten; "Then it awakens" / "And then
+Elbaf" (same opener twice) now "At Elbaf". Facts unchanged. Read aloud, banned sweep run mechanically: none found.
+
 ### Script
 
 ```text
 Nika just took Luffy's body.
 That part isn't a theory. In chapter 1198 the fruit's will takes over, and Luffy turns into something that laughs like a monkey and attacks whoever is closest, friend or not.
-Here's the theory. What if it started back at Gear 2?
-Look at what every Gear cost him.
-Gear 2 pumps his blood so hard that Lucci reckoned it would shorten his life.
-Gear 3 blows his bones up with air, and afterwards he shrinks, tiny, for about as long as he used it.
-Gear 4 eats so much Haki that in the Doflamingo fight, once it runs out, he can't use any for ten minutes.
-Every Gear, Luffy got stronger. Every Gear, his body paid for it.
+The question is whether it started back at Gear 2.
+Look at the bill.
+Lucci reckoned that pumping his blood that hard for Gear 2 would shorten his life.
+Blowing his bones up with air for Gear 3 left him shrunk, tiny, for about as long as he'd used it.
+And in the Doflamingo fight, Gear 4 burned through so much Haki that once it ran out he couldn't use any for ten minutes.
+He got stronger each time, and his body picked up the bill.
 Now, fair's fair. Luffy built Gear 2 himself, after watching CP9 use Shave. Nobody in the manga says Nika was pulling strings back then.
-But listen to the people who know this fruit.
+The people who know this fruit tell a different story.
 During Wano, the Five Elders admit the Government chased it for 800 years and kept losing it, and they wonder if the fruit's own will was dodging them.
 And Kaido says a fruit awakens when the user's mind and body finally catch up to it.
 Catch up. So maybe every Gear was a body getting ready to hold something bigger.
 Then it awakens. Gear 5. White hair, that laugh, the happiest he's ever looked.
-And then Elbaf. Imu nearly kills him, again and again, and that's when the will moves in.
+At Elbaf, Imu nearly kills him, again and again, and that's when the will moves in.
 Chapter 1200. Sanji kicks Nika before he can hit Dorry and Brogy. For a second, Luffy's face breaks back through, and the two of them argue over one body. Nika says, "Your body's about to die, Monkey D. Luffy." Luffy screams back, "Don't be stupid, I'm alive, aren't I! It's my body, so don't move on your own!"
 Across the island, Gaban asks Usopp if he knows the Jailer Beasts of Impel Down. Awakened Zoans. When a Zoan awakens, he says, the fruit's will tries to consume the user.
 Usopp doesn't get it. Luffy's not a Zoan. Except he is. He always was.
@@ -520,7 +525,7 @@ Nika has Luffy's body.
 Who gives it back?
 ```
 
-433 words. 2:53 at 150 wpm, 2:42 at 160 wpm, 2:33 at 170 wpm. Inside 2 to 3 minutes at every pace in his band.
+431 words. About 2:52 at 150 wpm, 2:42 at 160 wpm, 2:32 at 170 wpm. Inside 2 to 3 minutes at every pace in his band.
 
 Standard check: claim flat in line 1 and proven in line 2; theory named as theory in line 3 and again near the end ("The
 manga hasn't said that"); the stack climbs (life, size, Haki, then the body); the turn (he built Gear 2 himself) and the
