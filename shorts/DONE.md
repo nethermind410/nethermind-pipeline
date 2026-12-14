@@ -8,6 +8,7 @@ Refresh this list from the channel before writing pitches, and add any subject C
 - Super Saiyan blond hair (Blond = Less Work, killed 10 Dec as "already done"; also on the channel, unlisted, 7O7lgMD_5t0)
 
 ## On the channel (newest first, title | id | status | date)
+- Tue 15 Dec 6:09am AEDT: UgNJLhuR0CM "Jujutsu Kaisen Is Anime Of The Year. Again." long-form 2:11, public. Not a Claude package; script not checked.
 - 2026-12-14 Why Goku Has A Tail | EnNOCfXqgiQ | unlisted
 - 2026-12-14 Goku's Name Is Stolen From A 400 Year Old Book | C6kFwsnwK5s | public
 - 2026-12-14 Goku Is The Monkey King | oODDcYm55So | public
