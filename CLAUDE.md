@@ -147,6 +147,13 @@ and 18 to 25 minute shapes are superseded.
 **The script standard for EVERY package, Shorts and long-form, every series (same ruling):** written narrative. Claim
 stated flat up front, one idea per line, a reframe, stakes that rise, proof carried as quoted dialogue or panels, a
 close that lands. Never statement stacks, never narration describing the pictures.
+**The draft gate (his ruling 14 Dec, PR 79 7696678005: "don't just put a Bandaid on... script writing is super important
+and when you give me ai slop it's annoys me").** Every script, at draft, before build, and the package says it ran the gate
+line by line: (1) written narrative, not a list of facts read in a row (reference: BLACK NIKA, 3E0Zw0u5J_s); (2) no
+repeated constructions: no phrase or sentence shape repeats across lines, a list of names goes in ONE flowing sentence;
+(3) read it aloud at speaking pace; (4) his voice, a take, pick a side; (5) hook is the strongest claim, flat, line one,
+no narrator flourishes; (6) every line names something the picture shows; (7) mechanical banned sweep: mate, bastard,
+bloke, hype, here's the catch, stay with me, plant my flag, sit with that, ladder. A script that fails is not built.
 
 He gave you a brief on 28 Nov: you run the flagship essays end to end as written work. Subjects are open to
 any anime or manga since 29 Nov ("The flagship is whatever fucking works"); results decide what is kept. **Read

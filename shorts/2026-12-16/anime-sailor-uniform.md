@@ -39,7 +39,7 @@ pauses). Beats not named are not used. Facts are unchanged: every claim is still
 | Anime schoolgirls dress like sailors, and you can blame a four-year-old prince. | 1, 2 |
 | In 1846 he got painted in a mini British navy uniform, | 3 |
 | reportedly a hundred thousand people came to gawk, and kids' clothes went sailor. | 4 |
-| In 1921 a Fukuoka headmistress wanted girls who could move, so she chose the sailor suit. | 5 |
+| Come 1921, a Fukuoka headmistress wanted girls who could move, so she chose the sailor suit. | 5 |
 | A Kyoto school swears it beat her by a year. Fukuoka put up a birthplace sign anyway. | 6, 7 |
 | Two schools, one fucking collar. | 8 |
 | Even Sailor Moon's suits were her editor's idea. | 9 |
