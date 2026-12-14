@@ -21,6 +21,40 @@ not checked from here). MONTAGEM GLORIA, ZORA and NEON BLADE stay out.
 Thumbnail (Anton): Dio lying in his coffin, neck scar showing (Picture 10A, ym_jel), filling the frame, two huge words:
 100 YEARS. Words kept in the centre of the frame. No arrows, circles or pointer marks.
 
+## 0. DRAFT GATE, 14 Dec (Courtney's ruling, PR 79 comment 7696678005). THIS SCRIPT WINS.
+
+This swept script replaces the script in section 3 and every narrated-cut line further down. The beat table's
+pictures stay as picked; each line below names the beats it runs over (split the line across them at the natural
+pauses). Beats not named are not used. Facts are unchanged: every claim is still the one proven in the fact gate below.
+
+**Script (99 words, about 50 s at the clone's 120 wpm):**
+
+| Line | Beats |
+|---|---|
+| Dio can die, even though Araki started him with no weakness planned. | 1, 2, 3 |
+| Jonathan hits him with Hamon, so Dio cuts off his own head, | 4, 5, 6 |
+| sticks it on Jonathan's corpse and wears him like a fucking onesie. | 7, 8, 9 |
+| A century later his coffin gets fished off the sea floor by accident. | 10, 11, 12 |
+| I get a sore neck from one nap. | 13, 14 |
+| He drains Joseph's blood, Jotaro still splits his head in two, | 15, 16, 17 |
+| and they revive Joseph with blood from that stolen body. | 18, 19 |
+| In the end the desert sun finishes him for good. Pack a brolly. | 20, 21, 22, 23 |
+| Dio can die. Who's the next untouchable? Comments. | 24, 25, 26, 27 |
+
+**What failed and was re-cut:**
+
+- Hook was a question ("Dio can die?"); now the flat claim.
+- Three-word fragments ("Jonathan Hamons him. Dio cuts his own head off. Sticks it on...") joined into one cause-and-effect sentence.
+- "Drains Joseph's blood. / They revive Joseph..." joined so the payback reads as one beat of story.
+
+**Gate, line by line:** (1) written narrative: the hook claim, then cause and effect into a close that restates it, PASS.
+(2) no repeated constructions: each line checked against the others for the same opening word and sentence shape, PASS.
+(3) read aloud at speaking pace, line by line, PASS. (4) his voice: one first-person take and one swear, PASS.
+(5) hook is the flat strongest claim, picturable, PASS. (6) every line names something the picture shows, PASS.
+(7) banned-word sweep run mechanically (mate, bastard, bloke, hype, here's the catch, stay with me, plant my flag,
+sit with that, ladder): none found, PASS.
+
+
 ## 1. Hook
 
 - **On screen, first second (caps, 3 words):** DIO CAN DIE?

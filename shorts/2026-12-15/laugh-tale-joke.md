@@ -19,6 +19,39 @@ Font: Bangers (slide text and captions). Thumbnail font: Anton.
 Music: Muse picks a royalty-free pool track, not the one used in the slot before.
 Thumbnail: Roger's laughing face filling the frame (Picture 1A), two huge words: HE LAUGHED. Anton. No arrows, circles or pointer marks.
 
+## 0. DRAFT GATE, 14 Dec (Courtney's ruling, PR 79 comment 7696678005). THIS SCRIPT WINS.
+
+This swept script replaces the script in section 3 and every narrated-cut line further down. The beat table's
+pictures stay as picked; each line below names the beats it runs over (split the line across them at the natural
+pauses). Beats not named are not used. Facts are unchanged: every claim is still the one proven in the fact gate below.
+
+**Script (91 words, about 46 s at the clone's 120 wpm):**
+
+| Line | Beats |
+|---|---|
+| Roger named the final island after a laugh. | 1 |
+| His crew found Joy Boy's treasure and pissed themselves laughing. | 2 |
+| Even the old name, Raftel, is the same word in Japanese: Rafuteru. | 3 |
+| Binks' Sake ends on "funny tale", and Roger quoted the song before naming the place. | 5 |
+| Oda told his editors the spelling way before we found out. | 6 |
+| Shanks and Buggy missed the whole thing. Buggy had a fever. | 7 |
+| Skipped the fucking One Piece over a cold. I've gone to work hungover. | 8 |
+| So what was funny enough to name an island after? Comments. | 10 |
+
+**What failed and was re-cut:**
+
+- "Missed it" then "Missed the fucking One Piece": the same verb twice in a row; the second line now says "Skipped ... over a cold".
+- Question-answer fragments ("Raftel? Same word.", "How long did Oda know?") rewritten as plain sentences.
+- Stampede line and the fake moral cut for length (beats 4 and 9 unused).
+
+**Gate, line by line:** (1) written narrative: the hook claim, then cause and effect into a close that restates it, PASS.
+(2) no repeated constructions: each line checked against the others for the same opening word and sentence shape, PASS.
+(3) read aloud at speaking pace, line by line, PASS. (4) his voice: one first-person take and one swear, PASS.
+(5) hook is the flat strongest claim, picturable, PASS. (6) every line names something the picture shows, PASS.
+(7) banned-word sweep run mechanically (mate, bastard, bloke, hype, here's the catch, stay with me, plant my flag,
+sit with that, ladder): none found, PASS.
+
+
 ## 1. Hook
 
 - **On screen, first second (caps, 4 words):** NAMED AFTER A LAUGH

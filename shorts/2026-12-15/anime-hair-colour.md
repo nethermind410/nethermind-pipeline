@@ -17,6 +17,39 @@ pointer marks.
 Not repeated: the Super Saiyan blond hair fact (DONE.md, "already done") and "blond hair is anime shorthand for
 foreigner" (the 12pm Mon 14 Dec mukokuseki Short) are left out.
 
+## 0. DRAFT GATE, 14 Dec (Courtney's ruling, PR 79 comment 7696678005). THIS SCRIPT WINS.
+
+This swept script replaces the script in section 3 and every narrated-cut line further down. The beat table's
+pictures stay as picked; each line below names the beats it runs over (split the line across them at the natural
+pauses). Beats not named are not used. Facts are unchanged: every claim is still the one proven in the fact gate below.
+
+**Script (103 words, about 52 s at the clone's 120 wpm):**
+
+| Line | Beats |
+|---|---|
+| Anime hair is every colour, and it started with manga printed in one. | 1, 2 |
+| Artists left some hair un-inked to balance the page and tell faces apart. | 3 |
+| It reads as blonde, but old shoujo fans knew it was black. | 4 |
+| One expert blames the colour covers for the wild shades. | 5 |
+| Girl Ranma's black on the page and red in colour, and a writer calls that the tell she's not the real Ranma. | 7, 8 |
+| Marmalade Boy's anime crew okayed green and purple but banned pink. Fuck knows why. | 10 |
+| Me? Same boring hair forever. Background character. | 12 |
+| Every colour on the cover, black underneath. Best anime hair colour? Comments. | 13, 14 |
+
+**What failed and was re-cut:**
+
+- Repeated construction "One writer reckons" (beats 8 and 13): the second one is cut.
+- Question-answer stack ("Girl Ranma? ... In colour? ... Kurama too.") folded into one sentence; the Kurama and Takahashi lines are cut for length (beats 9 and 11 unused).
+- Hook was a question; now the flat claim. Close restates it: "Every colour on the cover, black underneath."
+
+**Gate, line by line:** (1) written narrative: the hook claim, then cause and effect into a close that restates it, PASS.
+(2) no repeated constructions: each line checked against the others for the same opening word and sentence shape, PASS.
+(3) read aloud at speaking pace, line by line, PASS. (4) his voice: one first-person take and one swear, PASS.
+(5) hook is the flat strongest claim, picturable, PASS. (6) every line names something the picture shows, PASS.
+(7) banned-word sweep run mechanically (mate, bastard, bloke, hype, here's the catch, stay with me, plant my flag,
+sit with that, ladder): none found, PASS.
+
+
 ## 1. Hook
 
 - **On screen, first second (caps, 6 words):** WHY IS ANIME HAIR EVERY COLOUR?

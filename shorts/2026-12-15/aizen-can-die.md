@@ -18,6 +18,40 @@ not checked from here). MONTAGEM GLORIA, ZORA and NEON BLADE stay out.
 Thumbnail (Anton): Aizen blindfolded in his Muken chair (Picture 4B, the TYBW episode 31 frame) filling the frame, two huge words: 20,000 YEARS.
 Words kept in the centre of the frame. No arrows, circles or pointer marks.
 
+## 0. DRAFT GATE, 14 Dec (Courtney's ruling, PR 79 comment 7696678005). THIS SCRIPT WINS.
+
+This swept script replaces the script in section 3 and every narrated-cut line further down. The beat table's
+pictures stay as picked; each line below names the beats it runs over (split the line across them at the natural
+pauses). Beats not named are not used. Facts are unchanged: every claim is still the one proven in the fact gate below.
+
+**Script (98 words, about 49 s at the clone's 120 wpm):**
+
+| Line | Beats |
+|---|---|
+| The Hōgyoku made Aizen immortal. Killing him was off the table. | 1 |
+| Ichigo burned his Soul Reaper powers on one attack, and Aizen survived it. | 2 |
+| So Urahara cheated with a seal he'd already planted. | 3 |
+| That buys Aizen eighteen thousand eight hundred years in Muken. | 4 |
+| He mouthed off, got gagged, and earned twelve hundred more. I've had detention for less. | 5 |
+| Then Shunsui needs him against Yhwach. Aizen fights strapped to his fucking chair, | 6, 7 |
+| nearly gets killed so Ichigo can land the hit, | 8 |
+| and walks himself back to his cell. | 9 |
+| Immortal, and home before curfew. Who could actually kill Aizen? Comments. | 10 |
+
+**What failed and was re-cut:**
+
+- Hook was a question ("Aizen can die?"); now the flat claim, picturable on the Hōgyoku.
+- Statement stack (lines 6 to 9 each a fresh fragment starting "Then", "Squares up", "Nearly", "Then") joined into one flowing sentence; the second "Then" is gone.
+- Cut "No funeral then" and the fake moral line so the close restates the hook ("Immortal, and home before curfew").
+
+**Gate, line by line:** (1) written narrative: the hook claim, then cause and effect into a close that restates it, PASS.
+(2) no repeated constructions: each line checked against the others for the same opening word and sentence shape, PASS.
+(3) read aloud at speaking pace, line by line, PASS. (4) his voice: one first-person take and one swear, PASS.
+(5) hook is the flat strongest claim, picturable, PASS. (6) every line names something the picture shows, PASS.
+(7) banned-word sweep run mechanically (mate, bastard, bloke, hype, here's the catch, stay with me, plant my flag,
+sit with that, ladder): none found, PASS.
+
+
 ## 1. Hook
 
 - **On screen, first second (caps, 3 words):** AIZEN CAN DIE?

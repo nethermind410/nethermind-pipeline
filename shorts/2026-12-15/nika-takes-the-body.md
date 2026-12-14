@@ -10,6 +10,39 @@ source.
 up front, one idea per line, a reframe, stakes that rise, proof carried as quoted dialogue or panels, a close that lands.
 No statement stacks, no narrating the pictures.
 
+## 0. DRAFT GATE, 14 Dec (Courtney's ruling, PR 79 comment 7696678005). THIS SCRIPT WINS.
+
+This swept script replaces the script in section 3 and every narrated-cut line further down. The beat table's
+pictures stay as picked; each line below names the beats it runs over (split the line across them at the natural
+pauses). Beats not named are not used. Facts are unchanged: every claim is still the one proven in the fact gate below.
+
+**Script (103 words, about 52 s at the clone's 120 wpm):**
+
+| Line | Beats |
+|---|---|
+| Nika just took Luffy's body. Was he waiting for it since Gear 2? | 1 |
+| Every Gear cost Luffy something: his life by Lucci's guess, his size, then ten minutes of Haki. | 2, 3, 4 |
+| Luffy built Gear 2 himself, sure. But Kaido says a fruit only awakens once your body catches up. | 5 |
+| Chapter 1200: an awakened fruit's will tries to consume you. Ask the Jailer Beasts. | 6 |
+| Nika tells him his body's about to die, and Luffy screams back, "It's my body!" | 7 |
+| A chapter later Nika shoves him down anyway. | 8 |
+| I need coffee to wake up. Luffy needs a fucking exorcist. | 9 |
+| Who gives Luffy his body back? Comments. | 10 |
+
+**What failed and was re-cut:**
+
+- Parallel stacking "Gear 2? ... Gear 3 ... Gear 4?" (three lines, same shape): now one flowing sentence over beats 2 to 4.
+- "Fair's fair ... But Kaido says" kept as the reframe, shortened.
+- "Never wake the monkey" cut (a narrator flourish).
+
+**Gate, line by line:** (1) written narrative: the hook claim, then cause and effect into a close that restates it, PASS.
+(2) no repeated constructions: each line checked against the others for the same opening word and sentence shape, PASS.
+(3) read aloud at speaking pace, line by line, PASS. (4) his voice: one first-person take and one swear, PASS.
+(5) hook is the flat strongest claim, picturable, PASS. (6) every line names something the picture shows, PASS.
+(7) banned-word sweep run mechanically (mate, bastard, bloke, hype, here's the catch, stay with me, plant my flag,
+sit with that, ladder): none found, PASS.
+
+
 ## 0. READ FIRST: what the chapters say against the request
 
 | The request says | What the pages opened today say | What the package does |

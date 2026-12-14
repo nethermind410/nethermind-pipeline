@@ -20,6 +20,39 @@ Music: Muse picks a royalty-free pool track, not the one used in the slot before
 Thumbnail: Luffy's grin under the brim filling the frame (Picture 1A), two huge words in Anton: KING'S HAT. No arrows,
 circles or pointer marks.
 
+## 0. DRAFT GATE, 14 Dec (Courtney's ruling, PR 79 comment 7696678005). THIS SCRIPT WINS.
+
+This swept script replaces the script in section 3 and every narrated-cut line further down. The beat table's
+pictures stay as picked; each line below names the beats it runs over (split the line across them at the natural
+pauses). Beats not named are not used. Facts are unchanged: every claim is still the one proven in the fact gate below.
+
+**Script (100 words, about 50 s at the clone's 120 wpm):**
+
+| Line | Beats |
+|---|---|
+| Luffy's hat belonged to the Pirate King first. | 1 |
+| Roger handed it to a kid on his crew called Shanks, | 2 |
+| and Shanks gave it to little Luffy: bring it back when you're a great pirate. | 3 |
+| Buggy found out it was Shanks's and stomped on it. Petty little fucker. | 4 |
+| Ten years on, Shanks holds it again at Marineford and still sends it back through Buggy. | 6 |
+| I can't get a lighter back after ten minutes. | 7 |
+| Meanwhile Imu keeps a giant straw hat on ice, and Joyboy turns up in one like Luffy's. Same hat? Not confirmed. | 8, 9 |
+| So whose hat was it first? Comments. | 11 |
+
+**What failed and was re-cut:**
+
+- Repeated shape "X wore it ..., then ..." (Roger, then Shanks) folded into one chain.
+- "Good question" / "Nobody's said" (two lines saying the same) cut to one: "Same hat? Not confirmed." (beat 5 unused).
+- "Then there's Imu" (narrator flourish) and the fake moral cut (beat 10 unused).
+
+**Gate, line by line:** (1) written narrative: the hook claim, then cause and effect into a close that restates it, PASS.
+(2) no repeated constructions: each line checked against the others for the same opening word and sentence shape, PASS.
+(3) read aloud at speaking pace, line by line, PASS. (4) his voice: one first-person take and one swear, PASS.
+(5) hook is the flat strongest claim, picturable, PASS. (6) every line names something the picture shows, PASS.
+(7) banned-word sweep run mechanically (mate, bastard, bloke, hype, here's the catch, stay with me, plant my flag,
+sit with that, ladder): none found, PASS.
+
+
 ## 1. Hook
 
 - **On screen, first second (caps, 4 words):** THE PIRATE KING'S HAT

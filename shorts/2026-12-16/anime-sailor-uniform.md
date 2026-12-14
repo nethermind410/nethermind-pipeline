@@ -26,6 +26,40 @@ Not repeated: nothing from DONE.md or the 10 to 16 Dec folders (sweat drop, red 
 colour, mukokuseki, JoJo pose, Super Saiyan blond). The boys' gakuran (Prussian army coat) is a proven spare, left out
 to keep one subject.
 
+## 0. DRAFT GATE, 14 Dec (Courtney's ruling, PR 79 comment 7696678005). THIS SCRIPT WINS.
+
+This swept script replaces the script in section 3 and every narrated-cut line further down. The beat table's
+pictures stay as picked; each line below names the beats it runs over (split the line across them at the natural
+pauses). Beats not named are not used. Facts are unchanged: every claim is still the one proven in the fact gate below.
+
+**Script (94 words, about 47 s at the clone's 120 wpm):**
+
+| Line | Beats |
+|---|---|
+| Anime schoolgirls dress like sailors, and you can blame a four-year-old prince. | 1, 2 |
+| In 1846 he got painted in a mini British navy uniform, | 3 |
+| reportedly a hundred thousand people came to gawk, and kids' clothes went sailor. | 4 |
+| In 1921 a Fukuoka headmistress wanted girls who could move, so she chose the sailor suit. | 5 |
+| A Kyoto school swears it beat her by a year. Fukuoka put up a birthplace sign anyway. | 6, 7 |
+| Two schools, one fucking collar. | 8 |
+| Even Sailor Moon's suits were her editor's idea. | 9 |
+| Me? Polo shirt. Never saved the moon. | 10 |
+| Who gets the credit? Comments. | 12 |
+
+**What failed and was re-cut:**
+
+- Hook was a question; now the flat claim with the prince in it.
+- Fragment stack ("1846. A little prince, a mini navy uniform, a portrait.") rewritten as a sentence; the Kyoto and sign lines joined.
+- Fake moral "Dress for the job you want. Navy." cut (beat 11 unused); the close asks who gets the credit, back to the hook.
+
+**Gate, line by line:** (1) written narrative: the hook claim, then cause and effect into a close that restates it, PASS.
+(2) no repeated constructions: each line checked against the others for the same opening word and sentence shape, PASS.
+(3) read aloud at speaking pace, line by line, PASS. (4) his voice: one first-person take and one swear, PASS.
+(5) hook is the flat strongest claim, picturable, PASS. (6) every line names something the picture shows, PASS.
+(7) banned-word sweep run mechanically (mate, bastard, bloke, hype, here's the catch, stay with me, plant my flag,
+sit with that, ladder): none found, PASS.
+
+
 ## 1. Hook
 
 - **On screen, first second (caps, 6 words):** WHY DO THEY DRESS LIKE SAILORS?

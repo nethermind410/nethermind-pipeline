@@ -42,6 +42,40 @@ Thumbnail: Picture 1A (@iamosix2's three admirals on their thrones, 4096x3859) c
 artist's handle kept in frame. Two huge words: REAL ACTORS. Anton. No arrows, circles or pointer marks. Words in the
 centre of the frame.
 
+## 0. DRAFT GATE, 14 Dec (Courtney's ruling, PR 79 comment 7696678005). THIS SCRIPT WINS.
+
+This swept script replaces the script in section 3 and every narrated-cut line further down. The beat table's
+pictures stay as picked; each line below names the beats it runs over (split the line across them at the natural
+pauses). Beats not named are not used. Facts are unchanged: every claim is still the one proven in the fact gate below.
+
+**Script (95 words, about 48 s at the clone's 120 wpm):**
+
+| Line | Beats |
+|---|---|
+| One Piece's admirals are real actors, and Oda admitted it. | 1, 2 |
+| A fan named the first three and Oda wrote back, "All of them are correct." | 3, 4, 5 |
+| Aokiji's Yusaku Matsuda, Kizaru's Kunie Tanaka, and Akainu's Bunta Sugawara, the boiler man from Spirited Away. | 6, 7, 8, 9 |
+| So Kamaji cooked Ace. Childhood, fucking cancelled. | 10, 11 |
+| His reason? "Simply because I like them." | 12, 13 |
+| Fujitora came later, off Shintaro Katsu's Zatoichi, "basically doppelgangers". | 16, 17 |
+| And Ryokugyu's actor Yoshio Harada once played a man called Aramaki. That's Ryokugyu's real name. | 18, 19, 20 |
+| Be nice to old actors. One day they're admirals. | 21, 22 |
+| Who should play the next one? Comments. | 23 |
+
+**What failed and was re-cut:**
+
+- Name stack "Aokiji's X. Kizaru's Y. And Akainu? Z." is now ONE flowing sentence.
+- Repeated shape "A fan named..." / "A fan asked..." : the birthday line is cut (beats 14 and 15 unused).
+- Hook now says "and Oda admitted it", so the proof lands in line 1.
+
+**Gate, line by line:** (1) written narrative: the hook claim, then cause and effect into a close that restates it, PASS.
+(2) no repeated constructions: each line checked against the others for the same opening word and sentence shape, PASS.
+(3) read aloud at speaking pace, line by line, PASS. (4) his voice: one first-person take and one swear, PASS.
+(5) hook is the flat strongest claim, picturable, PASS. (6) every line names something the picture shows, PASS.
+(7) banned-word sweep run mechanically (mate, bastard, bloke, hype, here's the catch, stay with me, plant my flag,
+sit with that, ladder): none found, PASS.
+
+
 ## 1. Hook
 
 - **On screen, first second (caps, 4 words):** 5 ADMIRALS, REAL ACTORS
