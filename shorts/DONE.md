@@ -8,6 +8,7 @@ Refresh this list from the channel before writing pitches, and add any subject C
 - Super Saiyan blond hair (Blond = Less Work, killed 10 Dec as "already done"; also on the channel, unlisted, 7O7lgMD_5t0)
 
 ## On the channel (newest first, title | id | status | date)
+- Tue 15 Dec 3:53-3:55pm AEDT (12pm slot, late): Laugh Tale SDmUwM7yDGc "Roger Named The Final Island After A Laugh" (20 s) + ExykJOmWP5Y "Raftel Was Always Laugh Tale" (40 s). Public.
 - Tue 15 Dec 9:03-9:05am AEDT (7am and 8am slots, late): Aizen Dr3XXGcHiuo (20 s) + rNWFeYvTINI (40 s); Hair colour SMDSH_ptCPM (20 s) + 1ZZH6EOwOjE (38 s). All public.
 - Tue 15 Dec 6:09am AEDT: UgNJLhuR0CM "Jujutsu Kaisen Is Anime Of The Year. Again." long-form 2:11, public. Not a Claude package; script not checked.
 - 2026-12-14 Why Goku Has A Tail | EnNOCfXqgiQ | unlisted
