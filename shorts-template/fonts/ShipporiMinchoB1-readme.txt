@@ -1,0 +1,1 @@
+Shippori Mincho B1 ExtraBold (Demon Slayer: Taisho-era Japanese serif look). Google Fonts, SIL Open Font License 1.1: commercial use allowed. Subset to Latin with pyftsubset to keep it small. Licence: ShipporiMinchoB1-OFL.txt.

@@ -1,0 +1,71 @@
+{
+ "slug": "haki-sequel",
+ "slides": true,
+ "headline": "HAKI CAN DO THIS",
+ "music": "../../parts/pool-montagem-supersonic-cut.m4a",
+ "font": "Rye.ttf",
+ "background": {
+  "file": "hyogoro_luffy.png",
+  "box": [
+   1150,
+   0,
+   2150,
+   1439
+  ]
+ },
+ "panels": [
+  {
+   "file": "katakuri.png",
+   "grade": false,
+   "box": [
+    1050,
+    100,
+    1920,
+    630
+   ],
+   "fact": "Katakuri's Observation Haki sees a little into the future.",
+   "source": "https://epicstream.com/article/what-is-haki-in-one-piece-explained",
+   "quote": "the ability to see shortly into the future"
+  },
+  {
+   "file": "caesar.png",
+   "grade": false,
+   "fact": "Haki lets a punch land on a Logia. Without it, it goes straight through.",
+   "source": "https://epicstream.com/article/what-is-haki-in-one-piece-explained",
+   "quote": "hit certain Logia or Paramecia-type Devil Fruit users when physical attacks are futile"
+  },
+  {
+   "file": "red_roc.png",
+   "grade": false,
+   "fact": "In Wano, Haki has its own name: Ryuo.",
+   "box": [
+    450,
+    350,
+    1450,
+    960
+   ],
+   "source": "https://comicbook.com/anime/news/one-piece-explains-how-wanos-ryou-haki-works",
+   "quote": "Ryou, or what you call Haki"
+  },
+  {
+   "file": "armament_training.png",
+   "grade": false,
+   "fact": "Advanced Armament can destroy a body from the inside, without a touch.",
+   "source": "https://www.ibtimes.com/one-piece-spoilers-true-meaning-mysterious-power-luffy-wants-have-explained-3029637",
+   "quote": "destroy the opponent from the inside out"
+  },
+  {
+   "file": "zunesha.png",
+   "grade": false,
+   "fact": "Roger heard the Voice of All Things. So did Oden, Momonosuke and Luffy.",
+   "box": [
+    240,
+    0,
+    840,
+    337
+   ],
+   "source": "https://techwiser.com/one-piece-voice-of-all-things-explained/",
+   "quote": "Kozuki Oden could clearly understand these voices"
+  }
+ ]
+}

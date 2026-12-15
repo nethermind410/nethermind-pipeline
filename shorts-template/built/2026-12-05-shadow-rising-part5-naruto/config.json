@@ -9,23 +9,33 @@
  "panels": [
   {
    "file": "Minato_and_Naruto_bump_fists.png",
-   "fact": "In the first draft, Naruto was a demon fox living as a boy. The Nine-Tails was his dad."
+   "fact": "In the first draft, Naruto was a demon fox living as a boy. The Nine-Tails was his dad.",
+   "source": "https://comicbook.com/anime/news/naruto-anime-setting/",
+   "quote": "a young character named Naruto who is a fox demon... lives his life in disguise as a human"
   },
   {
    "file": "Naruto's_Ninja_Registration_Photo.png",
-   "fact": "Naruto's Academy report card: four Fs. His only A was in positivity."
+   "fact": "Naruto's Academy report card: four Fs. His only A was in positivity.",
+   "source": "https://narhinafan.tumblr.com/post/181249644401/shinobi-mini-guide-report-cards",
+   "quote": "Ninjutsu: F, Taijutsu: B, Genjutsu: F, Cooperation: F, Positivity: A, Classroom Attitude: F"
   },
   {
    "file": "Naruto_welcoming_Academy_students.png",
-   "fact": "Naruto was still a genin when they made him Hokage. 16 official missions. Zero S-rank."
+   "fact": "Naruto never ranked up. He became Hokage as a genin.",
+   "source": "https://comicbook.com/anime/news/naruto-become-hokage-genin-anime-manga-ninja/",
+   "quote": "Naruto didn't become a jounin. He became Hokage as a genin."
   },
   {
    "file": "Kurama_extracted_from_Naruto.png",
-   "fact": "Only four people ever lived through having a tailed beast ripped out. Naruto is one."
+   "fact": "Only four known jinchuriki lived through having their tailed beast ripped out. Naruto is one.",
+   "source": "https://naruto.fandom.com/wiki/Naruto_Uzumaki",
+   "quote": "fourth known jinchuriki known to have survived the extraction of a tailed beast, along with Hagoromo Otsutsuki, Kushina Uzumaki, and Obito Uchiha"
   },
   {
    "file": "Naruto_and_Kushina_meet.png",
-   "fact": "His mum was the Red Habanero. His dad was the Yellow Flash. Naruto calls himself the Orange Hokage."
+   "fact": "His mum was the Red-Hot Habanero. His dad was the Yellow Flash. Naruto calls himself the Orange Hokage.",
+   "source": "https://daddyjim.com/naruto/manga-chapter/Mum-s-Red-Hair",
+   "quote": "what you get from the Yellow Flash and the Red Hot-Blooded Habanero ... Konoha's Orange Hokage"
   }
  ]
 }

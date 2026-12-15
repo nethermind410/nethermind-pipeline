@@ -16,6 +16,17 @@ CW, PNW, PNH = 840, 792, 496      # card and panel window. The card sits 120 px 
 PW, PH = 2 * PNW, 2 * PNH         # panels are prepared at 2x the window
 FPS, SEG = 30, 84              # 84 frames a panel = 2.8 s; five panels = 14.000 s
 MOVES = ["in", "out", "right", "in", "left"]
+# Each franchise gets its own card colour so sets stop looking the same (his words 4 Dec: "I don't want things to stay
+# static and the same"). A config "accent" overrides it.
+ACCENTS = {"Rye.ttf": "#e0a41b", "NinjaNaruto.ttf": "#ff7a1a", "SaiyanSans.ttf": "#2f8cff", "GrenzeGotisch-ExtraBold.ttf": "#8fd3ff", "ShipporiMinchoB1.ttf": "#d2283c", "PermanentMarker.ttf": "#6a5cff"}
+HOOK = 27                         # frames the hook card shows at the start and again at the end (0.9 s): payoff in
+                                  # frame 1, and the last frame matches the first so the Short loops (M11 lever 4)
+
+
+def moves(slug):
+    """A different camera order for every set, fixed for a given slug so rebuilds match."""
+    k = sum(map(ord, slug)) % 5
+    return MOVES[k:] + MOVES[:k]
 
 
 def fit_panel(img, box=None):
@@ -118,7 +129,14 @@ def prep(cfg, root):
         if up > 1.5:
             raise SystemExit(f"panel {i} would be enlarged {up:.2f}x (limit 1.5x): pick a bigger crop or source")
     b = cfg["background"]
-    bg = Image.open(os.path.join(src, b["file"])).convert("RGB").crop(tuple(b["box"]))
+    # Keep the picture's true shape: trim the box to 9:16 around its centre, never stretch it (a 900x918 box was
+    # being squashed into the frame, 4 Dec).
+    x0, y0, x1, y1 = b["box"]
+    if (x1 - x0) * 16 > (y1 - y0) * 9:
+        w = round((y1 - y0) * 9 / 16); cx = (x0 + x1) / 2; x0 = round(cx - w / 2); x1 = x0 + w
+    else:
+        h = round((x1 - x0) * 16 / 9); cy = (y0 + y1) / 2; y0 = round(cy - h / 2); y1 = y0 + h
+    bg = Image.open(os.path.join(src, b["file"])).convert("RGB").crop((x0, y0, x1, y1))
     bgup = 1080 / bg.size[0]
     bg = bg.resize((1080, 1920), Image.LANCZOS)
     # The background must be a picture you can name at a glance, sitting behind the card. Boosting colour and
@@ -128,6 +146,7 @@ def prep(cfg, root):
     bg = ImageEnhance.Brightness(bg).enhance(0.8)
 
     CX = (1080 - CW) // 2; PAD = 24
+    ACC = cfg.get("accent") or ACCENTS.get(cfg.get("font"), "#8a2be2")
     a56, a66 = ImageFont.truetype(ANTON, 56), Face(cfg.get("font"), 66)   # a66: the fact line, in the franchise font
     d30 = ImageFont.truetype(DEJAVU, 30)
     tmp = ImageDraw.Draw(Image.new("RGB", (10, 10)))
@@ -158,25 +177,42 @@ def prep(cfg, root):
             size -= 4
         big, small = ImageFont.truetype(ANTON, size), ImageFont.truetype(ANTON, 46)
         base = CY - 26
-        d.text((540, base), banner["main"], font=big, fill="white", anchor="ms", stroke_width=8, stroke_fill="#8a2be2")
+        d.text((540, base), banner["main"], font=big, fill="white", anchor="ms", stroke_width=8, stroke_fill=ACC)
         if banner.get("top"):
             d.text((540, base - size - 4), banner["top"], font=small, fill="#d9c2ff", anchor="ms", stroke_width=4, stroke_fill="#0c1424")
     back.save(os.path.join(work, "card-back.png"))
+
+    # The hook card: the headline huge over the picture, inside the safe margins, low so the face above stays clear.
+    # Shown for the first and last 0.9 s of the video and as the cover slide of the swipe post.
+    hook = bg.copy().convert("RGBA"); shade = Image.new("RGBA", (1080, 1920), (0, 0, 0, 0)); sd = ImageDraw.Draw(shade)
+    for y in range(900, 1920):
+        sd.line([(0, y), (1080, y)], fill=(5, 5, 12, int(215 * min(1, (y - 900) / 260))))
+    hook = Image.alpha_composite(hook, shade); hd = ImageDraw.Draw(hook)
+    size = 150
+    while True:
+        hf = Face(cfg.get("font"), size); hl = wrap(hd, cfg["headline"], hf, 840)
+        if len(hl) <= 3 and max(hf.length(x) for x in hl) <= 840:
+            break
+        size -= 6
+    y = 1500 - len(hl) * size * 1.05
+    for ln in hl:
+        hf.draw(hd, (540, y), ln, anchor="ma", fill="white", stroke_width=max(4, size // 18), stroke_fill=ACC); y += size * 1.05
+    hook.convert("RGB").save(os.path.join(work, "hook.png"))
 
     def front_layer(text_lines, kicker=None):
         front = Image.new("RGBA", (1080, 1920), (0, 0, 0, 0)); d = ImageDraw.Draw(front)
         # card-coloured corners over the panel window, so the moving panel keeps the window's rounded corners
         corner = Image.new("L", (PNW, PNH), 255); ImageDraw.Draw(corner).rounded_rectangle([0, 0, PNW - 1, PNH - 1], radius=10, fill=0)
         front.paste(Image.new("RGBA", (PNW, PNH), (12, 20, 36, 255)), (px, py), corner)
-        d.rounded_rectangle([CX, CY, CX + CW, CY + card_h], radius=28, outline="#8a2be2", width=6)
+        d.rounded_rectangle([CX, CY, CX + CW, CY + card_h], radius=28, outline=ACC, width=6)
         ax, ay = CX + PAD + 4, CY + PAD + 6
-        d.rounded_rectangle([ax, ay, ax + 64, ay + 64], radius=32, fill="#8a2be2")
+        d.rounded_rectangle([ax, ay, ax + 64, ay + 64], radius=32, fill=ACC)
         d.text((ax + 32, ay + 32), "N", font=a56, fill="white", anchor="mm")
         d.text((ax + 82, ay - 4), "nnethermind", font=a56, fill="white")
         d.text((ax + 84, ay + 62), "@nnethermind", font=d30, fill="#9fb4d8")
         hy = CY + PAD + HEADER + 14
         if kicker:
-            a40.draw(d, (CX + 34, hy), kicker[0], fill="#b98cff")
+            a40.draw(d, (CX + 34, hy), kicker[0], fill=ACC)
             a40.draw(d, (CX + CW - 34, hy), kicker[1], anchor="ra", fill="#9fb4d8")
             hy += KICK
         for ln in text_lines:
@@ -221,13 +257,15 @@ def render(cfg, root, geom):
     cmd += ["-loop", "1", "-framerate", str(FPS), "-i", os.path.join(work, "card-back.png")]
     for f in fronts:
         cmd += ["-loop", "1", "-framerate", str(FPS), "-i", os.path.join(work, f)]
+    cmd += ["-loop", "1", "-framerate", str(FPS), "-i", os.path.join(work, "hook.png")]
+    hk = 6 + len(fronts)
     music = cfg.get("music")
     if music:
         cmd += ["-i", os.path.join(root, music)]
     fc = []
     for i in range(5):
         glitch = ",rgbashift=rh=10:bh=-10:enable='lt(n,3)'" if i else ""  # 0.1 s after each of the 4 cuts
-        fc.append(f"[{i}:v]{move(MOVES[i])},setsar=1{glitch}[s{i}]")
+        fc.append(f"[{i}:v]{move(moves(cfg['slug'])[i])},setsar=1{glitch}[s{i}]")
     fc.append("".join(f"[s{i}]" for i in range(5)) + "concat=n=5:v=1:a=0[pan]")
     fc.append(f"[5:v][pan]overlay={px}:{py}:shortest=1[b]")
     seg = SEG / FPS
@@ -237,12 +275,14 @@ def render(cfg, root, geom):
             nxt = "v0" if i == 4 else f"f{i}"
             fc.append(f"[{prev}][{6 + i}:v]overlay=0:0:shortest=1:enable='between(t,{i * seg:.3f},{(i + 1) * seg - 0.001:.3f})'[{nxt}]")
             prev = nxt
-        fc.append("[v0]format=yuv420p[v]")
+        last = "v0"
     else:
-        fc.append("[b][6:v]overlay=0:0:shortest=1,format=yuv420p[v]")
+        fc.append("[b][6:v]overlay=0:0:shortest=1[v0]"); last = "v0"
+    end = 5 * SEG / FPS
+    fc.append(f"[{last}][{hk}:v]overlay=0:0:shortest=1:enable='lt(t,{HOOK / FPS:.3f})+gte(t,{end - HOOK / FPS:.3f})',format=yuv420p[v]")
     cmd += ["-filter_complex", ";".join(fc), "-map", "[v]"]
     if music:
-        cmd += ["-map", f"{6 + len(fronts)}:a", "-c:a", "copy"]            # stream copy, never re-encode
+        cmd += ["-map", f"{hk + 1}:a", "-c:a", "copy"]            # stream copy, never re-encode
     cmd += ["-frames:v", str(5 * SEG), "-r", str(FPS), "-c:v", "libx264", "-crf", "15", "-preset", "medium",
             "-movflags", "+faststart", out]
     subprocess.run(cmd, check=True)
@@ -259,25 +299,37 @@ def stills(cfg, root, geom):
         im.paste(Image.open(os.path.join(panels, f"panel{i}.png")).convert("RGBA").resize((pw, ph), Image.LANCZOS), (px, py))
         im.alpha_composite(Image.open(os.path.join(work, f"card-front{i}.png" if geom.get("slides") else "card-front.png")))
         im.convert("RGB").save(os.path.join(out, f"slide{i}.jpg"), quality=93)
+    Image.open(os.path.join(work, "hook.png")).convert("RGB").save(os.path.join(out, "slide0-cover.jpg"), quality=93)
     return out
+
+
+def strip(root):
+    """check.jpg: all five slides side by side at phone size. Claude opens it and judges it before anything is handed
+    over (his words 4 Dec: "Dont give me shit and try to pass it on as good"). The SHEET's "Looked at" line records it."""
+    names = ["slide0-cover.jpg"] + [f"slide{i}.jpg" for i in range(1, 6)]
+    ims = [Image.open(os.path.join(root, "slides", n)).resize((432, 768)) for n in names]
+    out = Image.new("RGB", (432 * len(ims), 768))
+    for k, im in enumerate(ims):
+        out.paste(im, (432 * k, 0))
+    path = os.path.join(root, "check.jpg"); out.save(path, quality=88)
+    return path
+
+
+def fact_gate(cfg):
+    """Courtney, 4 Dec: "make sure you're being thorough and correct." No line is built unless it carries the page
+    it came from ("source", an opened URL) and the words on that page that prove it ("quote")."""
+    bad = [i for i, p in enumerate(cfg["panels"], 1)
+           if not str(p.get("source", "")).startswith("http") or len(str(p.get("quote", "")).strip()) < 15]
+    if bad:
+        sys.exit(f"FACT GATE: line(s) {bad} have no opened source URL and quote. Check the fact, then add both.")
 
 
 if __name__ == "__main__":
     cfgp = os.path.abspath(sys.argv[1]); root = os.path.dirname(cfgp); cfg = json.load(open(cfgp))
+    fact_gate(cfg)
     g = prep(cfg, root); print(json.dumps(g, indent=1))
     if "--prep-only" not in sys.argv:
         print(render(cfg, root, g))
         if g.get("slides"):
             print(stills(cfg, root, g))
             print(strip(root))
-
-
-def strip(root):
-    """check.jpg: all five slides side by side at phone size. Claude opens it and judges it before anything is handed
-    over (his words 4 Dec: "Dont give me shit and try to pass it on as good"). The SHEET's "Looked at" line records it."""
-    ims = [Image.open(os.path.join(root, "slides", f"slide{i}.jpg")).resize((432, 768)) for i in range(1, 6)]
-    out = Image.new("RGB", (432 * 5, 768))
-    for k, im in enumerate(ims):
-        out.paste(im, (432 * k, 0))
-    path = os.path.join(root, "check.jpg"); out.save(path, quality=88)
-    return path

@@ -1,0 +1,1 @@
+Grenze Gotisch (Bleach / Quincy look). Google Fonts, SIL Open Font License 1.1: commercial use allowed. Static ExtraBold (wght 800) cut from the variable font with fontTools. Licence text: GrenzeGotisch-OFL.txt.

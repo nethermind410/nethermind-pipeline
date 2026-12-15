@@ -38,3 +38,17 @@ recap unless a new name is confirmed on an official page.
 
 ## Safe margins (3 Dec, his word: "Be careful with formatting. Being cut off screen.")
 Rebuilt so every line, tab and logo sits at least 120 px in from each side and clear of the right-hand icon column (tall phones crop about 100 px off each side of a 9:16). Checked in a 100 px phone crop. The queued Buffer posts (TikTok 9:16, Instagram 4:5) now carry these slides. Group chat block HO-261203-C15.
+
+
+## Fact gate, 4 Dec 2026 (Courtney: "You need to get your facts correct")
+Every line re-checked word by word against a page opened on 4 Dec. Lines changed where the source said otherwise. These lines supersede any older wording above.
+
+| # | Line as built | Source | Words that prove it |
+|---|---|---|---|
+| 1 | In the first draft, Naruto was a demon fox living as a boy. The Nine-Tails was his dad. | https://comicbook.com/anime/news/naruto-anime-setting/ | "a young character named Naruto who is a fox demon... lives his life in disguise as a human" |
+| 2 | Naruto's Academy report card: four Fs. His only A was in positivity. | https://narhinafan.tumblr.com/post/181249644401/shinobi-mini-guide-report-cards | "Ninjutsu: F, Taijutsu: B, Genjutsu: F, Cooperation: F, Positivity: A, Classroom Attitude: F" |
+| 3 | Naruto never ranked up. He became Hokage as a genin. | https://comicbook.com/anime/news/naruto-become-hokage-genin-anime-manga-ninja/ | "Naruto didn't become a jounin. He became Hokage as a genin." |
+| 4 | Only four known jinchuriki lived through having their tailed beast ripped out. Naruto is one. | https://naruto.fandom.com/wiki/Naruto_Uzumaki | "fourth known jinchuriki known to have survived the extraction of a tailed beast, along with Hagoromo Otsutsuki, Kushina Uzumaki, and Obito Uchiha" |
+| 5 | His mum was the Red-Hot Habanero. His dad was the Yellow Flash. Naruto calls himself the Orange Hokage. | https://daddyjim.com/naruto/manga-chapter/Mum-s-Red-Hair | "what you get from the Yellow Flash and the Red Hot-Blooded Habanero ... Konoha's Orange Hokage" |
+
+This set was already public (npH3-yxxAHE, 4 Dec) with the older lines 3 to 5; the corrected build is held here, not uploaded.
