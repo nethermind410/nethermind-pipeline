@@ -1,0 +1,92 @@
+name: IndexTTS2 voice test (GHA)
+
+# Runs the official IndexTTS2 build on a standard GitHub-hosted runner
+# (16 GB RAM class) — the local studio VM OOM-kills it at 6 GB.
+# Triggered by pushing the inputs on this branch (the Muse GitHub App push
+# fires workflows; the results commit-back uses GITHUB_TOKEN, which does not,
+# so there is no loop). Also manually dispatchable.
+# Results (WAVs as base64 chunks + status + full log) are committed back to
+# voice-test/indextts2/out/ on this branch, and uploaded as an artifact.
+
+on:
+  push:
+    branches: [voice-test/indextts2-gha]
+    paths:
+      - 'voice-test/indextts2/**'
+      - '.github/workflows/indextts2-voice-test.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: indextts2-voice-test
+  cancel-in-progress: false
+
+jobs:
+  gen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - name: Checkout test branch
+        uses: actions/checkout@v4
+        with:
+          ref: voice-test/indextts2-gha
+
+      - name: Free disk space
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc \
+            /opt/hostedtoolcache/CodeQL /usr/local/share/boost || true
+          df -h /
+
+      - name: Set up Python 3.10
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+
+      - name: Decode reference voice
+        working-directory: voice-test/indextts2
+        run: |
+          cat prompt-v2.wav.b64.part* > prompt-v2.wav.b64
+          base64 -d prompt-v2.wav.b64 > prompt-v2.wav
+          ls -la prompt-v2.wav
+
+      - name: Install, download, generate (fully logged)
+        shell: bash
+        run: |
+          set +e
+          bash voice-test/indextts2/run_all.sh 2>&1 | tee voice-test/indextts2/run.log
+          echo "run_all pipeline finished (truth in status.json / run.log)"
+
+      - name: Package outputs (base64 chunks for read-back)
+        if: always()
+        shell: bash
+        run: |
+          cd voice-test/indextts2
+          mkdir -p out
+          for i in 1 2 3; do
+            f="line-$i.wav"
+            if [ -f "$f" ]; then
+              base64 -w 76 "$f" | split -b 30000 -d - "out/$f.b64.part"
+            fi
+          done
+          cp -f status.json gen-meta.json run.log out/ 2>/dev/null || true
+          ls -la out
+
+      - name: Upload artifact (backup channel)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: indextts2-lines
+          path: voice-test/indextts2/out/
+          if-no-files-found: warn
+
+      - name: Commit results back to branch
+        if: always()
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add voice-test/indextts2/out voice-test/indextts2/status.json || true
+          git commit -m "IndexTTS2 GHA run results [skip ci]" || echo "nothing to commit"
+          git push origin HEAD:voice-test/indextts2-gha || echo "push failed"
