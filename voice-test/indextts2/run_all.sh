@@ -22,7 +22,7 @@ python3 -m venv .venv || fail 11
 # shellcheck disable=SC1091
 . .venv/bin/activate
 pip install --upgrade pip || fail 12
-pip install torch torchaudio --index-url https://download.pytorch.org/whl/cpu || fail 13
+pip install torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu || fail 13
 python - <<'EOF' > constraints.txt || fail 14
 import torch, torchaudio
 print(f"torch=={torch.__version__.split('+')[0]}")
