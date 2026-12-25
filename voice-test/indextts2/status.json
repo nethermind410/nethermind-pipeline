@@ -1,37 +1,37 @@
 {
  "state": "done",
- "model_load_s": 79.1,
+ "model_load_s": 71.4,
  "meta": [
   {
    "i": 1,
    "text": "Blackbeard is not one man, and I'll say it till the comments give up arguing.",
    "path": "/home/runner/work/nethermind-pipeline/nethermind-pipeline/voice-test/indextts2/line-1.wav",
-   "gen_s": 168.7,
-   "dur_s": 4.31,
+   "gen_s": 139.6,
+   "dur_s": 3.97,
    "sr": 22050,
-   "wpm": 208.8,
-   "bytes": 189996
+   "wpm": 226.7,
+   "bytes": 175148
   },
   {
    "i": 2,
    "text": "Sukuna didn't beat Gojo with power. He beat him with a loophole, and Mahoraga held the door.",
    "path": "/home/runner/work/nethermind-pipeline/nethermind-pipeline/voice-test/indextts2/line-2.wav",
-   "gen_s": 177.3,
-   "dur_s": 5.56,
+   "gen_s": 148.0,
+   "dur_s": 5.28,
    "sr": 22050,
-   "wpm": 183.5,
-   "bytes": 245292
+   "wpm": 193.2,
+   "bytes": 233004
   },
   {
    "i": 3,
    "text": "Shanks lost an arm, Mihawk lost interest, and Whitebeard lost everything \u2014 Haki decided all three.",
    "path": "/home/runner/work/nethermind-pipeline/nethermind-pipeline/voice-test/indextts2/line-3.wav",
-   "gen_s": 203.4,
-   "dur_s": 6.34,
+   "gen_s": 147.0,
+   "dur_s": 5.47,
    "sr": 22050,
-   "wpm": 142.0,
-   "bytes": 279596
+   "wpm": 164.5,
+   "bytes": 241196
   }
  ],
- "ts": "2026-12-24T10:33:53Z"
+ "ts": "2026-12-25T08:19:16Z"
 }
