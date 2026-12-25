@@ -5,13 +5,15 @@ Ref = prompt-v2.wav, the exact prompt cut the production Qwen v2 pipeline uses
 (13.09s @ 24kHz, cut from courtney-clone-reference-v2.wav). Raw model output,
 no post-processing.
 
-Delivery is steered HOT with the model's documented emotion vector
+Delivery uses the model's documented emotion vector
 (order confirmed from indextts/infer_v2.py source:
  [happy, angry, sad, afraid, disgusted, melancholic, surprised, calm]).
-Vector below = angry-dominant with happy + surprised lift — arguing-in-the-
-comments energy. infer() auto-caps the biased sum at 0.8 (normalize_emo_vec),
-so angry stays dominant after scaling. emo_alpha=1.0, use_random=False,
-fixed seeds for reproducibility.
+Run #2 ran HOT (angry 0.80, alpha 1.0) and Courtney called it "way too
+extreme", so run #3 pulls the vector right back to ~a quarter of run #2's
+intensity with emo_alpha halved: a mild angry lean with small happy +
+surprised lift — natural, present delivery, heat without performance.
+infer() auto-caps the biased sum at 0.8 (normalize_emo_vec).
+emo_alpha=0.5, use_random=False, fixed seeds for reproducibility.
 Writes status.json as it goes and gen-meta.json at the end.
 """
 import os, sys, json, time, random, traceback
@@ -19,8 +21,8 @@ import os, sys, json, time, random, traceback
 HERE = os.path.dirname(os.path.abspath(__file__))
 REF = os.path.join(HERE, "prompt-v2.wav")
 CKPT = os.path.join(HERE, "checkpoints")
-EMO_VECTOR = [0.25, 0.80, 0.0, 0.0, 0.0, 0.0, 0.20, 0.0]  # happy, angry, sad, afraid, disgusted, melancholic, surprised, calm
-EMO_ALPHA = 1.0
+EMO_VECTOR = [0.10, 0.25, 0.0, 0.0, 0.0, 0.0, 0.05, 0.0]  # happy, angry, sad, afraid, disgusted, melancholic, surprised, calm
+EMO_ALPHA = 0.5
 
 
 def status(**kw):
