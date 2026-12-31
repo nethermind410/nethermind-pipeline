@@ -8,6 +8,16 @@ Refresh this list from the channel before writing pitches, and add any subject C
 - Super Saiyan blond hair (Blond = Less Work, killed 10 Dec as "already done"; also on the channel, unlisted, 7O7lgMD_5t0)
 
 ## On the channel (newest first, title | id | status | date)
+- Pulled 1 Jan 2027 ~9:45am AEDT from the channel: 23 to 31 Dec below were posted by Muse with no thread or doc record. 15 to 22 Dec not yet listed (not checked). All public, a 30-40 s cut plus a 20 s cut per subject unless noted:
+- 31 Dec: Zoro Asura three of him (63Bm0hUToFk, rVVrSI8n7Ls); Kido needs the full chant (cFHHj1QZtyM, 0PoYTIJgb5k); Gojo Infinity (dxvHqhov5c0, 0Dk-ZTC9UE8)
+- 30 Dec: Ryuo hits from inside (tHn6brPa-hg, uQ-VR9HKjY0); Nine Tails hated Naruto (6VvC3TkHQAE, U1x9hBwrw5E); Sanji's legs catch fire (-jNv6DgbyLg, 6aGrqCuuIJI); Nanami 7:3 ratio (c7SGHxHCM_w, i52Hrg5J5DQ)
+- 29 Dec: Blackbeard's body not normal (RGZ6fkWNivY, ByjLTau7GFE); shadow clone training (THlBLiCbrVU, VDSzi1GkUWw); JJK rules long-form nZdYZUV1KK0 + aU4JPa2vo3I; lightning can't hurt Luffy (Mg-tqIOwFd0, rbnFYFGtIqc); Yuji's punches hit Sukuna's soul (IgRKS0Pv3QY, uu7N79Cgsq8)
+- 28 Dec: Observation Haki sees the future (ipK7h4AAXvg, MyELw0yBHu4); Luffy's Haki broke Kaido's scales (L4vLryvlyrA, UvQbt4AKpHE); Shanks gave his arm (t1I0Aekt-v0, MBWggBoSzPM); Maki without cursed energy (-rqNbLRqtsI, uM9TZm5tvlg); 200 subs thank-you Jr83LuNOfCs
+- 27 Dec: Armament Haki turns skin black (msr1joEmkY0, kOzEReH8J9c); Gear 2 shortened Luffy's life (hCxw14N-BCU, PQiRR71Cqp0); Sukuna took Megumi's body (_Owt0ckdARY, laJn96hMoIo); Toji created the strongest IVfHUpZl5J0; Bajrang Gun needed Haki (T8sNoESwxyc, imC1QtEkFAQ)
+- 26 Dec: Conqueror's Haki knocks out the weak (sCXxPzuBsIs, cspkb1VSZ64); Gear 5 heart drum (LBE_RtZ7ivQ, -T8S1BZFCVQ); Sukuna hid from Mahoraga (w76eHgPzGX0, bqzrYf9mio0); Ichigo's sword changes shape (QDyIx5MQXXk, bHZ0WSLEFSY)
+- 25 Dec: Haki grows near death (R7bniSwrMME, 95lr0OK2MqQ); Zoro's left eye (nz_Tgy_X6tQ, iIziw6eKsGg); Sukuna's domain has no walls (ipw4O4QiKFU, ypCtQntKMLk)
+- 24 Dec: Blackbeard two fruits (O9_-7of5ZgA, JCI0Fly6jmY); Gaara's sand (1DO1TC9J04M, j80mNSCOW5s); Zunesha long-form aYfs4o8Ir8w; Mihawk's black blade (YuicA131mIw, tPnEXuR-g1g); Sukuna cuts without touching (i_1M5vhqT0k, X7nhgri3H0w)
+- 23 Dec: Haki hits a Logia (cOfqgQo9Ynw, QFxpeo6OFTY); Aizen's sword controls five senses (vQp65itTdy0, HgMTxk6j9to); Blackbeard Is Not One Man long-form -QFrYV6YgpA
 - Tue 15 Dec 8:33-8:35pm AEDT (6pm slot, late): Nika CY9zqfqVV4Q "Nika Took Luffy's Body" (20 s) + GAjPtFrXL_A "Nika Planned It Since Gear 2?" (40 s). Public.
 - Tue 15 Dec 3:53-3:55pm AEDT (12pm slot, late): Laugh Tale SDmUwM7yDGc "Roger Named The Final Island After A Laugh" (20 s) + ExykJOmWP5Y "Raftel Was Always Laugh Tale" (40 s). Public.
 - Tue 15 Dec 9:03-9:05am AEDT (7am and 8am slots, late): Aizen Dr3XXGcHiuo (20 s) + rNWFeYvTINI (40 s); Hair colour SMDSH_ptCPM (20 s) + 1ZZH6EOwOjE (38 s). All public.
