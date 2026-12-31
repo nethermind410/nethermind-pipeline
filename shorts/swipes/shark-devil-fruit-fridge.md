@@ -23,14 +23,12 @@ Chapters the wiki cites: 2 is ch. 385, 3 is ch. 184, 4 is ch. 676 and 703, 5 is 
 
 Build: `python3 shorts/swipes/build/shark_fridge.py SOURCES_DIR OUT_DIR` (cover plus five, 9:16 and 4:5, and a check sheet for each).
 
-| Slide | Picture | From | File name | Size |
-|---|---|---|---|---|
-| Cover | Panda shark, ch. 184 cover. Water coloured by us | onepiece.fandom.com File:Panda Shark.png | shark184.png | 717x787 |
-| 1 | Luffy with the bitten Gomu Gomu fruit, anime | onepiece.fandom.com File:Luffy Eating Devil Fruit.png | luffy.png | 1440x1080 |
-| 2 | Blackbeard with quake and darkness, fan art by satomaru31000 | https://www.pixiv.net/artworks/116595288 | teach.jpg | 2242x3349 |
-| 3 | Lassoo with a runny nose, movie 8 | onepiece.fandom.com/es Archivo:OP(Film08) - Lassoo.png | lassoo_f8.png | 898x898 |
-| 4 | Ace, fan art by Kbuuumm5__ | https://x.com/Kbuuumm5__/status/2122829242794758219 | ace.jpg | 2807x4096 |
-| 5 | Panda shark at the open fridge, Devil Fruit on the shelf, ch. 185 cover. Coloured by us | onepiece.fandom.com/ru One Piece v20 c185 167.png | ru185.png | 810x1300 |
+- Cover: Panda shark, ch. 184 cover. Water coloured by us. onepiece.fandom.com File:Panda Shark.png. Saved as shark184.png, 717x787.
+- Slide 1: Luffy with the bitten Gomu Gomu fruit, anime. onepiece.fandom.com File:Luffy Eating Devil Fruit.png. Saved as luffy.png, 1440x1080.
+- Slide 2: Blackbeard with quake and darkness, fan art by satomaru31000. https://www.pixiv.net/artworks/116595288. Saved as teach.jpg, 2242x3349.
+- Slide 3: Lassoo with a runny nose, movie 8. onepiece.fandom.com/es Archivo:OP(Film08) - Lassoo.png. Saved as lassoo_f8.png, 898x898.
+- Slide 4: Ace, fan art by Kbuuumm5__. https://x.com/Kbuuumm5__/status/2122829242794758219. Saved as ace.jpg, 2807x4096.
+- Slide 5: Panda shark at the open fridge, Devil Fruit on the shelf, ch. 185 cover. Coloured by us. onepiece.fandom.com/ru One Piece v20 c185 167.png. Saved as ru185.png, 810x1300.
 
 Under the 1080 rule: cover, 3 and 5. No bigger copy was found on 1 Jan 2027. All three are line art or flat colour and were looked at full size or phone size before he saw them.
 Neither artist was asked. Credit line for the caption: Art: satomaru31000 (Pixiv), Kbuuumm5__ (X).
