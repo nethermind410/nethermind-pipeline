@@ -7,9 +7,10 @@
 A FAIL breaks one of his locked rules or a hard platform limit. A WARN is a pattern the breakout titles rarely show:
 fix it or say why it stays. A title Courtney wrote himself is never changed by this; the check only informs him.
 Exit code 1 if any title fails. No network, nothing generated."""
-import re, sys
+import json, re, sys
+from pathlib import Path
 
-BANNED = ['mate', 'bastard', 'bloke', 'hype']          # his voice bans
+BANNED = json.loads((Path(__file__).resolve().parent.parent / 'knowledge/brand.json').read_text())['banned_phrases']
 LABELS = ['explained', 'analysis', 'analyzing', 'analysing', 'deep dive', 'review', 'breakdown']
 LIMIT = {'long': (60, 100), 'short': (60, 100)}        # (aim, hard limit) in characters
 
@@ -20,7 +21,7 @@ def check(kind, t):
     if '—' in t or '–' in t: fails.append('has a long dash (his rule: no em dashes)')
     for w in BANNED:
         if re.search(rf'\b{w}\b', low): fails.append(f'banned word "{w}"')
-    if re.search(r'\bgear\s+(second|third|fourth|fifth|2nd|3rd|4th|5th|\d)\b', low): fails.append('gear naming is ordinal-first: "2nd Gear"')
+    if re.search(r'\bgear\s+(second|third|fourth|fifth|\d(?:nd|rd|th))\b|\b(second|third|fourth|fifth|\d(?:nd|rd|th))\s+gear\b', low): fails.append('gear naming is gear then number: "Gear 2"')
     if len(t) > aim: warns.append(f'{len(t)} characters, aim is {aim} or under')
     if len(re.findall(r"\b[A-Z][A-Z']{2,}\b", t)) >= 3: warns.append('three or more words in capitals')
     if '|' in t or ' - ' in t: warns.append('has a label after a bar or dash')

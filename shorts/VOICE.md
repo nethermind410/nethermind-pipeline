@@ -52,9 +52,9 @@ quick, a bit unhinged, never explaining himself. The facts are real. The deliver
 3. **At least one thing from his own life** per Short: a memory, a habit, what he thought as a kid.
 4. **One wink per Short at most**, pointed at and left alone.
 5. **Swear where a person would**, at the villain or the absurdity. One or two, landed, beats a string of them.
-6. **End on a useless moral and a button of two to four words.**
+6. **End on a close that restates the hook** (draft gate, 14 Dec). A useless moral only when it does that job; never as a stock flourish.
 7. **Read it aloud.** If any line sounds like a caption, a list item or a narrator, rewrite it.
-8. **Still locked:** his four banned words, no em dashes, Australian spelling, 2nd Gear naming. His own script is
+8. **Still locked:** banned: mate, bastard, bloke, hype, here's the catch, stay with me, plant my flag, sit with that, ladder (14 Dec gate); no em dashes, Australian spelling, gear then number ("Gear 2", 13 Dec). His own script is
    used character-exact.
 
 ## Where swearing can hurt reach
@@ -67,3 +67,9 @@ was opened today; check the current rule before leaning on it.
 
 He writes better punchlines than Claude does. So: Claude brings the checked facts, the hook, the order and a rough
 draft in this voice; he roughs it up; Claude smooths the joins without touching the jokes.
+
+## Length (9 Dec 2026)
+
+The four Wednesday scripts ran 183 to 195 words and his clone voice read them at 86 to 103 seconds, against the
+60 to 75 second band (Muse, PR 79 comment 7528719536). The clone reads slower than 165 words a minute. Write the
+long-shape Shorts at 130 to 150 spoken words. Cut lines; never ask for a faster voice.

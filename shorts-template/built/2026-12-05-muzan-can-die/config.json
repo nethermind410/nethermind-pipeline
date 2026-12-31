@@ -1,0 +1,71 @@
+{
+ "slug": "muzan-can-die",
+ "slides": true,
+ "headline": "MUZAN CAN DIE",
+ "music": "../../parts/pool-neon-blade-cut.m4a",
+ "font": "ShipporiMinchoB1.ttf",
+ "background": {
+  "file": "muzan_face.png",
+  "box": [
+   430,
+   0,
+   1240,
+   855
+  ]
+ },
+ "panels": [
+  {
+   "file": "muzan_aged.png",
+   "grade": false,
+   "box": [
+    0,
+    0,
+    560,
+    766
+   ],
+   "fact": "Tamayo's poison aged Muzan 9,000 years in about three hours.",
+   "source": "https://demon-slayer-wiki.vercel.app/wiki/Tamayo",
+   "quote": "aging its user at a rate of fifty years per minute ... internally age Muzan 9,000 years for three hours"
+  },
+  {
+   "file": "muzan_organs.png",
+   "grade": false,
+   "box": [
+    0,
+    60,
+    630,
+    904
+   ],
+   "fact": "He has seven hearts and five brains.",
+   "source": "https://demon-slayer-wiki.vercel.app/wiki/Muzan_Kibutsuji",
+   "quote": "the grand total of seven hearts and five brains"
+  },
+  {
+   "file": "yoriichi_muzan.png",
+   "grade": false,
+   "fact": "Yoriichi's cuts are centuries old. They never fully healed.",
+   "source": "https://demon-slayer-wiki.vercel.app/wiki/Muzan_Kibutsuji",
+   "quote": "burned down into him to a cellular level and never fully healed despite hundreds of years"
+  },
+  {
+   "file": "blue_spider_lily.png",
+   "grade": false,
+   "fact": "The flower he hunted for centuries only blooms in daylight, 2 to 3 days a year.",
+   "source": "https://daddyjim.com/demon-slayer/item/Blue-Spider-Lily",
+   "quote": "opens only in daylight for two or three days each year before closing again"
+  },
+  {
+   "file": "tanjiro_demon.png",
+   "grade": false,
+   "box": [
+    0,
+    0,
+    670,
+    913
+   ],
+   "fact": "His last move: turn Tanjiro into the new Demon King.",
+   "source": "https://demon-slayer-wiki.vercel.app/wiki/Muzan_Kibutsuji/Synopsis",
+   "quote": "transfers his blood and memories into the dying Tanjiro ... the King of Demons"
+  }
+ ]
+}

@@ -59,7 +59,7 @@ we are. Pattern 8 matters for the Anime Ambience videos: the lore-to-sleep versi
    as any fact in the script.
 6. **No capitals for shouting, no chapter numbers, no label tails** ("| Analysis", "- Explained") on an essay.
    The complete-guide pattern is the one place "Explained" belongs.
-7. **His locked rules:** no em dashes, Australian spelling, ordinal-first gears ("2nd Gear"), none of his banned words.
+7. **His locked rules:** no em dashes, Australian spelling, gear then number ("Gear 2"; his 13 Dec rule, the old ordinal-first rule is dead), none of his banned words.
 8. **Title and thumbnail are one sentence between them.** The thumbnail text never repeats the title; it adds the
    half the title left out. The thumbnail look itself is locked (`PLAYBOOK.md`).
 
