@@ -74,8 +74,8 @@ The spec:
 - The question is personal and punchy, uses real names, is always a
   question, and always carries the UNIVERSE: prefix — e.g. "JUJUTSU KAISEN:
   CAN A HUMAN BE TOJI?", "ANIME: HOW CRAZY IS THE NEW ANIME?".
-- Banned gear naming applies to thumbnails too: ordinal-first ("2ND GEAR"),
-  never "GEAR SECOND". The tool refuses violations, a missing prefix, and
+- Banned gear naming applies to thumbnails too: gear then number ("GEAR 2"),
+  never "2ND GEAR" or "GEAR SECOND". The tool refuses violations, a missing prefix, and
   a non-question.
 - Every output is proofed at 168px (feed size) for readability before it
   ships. Long-form uploads ship 3 variants for YouTube Test & Compare.

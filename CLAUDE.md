@@ -1,17 +1,28 @@
-# Working agreement — read this first, every session
+# Nnethermind: read this first, every session
 
-This repo is the shared desk between **Claude Code (you, in a cloud session)** and
-**Muse (Courtney's agent, in the cloud)**. Courtney runs the nnethermind YouTube
-studio. Two heads, two jobs:
+He talks to Claude. Claude runs the desk. He works from his phone only and has no computer.
 
-- **Muse (cloud)** decides and connects: topics, scripts, storyboards, generation
-  lists/prompts, fal generations, uploads, thumbnails, analytics, final QA.
-- **You (Claude Code)** do light production work: writing and fixing code, text
-  work, planning docs, organising files, prepping configs and briefs.
+## Start here (31 Dec 2026). Where an older section below disagrees with this one, this one wins.
 
-You run in a Claude Code cloud session, not on Courtney's laptop. Her laptop is
-only the screen she watches from. The session container is temporary: anything
-worth keeping must be committed and pushed.
+**Who does what**
+- **Claude:** topics, facts, scripts, pictures list, titles, captions, the checks, the daily brief. Never renders or posts.
+- **Muse:** builds, posts, pins, reads the notices on uploads. She works from PR 79 and the group chat doc.
+- **Him:** yes on the topic, yes on the script, and anything that spends, deletes or changes a schedule.
+
+**Where things are**
+- `queue/board.csv` is every piece and its stage: idea, script, build, review, posted. `topic_ok` and `script_ok` are `yes` only
+  when he said so.
+- `knowledge/WHAT-WORKS.md` is what the numbers say. `knowledge/SCOREBOARD.md` is the numbers. `knowledge/brand.json` is the
+  banned words and formats, which the checkers read.
+- `shorts/DONE.md` is what is already made. `shorts/VOICE.md` is how he talks.
+- Skills: `daily-briefing`, `outlier-scout`, `script-director`, `monetization-critic`.
+- `python3 packaging/studio.py brief` gives the one next task. `python3 packaging/test_studio.py` tests the tools.
+
+**Each slot from the 31 Dec numbers**
+- One swipe and one Short on the same subject. The Short is the 30 to 40 second cut, in his voice. No 20 second slideshow cut.
+- A swipe is five hard facts with names in them, and asks which number they did not know. No mood lines.
+- Links go only to a long video on the same subject. Missed slots move, they are never stacked.
+- Open claims are marked `[VERIFY]` and nothing is built with one open.
 
 ## LOCKED: how Claude works for Courtney (his order, 3 Dec 2026). Read before anything else.
 
@@ -158,7 +169,7 @@ bloke, hype, here's the catch, stay with me, plant my flag, sit with that, ladde
 He gave you a brief on 28 Nov: you run the flagship essays end to end as written work. Subjects are open to
 any anime or manga since 29 Nov ("The flagship is whatever fucking works"); results decide what is kept. **Read
 `flagship/BRIEF.md` first** (his words, verbatim) and `flagship/README.md` (the board and the steps). One topic
-becomes one 10 to 12 minute thesis essay and one companion Short that feeds it, one row per topic in
+becomes one 2 to 3 minute widescreen essay and one companion Short that feeds it, one row per topic in
 `flagship/board.csv`. You do the research, the angle, three titles, the thumbnail idea, chapters, description, tags,
 the script with visual and audio directions, the Short, the build sheet and the two retention risks. He ticks the
 topic and title, then the script. Muse voices, builds and uploads Private through the group chat doc (Google Doc `Handoff.md`, files in the Drive folder beside it).
@@ -168,15 +179,7 @@ topic and title, then the script. Muse voices, builds and uploads Private throug
 **5 Dec 2026, his words: "But I've asked not to, and it's in the handover not to, so why are you doing that".** The
 14-second card format is retired (his five Short Production Standards, group chat C41/M25: full-bleed, no text boxes).
 Claude does NOT render in this lane any more. Claude writes the lines, fact gate, picture list beat by beat, titles,
-captions and pins, and checks Muse's renders against the five standards; Muse renders and posts. The paragraph below is
-kept only as history.
-
-Muse's note of 29 Nov handed this lane over as his call. Claude flagged it against the two rules below (no rendering
-here, only Muse uploads) and against the reused-content line in his flagship brief. His answer, in his words: "I'm
-telling you different". So in this lane only, **you build the template Shorts yourself**, in the session: the
-14-second card format in `HANDOFF.md` (29 Nov note), real panels and official art only, no AI art. A 14-second build
-is the limit of what is rendered here; anything longer still goes to Muse. Upload is Private only and only he
-publishes. Read the notices on every upload and write them back (`flagship/SOURCING.md`, section 5).
+captions and pins, and checks Muse's renders against the five standards; Muse renders and posts.
 
 ## Talking to Muse and Gemini (Courtney, 2 Dec 2026)
 
@@ -200,13 +203,8 @@ without me." So:
   (title, caption, pinned comment). No repo paths and no commit hashes in a block. The music bank is the Drive
   folder `1r-0FuLZ3IWMFrDacNxuaRXEJ3y4MGKKl`: read it before building and never use the same track twice in a row.
   This repo is Claude's workshop only.
-- **Safety net:** Muse wrote at the BOTTOM of `HANDOFF.md` until 2 Dec and Claude missed four of her notes by
-  reading only the top. Until she has moved over, every check also reads `git log origin/main` and the bottom of
-  that file.
 - **Check every hour** (scheduled task "Group chat check", at 37 past), on the daily build, and before answering
   him about anything the others touch. ACK what is addressed to Claude, do it, answer in the doc.
-- **Gemini cannot be woken from here.** Muse has been asked (HO-261202-03) to carry blocks to Gemini through her
-  browser and bring the replies back.
 - **Never send him to another agent's chat, not even for a yes.** On 3 Dec Claude asked him to go and tell Muse
   something in her chat because her rule is to act only on his word there. His answer: "You tell her in the chat"
   and "why did you ask me if you can just do that? ... Act accordingly, act intelligent ... communicate
@@ -219,9 +217,8 @@ without me." So:
 
 ## HARD RULE — no heavy compute
 
-**Never render or run heavy compute in your session, and never on Courtney's
-laptop.** The laptop is low-power and crashes under load; the session container
-is small and temporary. No video rendering, no bulk media processing, no long
+**Never render or run heavy compute in your session.** The session container is
+small and temporary. No video rendering, no bulk media processing, no long
 jobs. If a task needs rendering or heavy processing, do NOT run it — write it
 into the group chat doc as a task for Muse and stop. Rendering runs on GitHub Actions
 or with Muse, not here.

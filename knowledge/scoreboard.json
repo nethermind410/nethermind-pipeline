@@ -1,0 +1,151 @@
+{
+ "pulled": "2026-12-31T10:00+00:00",
+ "window": [
+  "2026-11-27",
+  "2026-12-30"
+ ],
+ "by_type": {
+  "shorts": {
+   "views": 152089,
+   "subscribersGained": 84
+  },
+  "videoOnDemand": {
+   "views": 4320,
+   "subscribersGained": 1
+  },
+  "posts": {
+   "views": 348586,
+   "subscribersGained": 0
+  },
+  "creatorContentTypeUnspecified": {
+   "views": 0,
+   "subscribersGained": 127
+  }
+ },
+ "top_swipes": [
+  {
+   "id": "xkX4Xs2Jg94",
+   "title": "Five times Haki beat a Devil Fruit in One Piece. Swipe. Which one ends the argument: 1, 2, 3, 4 or 5",
+   "views": 70295,
+   "engaged": 21260
+  },
+  {
+   "id": "7sfKPd2kAFw",
+   "title": "Blackbeard has two Devil Fruits. How? Swipe. Which one did you not know: 1, 2, 3, 4 or 5? #onepiece",
+   "views": 64501,
+   "engaged": 14137
+  },
+  {
+   "id": "l5b73ajbQ1o",
+   "title": "Haki Has A Second Name. Swipe. Which one did you not know: 1, 2, 3, 4 or 5? #onepiece #anime #manga",
+   "views": 44421,
+   "engaged": 12863
+  },
+  {
+   "id": "J7TF-F16fY8",
+   "title": "Mihawk Has Never Lost #onepiece #mihawk #anime",
+   "views": 31883,
+   "engaged": 6311
+  },
+  {
+   "id": "VdBUncRTeXA",
+   "title": "Whitebeard's real name is Edward Newgate, and the Edward comes from Edward Teach, the real Blackbear",
+   "views": 24081,
+   "engaged": 7076
+  },
+  {
+   "id": "N7kqmCeS02o",
+   "title": "How Blackbeard Stole Whitebeard's Fruit #onepiece #blackbeard #anime",
+   "views": 17804,
+   "engaged": 4181
+  },
+  {
+   "id": "yuLZRQIqN8g",
+   "title": "Blackbeard's Third Devil Fruit Is In His Beard. I'm calling it now — Hito Hito no Mi, Model: Moon. T",
+   "views": 16959,
+   "engaged": 3300
+  },
+  {
+   "id": "u5w87HsLf8o",
+   "title": "Goku went blond so nobody had to colour his hair. Swipe. Which one did you not know: 1, 2, 3, 4 or 5",
+   "views": 16192,
+   "engaged": 3447
+  },
+  {
+   "id": "3U6ZIljcGa0",
+   "title": "Why Is Zoro Called Roronoa? #shorts #onepiece #anime",
+   "views": 15122,
+   "engaged": 4363
+  },
+  {
+   "id": "pqBKe5JuNqU",
+   "title": "\"Why Is It Called Bleach?\" #bleach #anime #manga",
+   "views": 10142,
+   "engaged": 2386
+  },
+  {
+   "id": "1cLktSKk3pg",
+   "title": "Luffy Asks: Who's The Toughest Captain? #onepiece #anime",
+   "views": 9020,
+   "engaged": 1667
+  },
+  {
+   "id": "npar8WUEa3g",
+   "title": "One Piece Was Supposed To End In 5 Years. Swipe. Which one did you not know: 1, 2, 3, 4 or 5? #onepi",
+   "views": 8803,
+   "engaged": 2349
+  },
+  {
+   "id": "WfyiAS1KoTQ",
+   "title": "Hunter x Hunter's Creator Married Sailor Moon's Creator #hunterxhunter #sailormoon #anime",
+   "views": 7211,
+   "engaged": 1313
+  },
+  {
+   "id": "riQpkE4eB6k",
+   "title": "The God of Destruction Can Die In His Sleep #dragonball #beerus #dragonballsuper",
+   "views": 3237,
+   "engaged": 754
+  },
+  {
+   "id": "t727zA6e5lw",
+   "title": "Luffy and Krillin Are the Same Person #onepiece #dragonball #anime",
+   "views": 1887,
+   "engaged": 459
+  }
+ ],
+ "cuts": {
+  "20 s cut": {
+   "count": 59,
+   "median_views": 407,
+   "under_150": 19
+  },
+  "30 to 40 s cut": {
+   "count": 55,
+   "median_views": 939,
+   "under_150": 15
+  }
+ },
+ "pairs": {
+  "normal days": {
+   "count": 34,
+   "long_cut_won": 26
+  },
+  "burst uploads": {
+   "count": 18,
+   "long_cut_won": 8
+  }
+ },
+ "uploads_close_together": {
+  "up to 4 in 45 min": {
+   "count": 75,
+   "median_views": 928,
+   "under_150": 12
+  },
+  "5 or more in 45 min": {
+   "count": 45,
+   "median_views": 114,
+   "under_150": 24
+  }
+ }
+}
