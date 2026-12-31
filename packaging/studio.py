@@ -179,7 +179,7 @@ def board_problems(board):
 
 
 def next_task(root, board, score_age, brand):
-    """One task, highest first: broken gates, stale numbers, failing packages, his yes, his script yes, empty desk."""
+    """One task, highest first: broken gates, stale numbers, failing packages, his script yes, his topic yes, empty desk."""
     bad = board_problems(board)
     if bad:
         return 'Fix the board: ' + bad[0]
@@ -192,7 +192,7 @@ def next_task(root, board, score_age, brand):
             bad = check_swipe(p.read_text(), brand) if p.exists() else ['file is missing']
             if bad:
                 return f"Fix {r['subject']}: {bad[0]}"
-    for stage, col, words in (('idea', 'topic_ok', 'topic'), ('script', 'script_ok', 'script')):
+    for stage, col, words in (('script', 'script_ok', 'script'), ('idea', 'topic_ok', 'topic')):
         for r in live:
             if r['stage'] == stage and r[col] != 'yes':
                 return f"His yes on the {words}: {r['subject']}"

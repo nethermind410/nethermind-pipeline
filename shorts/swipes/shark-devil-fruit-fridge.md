@@ -1,6 +1,6 @@
 # A shark keeps a Devil Fruit in its fridge (One Piece, swipe)
 
-Status: topic yes from him, 1 Jan 2027. Script and pictures wait on his yes.
+Status: topic yes from him, 1 Jan 2027. Slides built and sent to him. The words and posting wait on his yes.
 Why this one: One Piece, Devil Fruits and one specific fact a slide, like the top two swipes (70k and 64k).
 Not on `shorts/DONE.md` or in the 15 to 31 Dec uploads.
 
@@ -19,11 +19,27 @@ Pinned: The bazooka is a dachshund with a cold. Which number got you?
 
 Chapters the wiki cites: 2 is ch. 385, 3 is ch. 184, 4 is ch. 676 and 703, 5 is the ch. 185 cover. The chapters themselves were not opened.
 
-## Pictures wanted (one each, 1080 wide or more, none repeated, not sourced yet)
+## Pictures used (one each, none repeated)
 
-- Cover and 5: Pansame the panda shark. Two different pictures, or the fridge for one of them.
-- 1: Luffy biting the Gomu Gomu fruit. 2: Blackbeard holding both powers. 3: Lassoo as a dog, mid sneeze.
-- 4: the apple turning into Smiley's fruit at Punk Hazard.
+Build: `python3 shorts/swipes/build/shark_fridge.py SOURCES_DIR OUT_DIR` (cover plus five, 9:16 and 4:5, and a check sheet for each).
+
+| Slide | Picture | From | File name | Size |
+|---|---|---|---|---|
+| Cover | Panda shark, ch. 184 cover. Water coloured by us | onepiece.fandom.com File:Panda Shark.png | shark184.png | 717x787 |
+| 1 | Luffy with the bitten Gomu Gomu fruit, anime | onepiece.fandom.com File:Luffy Eating Devil Fruit.png | luffy.png | 1440x1080 |
+| 2 | Blackbeard with quake and darkness, fan art by satomaru31000 | https://www.pixiv.net/artworks/116595288 | teach.jpg | 2242x3349 |
+| 3 | Lassoo with a runny nose, movie 8 | onepiece.fandom.com/es Archivo:OP(Film08) - Lassoo.png | lassoo_f8.png | 898x898 |
+| 4 | Ace, fan art by Kbuuumm5__ | https://x.com/Kbuuumm5__/status/2122829242794758219 | ace.jpg | 2807x4096 |
+| 5 | Panda shark at the open fridge, Devil Fruit on the shelf, ch. 185 cover. Coloured by us | onepiece.fandom.com/ru One Piece v20 c185 167.png | ru185.png | 810x1300 |
+
+Under the 1080 rule: cover, 3 and 5. No bigger copy was found on 1 Jan 2027. All three are line art or flat colour and were looked at full size or phone size before he saw them.
+Neither artist was asked. Credit line for the caption: Art: satomaru31000 (Pixiv), Kbuuumm5__ (X).
+
+## How it gets posted (checked 1 Jan 2027)
+
+- YouTube: Buffer and vidIQ only take video for YouTube, so a swipe goes up in the YouTube app: Create, Post, image, add the six in order, paste the caption, Post (the clock schedules it).
+  Steps: https://support.google.com/youtube/answer/7124474 (iPhone tab). Up to 10 images.
+- TikTok and Instagram: Buffer takes image posts for both, after his yes. Not tried yet with this set.
 
 ## The Short that goes with it
 
