@@ -12,7 +12,7 @@ description: Nnethermind's morning brief. Use when he says "daily briefing", "wh
    - Page `vidiq_user_videos` until the uploads cover the window, and join the pages into one `videos` list.
    - `knowledge/raw/` is never committed: this repo is public. Add new public uploads to `shorts/DONE.md`.
    - Write the time to `pulled.txt`, run `python3 packaging/studio.py score --titles`, then run the brief again.
-3. Read the newest comments on PR 79 and the newest blocks in the group chat doc. Anything stuck there beats the script's pick.
+3. While Muse is paused (see `CLAUDE.md`), skip her channels. When she is back, read the newest PR 79 comments first.
 4. Look at what went out yesterday. Flag a missed slot, two copies of one video, or 5 or more uploads inside 45 minutes.
 5. If a finding changed, update `knowledge/WHAT-WORKS.md`.
 

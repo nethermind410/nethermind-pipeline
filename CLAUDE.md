@@ -4,10 +4,13 @@ He talks to Claude. Claude runs the desk. He works from his phone only and has n
 
 ## Start here (31 Dec 2026). Where an older section below disagrees with this one, this one wins.
 
-**Who does what**
-- **Claude:** topics, facts, scripts, pictures list, titles, captions, the checks, the daily brief. Never renders or posts.
-- **Muse:** builds, posts, pins, reads the notices on uploads. She works from PR 79 and the group chat doc.
-- **Him:** yes on the topic, yes on the script, and anything that spends, deletes or changes a schedule.
+**Who does what (his words, 1 Jan 2027: "ignore muse for now as I haven't paid. Need you to do this alone")**
+- **Muse is paused.** Nothing is handed to her or waits on her, until he says she is back. Older lines below that give a step
+  to Muse now mean Claude does it, in this chat.
+- **Claude:** topics, facts, pictures, scripts, light builds (slides, and a Short under a minute), titles, captions, the
+  checks, the daily brief. No long or heavy renders in the session.
+- **Him:** yes on the topic, yes on the script, yes on each post before it goes public, and anything that spends beyond the
+  monthly pace, deletes or changes a schedule. He sees the finished piece in the chat, not a link to a folder.
 
 **Where things are**
 - `queue/board.csv` is every piece and its stage: idea, script, build, review, posted. `topic_ok` and `script_ok` are `yes` only

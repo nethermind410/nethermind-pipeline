@@ -1,6 +1,6 @@
 # A shark keeps a Devil Fruit in its fridge (One Piece, swipe)
 
-Status: draft. Waiting on his yes on the topic. Nothing built.
+Status: topic yes from him, 1 Jan 2027. Script and pictures wait on his yes.
 Why this one: One Piece, Devil Fruits and one specific fact a slide, like the top two swipes (70k and 64k).
 Not on `shorts/DONE.md` or in the 15 to 31 Dec uploads.
 
@@ -27,4 +27,4 @@ Chapters the wiki cites: 2 is ch. 385, 3 is ch. 184, 4 is ch. 676 and 703, 5 is 
 
 ## The Short that goes with it
 
-30 to 40 seconds, his voice, same five facts told as one story that ends on the shark. Written after the topic yes.
+30 to 40 seconds, his voice, same five facts told as one story that ends on the shark. Comes after the swipe.

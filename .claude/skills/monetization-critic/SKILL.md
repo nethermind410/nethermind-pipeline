@@ -1,6 +1,6 @@
 ---
 name: monetization-critic
-description: Last look at a Nnethermind build before it is posted. Use for "check this before it goes up", a finished build from Muse, or a question about whether YouTube would pay for a video.
+description: Last look at a Nnethermind build before it is posted. Use for "check this before it goes up", a finished build, or a question about whether YouTube would pay for a video.
 ---
 
 # Monetization critic
