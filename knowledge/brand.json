@@ -1,0 +1,15 @@
+{
+  "channel": "@nnethermind",
+  "channel_id": "UCpE0Ce-qXmVWCwwqiW5bvxw",
+  "subjects": "anime and manga only",
+  "voice_guide": "shorts/VOICE.md",
+  "spelling": "Australian",
+  "voice": "his cloned voice only, one voice per video",
+  "banned_phrases": ["mate", "bastard", "bloke", "hype", "here's the catch", "stay with me", "plant my flag", "sit with that", "ladder"],
+  "formats": {
+    "swipe": {"slides": 5, "max_words_per_slide": 16, "ask": "Which one did you not know: 1, 2, 3, 4 or 5?"},
+    "short": {"seconds": [30, 40]},
+    "long": {"seconds": [120, 180], "words": [300, 500], "shape": "16:9"}
+  },
+  "approvals": ["topic", "script"]
+}

@@ -1,6 +1,6 @@
 # Subjects already made on @nnethermind (check every pitch against this list)
 
-Source of truth: the channel's own upload list (vidIQ vidiq_user_videos, channel UCpE0Ce-qXmVWCwwqiW5bvxw, all privacy states), pulled 10 Dec 2026.
+Source of truth: the channel's own upload list (vidIQ vidiq_user_videos, channel UCpE0Ce-qXmVWCwwqiW5bvxw, all privacy states up to 15 Dec, public only after that because this repo is public). First pulled 10 Dec 2026, last added to 31 Dec 2026.
 A pitch whose subject is on this list is not pitched again. Repo files alone are not enough: on 10 Dec, Kaido Can Die and the blond Super Saiyan fact were pitched again because only shorts/ was checked.
 Refresh this list from the channel before writing pitches, and add any subject Courtney calls "already done".
 
@@ -8,16 +8,160 @@ Refresh this list from the channel before writing pitches, and add any subject C
 - Super Saiyan blond hair (Blond = Less Work, killed 10 Dec as "already done"; also on the channel, unlisted, 7O7lgMD_5t0)
 
 ## On the channel (newest first, title | id | status | date)
-- Pulled 1 Jan 2027 ~9:45am AEDT from the channel: 23 to 31 Dec below were posted by Muse with no thread or doc record. 15 to 22 Dec not yet listed (not checked). All public, a 30-40 s cut plus a 20 s cut per subject unless noted:
-- 31 Dec: Zoro Asura three of him (63Bm0hUToFk, rVVrSI8n7Ls); Kido needs the full chant (cFHHj1QZtyM, 0PoYTIJgb5k); Gojo Infinity (dxvHqhov5c0, 0Dk-ZTC9UE8)
-- 30 Dec: Ryuo hits from inside (tHn6brPa-hg, uQ-VR9HKjY0); Nine Tails hated Naruto (6VvC3TkHQAE, U1x9hBwrw5E); Sanji's legs catch fire (-jNv6DgbyLg, 6aGrqCuuIJI); Nanami 7:3 ratio (c7SGHxHCM_w, i52Hrg5J5DQ)
-- 29 Dec: Blackbeard's body not normal (RGZ6fkWNivY, ByjLTau7GFE); shadow clone training (THlBLiCbrVU, VDSzi1GkUWw); JJK rules long-form nZdYZUV1KK0 + aU4JPa2vo3I; lightning can't hurt Luffy (Mg-tqIOwFd0, rbnFYFGtIqc); Yuji's punches hit Sukuna's soul (IgRKS0Pv3QY, uu7N79Cgsq8)
-- 28 Dec: Observation Haki sees the future (ipK7h4AAXvg, MyELw0yBHu4); Luffy's Haki broke Kaido's scales (L4vLryvlyrA, UvQbt4AKpHE); Shanks gave his arm (t1I0Aekt-v0, MBWggBoSzPM); Maki without cursed energy (-rqNbLRqtsI, uM9TZm5tvlg); 200 subs thank-you Jr83LuNOfCs
-- 27 Dec: Armament Haki turns skin black (msr1joEmkY0, kOzEReH8J9c); Gear 2 shortened Luffy's life (hCxw14N-BCU, PQiRR71Cqp0); Sukuna took Megumi's body (_Owt0ckdARY, laJn96hMoIo); Toji created the strongest IVfHUpZl5J0; Bajrang Gun needed Haki (T8sNoESwxyc, imC1QtEkFAQ)
-- 26 Dec: Conqueror's Haki knocks out the weak (sCXxPzuBsIs, cspkb1VSZ64); Gear 5 heart drum (LBE_RtZ7ivQ, -T8S1BZFCVQ); Sukuna hid from Mahoraga (w76eHgPzGX0, bqzrYf9mio0); Ichigo's sword changes shape (QDyIx5MQXXk, bHZ0WSLEFSY)
-- 25 Dec: Haki grows near death (R7bniSwrMME, 95lr0OK2MqQ); Zoro's left eye (nz_Tgy_X6tQ, iIziw6eKsGg); Sukuna's domain has no walls (ipw4O4QiKFU, ypCtQntKMLk)
-- 24 Dec: Blackbeard two fruits (O9_-7of5ZgA, JCI0Fly6jmY); Gaara's sand (1DO1TC9J04M, j80mNSCOW5s); Zunesha long-form aYfs4o8Ir8w; Mihawk's black blade (YuicA131mIw, tPnEXuR-g1g); Sukuna cuts without touching (i_1M5vhqT0k, X7nhgri3H0w)
-- 23 Dec: Haki hits a Logia (cOfqgQo9Ynw, QFxpeo6OFTY); Aizen's sword controls five senses (vQp65itTdy0, HgMTxk6j9to); Blackbeard Is Not One Man long-form -QFrYV6YgpA
+### 15 to 31 Dec 2026 (UTC dates), pulled 31 Dec, public ones only
+- 2026-12-31 Why Zoro's Asura Shows Three Of Him | 63Bm0hUToFk | public
+- 2026-12-31 Three Heads, Nine Swords, One Man | rVVrSI8n7Ls | public
+- 2026-12-31 Skip The Chant, Lose The Power | 0PoYTIJgb5k | public
+- 2026-12-31 Why Kidō Needs The Full Chant | cFHHj1QZtyM | public
+- 2026-12-31 Infinity Stops Everything Short | 0Dk-ZTC9UE8 | public
+- 2026-12-31 Why Nothing Can Touch Gojo | dxvHqhov5c0 | public
+- 2026-12-30 It Hits Under The Skin, Not On It | uQ-VR9HKjY0 | public
+- 2026-12-30 Why Ryuo Destroys From The Inside | tHn6brPa-hg | public
+- 2026-12-30 Why The Nine Tails Hated Naruto | 6VvC3TkHQAE | public
+- 2026-12-30 The Fox Hated The Boy It Lived In | U1x9hBwrw5E | public
+- 2026-12-30 His Legs Catch Fire From Spinning | 6aGrqCuuIJI | public
+- 2026-12-30 Why Sanji's Legs Catch Fire | -jNv6DgbyLg | public
+- 2026-12-30 Why Nanami's Ratio Works On Anything | c7SGHxHCM_w | public
+- 2026-12-30 Seven To Three Breaks Anything | i52Hrg5J5DQ | public
+- 2026-12-29 Marco Said His Body Was Different | ByjLTau7GFE | public
+- 2026-12-29 Why Blackbeard's Body Is Not Normal | RGZ6fkWNivY | public
+- 2026-12-29 Every Clone Trains Him At Once | VDSzi1GkUWw | public
+- 2026-12-29 Why Every Clone Makes Naruto Stronger | THlBLiCbrVU | public
+- 2026-12-29 Three Times Jujutsu Kaisen's Rules Failed | aU4JPa2vo3I | public
+- 2026-12-29 The One Rule Jujutsu Kaisen Kept Breaking | nZdYZUV1KK0 | public
+- 2026-12-29 Lightning Passed Straight Through Him | rbnFYFGtIqc | public
+- 2026-12-29 Why Lightning Cannot Hurt Luffy | Mg-tqIOwFd0 | public
+- 2026-12-29 His Punches Land On The Soul Itself | uu7N79Cgsq8 | public
+- 2026-12-29 Why Yuji's Punches Land On Sukuna's Soul | IgRKS0Pv3QY | public
+- 2026-12-28 He Saw The Punch Before It Was Thrown | MyELw0yBHu4 | public
+- 2026-12-28 Why Observation Haki Lets You See The Future | ipK7h4AAXvg | public
+- 2026-12-28 His Scales Were Never Broken Before Luffy | UvQbt4AKpHE | public
+- 2026-12-28 Why Luffy's Haki Broke Kaido's Scales | L4vLryvlyrA | public
+- 2026-12-28 Why Shanks Gave His Arm For Luffy | t1I0Aekt-v0 | public
+- 2026-12-28 He Bet His Arm On A Kid | MBWggBoSzPM | public
+- 2026-12-28 Why Maki Got Stronger Without Cursed Energy | -rqNbLRqtsI | public
+- 2026-12-28 Losing Her Power Made Her A Monster | uM9TZm5tvlg | public
+- 2026-12-27 THANK YUH FOR 2 HUNDID | Jr83LuNOfCs | public
+- 2026-12-27 His Skin Turns To Iron Before The Hit Lands | kOzEReH8J9c | public
+- 2026-12-27 Why Armament Haki Turns Skin Black | msr1joEmkY0 | public
+- 2026-12-27 He Burned His Own Blood To Move Faster | PQiRR71Cqp0 | public
+- 2026-12-27 Why Gear 2 Shortened Luffy's Life | hCxw14N-BCU | public
+- 2026-12-27 He Needed The Ten Shadows | laJn96hMoIo | public
+- 2026-12-27 Why Sukuna Stole Megumi's Body | _Owt0ckdARY | public
+- 2026-12-27 Toji Created The Strongest | IVfHUpZl5J0 | public
+- 2026-12-27 The Fruit Got Him Up, Haki Finished It | imC1QtEkFAQ | public
+- 2026-12-27 Why Bajrang Gun Needed Haki To Beat Kaido | T8sNoESwxyc | public
+- 2026-12-26 It Knocks Out Everyone Too Weak To Stand | cspkb1VSZ64 | public
+- 2026-12-26 Why Conqueror's Haki Knocks Out The Weak | sCXxPzuBsIs | public
+- 2026-12-26 Why Gear 5 Turns Luffy's Heart Into A Drum | LBE_RtZ7ivQ | public
+- 2026-12-26 His Heartbeat Warps The Ground | -T8S1BZFCVQ | public
+- 2026-12-26 The One Thing That Adapts To Everything | bqzrYf9mio0 | public
+- 2026-12-26 Why Sukuna Hid From Mahoraga | w76eHgPzGX0 | public
+- 2026-12-26 Why Ichigo's Sword Keeps Changing Shape | QDyIx5MQXXk | public
+- 2026-12-26 His Blade Changed Every Time He Grew | bHZ0WSLEFSY | public
+- 2026-12-25 Haki Blooms When You Nearly Die | 95lr0OK2MqQ | public
+- 2026-12-25 Why Haki Only Grows In A Fight To The Death | R7bniSwrMME | public
+- 2026-12-25 Why Zoro Never Opens His Left Eye | nz_Tgy_X6tQ | public
+- 2026-12-25 His Left Eye Has Stayed Shut For Years | iIziw6eKsGg | public
+- 2026-12-25 Why Sukuna's Domain Has No Walls | ipw4O4QiKFU | public
+- 2026-12-25 His Domain Lets You Run Away | ypCtQntKMLk | public
+- 2026-12-24 Two Fruits Should Have Killed Him | JCI0Fly6jmY | public
+- 2026-12-24 Why Blackbeard Can Hold Two Devil Fruits | O9_-7of5ZgA | public
+- 2026-12-24 His Sand Moves Before He Thinks | j80mNSCOW5s | public
+- 2026-12-24 Why Gaara's Sand Protects Him On Its Own | 1DO1TC9J04M | public
+- 2026-12-24 Why Is Zunesha Still Being Punished? | aYfs4o8Ir8w | public
+- 2026-12-24 Why Mihawk's Sword Is Permanently Black | YuicA131mIw | public
+- 2026-12-24 His Haki Stained The Blade Forever | tPnEXuR-g1g | public
+- 2026-12-24 Why Sukuna Can Cut You Without Touching You | i_1M5vhqT0k | public
+- 2026-12-24 His Slash Cuts The Space You Stand In | X7nhgri3H0w | public
+- 2026-12-23 Why Haki Is The Only Thing That Hits A Logia | cOfqgQo9Ynw | public
+- 2026-12-23 A Logia Body Cannot Dodge Haki | QFxpeo6OFTY | public
+- 2026-12-23 Why Aizen's Sword Controls All Five Senses | vQp65itTdy0 | public
+- 2026-12-23 See It Once And He Owns Your Senses | HgMTxk6j9to | public
+- 2026-12-23 Blackbeard Is Not One Man | -QFrYV6YgpA | public
+- 2026-12-23 He Dropped Them And Vanished | MMImVaxSmDo | public
+- 2026-12-23 Rock Lee Was Wearing Weights The Whole Fight | dx2mjn3bE9A | public
+- 2026-12-23 Binding Vows Broke Jujutsu Kaisen | 1p8z9_WWSjY | public
+- 2026-12-23 Why Gojo Wears A Blindfold | CuE-ArwS3_A | public
+- 2026-12-23 His Eyes Would Burn Him Out | nHhVMnoAV24 | public
+- 2026-12-22 How Blackbeard Stole Whitebeard's Power | 9T7AkVnx1uE | public
+- 2026-12-22 He Took A Fruit Without Eating It | JMkAbBTlUko | public
+- 2026-12-22 Why Kenpachi Wears An Eyepatch That Eats His Power | zgUcfPOp1R8 | public
+- 2026-12-22 He Handicaps Himself So Fights Last | d4XRZX4ONDw | public
+- 2026-12-22 Itachi Killed His Clan To Stop A War | no02-CJ7ugM | public
+- 2026-12-22 The Order Nobody Was Meant To Survive | f_5fBV-BgkY | public
+- 2026-12-22 Telling The Enemy Makes It Stronger | kKqgi4Dk4lM | public
+- 2026-12-22 Why JJK Fighters Explain Their Powers | P4WXPXWWKeU | public
+- 2026-12-21 One Man Walked In And The War Stopped | GkPxk93kuQ4 | public
+- 2026-12-21 Shanks Ended A War Without Throwing A Punch | 2ptMDmyX194 | public
+- 2026-12-21 Naruto Betrayed Rock Lee | yuP4lzib_ms | public
+- 2026-12-20 Every Faction Was Already In Ichigo's Blood | ZUj8U_FJQ0I | public
+- 2026-12-20 Ichigo Was Never Just A Soul Reaper | HBU0zpv0nKs | public
+- 2026-12-20 Goku Is His Own Worst Corner Man | 3OtPtqCxUcc | public
+- 2026-12-20 Goku Keeps Letting Villains Power Up | MN12uHTsw-E | public
+- 2026-12-20 Fire Force Was Beaten By A Calendar | DoIlc5BfTcA | public
+- 2026-12-20 Why Did Fire Force Get Forgotten? | MiwioYARY8U | public
+- 2026-12-20 Kaido Said Haki Beats Every Devil Fruit | 1pMJcOaPxMI | public
+- 2026-12-20 Roger Conquered The Sea With No Devil Fruit | rdMrMq5y3lE | public
+- 2026-12-20 Gojo Is Still Winning From Inside The Box | aHUP7wu3Q_4 | public
+- 2026-12-20 Why Can't Anyone Get Gojo Out Of The Box? | zA4feWqZDt8 | public
+- 2026-12-19 Naruto Outgrew His Own Clone Army | -QGx4TIKltw | public
+- 2026-12-19 Why Did Naruto Stop Using Clones For Everything? | QRCMDhN0t64 | public
+- 2026-12-19 Luffy Knew Blackbeard Wasn't One Person | pxDJb8n3_kI | public
+- 2026-12-19 Blackbeard Has Three Personalities | 4R5s4Z2Qzhk | public
+- 2026-12-19 His Bankai Is A Play Where Everyone Dies | DxKW1lQwXF4 | public
+- 2026-12-19 Mihawk Didn't Duck Shanks | Fm4KKJ54-CI | public
+- 2026-12-19 Mihawk Never Lost To Shanks | DdnRs9QDtAg | public
+- 2026-12-19 Haki Made Devil Fruits Worthless | wBx73qq3sSs | public
+- 2026-12-19 Chopper's Bounty Is 1,000 Berries | u71kb2e-4M8 | public
+- 2026-12-19 Sukuna Can Die | mPzPKdpsv3Q | public
+- 2026-12-19 The King Of Curses Died Like A Man | w04hihhVIzI | public
+- 2026-12-19 Why Did Bleach Stop Using Kidō? | MQkLOh-r8ys | public
+- 2026-12-19 Kidō Didn't Get Weak. Bleach Got Faster | lSBHcuSGIc8 | public
+- 2026-12-19 Why Does Sasuke Only Have One Move Now? | EfWeY-cKR9A | public
+- 2026-12-19 A Domain Used To Be A Funeral | BlEe3LMxDjo | public
+- 2026-12-18 Soul Society Guards A Corpse. | EaSafgbiSOQ | public
+- 2026-12-18 The Soul King Was Never Alive. | W_rh3NUyuJk | public
+- 2026-12-18 Catching Fire Was Never An Accident. | CfiUfBtFBCg | public
+- 2026-12-18 Why Do People Just Catch Fire In Fire Force? | zQ-0bVdkjKs | public
+- 2026-12-18 Sasuke Got Stripped, Not Weaker. | 9k3GLnqtAgM | public
+- 2026-12-18 Why Did Domain Expansions Stop Being Rare? | ycBFuljLsAI | public
+- 2026-12-18 One Piece Stopped Killing People | 0QABrdCfOT0 | public
+- 2026-12-18 1,000 Clones Became A Distraction | 98eAf4hi5cc | public
+- 2026-12-17 Naruto Forgot His Best Move | zRSY5pncKq0 | public
+- 2026-12-17 Nobody Dies In One Piece | dmUuFTwPNbw | public
+- 2026-12-16 Brook Already Died | KhxL9xSj9Mk | public
+- 2026-12-16 Only Brook's Afro Survived His Death | ozW9Xyh8nGY | public
+- 2026-12-16 The Marines Think Chopper Is A Pet | T4m5wEn5g88 | public
+- 2026-12-16 Why Do Anime Characters Blow Snot Bubbles? | I_luj6uZzhQ | public
+- 2026-12-16 The Anime Snot Bubble Was Real Snot | _bK9wCTr8U8 | public
+- 2026-12-16 Frieza Can Die | 3WPT8h-E6Hg | public
+- 2026-12-16 Frieza Has Died Twice | IBnIfzROZCk | public
+- 2026-12-16 One Piece's Admirals Are Real Actors | ZhBbN5Bcl0I | public
+- 2026-12-16 Akainu's Actor Voiced The Boiler Man In Spirited Away | s8cSHBm0GYg | public
+- 2026-12-16 Luffy's Hat Was The Pirate King's | wTdgZNB8gMw | public
+- 2026-12-16 Buggy Stomped On The Pirate King's Hat | Jrf1YkyAsP0 | public
+- 2026-12-16 Why Do Anime Schoolgirls Dress Like Sailors? | FM8FJZmJ1JQ | public
+- 2026-12-16 The Anime School Uniform Started In The British Navy | JtB1L710yOo | public
+- 2026-12-16 Dio Can Die | Qa2ezrFAtXo | public
+- 2026-12-16 Dio Cut Off His Own Head To Survive | vVk1h-12r-4 | public
+### Swipe posts with a title looked up (top 15 by views only, the rest are not listed)
+- swipe: Five times Haki beat a Devil Fruit in One Piece. Swipe. Which one ends the argument: 1, 2, 3, 4 or 5 | xkX4Xs2Jg94
+- swipe: Blackbeard has two Devil Fruits. How? Swipe. Which one did you not know: 1, 2, 3, 4 or 5? #onepiece | 7sfKPd2kAFw
+- swipe: Haki Has A Second Name. Swipe. Which one did you not know: 1, 2, 3, 4 or 5? #onepiece #anime #manga | l5b73ajbQ1o
+- swipe: Mihawk Has Never Lost #onepiece #mihawk #anime | J7TF-F16fY8
+- swipe: Whitebeard's real name is Edward Newgate, and the Edward comes from Edward Teach, the real Blackbear | VdBUncRTeXA
+- swipe: How Blackbeard Stole Whitebeard's Fruit #onepiece #blackbeard #anime | N7kqmCeS02o
+- swipe: Blackbeard's Third Devil Fruit Is In His Beard. I'm calling it now - Hito Hito no Mi, Model: Moon. T | yuLZRQIqN8g
+- swipe: Goku went blond so nobody had to colour his hair. Swipe. Which one did you not know: 1, 2, 3, 4 or 5 | u5w87HsLf8o
+- swipe: Why Is Zoro Called Roronoa? #shorts #onepiece #anime | 3U6ZIljcGa0
+- swipe: "Why Is It Called Bleach?" #bleach #anime #manga | pqBKe5JuNqU
+- swipe: Luffy Asks: Who's The Toughest Captain? #onepiece #anime | 1cLktSKk3pg
+- swipe: One Piece Was Supposed To End In 5 Years. Swipe. Which one did you not know: 1, 2, 3, 4 or 5? #onepi | npar8WUEa3g
+- swipe: Hunter x Hunter's Creator Married Sailor Moon's Creator #hunterxhunter #sailormoon #anime | WfyiAS1KoTQ
+- swipe: The God of Destruction Can Die In His Sleep #dragonball #beerus #dragonballsuper | riQpkE4eB6k
+- swipe: Luffy and Krillin Are the Same Person #onepiece #dragonball #anime | t727zA6e5lw
+### Up to 15 Dec
 - Tue 15 Dec 8:33-8:35pm AEDT (6pm slot, late): Nika CY9zqfqVV4Q "Nika Took Luffy's Body" (20 s) + GAjPtFrXL_A "Nika Planned It Since Gear 2?" (40 s). Public.
 - Tue 15 Dec 3:53-3:55pm AEDT (12pm slot, late): Laugh Tale SDmUwM7yDGc "Roger Named The Final Island After A Laugh" (20 s) + ExykJOmWP5Y "Raftel Was Always Laugh Tale" (40 s). Public.
 - Tue 15 Dec 9:03-9:05am AEDT (7am and 8am slots, late): Aizen Dr3XXGcHiuo (20 s) + rNWFeYvTINI (40 s); Hair colour SMDSH_ptCPM (20 s) + 1ZZH6EOwOjE (38 s). All public.
