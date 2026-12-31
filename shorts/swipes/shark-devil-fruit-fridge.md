@@ -37,8 +37,22 @@ Neither artist was asked. Credit line for the caption: Art: satomaru31000 (Pixiv
 
 - YouTube: Buffer and vidIQ only take video for YouTube, so a swipe goes up in the YouTube app: Create, Post, image, add the six in order, paste the caption, Post (the clock schedules it).
   Steps: https://support.google.com/youtube/answer/7124474 (iPhone tab). Up to 10 images.
-- TikTok and Instagram: Buffer takes image posts for both, after his yes. Not tried yet with this set.
+- TikTok and Instagram: by hand in each app. No Buffer (his order, 1 Jan 2027).
 
 ## The Short that goes with it
 
-30 to 40 seconds, his voice, same five facts told as one story that ends on the shark. Comes after the swipe.
+34.8 seconds, 1080x1920. Silent rough cut sent to him 1 Jan 2027. His voice goes on after his yes to the words.
+Build: `python3 -B shorts/build/shark_short.py SOURCES_DIR OUT.mp4 up.onnx` (the script and timing are in `SHOTS`).
+up.onnx is Real-ESRGAN realesr-animevideov3 (github.com/xinntao/Real-ESRGAN, release v0.2.5.0) converted from its .pth.
+
+> There's a Devil Fruit in a shark's fridge. One bite turned this idiot into rubber. The rest of it's just disgusting fruit.
+> Go back for seconds and they say your whole body explodes. Nobody told Blackbeard. A bazooka ate one. Now it's a dog with a
+> cold, sneezing cannonballs. And when you die, the power just fucks off into another fruit. Ace died. Now that fire's Sabo's.
+> So that shark's sitting on somebody's next superpower. And it's in the fridge. I've got half an onion in mine.
+
+Extra facts: Luffy is rubber (onepiece.fandom.com Gomu Gomu no Mi: "grants the user's body the properties of rubber").
+Sabo ate Ace's fruit (Mera Mera no Mi, ch. 744: "Sabo wins the Mera Mera no Mi and eats it immediately").
+
+Clips (fandom): Luffy-one-piece.gif (deathbattle); Blackbeard's Blackhole, Blackbeard tremor, Ace using Hiken, Sabo's Hiken
+(powerlisting); A Devil Fruit is Created.gif (onepiece). Stills: both shark panels, luffy.png, lassoo_f8.png as above, and
+sabo.png = onepiece.fandom.com File:Sabo Using the Mera Mera no Mi.png.

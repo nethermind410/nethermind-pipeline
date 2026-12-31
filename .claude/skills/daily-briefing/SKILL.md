@@ -3,6 +3,9 @@ name: daily-briefing
 description: Nnethermind's morning brief. Use when he says "daily briefing", "what's next", "how's the channel going", or a morning run starts. Gives the numbers, what is stuck and one next task.
 ---
 
+**His order, 1 Jan 2027: no vidIQ and no Buffer.** Skip every step below that uses either. Use the public feed
+`https://www.youtube.com/feeds/videos.xml?channel_id=UCpE0Ce-qXmVWCwwqiW5bvxw` for view counts, and call the rest "not checked".
+
 # Daily briefing
 
 1. Run `python3 packaging/studio.py brief`.

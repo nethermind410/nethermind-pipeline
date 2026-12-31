@@ -21,6 +21,13 @@ He talks to Claude. Claude runs the desk. He works from his phone only and has n
 - Skills: `daily-briefing`, `outlier-scout`, `script-director`, `monetization-critic`.
 - `python3 packaging/studio.py brief` gives the one next task. `python3 packaging/test_studio.py` tests the tools.
 
+**His orders, 1 Jan 2027**
+- "I want shorts with clips. Not just slides": a Short is built from real moving clips, with stills only where no clip exists.
+- "Look on anime fandom pages for content": fandom wikis first (`gif` searches on onepiece, powerlisting, villains and
+  deathbattle wikis). Small clips are cut to 9:16 and sharpened by `shorts/build/shark_short.py`, which is the pattern to copy.
+- "I don't want to use vid iq or buffer": neither is called for anything. Numbers come from YouTube's public pages. The morning
+  brief is switched off because its stored instructions still use both. Older lines that name either one are dead.
+
 **Each slot from the 31 Dec numbers**
 - One swipe and one Short on the same subject. The Short is the 30 to 40 second cut, in his voice. No 20 second slideshow cut.
 - A swipe is five hard facts with names in them, and asks which number they did not know. No mood lines.
