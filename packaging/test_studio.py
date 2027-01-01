@@ -73,6 +73,8 @@ class Board(unittest.TestCase):
         self.assertIn('missing', self.task(age=None))
         self.assertIn('topic', self.task(row()))
         self.assertIn('yes on the script', self.task(row(stage='script', topic_ok='yes')))
+        # approved work comes before a new topic
+        self.assertIn('yes on the script', self.task(row(), row(stage='script', topic_ok='yes')))
         self.assertIn('Check the build', self.task(row(stage='build', topic_ok='yes', script_ok='yes')))
         self.assertIn('empty', self.task(row(stage='posted')))
         self.assertIn('file is missing', self.task(row(format='swipe', package='nope.md')))
