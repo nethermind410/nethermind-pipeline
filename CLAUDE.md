@@ -22,9 +22,13 @@ He talks to Claude. Claude runs the desk. He works from his phone only and has n
 - `python3 packaging/studio.py brief` gives the one next task. `python3 packaging/test_studio.py` tests the tools.
 
 **His orders, 1 Jan 2027**
-- "I want shorts with clips. Not just slides": a Short is built from real moving clips, with stills only where no clip exists.
-- "Look on anime fandom pages for content": fandom wikis first (`gif` searches on onepiece, powerlisting, villains and
-  deathbattle wikis). Small clips are cut to 9:16 and sharpened by `shorts/build/shark_short.py`, which is the pattern to copy.
+- "I want shorts with clips. Not just slides": every shot moves like film. One camera move per line, never a flat zoom.
+- "I said use fandom clips so we don't get strikes": **fandom means fan-made.** No official anime footage, no GIFs of episodes,
+  wherever they are hosted (fandom.com included: those are Toei's frames). Tall fan paintings first (safebooru finds them, credit
+  the artist, skip any marked no repost), Oda's own panel only where no fan art exists.
+- "It's cropped horribly ... directed horribly. Needs to look cinematic": start from art that is already tall, widen the scene
+  round a wide panel and never cut the subject, keep the artist's mark in frame. `shorts/build/cine.py` is the pattern: depth,
+  living fire and water, light, a sound bed. A line with no good picture is cut, not covered with a weak one.
 - "I don't want to use vid iq or buffer": neither is called for anything. Numbers come from YouTube's public pages. The morning
   brief is switched off because its stored instructions still use both. Older lines that name either one are dead.
 

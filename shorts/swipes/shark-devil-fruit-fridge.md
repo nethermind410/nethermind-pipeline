@@ -41,18 +41,28 @@ Neither artist was asked. Credit line for the caption: Art: satomaru31000 (Pixiv
 
 ## The Short that goes with it
 
-34.8 seconds, 1080x1920. Silent rough cut sent to him 1 Jan 2027. His voice goes on after his yes to the words.
-Build: `python3 -B shorts/build/shark_short.py SOURCES_DIR OUT.mp4 up.onnx` (the script and timing are in `SHOTS`).
-up.onnx is Real-ESRGAN realesr-animevideov3 (github.com/xinntao/Real-ESRGAN, release v0.2.5.0) converted from its .pth.
+40.6 seconds, 1080x1920, 24 fps, sound bed, no voice yet. His voice goes on after his yes to the words.
+The first cut (official anime GIFs) was binned on his word, 1 Jan 2027. This one is fan art plus Oda's two shark panels.
+Build: `cine.py PREP_DIR OUT.mp4` in `shorts/build/` (script, camera and timing are in `SHOTS`; `--draft` gives stills in seconds,
+`--voice` lays his voice over). PREP_DIR holds each picture as NAME.png with a MiDaS v2.1 small depth map as NAME_d.png.
 
 > There's a Devil Fruit in a shark's fridge. One bite turned this idiot into rubber. The rest of it's just disgusting fruit.
-> Go back for seconds and they say your whole body explodes. Nobody told Blackbeard. A bazooka ate one. Now it's a dog with a
-> cold, sneezing cannonballs. And when you die, the power just fucks off into another fruit. Ace died. Now that fire's Sabo's.
-> So that shark's sitting on somebody's next superpower. And it's in the fridge. I've got half an onion in mine.
+> Go back for seconds and they say your whole body explodes. Nobody told Blackbeard. And when you die, the power just fucks off
+> into another fruit. Ace died. Now that fire's Sabo's. So that shark's sitting on somebody's next superpower. And it's in the
+> fridge. I've got half an onion in mine.
+
+The bazooka dog line is out: no fan art of him was good enough to carry a shot.
 
 Extra facts: Luffy is rubber (onepiece.fandom.com Gomu Gomu no Mi: "grants the user's body the properties of rubber").
 Sabo ate Ace's fruit (Mera Mera no Mi, ch. 744: "Sabo wins the Mera Mera no Mi and eats it immediately").
 
-Clips (fandom): Luffy-one-piece.gif (deathbattle); Blackbeard's Blackhole, Blackbeard tremor, Ace using Hiken, Sabo's Hiken
-(powerlisting); A Devil Fruit is Created.gif (onepiece). Stills: both shark panels, luffy.png, lassoo_f8.png as above, and
-sabo.png = onepiece.fandom.com File:Sabo Using the Mera Mera no Mi.png.
+- Shark and fridge: Oda, ch. 184 and 185 covers, as in the swipe.
+- Gear 5 over the fruit: かかしのかかと, https://www.pixiv.net/artworks/110573151
+- Luffy holding the fruit: East_Blue95, https://x.com/East_Blue95/status/2099151160938516900
+- Ace on fire over Blackbeard: InHyuk Lee, https://www.pixiv.net/artworks/102872927
+- Blackbeard: awfulowafalo, https://twitter.com/awfulowafalo/status/1847678399663210531
+- Ace with the spark: MiAz88388191, https://twitter.com/MiAz88388191/status/1897012999493464526
+- Stained glass fruit: sk_one_piece, https://twitter.com/sk_one_piece/status/1626515808682934274
+- Ace in Sabo's fire: Lucis0407, https://twitter.com/Lucis0407/status/2006386576851624308
+
+None of the artists has been asked.
